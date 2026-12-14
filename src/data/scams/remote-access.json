@@ -1,0 +1,87 @@
+{
+  "order": 8,
+  "slug": "remote-access",
+  "keep": ["Scamwatch", "IDCARE", "$69.9 million"],
+  "title": { "en": "Tech support and remote access", "zh-hant": "技術支援及遠端存取" },
+  "summary": {
+    "en": "Scamwatch describes callers who pretend to be tech support or a phone company. They say your computer has a problem and ask to see your screen. Remote access was a top combined loss category in the 2025 Targeting scams report, at $69.9 million.",
+    "zh-hant": "Scamwatch 描述一些來電者，假裝是技術支援或電話公司。他們說你的電腦有問題，並要求看到你的畫面。在 2025 年 Targeting scams 報告中，遠端存取是合併損失最高的類別之一，為 $69.9 million。"
+  },
+  "tactics": ["authority", "fear", "urgency"],
+  "exampleFrom": { "en": "Support", "zh-hant": "支援" },
+  "exampleBody": {
+    "en": "Technical support: your computer is sending error reports. Download this helper so we can fix it: https://screen-help.example/start",
+    "zh-hant": "技術支援：你的電腦正在送出錯誤報告。請下載這個輔助工具，讓我們修復：https://screen-help.example/start"
+  },
+  "flags": [
+    {
+      "title": { "en": "They want to see your screen", "zh-hant": "他們想看到你的畫面" },
+      "body": {
+        "en": "Scamwatch says once someone has remote access, they can control the screen and open files and apps. A government agency will not ask for that.",
+        "zh-hant": "Scamwatch 說，一旦有人取得遠端存取，就可以控制畫面並打開檔案和應用程式。政府部門不會提出這個要求。"
+      }
+    },
+    {
+      "title": { "en": "A program you did not go looking for", "zh-hant": "一個你沒有主動尋找的程式" },
+      "body": {
+        "en": "The call arrived first. The download is their idea. Scamwatch says not to install software because a stranger says your device is broken.",
+        "zh-hant": "是對方先打來。下載是他們的主意。Scamwatch 說，不要因為陌生人說你的裝置壞了就安裝軟件。"
+      }
+    },
+    {
+      "title": { "en": "A payment to “fix” it", "zh-hant": "為「修復」而付款" },
+      "body": {
+        "en": "Scamwatch says the caller may sell you software or a service you do not need, or ask for card details while they can see the screen.",
+        "zh-hant": "Scamwatch 說，來電者可能向你售賣你不需要的軟件或服務，或在他們看得到畫面時索取卡資料。"
+      }
+    }
+  ],
+  "how": [
+    {
+      "title": { "en": "A problem you cannot see", "zh-hant": "一個你看不見的問題" },
+      "body": {
+        "en": "The caller describes errors, viruses or a hack. You cannot check that from the phone call. The fear makes the download feel like help.",
+        "zh-hant": "來電者描述錯誤、病毒或入侵。你無法從這通電話核對。恐懼會令下載感覺像幫忙。"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "title": { "en": "Hang up and do not install it", "zh-hant": "掛線，不要安裝" },
+      "body": {
+        "en": "If you did not contact a support company yourself, you do not need their program. Close the download.",
+        "zh-hant": "如果你沒有自己聯絡支援公司，你不需要他們的程式。關掉下載。"
+      }
+    },
+    {
+      "title": { "en": "If you already shared the screen", "zh-hant": "如果你已經分享了畫面" },
+      "body": {
+        "en": "Disconnect from the internet. Call your bank on the number on your card if accounts were open on the screen. Scamwatch says to remove the remote-access program. IDCARE can talk you through it on 1800 595 160.",
+        "zh-hant": "斷開網絡。如果畫面上開著帳戶，請用卡上的號碼致電銀行。Scamwatch 說要移除遠端存取程式。IDCARE 可以在電話 1800 595 160 跟你逐步說明。"
+      }
+    },
+    {
+      "title": { "en": "A second sign-in step", "zh-hant": "登入的第二步" },
+      "body": {
+        "en": "Scamwatch points to multi-factor authentication on cyber.gov.au. That is a code or a prompt you use yourself. Do not read it to a caller.",
+        "zh-hant": "Scamwatch 指向 cyber.gov.au 上的 multi-factor authentication。那是你自己使用的驗證碼或提示。不要讀給來電者聽。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Scamwatch",
+      "title": "Account or identity takeover scams — remote access",
+      "url": "https://www.scamwatch.gov.au/types-of-scams/account-or-identity-takeover-scams",
+      "accessed": "2026-12-14"
+    },
+    {
+      "tier": 1,
+      "publisher": "Scamwatch",
+      "title": "Targeting scams report",
+      "url": "https://www.scamwatch.gov.au/research-and-resources/targeting-scams-report",
+      "accessed": "2026-12-14"
+    }
+  ]
+}

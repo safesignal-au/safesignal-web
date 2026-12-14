@@ -1,0 +1,236 @@
+import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const errors = [];
+const fail = (message) => errors.push(message);
+
+const TAGS = new Set([
+  'officially-confirmed',
+  'media-reported',
+  'hacker-claim-unverified',
+  'clarified-false',
+]);
+const LEVELS = new Set(['exposed', 'partial', 'not-accessed', 'not-reported']);
+const TACTICS = new Set(['urgency', 'authority', 'fear', 'familiarity', 'reward']);
+const LEAK_HOSTS = ['breachforums', 'raidforums', 'onion'];
+
+function readJson(path) {
+  return JSON.parse(readFileSync(path, 'utf8'));
+}
+
+function files(dir) {
+  return readdirSync(dir)
+    .filter((name) => name.endsWith('.json'))
+    .map((name) => join(dir, name));
+}
+
+function walkStrings(value, lang, bucket) {
+  if (typeof value === 'string') {
+    bucket.push(value);
+    return;
+  }
+  if (Array.isArray(value)) {
+    value.forEach((item) => walkStrings(item, lang, bucket));
+    return;
+  }
+  if (value && typeof value === 'object') {
+    if (typeof value[lang] === 'string') bucket.push(value[lang]);
+    for (const [key, child] of Object.entries(value)) {
+      if (key === 'en' || key === 'zh-hant' || key === 'url' || key === 'slug') continue;
+      walkStrings(child, lang, bucket);
+    }
+  }
+}
+
+function bilingual(value, path) {
+  if (!value || typeof value.en !== 'string' || typeof value['zh-hant'] !== 'string') {
+    fail(`${path} needs en and zh-hant strings`);
+    return;
+  }
+  if (!value.en.trim() || !value['zh-hant'].trim()) {
+    fail(`${path} has an empty language string`);
+  }
+}
+
+function figures(text) {
+  return [...text.matchAll(/\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+\.\d+|\d{2,}/g)].map((match) => match[0]);
+}
+
+function assertLangPair(doc, label) {
+  const en = [];
+  const zh = [];
+  walkStrings(doc, 'en', en);
+  walkStrings(doc, 'zh-hant', zh);
+  const zhText = zh.join('\n');
+  const enText = en.join('\n');
+  if (/[\u4e00-\u9fff]/.test(enText)) {
+    fail(`${label}: English text contains Chinese characters`);
+  }
+  for (const figure of new Set(figures(enText))) {
+    if (!zhText.includes(figure)) {
+      fail(`${label}: figure "${figure}" is missing from Traditional Chinese`);
+    }
+  }
+  for (const name of doc.keep ?? []) {
+    if (!zhText.includes(name)) {
+      fail(`${label}: kept name "${name}" is missing from Traditional Chinese`);
+    }
+  }
+}
+
+function assertSources(sources, label) {
+  if (!Array.isArray(sources) || sources.length === 0) {
+    fail(`${label}: needs sources`);
+    return;
+  }
+  let tier1 = 0;
+  let tier2 = 0;
+  for (const source of sources) {
+    for (const field of ['publisher', 'title', 'url', 'accessed']) {
+      if (!source[field]) fail(`${label}: source missing ${field}`);
+    }
+    if (![1, 2].includes(source.tier)) fail(`${label}: source tier must be 1 or 2`);
+    if (source.tier === 1) tier1 += 1;
+    if (source.tier === 2) tier2 += 1;
+    if (!/^https:\/\//.test(source.url ?? '')) fail(`${label}: source URL must be https`);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(source.accessed ?? '')) {
+      fail(`${label}: accessed date must be YYYY-MM-DD`);
+    }
+    const host = (source.url ?? '').toLowerCase();
+    if (LEAK_HOSTS.some((word) => host.includes(word))) {
+      fail(`${label}: source looks like a leak site`);
+    }
+  }
+  if (tier1 < 1 && tier2 < 2) {
+    fail(`${label}: needs one Tier 1 source or two independent Tier 2 sources`);
+  }
+}
+
+const dataTypes = readJson(join(root, 'src/data/data-types.json'));
+for (const [type, template] of Object.entries(dataTypes)) {
+  if (!Array.isArray(template.steps) || template.steps.length !== 3) {
+    fail(`data type ${type} needs exactly 3 checklist steps`);
+  }
+}
+
+const incidents = files(join(root, 'src/data/incidents')).map((path) => ({
+  path,
+  data: readJson(path),
+}));
+if (incidents.length < 1) fail('No incidents found');
+
+const slugs = new Set();
+for (const { path, data } of incidents) {
+  const label = `incident ${data.slug ?? path}`;
+  if (!data.slug || slugs.has(data.slug)) fail(`${label}: slug missing or duplicated`);
+  slugs.add(data.slug);
+  if (!TAGS.has(data.tag)) fail(`${label}: invalid tag`);
+  if (!['high', 'medium'].includes(data.risk)) fail(`${label}: invalid risk`);
+  if (!data.pin || typeof data.pin.lat !== 'number' || typeof data.pin.lon !== 'number') {
+    fail(`${label}: pin lat/lon required`);
+  }
+  if (!Array.isArray(data.dataTypes) || data.dataTypes.length === 0) {
+    fail(`${label}: dataTypes required`);
+  }
+  for (const type of data.dataTypes ?? []) {
+    if (!dataTypes[type]) fail(`${label}: no checklist template for data type ${type}`);
+  }
+  if (!Array.isArray(data.steps) || data.steps.length !== 3) {
+    fail(`${label}: visible checklist must be exactly 3 steps`);
+  }
+  bilingual(data.title, `${label} title`);
+  bilingual(data.summary, `${label} summary`);
+  for (const card of data.exposure ?? []) {
+    if (!LEVELS.has(card.level)) fail(`${label}: bad exposure level`);
+    bilingual(card.title, `${label} exposure`);
+    bilingual(card.detail, `${label} exposure detail`);
+  }
+  for (const step of data.steps ?? []) {
+    bilingual(step.title, `${label} step`);
+    bilingual(step.body, `${label} step body`);
+  }
+  assertSources(data.sources, label);
+  assertLangPair(data, label);
+  if (data.tag === 'hacker-claim-unverified') {
+    const en = [];
+    walkStrings(data, 'en', en);
+    const text = en.join(' ').toLowerCase();
+    if (!text.includes('has not confirmed') && !text.includes('not confirmed')) {
+      fail(`${label}: unverified claim must say the organisation has not confirmed it`);
+    }
+  }
+}
+
+const scams = files(join(root, 'src/data/scams')).map((path) => readJson(path));
+if (scams.length < 6 || scams.length > 8) {
+  fail(`Expected 6 to 8 scam patterns, found ${scams.length}`);
+}
+for (const scam of scams) {
+  const label = `scam ${scam.slug}`;
+  bilingual(scam.title, `${label} title`);
+  bilingual(scam.summary, `${label} summary`);
+  bilingual(scam.exampleFrom, `${label} example from`);
+  bilingual(scam.exampleBody, `${label} example body`);
+  if (!Array.isArray(scam.tactics) || scam.tactics.some((item) => !TACTICS.has(item))) {
+    fail(`${label}: tactics must use the known set`);
+  }
+  if (!Array.isArray(scam.flags) || scam.flags.length < 3) fail(`${label}: needs at least 3 red-flag notes`);
+  for (const flag of scam.flags ?? []) {
+    bilingual(flag.title, `${label} flag`);
+    bilingual(flag.body, `${label} flag body`);
+  }
+  if (!/example/i.test(scam.exampleBody.en) && !scam.exampleBody.en.includes('.example')) {
+    fail(`${label}: example message must use an .example address or the word example`);
+  }
+  assertSources(scam.sources, label);
+  assertLangPair(scam, label);
+}
+
+const uiEn = readJson(join(root, 'src/i18n/en.json'));
+const uiZh = readJson(join(root, 'src/i18n/zh-hant.json'));
+function keys(obj, prefix = '') {
+  return Object.entries(obj).flatMap(([key, value]) => {
+    const next = prefix ? `${prefix}.${key}` : key;
+    return value && typeof value === 'object' ? keys(value, next) : [next];
+  });
+}
+const enKeys = new Set(keys(uiEn));
+const zhKeys = new Set(keys(uiZh));
+for (const key of enKeys) if (!zhKeys.has(key)) fail(`UI key missing in zh-hant: ${key}`);
+for (const key of zhKeys) if (!enKeys.has(key)) fail(`UI key missing in en: ${key}`);
+const zhUi = JSON.stringify(uiZh);
+if (/"[^"]*[A-Za-z]{4,}[^"]*"/.test(zhUi)) {
+  // Company names and URLs are allowed inside strings. Mixed sentences are checked below.
+}
+const zhValues = [];
+walkStrings(uiZh, 'zh-hant', zhValues);
+// ui files are flat language files, not {en, zh-hant} pairs. Check raw values.
+function rawStrings(value, bucket) {
+  if (typeof value === 'string') bucket.push(value);
+  else if (Array.isArray(value)) value.forEach((item) => rawStrings(item, bucket));
+  else if (value && typeof value === 'object') Object.values(value).forEach((item) => rawStrings(item, bucket));
+}
+const enUiStrings = [];
+const zhUiStrings = [];
+rawStrings(uiEn, enUiStrings);
+rawStrings(uiZh, zhUiStrings);
+if (enUiStrings.some((text) => /[\u4e00-\u9fff]/.test(text))) {
+  fail('English UI contains Chinese characters');
+}
+if (zhUiStrings.some((text) => /\b(the|and|with|your|from)\b/i.test(text))) {
+  fail('Traditional Chinese UI contains English function words');
+}
+
+for (const file of ['protect.json', 'static-pages.json']) {
+  const doc = readJson(join(root, 'src/data', file));
+  assertLangPair(doc, file);
+}
+
+if (errors.length) {
+  console.error(errors.map((item) => `- ${item}`).join('\n'));
+  process.exit(1);
+}
+console.log(`Content OK: ${incidents.length} incidents, ${scams.length} scam patterns.`);
+statSync(join(root, 'src/data/data-types.json'));

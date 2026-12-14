@@ -1,0 +1,33 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { isLang, languages, protectPhases, t } from '../../../lib/site';
+
+export function getStaticPaths() {
+  return languages.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+if (!isLang(lang)) throw new Error('Unsupported language');
+---
+
+<Base lang={lang} title={t(lang, 'protect.title')} description={t(lang, 'protect.lede')} section="protect">
+  <div class="wrap stack">
+    <div>
+      <p class="kicker">{t(lang, 'protect.kicker')}</p>
+      <h1>{t(lang, 'protect.title')}</h1>
+      <p class="lede">{t(lang, 'protect.lede')}</p>
+    </div>
+    {
+      protectPhases.map((phase) => (
+        <article class="card">
+          <p class="kicker">{t(lang, `protectPhase.${phase}.kicker`)}</p>
+          <h2>{t(lang, `protectPhase.${phase}.title`)}</h2>
+          <p>{t(lang, `protectPhase.${phase}.summary`)}</p>
+          <a class="button" href={`/${lang}/protect/${phase}/`}>
+            {t(lang, 'protect.open')}
+          </a>
+        </article>
+      ))
+    }
+  </div>
+</Base>

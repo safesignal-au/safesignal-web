@@ -1,0 +1,278 @@
+{
+  "before": {
+    "title": { "en": "Before anything happens", "zh-hant": "事情發生之前" },
+    "description": {
+      "en": "Practical steps to make scams and account takeover harder, written for everyday use.",
+      "zh-hant": "讓詐騙和帳戶被接管變得更難的實用步驟，為日常生活而寫。"
+    },
+    "intro": {
+      "en": "These steps are habits, not a test. You do not need to do them all in one day. None of them asks you to send a password to SafeSignal.",
+      "zh-hant": "這些步驟是習慣，不是測驗。你不必在一天內做完。沒有一步要求你把密碼交給 SafeSignal。"
+    },
+    "sections": [
+      {
+        "title": { "en": "A second step when you sign in", "zh-hant": "登入時的第二步" },
+        "paragraphs": [
+          {
+            "en": "Multi-factor authentication means a password is not enough on its own. The service also asks for something you have, such as a prompt in an app or a code. Scamwatch points people to the Australian Cyber Security Centre guide for this.",
+            "zh-hant": "Multi-factor authentication 的意思是，單靠密碼不足夠。服務還會要求你擁有的東西，例如應用程式裡的提示或一個驗證碼。Scamwatch 指引人查看澳洲網絡安全中心的這份指南。"
+          },
+          {
+            "en": "Turn it on for email, banking, and myGov if those services offer it. The code is for a login you started. Do not read a code out to someone who called you.",
+            "zh-hant": "如果電郵、銀行和 myGov 提供這個功能，請開啟它。驗證碼是給你自己開始的登入用的。不要把驗證碼讀給打給你的人。"
+          }
+        ],
+        "links": [
+          {
+            "label": { "en": "ACSC guide to multi-factor authentication", "zh-hant": "ACSC 的 multi-factor authentication 指南" },
+            "url": "https://www.cyber.gov.au/protect-yourself/resources-protect-yourself/personal-cyber-security-guides/protect-yourself-multi-factor-authentication"
+          }
+        ]
+      },
+      {
+        "title": { "en": "A passphrase you can remember", "zh-hant": "一句你記得住的 passphrase" },
+        "paragraphs": [
+          {
+            "en": "Scamwatch says to choose passwords or passphrases that other people would find hard to guess, and to update them. A passphrase is a few ordinary words in a row. Use a different one for email and for banking. Do not reuse the one you use for a parcel account.",
+            "zh-hant": "Scamwatch 說，要選擇別人難以猜到的密碼或 passphrase，並更新它們。Passphrase 是一連串普通的詞。電郵和銀行要用不同的一句。不要再用你在包裹帳戶用的那句。"
+          }
+        ],
+        "links": [
+          {
+            "label": { "en": "Scamwatch on passwords and passphrases", "zh-hant": "Scamwatch 關於密碼及 passphrase" },
+            "url": "https://www.scamwatch.gov.au/types-of-scams/account-or-identity-takeover-scams"
+          }
+        ]
+      },
+      {
+        "title": { "en": "Phone habits that do not depend on a setting", "zh-hant": "不靠某一項設定的電話習慣" },
+        "paragraphs": [
+          {
+            "en": "Scamwatch says a text can appear in the same thread as real messages from a bank, and that a sender name can be copied. A brand name at the top of a text is not proof.",
+            "zh-hant": "Scamwatch 說，短訊可以出現在銀行真訊息的同一串對話裡，發送者名稱也可以被複製。短訊頂部的牌子名稱不是證據。"
+          },
+          {
+            "en": "Do not tap a link in a message you were not expecting. Do not reply just to say no. Open the organisation's app, or type its web address yourself.",
+            "zh-hant": "不要點擊你沒有預期的訊息裡的連結。不要只為了說不而回覆。打開該機構的應用程式，或自己輸入它的網址。"
+          }
+        ],
+        "links": [
+          {
+            "label": { "en": "Scamwatch: phishing scams", "zh-hant": "Scamwatch：釣魚詐騙" },
+            "url": "https://www.scamwatch.gov.au/types-of-scams/phishing-scams"
+          }
+        ]
+      },
+      {
+        "title": { "en": "A family safe word", "zh-hant": "家人安全詞" },
+        "paragraphs": [
+          {
+            "en": "The ACCC warning about “Hi Mum” messages says to call the person on the number already in your phone. If you cannot reach them, it suggests asking something a stranger would not know.",
+            "zh-hant": "ACCC 關於「Hi Mum」訊息的警告說，要用你電話裡已有的號碼打給那個人。如果聯絡不到，它建議問一件陌生人不會知道的事。"
+          },
+          {
+            "en": "Agree that question, or a short word, in person. It is only useful if it is not written in a text that someone else could read. This is a family habit based on that advice. It is not a government form.",
+            "zh-hant": "當面約定那個問題，或一個短詞。只有在別人讀不到的短訊裡不寫出來，它才有用。這是根據該建議的家人習慣。它不是政府表格。"
+          }
+        ],
+        "links": [
+          {
+            "label": { "en": "Scamwatch: Hi Mum warning", "zh-hant": "Scamwatch：Hi Mum 警告" },
+            "url": "https://www.scamwatch.gov.au/about-us/news-and-alerts/accc-warning-of-suspicious-messages-as-%E2%80%9Chi-mum%E2%80%9D-scams-spike"
+          }
+        ]
+      },
+      {
+        "title": { "en": "Check a caller on a number you find", "zh-hant": "用你找到的號碼核對來電" },
+        "paragraphs": [
+          {
+            "en": "Scamwatch says to contact the organisation using details you find yourself, not details in the call or the text. Hang up. Look on the back of your card, on a bill, or on the website you type yourself. Then call.",
+            "zh-hant": "Scamwatch 說，要用你自己找到的聯絡方法聯絡該機構，而不是用來電或短訊裡的資料。掛線。查看卡的背面、帳單，或你自己輸入的網站。然後才致電。"
+          }
+        ],
+        "links": [
+          {
+            "label": { "en": "Scamwatch: how to check who it is", "zh-hant": "Scamwatch：怎樣核對對方是誰" },
+            "url": "https://www.scamwatch.gov.au/types-of-scams/phishing-scams"
+          }
+        ]
+      }
+    ]
+  },
+  "during": {
+    "title": { "en": "Just been hit", "zh-hant": "剛剛遇上" },
+    "description": {
+      "en": "What to record and who to tell after a scam or a suspicious payment. Nothing is uploaded.",
+      "zh-hant": "遇上詐騙或可疑付款後，要記錄什麼、告訴誰。沒有任何東西會被上載。"
+    },
+    "intro": {
+      "en": "You can go slowly. Write things down while you remember them. This website has no form. It does not receive photos, numbers or files.",
+      "zh-hant": "你可以慢慢來。趁你記得的時候寫下來。這個網站沒有表格。它收不到照片、號碼或檔案。"
+    },
+    "sections": [
+      {
+        "title": { "en": "Call the bank if money moved", "zh-hant": "如果錢已轉出，先打給銀行" },
+        "paragraphs": [
+          {
+            "en": "If a payment has left your account, or you entered a card number, call the bank on the number on the card or in the bank app. Ask them to stop further payments. Do this before you spend time on a report.",
+            "zh-hant": "如果付款已離開你的帳戶，或你已輸入卡號，請用卡上或銀行應用程式裡的號碼致電銀行。請他們阻止進一步付款。先做這一步，再花時間寫報告。"
+          }
+        ],
+        "links": []
+      },
+      {
+        "title": { "en": "Evidence to keep on your own phone", "zh-hant": "留在你自己電話裡的紀錄" },
+        "paragraphs": [
+          {
+            "en": "A later report is easier if you still have the details. Keep them in your camera roll or a note. Do not send them to SafeSignal.",
+            "zh-hant": "如果細節還在，之後的報告會容易一些。把它們留在相簿或備忘錄。不要寄給 SafeSignal。"
+          }
+        ],
+        "checks": [
+          { "en": "Screenshots of the messages, including the sender", "zh-hant": "訊息的截圖，包括發送者" },
+          { "en": "Phone numbers and email addresses used", "zh-hant": "用過的電話號碼及電郵地址" },
+          { "en": "The web address, copied as text if you can, without opening it again", "zh-hant": "網址。如果可以，用文字抄下來，不要再打開它" },
+          { "en": "Dates, times and amounts", "zh-hant": "日期、時間及金額" },
+          { "en": "Transaction or receipt numbers from your bank", "zh-hant": "銀行的交易或收據編號" },
+          { "en": "What was said, in a few lines", "zh-hant": "對方說了什麼，用幾行字記下" },
+          { "en": "Who you have already told, and any reference number they gave you", "zh-hant": "你已經告訴了誰，以及他們給你的參考編號" }
+        ],
+        "links": []
+      },
+      {
+        "title": { "en": "Who else to tell", "zh-hant": "還可以告訴誰" },
+        "paragraphs": [
+          {
+            "en": "ReportCyber, at cyber.gov.au, is the national place to report cybercrime. Scamwatch's investment page links to it. Reports are passed to the police agency for your state or territory. You can also call the Australian Cyber Security Hotline on 1300 292 371. The ASD's Annual Cyber Threat Report 2025–26 gives that number as 1300 CYBER1.",
+            "zh-hant": "ReportCyber（cyber.gov.au）是報告網絡罪案的全國渠道。Scamwatch 的投資頁有連結到它。報告會轉交你所在州或領地的警方。你也可以致電澳洲網絡安全熱線 1300 292 371。ASD 的 Annual Cyber Threat Report 2025–26 把這個號碼寫成 1300 CYBER1。"
+          },
+          {
+            "en": "Scamwatch collects reports so patterns can be seen. It does not replace the bank, and it does not replace ReportCyber. If you are in danger, or a crime is happening now, call 000.",
+            "zh-hant": "Scamwatch 收集報告，以便看見手法。它不能取代銀行，也不能取代 ReportCyber。如果你有危險，或罪案正在發生，請打 000。"
+          }
+        ],
+        "links": [
+          {
+            "label": { "en": "ReportCyber", "zh-hant": "ReportCyber" },
+            "url": "https://www.cyber.gov.au/report-and-recover/report"
+          },
+          {
+            "label": { "en": "Report to Scamwatch", "zh-hant": "向 Scamwatch 報告" },
+            "url": "https://www.scamwatch.gov.au/report-a-scam"
+          },
+          {
+            "label": { "en": "ASD Annual Cyber Threat Report 2025–26 (hotline)", "zh-hant": "ASD Annual Cyber Threat Report 2025–26（熱線）" },
+            "url": "https://www.cyber.gov.au/sites/default/files/2026-10/Annual%20Cyber%20Threat%20Report%202025-26.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  "after": {
+    "title": { "en": "The days after", "zh-hant": "之後數天" },
+    "description": {
+      "en": "Bank contact, a free credit ban, IDCARE, official reports, and a safe email-breach check.",
+      "zh-hant": "聯絡銀行、免費信貸凍結、IDCARE、官方報告，以及安全的電郵外洩檢查。"
+    },
+    "intro": {
+      "en": "Do the bank call first if money or a card was involved. The other steps can follow. You do not need to pay a private company to do them.",
+      "zh-hant": "如果牽涉金錢或卡，先打給銀行。其他步驟可以隨後做。你不需要付錢給私人公司代辦。"
+    },
+    "sections": [
+      {
+        "title": { "en": "Stay with your bank", "zh-hant": "繼續跟你的銀行跟進" },
+        "paragraphs": [
+          {
+            "en": "Ask what they have stopped, and what reference number they have given you. Write it with the notes you kept. If a new payment appears, call them again on the number on the card.",
+            "zh-hant": "問清楚他們已阻止了什麼，以及給了你什麼參考編號。把它寫進你保留的筆記。如果出現新的付款，用卡上的號碼再致電他們。"
+          }
+        ],
+        "links": []
+      },
+      {
+        "title": { "en": "A free credit ban", "zh-hant": "免費信貸凍結" },
+        "paragraphs": [
+          {
+            "en": "A credit ban asks a credit reporting body not to share your credit report with lenders for a time. Equifax says the first period is 21 days, and that you can ask to extend it for up to 12 months. It says to ask at least 5 days before the ban ends. Experian says the first period is 21 days, an extension is 12 months, there is no limit on how many extensions, and it is free. Experian asks you to contact them 10 days before a ban ends.",
+            "zh-hant": "信貸凍結是要求信貸資料機構在一段時間內不向貸款機構提供你的信貸報告。Equifax 說，首段時期是 21 日，你可以申請延長最多 12 個月。它說至少在凍結結束前 5 日提出。Experian 說，首段時期是 21 日，延長是 12 個月，延長次數沒有上限，而且免費。Experian 請你在凍結結束前 10 日聯絡他們。"
+          },
+          {
+            "en": "Experian's ban page says illion is now part of Experian. illion.com.au opens Experian's website. That page also says a ban request can be shared with Equifax. Place a ban with Equifax and with Experian, and ask them to pass it on. While a ban is on, a lender may not see your report, so tell them if you are applying for credit yourself.",
+            "zh-hant": "Experian 的凍結頁說，illion 現已屬於 Experian。illion.com.au 會打開 Experian 的網站。該頁亦說，凍結申請可以轉交 Equifax。請向 Equifax 及 Experian 各申請一次，並請他們轉交。凍結期間，貸款機構可能看不到你的報告，所以如果你自己申請信貸，要告訴他們。"
+          }
+        ],
+        "links": [
+          {
+            "label": { "en": "Equifax: credit report ban", "zh-hant": "Equifax：信貸報告凍結" },
+            "url": "https://www.equifax.com.au/personal/help-centre/credit-report-ban"
+          },
+          {
+            "label": { "en": "Equifax ban form", "zh-hant": "Equifax 凍結表格" },
+            "url": "https://www.equifax.com.au/ban"
+          },
+          {
+            "label": { "en": "Experian: place, extend or lift a ban", "zh-hant": "Experian：申請、延長或解除凍結" },
+            "url": "https://www.experian.com.au/consumer/request-a-ban"
+          }
+        ]
+      },
+      {
+        "title": { "en": "IDCARE", "zh-hant": "IDCARE" },
+        "paragraphs": [
+          {
+            "en": "IDCARE is a national identity and cyber support service. Scamwatch and Latitude both give its Australian number as 1800 595 160. The call is for planning what to do next. It is not a substitute for your bank.",
+            "zh-hant": "IDCARE 是全國性的身份及網絡支援服務。Scamwatch 及 Latitude 都把它的澳洲電話寫成 1800 595 160。這通電話是用來計劃下一步。它不能取代你的銀行。"
+          }
+        ],
+        "links": [
+          {
+            "label": { "en": "IDCARE", "zh-hant": "IDCARE" },
+            "url": "https://www.idcare.org/"
+          }
+        ]
+      },
+      {
+        "title": { "en": "Reports, after the bank call", "zh-hant": "打給銀行之後的報告" },
+        "paragraphs": [
+          {
+            "en": "Use ReportCyber for the cybercrime report and Scamwatch so the pattern is counted. If a myGov password was entered on a fake page, Scamwatch gives the Services Australia helpdesk as 1800 941 126.",
+            "zh-hant": "用 ReportCyber 報告網絡罪案，並用 Scamwatch 讓這個手法被統計。如果在假頁面輸入了 myGov 密碼，Scamwatch 提供的 Services Australia 求助專線是 1800 941 126。"
+          }
+        ],
+        "links": [
+          {
+            "label": { "en": "ReportCyber", "zh-hant": "ReportCyber" },
+            "url": "https://www.cyber.gov.au/report-and-recover/report"
+          },
+          {
+            "label": { "en": "Scamwatch report form", "zh-hant": "Scamwatch 報告表格" },
+            "url": "https://www.scamwatch.gov.au/report-a-scam"
+          },
+          {
+            "label": { "en": "OAIC: if a data breach notice names you", "zh-hant": "OAIC：如果資料外洩通知點了你的名" },
+            "url": "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/act-quickly-if-youre-affected-by-a-data-breach"
+          }
+        ]
+      },
+      {
+        "title": { "en": "Checking an email address", "zh-hant": "檢查一個電郵地址" },
+        "paragraphs": [
+          {
+            "en": "Have I Been Pwned is a well-known site that lets you see if an email address has appeared in published data breaches. Open it by typing haveibeenpwned.com yourself.",
+            "zh-hant": "Have I Been Pwned 是一個廣為人知的網站，讓你查看一個電郵地址有沒有出現在已公開的資料外洩中。請自己輸入 haveibeenpwned.com 打開它。"
+          }
+        ],
+        "warning": {
+          "en": "A genuine check of this kind asks for an email address. It does not ask for your password, a one-time code, or a card number. If a page asks for those, close it. It is not the real checker.",
+          "zh-hant": "這類真正的檢查只要求電郵地址。它不會要求你的密碼、一次性驗證碼或卡號。如果頁面要求這些，請關掉它。那不是真正的檢查工具。"
+        },
+        "links": [
+          {
+            "label": { "en": "Have I Been Pwned", "zh-hant": "Have I Been Pwned" },
+            "url": "https://haveibeenpwned.com/"
+          }
+        ]
+      }
+    ]
+  }
+}

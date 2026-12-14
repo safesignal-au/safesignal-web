@@ -1,0 +1,58 @@
+{
+  "name-address": {
+    "steps": [
+      "Treat unexpected messages that use your name as something to check, not something to obey.",
+      "Contact the organisation on a number you look up yourself.",
+      "Report the approach to Scamwatch if it asked for money or personal details."
+    ]
+  },
+  "email": {
+    "steps": [
+      "Do not use a link in an unexpected email.",
+      "Open the service by typing its address or using its app.",
+      "If you entered a password on a lookalike page, change it from the real site."
+    ]
+  },
+  "phone": {
+    "steps": [
+      "Do not call a number that arrived in an unexpected text.",
+      "Hang up and use a number from the official website or your card.",
+      "Tell your bank if a caller tried to move money."
+    ]
+  },
+  "dob": {
+    "steps": [
+      "Treat a caller who already knows your date of birth as unproven.",
+      "Do not give extra identity numbers to confirm who you are.",
+      "Use a number you look up if you need to check the call."
+    ]
+  },
+  "id-document": {
+    "steps": [
+      "Contact the agency that issued the document, using its own website.",
+      "Ask about replacing the document if the issuer recommends it.",
+      "Consider a free credit ban with the credit reporting bodies."
+    ]
+  },
+  "health": {
+    "steps": [
+      "Do not discuss a health claim with an unexpected caller.",
+      "Call the fund on the number on your card.",
+      "Contact IDCARE if you are worried about misuse of the information."
+    ]
+  },
+  "employment": {
+    "steps": [
+      "Check pay or super questions with the fund or employer on a number you look up.",
+      "Do not confirm bank details by email or text.",
+      "Report approaches that already know your work details."
+    ]
+  },
+  "financial-statement": {
+    "steps": [
+      "Tell your bank if a statement or account detail was exposed.",
+      "Read statements for payments you do not recognise.",
+      "Report cybercrime through ReportCyber."
+    ]
+  }
+}

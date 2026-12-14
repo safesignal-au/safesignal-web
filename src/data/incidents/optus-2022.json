@@ -1,0 +1,180 @@
+{
+  "slug": "optus-2022",
+  "published": "2022-09-22",
+  "updated": "2026-12-14",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "pin": { "lat": -33.6, "lon": 150.4 },
+  "dataTypes": ["name-address", "email", "phone", "dob", "id-document"],
+  "keep": ["Optus", "OAIC", "Singtel Optus Pty Limited", "Optus Systems Pty Limited", "9.5 million", "Medicare"],
+  "title": {
+    "en": "Optus — contact details and identity document numbers (2022)",
+    "zh-hant": "Optus — 聯絡資料及身份證件號碼（2022）"
+  },
+  "summary": {
+    "en": "The OAIC says a data breach made public by Optus on 22 September 2022 involved unauthorised access to personal information of current, former and prospective customers. The Australian Information Commissioner has filed a Federal Court case. That case is an allegation, not a finding recorded here.",
+    "zh-hant": "OAIC 表示，Optus 在 2022年9月22日 公開的資料外洩，涉及未經授權存取現有、前任及準客戶的個人資料。澳洲資訊專員已向聯邦法院提出訴訟。該訴訟是一項指控，不是本頁記錄的判決。"
+  },
+  "known": [
+    {
+      "en": "The OAIC says the breach involved personal information of millions of current, former and prospective customers of Optus, and that some of this information was later released online. The Commissioner alleges that Optus seriously interfered with the privacy of approximately 9.5 million Australians.",
+      "zh-hant": "OAIC 表示，外洩涉及 Optus 數以百萬計的現有、前任及準客戶的個人資料，而其中一些資料其後在網上被公開。專員指控 Optus 嚴重干預了約 9.5 million 名澳洲人的私隱。"
+    },
+    {
+      "en": "The OAIC's background note says the information held included names, dates of birth, home addresses, phone numbers and email addresses. It also lists government-related identifiers, including passport numbers, driver licence numbers, Medicare card numbers, and information from birth certificates, marriage certificates, and armed forces, defence force or police identification.",
+      "zh-hant": "OAIC 的背景說明指，所持有的資料包括姓名、出生日期、住址、電話號碼及電郵地址。它亦列出與政府有關的識別資料，包括護照號碼、駕駛執照號碼、Medicare 卡號，以及出生證明、結婚證明，以及軍隊、國防或警察身份證明上的資料。"
+    },
+    {
+      "en": "The court case names Singtel Optus Pty Limited and Optus Systems Pty Limited. The Commissioner alleges Optus did not take reasonable steps to protect the information. Whether that is made out is for the court. This page does not describe Optus's character, and it does not describe how the access was done.",
+      "zh-hant": "訴訟點名 Singtel Optus Pty Limited 及 Optus Systems Pty Limited。專員指控 Optus 沒有採取合理步驟保護資料。這是否成立由法院決定。本頁不評論 Optus 的品格，亦不描述存取是怎樣進行的。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "This page does not record a court judgment. People who received a notice from Optus should rely on that notice for which of their own documents were involved.",
+      "zh-hant": "本頁沒有記錄法院判決。收到 Optus 通知的人，應以該通知為準，了解自己哪份文件涉及在內。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": { "en": "Name, address and date of birth", "zh-hant": "姓名、地址及出生日期" },
+      "detail": {
+        "en": "The OAIC lists names, dates of birth and home addresses among the information held.",
+        "zh-hant": "OAIC 把姓名、出生日期及住址列在所持有的資料之中。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": { "en": "Email and phone", "zh-hant": "電郵及電話" },
+      "detail": {
+        "en": "The OAIC lists phone numbers and email addresses.",
+        "zh-hant": "OAIC 列出電話號碼及電郵地址。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": { "en": "Identity document numbers", "zh-hant": "身份證件號碼" },
+      "detail": {
+        "en": "The OAIC lists passport numbers, driver licence numbers, Medicare card numbers and other government-related identifiers. Not every customer had every type.",
+        "zh-hant": "OAIC 列出護照號碼、駕駛執照號碼、Medicare 卡號及其他與政府有關的識別資料。不是每位客戶都涉及每一種。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": { "en": "Card numbers", "zh-hant": "卡號" },
+      "detail": {
+        "en": "The OAIC notice we used does not say payment card numbers were part of the breach. Do not assume they were, and do not assume a caller who mentions Optus is your bank.",
+        "zh-hant": "我們採用的 OAIC 公告沒有說付款卡號屬於這次外洩。不要假設它們在內，亦不要假設提及 Optus 的來電就是你的銀行。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details and identity numbers are useful to impostors. The forecast describes what impostors may try. It does not say Optus is sending those messages.",
+    "zh-hant": "聯絡資料和身份號碼對假冒者有用。這裡說的是假冒者可能嘗試的事，不是說那些訊息由 Optus 發出。"
+  },
+  "forecast": [
+    {
+      "title": { "en": "Messages about the Optus incident", "zh-hant": "提及 Optus 事件的訊息" },
+      "sign": {
+        "en": "A link, or a request to confirm your identity, attached to a story about the breach.",
+        "zh-hant": "一則關於外洩的說法，附有連結，或叫你確認身份。"
+      },
+      "detail": {
+        "en": "Go to optus.com.au yourself, or open the Optus app. Do not use a link in a message.",
+        "zh-hant": "請自己前往 optus.com.au，或打開 Optus 應用程式。不要使用訊息裡的連結。"
+      }
+    },
+    {
+      "title": { "en": "Calls that already know your name", "zh-hant": "已經知道你姓名的來電" },
+      "sign": {
+        "en": "The caller knows your name or phone number and asks for a code or a document number.",
+        "zh-hant": "來電者知道你的姓名或電話，並索取驗證碼或證件號碼。"
+      },
+      "detail": {
+        "en": "Hang up. Call the organisation on a number from its website, your bill, or the back of your card.",
+        "zh-hant": "掛線。用該機構網站、你的帳單，或卡背面的號碼致電。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": { "en": "Contact the agency that issued the document", "zh-hant": "聯絡發出該證件的機構" },
+      "body": {
+        "en": "If Optus told you a passport, driver licence or Medicare number was involved, contact that agency using a number on its own website.",
+        "zh-hant": "如果 Optus 告訴你護照、駕駛執照或 Medicare 號碼涉及在內，請用該機構自己網站上的號碼聯絡它。"
+      }
+    },
+    {
+      "title": { "en": "Ask about a free credit ban", "zh-hant": "查詢免費信貸凍結" },
+      "body": {
+        "en": "If you are worried someone may apply for credit in your name, you can ask Equifax and Experian for a credit ban. It is free. See the Protect guide for the official pages.",
+        "zh-hant": "如果你擔心有人用你的名義申請信貸，可以向 Equifax 及 Experian 申請信貸凍結。這是免費的。官方頁面見自保指南。"
+      }
+    },
+    {
+      "title": { "en": "Ignore rushed links", "zh-hant": "不要理催促你的連結" },
+      "body": {
+        "en": "Do not use a link in a message about this incident. Report scam approaches to Scamwatch. If money moved, call your bank first.",
+        "zh-hant": "不要使用關於這宗事件的訊息裡的連結。把詐騙接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": { "en": "Legal names in the court case", "zh-hant": "訴訟中的法定名稱" },
+      "value": {
+        "en": "Singtel Optus Pty Limited and Optus Systems Pty Limited.",
+        "zh-hant": "Singtel Optus Pty Limited 及 Optus Systems Pty Limited。"
+      }
+    },
+    {
+      "label": { "en": "Made public", "zh-hant": "公開日期" },
+      "value": {
+        "en": "22 September 2022, as stated by the OAIC.",
+        "zh-hant": "2022年9月22日，按 OAIC 所述。"
+      }
+    },
+    {
+      "label": { "en": "CVE", "zh-hant": "CVE" },
+      "value": {
+        "en": "The OAIC notice does not give a CVE.",
+        "zh-hant": "OAIC 公告沒有提供 CVE。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2022-09-22",
+      "text": {
+        "en": "The OAIC says Optus made the breach public on this date.",
+        "zh-hant": "OAIC 表示 Optus 在這一天公開這次外洩。"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "This explainer was published from the OAIC's civil penalty announcement. It does not add a court result.",
+        "zh-hant": "這篇說明根據 OAIC 的民事罰款公告刊登。它沒有加入法院結果。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Page published. Tag: Officially confirmed, because Optus and the OAIC have described the breach. Court allegations are labelled as allegations.",
+        "zh-hant": "本頁刊登。標記：官方已確認，因為 Optus 及 OAIC 已描述這次外洩。法庭上的指控會標明是指控。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "OAIC",
+      "title": "Australian Information Commissioner takes civil penalty action against Optus",
+      "url": "https://www.oaic.gov.au/news/media-centre/australian-information-commissioner-takes-civil-penalty-action-against-optus",
+      "accessed": "2026-12-14"
+    }
+  ]
+}

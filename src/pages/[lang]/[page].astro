@@ -1,0 +1,42 @@
+---
+import Base from '../../layouts/Base.astro';
+import { isLang, languages, staticPages, staticSlugs, t, tx } from '../../lib/site';
+
+export function getStaticPaths() {
+  return languages.flatMap((lang) => staticSlugs.map((page) => ({ params: { lang, page } })));
+}
+
+const { lang, page } = Astro.params;
+if (!isLang(lang) || !page || !(page in staticPages)) throw new Error('Unsupported page');
+const doc = staticPages[page as keyof typeof staticPages];
+---
+
+<Base lang={lang} title={tx(doc.title, lang)} description={tx(doc.description, lang)}>
+  <div class="wrap">
+    <h1>{tx(doc.title, lang)}</h1>
+    {
+      doc.blocks.map((block) => {
+        if (block.type === 'p') return <p>{tx(block.text, lang)}</p>;
+        if (block.type === 'h2') return <h2>{tx(block.text, lang)}</h2>;
+        if (block.type === 'ul') {
+          return (
+            <ul class="plain">
+              {block.items.map((item) => (
+                <li>{tx(item, lang)}</li>
+              ))}
+            </ul>
+          );
+        }
+        const href = block.url.startsWith('/')
+          ? `/${lang}${block.url.replace(/^\/(en|zh-hant)/, '')}`
+          : block.url;
+        return (
+          <p>
+            <a href={href}>{tx(block.label, lang)}</a>
+          </p>
+        );
+      })
+    }
+    <p class="dim">{t(lang, 'common.pageDate')}</p>
+  </div>
+</Base>

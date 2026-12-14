@@ -1,0 +1,87 @@
+{
+  "order": 3,
+  "slug": "fake-mygov-sms",
+  "keep": ["Scamwatch", "myGov", "Services Australia", "1800 941 126"],
+  "title": { "en": "Fake myGov messages", "zh-hant": "假的 myGov 訊息" },
+  "summary": {
+    "en": "Scamwatch says government organisations will not send a text or email with a link to log on to myGov. A link in that kind of message is a warning sign, even if it uses the myGov name.",
+    "zh-hant": "Scamwatch 說，政府機構不會發送帶有登入 myGov 連結的短訊或電郵。這類訊息裡的連結是警號，即使它用了 myGov 的名字。"
+  },
+  "tactics": ["urgency", "authority", "fear"],
+  "exampleFrom": { "en": "myGov", "zh-hant": "myGov" },
+  "exampleBody": {
+    "en": "myGov: your account will be limited. Review a new message: https://mygov-message.example/s",
+    "zh-hant": "myGov：你的帳戶將會受到限制。請查看新訊息：https://mygov-message.example/s"
+  },
+  "flags": [
+    {
+      "title": { "en": "A link to sign in", "zh-hant": "一個登入連結" },
+      "body": {
+        "en": "Scamwatch says myGov sign-in links are not sent this way. Type my.gov.au yourself, or open the official app.",
+        "zh-hant": "Scamwatch 說，myGov 的登入連結不會這樣發送。請自己輸入 my.gov.au，或打開官方應用程式。"
+      }
+    },
+    {
+      "title": { "en": "A threat to limit the account", "zh-hant": "威脅限制帳戶" },
+      "body": {
+        "en": "The threat is there to make you hurry. You can pause and open myGov without the link.",
+        "zh-hant": "威脅是為了催你。你可以停一停，不用那個連結就打開 myGov。"
+      }
+    },
+    {
+      "title": { "en": "The address is not my.gov.au", "zh-hant": "網址不是 my.gov.au" },
+      "body": {
+        "en": "mygov-message.example is not my.gov.au. The real name has to be the site itself, not a word in front of another site.",
+        "zh-hant": "mygov-message.example 不是 my.gov.au。真正的名稱必須是網站本身，而不是另一個網站前面的字。"
+      }
+    }
+  ],
+  "how": [
+    {
+      "title": { "en": "A service people rely on", "zh-hant": "人們依賴的服務" },
+      "body": {
+        "en": "myGov is how many people reach Centrelink, Medicare and the tax office. Scamwatch groups these with government impersonation. The aim is your sign-in, and then the accounts behind it.",
+        "zh-hant": "很多人經 myGov 使用 Centrelink、Medicare 及稅務局。Scamwatch 把這些歸入政府假冒。目的是你的登入資料，以及後面的帳戶。"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "title": { "en": "Open myGov yourself", "zh-hant": "自己打開 myGov" },
+      "body": {
+        "en": "Type my.gov.au or use the app you installed from your phone's official store. Read any message that is actually in the inbox.",
+        "zh-hant": "輸入 my.gov.au，或使用你從電話官方商店安裝的應用程式。只閱讀收件箱裡真正存在的訊息。"
+      }
+    },
+    {
+      "title": { "en": "If you entered a password", "zh-hant": "如果你已輸入密碼" },
+      "body": {
+        "en": "Scamwatch says to call the Services Australia Scams and Identity Theft Helpdesk on 1800 941 126, Monday to Friday, 8 am to 5 pm AEDT, if you opened a link in a suspicious myGov message.",
+        "zh-hant": "Scamwatch 說，如果你打開了可疑 myGov 訊息裡的連結，可致電 Services Australia 詐騙及身份盜用求助專線 1800 941 126，星期一至五，上午 8 時至下午 5 時 AEDT。"
+      }
+    },
+    {
+      "title": { "en": "Change the password from the real site", "zh-hant": "在真正的網站更改密碼" },
+      "body": {
+        "en": "Do that only after you are on my.gov.au yourself. If the password was also used elsewhere, change those accounts too. Turn on a second sign-in step where the service offers it.",
+        "zh-hant": "只有在你自己打開 my.gov.au 之後才這樣做。如果密碼也用在其他地方，那些帳戶也要改。如果服務提供第二步登入，請開啟它。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Scamwatch",
+      "title": "Phishing scams — government impersonation",
+      "url": "https://www.scamwatch.gov.au/types-of-scams/phishing-scams",
+      "accessed": "2026-12-14"
+    },
+    {
+      "tier": 1,
+      "publisher": "Scamwatch",
+      "title": "Account or identity takeover scams",
+      "url": "https://www.scamwatch.gov.au/types-of-scams/account-or-identity-takeover-scams",
+      "accessed": "2026-12-14"
+    }
+  ]
+}

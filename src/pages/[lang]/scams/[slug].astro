@@ -1,0 +1,91 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { formatDate, isLang, languages, scams, t, tx } from '../../../lib/site';
+
+export function getStaticPaths() {
+  return languages.flatMap((lang) => scams.map((item) => ({ params: { lang, slug: item.slug } })));
+}
+
+const { lang, slug } = Astro.params;
+if (!isLang(lang)) throw new Error('Unsupported language');
+const item = scams.find((entry) => entry.slug === slug);
+if (!item) throw new Error(`Missing scam ${slug}`);
+---
+
+<Base lang={lang} title={tx(item.title, lang)} description={tx(item.summary, lang)} section="scams">
+  <div class="wrap">
+    <p class="kicker">{t(lang, 'scams.kicker')}</p>
+    <h1>{tx(item.title, lang)}</h1>
+    <p class="lede">{tx(item.summary, lang)}</p>
+    <p class="notice">
+      <a href={`/${lang}/ai/`}>{lang === 'zh-hant' ? t(lang, 'common.aiZh') : t(lang, 'common.aiEn')}</a>
+    </p>
+    <p>
+      {t(lang, 'common.tactics')}:{' '}
+      {item.tactics.map((name) => t(lang, `tactic.${name}`)).join(lang === 'zh-hant' ? '、' : ', ')}
+    </p>
+
+    <h2>{t(lang, 'common.example')}</h2>
+    <figure class="sms">
+      <div>
+        <div class="example-banner">
+          <span class="badge false-alarm">{t(lang, 'common.exampleBadge')}</span>
+          <span>{t(lang, 'common.notReal')}</span>
+        </div>
+        <div class="phone spaced">
+          <div class="phone-from">{tx(item.exampleFrom, lang)}</div>
+          <div class="bubble">{tx(item.exampleBody, lang)}</div>
+        </div>
+      </div>
+      <ol class="flags">
+        {
+          item.flags.map((flag, index) => (
+            <li>
+              <span class="num">{index + 1}</span>
+              <div>
+                <h3>{tx(flag.title, lang)}</h3>
+                <p>{tx(flag.body, lang)}</p>
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+    </figure>
+
+    <h2>{t(lang, 'common.how')}</h2>
+    {item.how.map((part) => (
+      <section>
+        <h3>{tx(part.title, lang)}</h3>
+        <p>{tx(part.body, lang)}</p>
+      </section>
+    ))}
+
+    <h2>{t(lang, 'common.actions')}</h2>
+    <ol class="steps">
+      {
+        item.actions.map((step, index) => (
+          <li>
+            <span class="num">{index + 1}</span>
+            <div>
+              <h3>{tx(step.title, lang)}</h3>
+              <p>{tx(step.body, lang)}</p>
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+
+    <h2>{t(lang, 'common.sources')}</h2>
+    <ul class="sources">
+      {
+        item.sources.map((source) => (
+          <li>
+            <div class="tier">{source.tier === 1 ? t(lang, 'common.tier1') : t(lang, 'common.tier2')}</div>
+            <a href={source.url}>{source.publisher}: {source.title}</a>
+            <div class="dim">{t(lang, 'common.accessed')} {formatDate(source.accessed, lang)}</div>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</Base>

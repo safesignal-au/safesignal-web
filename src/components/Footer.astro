@@ -1,0 +1,29 @@
+---
+import { t, type Lang } from '../lib/site';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const links = [
+  ['about', 'footer.about'],
+  ['methodology', 'footer.methodology'],
+  ['ai', 'footer.ai'],
+  ['corrections', 'footer.corrections'],
+  ['privacy', 'footer.privacy'],
+  ['contact', 'footer.contact'],
+] as const;
+---
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>{t(lang, 'footer.blurb')}</p>
+    <p>{t(lang, 'footer.advice')}</p>
+    <p><strong>{t(lang, 'footer.emergency')}</strong></p>
+    <nav class="footer-links" aria-label={t(lang, 'footer.more')}>
+      {links.map(([slug, key]) => (
+        <a href={`/${lang}/${slug}/`}>{t(lang, key)}</a>
+      ))}
+    </nav>
+  </div>
+</footer>

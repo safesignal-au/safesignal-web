@@ -1,0 +1,52 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { isLang, languages, protect, protectPhases, t, tx } from '../../../lib/site';
+
+export function getStaticPaths() {
+  return languages.flatMap((lang) => protectPhases.map((phase) => ({ params: { lang, phase } })));
+}
+
+const { lang, phase } = Astro.params;
+if (!isLang(lang) || !phase || !(phase in protect)) throw new Error('Unsupported protect page');
+const page = protect[phase as keyof typeof protect];
+---
+
+<Base lang={lang} title={tx(page.title, lang)} description={tx(page.description, lang)} section="protect">
+  <div class="wrap">
+    <p class="kicker">{t(lang, 'protect.kicker')}</p>
+    <h1>{tx(page.title, lang)}</h1>
+    <p class="lede">{tx(page.intro, lang)}</p>
+    <p class="notice"><a href={`/${lang}/ai/`}>{lang === 'zh-hant' ? t(lang, 'common.aiZh') : t(lang, 'common.aiEn')}</a></p>
+    {
+      page.sections.map((section) => (
+        <section>
+          <h2>{tx(section.title, lang)}</h2>
+          {section.paragraphs.map((paragraph) => (
+            <p>{tx(paragraph, lang)}</p>
+          ))}
+          {section.checks && (
+            <ul class="checklist">
+              {section.checks.map((check) => (
+                <li>
+                  <span aria-hidden="true">•</span>
+                  <span>{tx(check, lang)}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+          {section.warning && <div class="warn-box spaced"><p>{tx(section.warning, lang)}</p></div>}
+          {section.links.length > 0 && (
+            <ul class="plain">
+              {section.links.map((link) => (
+                <li>
+                  <a href={link.url}>{tx(link.label, lang)}</a>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      ))
+    }
+    <p class="spaced"><strong>{t(lang, 'footer.emergency')}</strong></p>
+  </div>
+</Base>
