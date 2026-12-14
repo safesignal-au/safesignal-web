@@ -1,0 +1,159 @@
+{
+  "slug": "australiansuper-2025",
+  "published": "2025-04-11",
+  "updated": "2026-12-14",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "pin": { "lat": -37.81, "lon": 145.22 },
+  "dataTypes": ["financial-statement", "email"],
+  "keep": ["AustralianSuper", "InvestorDaily", "Brisbane Times", "750,000"],
+  "title": {
+    "en": "AustralianSuper — member accounts signed into with stolen passwords",
+    "zh-hant": "AustralianSuper — 有人用盜來的密碼登入會員帳戶"
+  },
+  "summary": {
+    "en": "InvestorDaily reports that AustralianSuper chief executive Paul Schroder told members the fund's systems were not broken into. He said criminals used passwords and identity details stolen from elsewhere to sign in. As of 11 April 2025 the fund had locked about 600 accounts. Money was taken from 10 of them, and those members were reimbursed. Brisbane Times reports the amount was 750,000 dollars.",
+    "zh-hant": "InvestorDaily 報道，AustralianSuper 行政總裁 Paul Schroder 告訴會員，基金的系統沒有被攻破。他說罪犯用了從別處盜來的密碼及身份資料登入。截至 2025年4月11日，基金鎖定了約 600 個帳戶。其中 10 個帳戶的金錢被取走，那些會員已獲發還。Brisbane Times 報道金額為 750,000 元。"
+  },
+  "known": [
+    {
+      "en": "InvestorDaily reports Mr Schroder said cyber criminals did not access the fund's systems. It reports he said all 10 members who had funds stolen had been reimbursed. It also reports the Association of Superannuation Funds of Australia's chief executive, Mary Delahunty, said the same period affected Rest, Hostplus, Insignia's Expand platform, Australian Retirement Trust, Cbus and Media Super, and that police and government authorities were investigating.",
+      "zh-hant": "InvestorDaily 報道，Schroder 先生說網絡罪犯沒有存取基金的系統。報道說，他表示 10 位金錢被取走的會員都已獲發還。報道亦說，澳洲退休金基金協會行政總裁 Mary Delahunty 表示，同一時期亦影響 Rest、Hostplus、Insignia 的 Expand 平台、Australian Retirement Trust、Cbus 及 Media Super，而且警察及政府機關正在調查。"
+    },
+    {
+      "en": "Brisbane Times reports 750,000 dollars was transferred from the 10 AustralianSuper accounts and later reimbursed. It reports Cbus said it found a spike in sign-in attempts and found no evidence that funds were stolen or that attackers accessed members' personal information.",
+      "zh-hant": "Brisbane Times 報道，10 個 AustralianSuper 帳戶被轉走 750,000 元，其後已發還。報道說 Cbus 表示它發現登入嘗試急增，但沒有發現金錢被盜或攻擊者存取了會員個人資料的證據。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The reports do not say that every locked account had personal information copied out. They do not give a stolen-money figure for the other funds.",
+      "zh-hant": "報道沒有說每個被鎖定的帳戶都有個人資料被複製出去。它們沒有提供其他基金的被盜金額。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": { "en": "Member accounts", "zh-hant": "會員帳戶" },
+      "detail": {
+        "en": "InvestorDaily reports about 600 AustralianSuper accounts were locked, and that money was taken from 10.",
+        "zh-hant": "InvestorDaily 報道，約 600 個 AustralianSuper 帳戶被鎖定，其中 10 個帳戶的金錢被取走。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": { "en": "Money from 10 accounts", "zh-hant": "10 個帳戶的金錢" },
+      "detail": {
+        "en": "Brisbane Times reports 750,000 dollars was taken and then reimbursed.",
+        "zh-hant": "Brisbane Times 報道，750,000 元被取走，其後已發還。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": { "en": "The fund's own systems", "zh-hant": "基金自己的系統" },
+      "detail": {
+        "en": "InvestorDaily reports the chief executive said the fund's systems were not accessed. Criminals used passwords stolen from elsewhere.",
+        "zh-hant": "InvestorDaily 報道，行政總裁說基金的系統沒有被存取。罪犯用的是從別處盜來的密碼。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message about superannuation can sound urgent. The fund has said the stolen amounts it identified were reimbursed. Still check unexpected payment messages.",
+    "zh-hant": "關於退休金的訊息可以聽起來很緊急。基金已說它識別到的被盜金額已發還。仍然要核對突然出現的付款訊息。"
+  },
+  "forecast": [
+    {
+      "title": { "en": "A superannuation withdrawal message", "zh-hant": "退休金提取訊息" },
+      "sign": {
+        "en": "A text asks you to approve a withdrawal or to send a sign-in code.",
+        "zh-hant": "短訊要你批准一筆提取，或要你傳送登入驗證碼。"
+      },
+      "detail": {
+        "en": "Do not send the code. Open the fund's app yourself or call a number you look up.",
+        "zh-hant": "不要傳送驗證碼。請自己打開基金的應用程式，或打一個你查到的號碼。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": { "en": "Check the fund on a number you look up", "zh-hant": "用你自己查到的號碼向基金核對" },
+      "body": {
+        "en": "Do not approve a withdrawal from a link in a text or email.",
+        "zh-hant": "不要經短訊或電郵裡的連結批准提取。"
+      }
+    },
+    {
+      "title": { "en": "Use a sign-in step the fund already offers", "zh-hant": "使用基金已經提供的登入步驟" },
+      "body": {
+        "en": "If the fund offers a second sign-in step, turn it on from inside the real app. Do not do that from a link someone sent you.",
+        "zh-hant": "如果基金提供第二步登入，請在真正的應用程式裡開啟。不要經別人發給你的連結來做。"
+      }
+    },
+    {
+      "title": { "en": "Call the fund if you see a payment you do not recognise", "zh-hant": "如果你看到一筆不認得的付款，致電基金" },
+      "body": {
+        "en": "Use the number on a statement or the fund's website. If money left your bank account, call the bank on the number on your card as well.",
+        "zh-hant": "請用結單上或基金網站上的號碼。如果金錢已離開你的銀行帳戶，亦請打你卡上的號碼給銀行。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": { "en": "What the chief executive said was not accessed", "zh-hant": "行政總裁說沒有被存取的部分" },
+      "value": {
+        "en": "InvestorDaily reports he said criminals did not access the fund's systems.",
+        "zh-hant": "InvestorDaily 報道，他說罪犯沒有存取基金的系統。"
+      }
+    },
+    {
+      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. These reports do not give one.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。這些報道沒有提供這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-04-11",
+      "text": {
+        "en": "InvestorDaily reports the chief executive's figures were as of this date.",
+        "zh-hant": "InvestorDaily 報道，行政總裁的數字截至這一天。"
+      }
+    },
+    {
+      "date": "2025-04-17",
+      "text": {
+        "en": "InvestorDaily published the chief executive's email to members.",
+        "zh-hant": "InvestorDaily 刊登了行政總裁發給會員的電郵。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Page published from InvestorDaily and Brisbane Times. The reports describe stolen passwords being reused. This page does not explain how to do that.",
+        "zh-hant": "本頁根據 InvestorDaily 及 Brisbane Times 刊登。報道描述的是被盜密碼被再次使用。本頁沒有解釋怎樣做。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "InvestorDaily",
+      "publisherZh": "澳洲財經網站 InvestorDaily",
+      "title": "Cyber criminals targeted members, not systems, says AustralianSuper",
+      "url": "https://www.investordaily.com.au/superannuation/56994-cyber-criminals-targeted-members-not-systems-says-australiansuper",
+      "accessed": "2026-12-14"
+    },
+    {
+      "tier": 2,
+      "publisher": "Brisbane Times",
+      "publisherZh": "布里斯本時報",
+      "title": "Superannuation account security under scrutiny after major cyberattack",
+      "url": "https://www.brisbanetimes.com.au/business/banking-and-finance/persistent-weaknesses-why-your-super-account-security-might-not-be-up-to-scratch-20250610-p5m694.html",
+      "accessed": "2026-12-14"
+    }
+  ]
+}

@@ -25,7 +25,7 @@ npm run preview
 ## Add an incident
 
 1. Copy `src/data/incidents/australia-post-2026.json` to a new file.
-2. Set a new `slug`, dates, `tag`, `risk`, and a `pin` inside Australia (`lat` / `lon`). Pins are only a way to open the incident. The page says they are not a map of affected people.
+2. Set a new `slug`, dates, `tag`, `risk`, and a `pin` inside Australia (`lat` / `lon`). Pins are only a way to open the incident. The page says they are not a map of affected people. Leave `status` out, or set `"published"`. Set `"status": "draft"` to keep a file out of the site until it is approved. Drafts are not built into pages, the map, or the homepage. Do not commit an incident that rests only on a threat-actor or leak-site claim.
 3. Write every sentence in `en` and `zh-hant`. Keep company names, product names, and figures identical in both languages, and list those names in `keep`.
 4. Set `dataTypes` to types that already exist in `src/data/data-types.json`. Each type has a three-step template. If you add a type, give it exactly three steps or the build fails.
 5. Give the incident exactly three visible `steps`.
@@ -33,7 +33,7 @@ npm run preview
 7. Do not link to leak sites, and do not paste stolen records.
 8. Run `npm run validate` and then `npm run build`.
 
-Use `officially-confirmed` only when the organisation or an authority has confirmed the incident. A court filing is an allegation until there is a judgment. If you cannot verify a claim, leave it out.
+Use `officially-confirmed` when the organisation or an authority has confirmed the incident. Use `media-reported` when credible news reports it and the organisation has not confirmed the detail. Attribute every sentence on a media-reported page, and prefer two independent reports. A court filing is an allegation until there is a judgment. Do not describe attack techniques. If a claim comes only from a threat actor or a leak site, leave it unpublished.
 
 ## Add a scam pattern
 

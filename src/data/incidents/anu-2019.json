@@ -1,0 +1,174 @@
+{
+  "slug": "anu-2019",
+  "published": "2019-06-04",
+  "updated": "2026-12-14",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "pin": { "lat": -35.28, "lon": 149.12 },
+  "dataTypes": ["name-address", "email", "phone", "dob", "id-document", "employment", "financial-statement"],
+  "keep": ["ANU", "ABC News", "The Guardian", "200,000"],
+  "title": {
+    "en": "Australian National University — staff and student records",
+    "zh-hant": "Australian National University — 教職員及學生紀錄"
+  },
+  "summary": {
+    "en": "ABC News reports that on 4 June 2019 the Australian National University said an unauthorised person had accessed staff, student and visitor information going back 19 years. The university estimated about 200,000 people. It said credit card details and medical records were not accessed.",
+    "zh-hant": "ABC News 報道，2019年6月4日，Australian National University（ANU）表示有未獲授權的人存取了追溯 19 年的教職員、學生及訪客資料。大學估計約 200,000 人。它說信用卡資料及醫療紀錄沒有被存取。"
+  },
+  "known": [
+    {
+      "en": "ABC News reports that vice-chancellor Brian Schmidt said the university believed there was unauthorised access to significant amounts of personal staff, student and visitor data extending back 19 years. He said that, depending on what a person had given the university, this could include names, addresses, dates of birth, phone numbers, personal email addresses, emergency contacts, tax file numbers, payroll information, bank account details and passport details. He said student academic records were also accessed.",
+      "zh-hant": "ABC News 報道，校長 Brian Schmidt 說，大學相信有人在未獲授權下存取了大量追溯 19 年的教職員、學生及訪客個人資料。他說，視乎當事人曾向大學提供什麼，這可能包括姓名、地址、出生日期、電話號碼、個人電郵地址、緊急聯絡人、稅務檔案號碼、薪酬資料、銀行帳戶資料及護照資料。他說學生的學業紀錄亦被存取。"
+    },
+    {
+      "en": "ABC News reports that Professor Schmidt said the access had not included credit card details, travel information, medical records, police checks, workers' compensation information, vehicle registration numbers, or some performance records. It reports that research work appeared unaffected, and that the university estimated about 200,000 people were affected.",
+      "zh-hant": "ABC News 報道，Schmidt 教授說，存取並不包括信用卡資料、行程資料、醫療紀錄、警察檢查、工傷賠償資料、車輛登記號碼，或部分工作表現紀錄。報道說研究工作看來沒有受影響，大學估計約 200,000 人受影響。"
+    },
+    {
+      "en": "The Guardian reports that in October 2019 Professor Schmidt said much less information was taken than the university first feared, and that checks had found no evidence the data had been traded or used illegally. He said the university still could not say who was responsible. This page does not repeat guesses about who did it.",
+      "zh-hant": "The Guardian 報道，2019年10月，Schmidt 教授說，被取走的資料遠少於大學最初擔心的數量，而且檢查沒有發現這些資料被買賣或非法使用的證據。他說大學仍然不能說出是誰所為。本頁不會重複關於是誰所為的猜測。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The reports do not say that every one of the 200,000 people had every field listed above. The Guardian report says the later review found a smaller amount was taken. It does not publish a replacement count.",
+      "zh-hant": "這些報道沒有說 200,000 人每人都有上面列出的每一項資料。The Guardian 的報道說，其後的覆核發現被取走的數量較少。它沒有公布一個替代數字。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": { "en": "Name, address and contact details", "zh-hant": "姓名、地址及聯絡資料" },
+      "detail": {
+        "en": "ABC News reports the vice-chancellor said names, addresses, phone numbers and personal email addresses could be included.",
+        "zh-hant": "ABC News 報道，校長說可能包括姓名、地址、電話號碼及個人電郵地址。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": { "en": "Identity and payroll details", "zh-hant": "身份及薪酬資料" },
+      "detail": {
+        "en": "ABC News reports he said tax file numbers, payroll information, bank account details and passport details could be included, and that academic records were accessed.",
+        "zh-hant": "ABC News 報道，他說可能包括稅務檔案號碼、薪酬資料、銀行帳戶資料及護照資料，而且學業紀錄被存取。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": { "en": "Cards and medical records", "zh-hant": "信用卡及醫療紀錄" },
+      "detail": {
+        "en": "ABC News reports he said credit card details and medical records were not accessed.",
+        "zh-hant": "ABC News 報道，他說信用卡資料及醫療紀錄沒有被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Identity and payroll details from years ago can still be used in scam calls. These are patterns to watch.",
+    "zh-hant": "多年前的身份及薪酬資料仍可能被用在詐騙電話。以下是值得留意的模式。"
+  },
+  "forecast": [
+    {
+      "title": { "en": "A tax or payroll message", "zh-hant": "稅務或薪酬訊息" },
+      "sign": {
+        "en": "A message mentions your name and a tax file number or pay change.",
+        "zh-hant": "訊息提到你的姓名，以及稅務檔案號碼或薪酬更改。"
+      },
+      "detail": {
+        "en": "Contact the ATO or your employer using a number you look up. Do not confirm extra numbers on the call.",
+        "zh-hant": "請用你自己查到的號碼聯絡 ATO 或你的僱主。不要在通話中確認額外號碼。"
+      }
+    },
+    {
+      "title": { "en": "Someone applying for credit", "zh-hant": "有人申請信貸" },
+      "sign": {
+        "en": "You see a credit application you did not make.",
+        "zh-hant": "你看到一份不是你提出的信貸申請。"
+      },
+      "detail": {
+        "en": "Ask Equifax and Experian about a free credit ban. The Protect guide links to their pages.",
+        "zh-hant": "向 Equifax 及 Experian 查詢免費信貸凍結。自保指南有它們的頁面連結。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": { "en": "Ask about a document if you were told yours was included", "zh-hant": "如果有人告訴你證件被包括在內，向發證機構查詢" },
+      "body": {
+        "en": "If you were a student or staff member in that period and you are worried about a passport, contact the agency that issued it, using its own website.",
+        "zh-hant": "如果你在該段時間是學生或教職員，並且擔心護照，請用發證機構自己的網站聯絡它。"
+      }
+    },
+    {
+      "title": { "en": "Consider a free credit ban", "zh-hant": "考慮免費信貸凍結" },
+      "body": {
+        "en": "A credit ban is free. It can slow someone applying for credit in your name. See the Protect guide for Equifax and Experian.",
+        "zh-hant": "信貸凍結是免費的。它可以拖慢有人用你的名義申請信貸。Equifax 及 Experian 的做法見自保指南。"
+      }
+    },
+    {
+      "title": { "en": "Ignore rushed links", "zh-hant": "不要理催促你的連結" },
+      "body": {
+        "en": "Do not use a link in a message about this incident. Report approaches that ask for money or more identity details to Scamwatch.",
+        "zh-hant": "不要使用關於這宗事件的訊息裡的連結。如果有人索取金錢或更多身份資料，請向 Scamwatch 報告。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": { "en": "What these pages are", "zh-hant": "這些頁面是什麼" },
+      "value": {
+        "en": "ABC News and The Guardian quoting the vice-chancellor. This page did not retrieve a university webpage.",
+        "zh-hant": "ABC News 及 The Guardian 引述校長。本頁沒有取得大學自己的網頁。"
+      }
+    },
+    {
+      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. These reports do not give one.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。這些報道沒有提供這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2019-06-04",
+      "text": {
+        "en": "ABC News published the university's public statement.",
+        "zh-hant": "ABC News 刊登了大學的公開說明。"
+      }
+    },
+    {
+      "date": "2019-10-02",
+      "text": {
+        "en": "The Guardian reported the vice-chancellor's later comments on how much was taken.",
+        "zh-hant": "The Guardian 報道了校長其後關於取走了多少資料的說法。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Page published from ABC News and The Guardian. Statements are attributed to those reports. Guesses about who was responsible are left out.",
+        "zh-hant": "本頁根據 ABC News 及 The Guardian 刊登。說法都歸於這兩篇報道。關於是誰所為的猜測沒有寫入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司新聞",
+      "title": "ANU data breach stretching back 19 years detected",
+      "url": "https://www.abc.net.au/news/2019-06-04/anu-data-hack-bank-records-personal-information/11176788",
+      "accessed": "2026-12-14"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Guardian",
+      "publisherZh": "衛報",
+      "title": "ANU says blaming China for massive data breach is speculative and 'harmful'",
+      "url": "https://www.theguardian.com/australia-news/2019/oct/02/anu-says-blaming-china-for-massive-data-breach-is-speculative-and-harmful",
+      "accessed": "2026-12-14"
+    }
+  ]
+}

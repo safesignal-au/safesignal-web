@@ -135,6 +135,9 @@ for (const { path, data } of incidents) {
   const label = `incident ${data.slug ?? path}`;
   if (!data.slug || slugs.has(data.slug)) fail(`${label}: slug missing or duplicated`);
   slugs.add(data.slug);
+  if (data.status !== undefined && data.status !== 'published' && data.status !== 'draft') {
+    fail(`${label}: status must be published or draft`);
+  }
   if (!TAGS.has(data.tag)) fail(`${label}: invalid tag`);
   if (!['high', 'medium'].includes(data.risk)) fail(`${label}: invalid risk`);
   if (!data.pin || typeof data.pin.lat !== 'number' || typeof data.pin.lon !== 'number') {

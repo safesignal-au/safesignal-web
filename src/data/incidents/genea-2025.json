@@ -1,0 +1,159 @@
+{
+  "slug": "genea-2025",
+  "published": "2025-02-01",
+  "updated": "2026-12-14",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "pin": { "lat": -33.89, "lon": 150.88 },
+  "dataTypes": ["name-address", "health", "id-document"],
+  "keep": ["Genea", "ABC News", "CHOICE"],
+  "title": {
+    "en": "Genea — fertility patient and donor information",
+    "zh-hant": "Genea — 生育治療病人及捐贈者的資料"
+  },
+  "summary": {
+    "en": "ABC News reports that in February 2025 Genea confirmed a cyber incident, and that in July 2025 the company confirmed medical histories of patients and donors were among information posted online. CHOICE reports the stolen information included contact details, Medicare numbers, test results and medications. The reports do not give one day in February. The date on this card is the first day of that month.",
+    "zh-hant": "ABC News 報道，2025年2月 Genea 確認了一宗網絡事件，並在 2025年7月確認，被放到網上的資料包括病人及捐贈者的病歷。CHOICE 報道，被盜資料包括聯絡資料、Medicare 號碼、檢驗結果及藥物。報道沒有給出 2 月裡的單一日子。這張卡片上的日期是該月的第一天。"
+  },
+  "known": [
+    {
+      "en": "ABC News reports Genea said that at the time of the February incident it engaged cyber security experts to review the affected data, that it was sorry, and that it was still supporting people affected. It reports Genea said it was in contact with the OAIC, the Australian Federal Police, the national cyber security coordinator and the ACSC. ABC News also reports Genea has not said how many patients were affected.",
+      "zh-hant": "ABC News 報道，Genea 說在 2 月事件發生時，它已聘請網絡安全專家覆核受影響的資料，它感到抱歉，並且仍在支援受影響的人。報道說 Genea 表示正與 OAIC、澳洲聯邦警察、國家網絡安全協調官及 ACSC 聯絡。ABC News 亦報道，Genea 沒有說有多少病人受影響。"
+    },
+    {
+      "en": "CHOICE reports that a Genea spokesperson said the company was sorry for the concern and was committed to updating affected patients. CHOICE reports that data posted online included contact details, Medicare card numbers, medical histories, test results and medications.",
+      "zh-hant": "CHOICE 報道，Genea 的發言人說，公司為這次憂慮感到抱歉，並承諾向受影響的病人提供更新。CHOICE 報道，被放到網上的資料包括聯絡資料、Medicare 卡號碼、病歷、檢驗結果及藥物。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "ABC News reports Genea has not said how many people were affected, and has not explained how the access happened. This page does not describe that.",
+      "zh-hant": "ABC News 報道，Genea 沒有說有多少人受影響，也沒有解釋存取是怎樣發生的。本頁沒有描述這部分。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": { "en": "Medical histories", "zh-hant": "病歷" },
+      "detail": {
+        "en": "ABC News reports Genea confirmed that medical histories of patients and donors were among the information posted online.",
+        "zh-hant": "ABC News 報道，Genea 確認被放到網上的資料包括病人及捐贈者的病歷。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": { "en": "Contact details and Medicare numbers", "zh-hant": "聯絡資料及 Medicare 號碼" },
+      "detail": {
+        "en": "CHOICE reports contact details and Medicare card numbers were included.",
+        "zh-hant": "CHOICE 報道，資料包括聯絡資料及 Medicare 卡號碼。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": { "en": "How many people", "zh-hant": "多少人" },
+      "detail": {
+        "en": "ABC News reports Genea has not given a number of affected patients.",
+        "zh-hant": "ABC News 報道，Genea 沒有提供受影響病人的人數。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Fertility and medical details are sensitive. A caller who mentions them has not proved who they are.",
+    "zh-hant": "生育及醫療細節很敏感。提到這些細節的來電者並未證明自己是誰。"
+  },
+  "forecast": [
+    {
+      "title": { "en": "A call about treatment", "zh-hant": "關於治療的來電" },
+      "sign": {
+        "en": "The caller mentions a clinic visit and asks for payment or more medical details.",
+        "zh-hant": "來電者提到一次診所就診，並索取付款或更多醫療細節。"
+      },
+      "detail": {
+        "en": "Hang up. Call Genea or your doctor on a number you look up.",
+        "zh-hant": "掛線。請用你自己查到的號碼致電 Genea 或你的醫生。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": { "en": "Do not discuss treatment with an unexpected caller", "zh-hant": "不要與突然打來的人討論治療" },
+      "body": {
+        "en": "Call the clinic on a number from its own website.",
+        "zh-hant": "請用診所自己網站上的號碼致電它。"
+      }
+    },
+    {
+      "title": { "en": "Ask the Medicare card issuer if you are worried about that number", "zh-hant": "如果你擔心該號碼，向 Medicare 卡的發證機構查詢" },
+      "body": {
+        "en": "CHOICE reports Medicare card numbers were included. Use a number you look up, not one from a text.",
+        "zh-hant": "CHOICE 報道資料包括 Medicare 卡號碼。請用你自己查到的號碼，不要用短訊裡的號碼。"
+      }
+    },
+    {
+      "title": { "en": "Contact IDCARE if you want support", "zh-hant": "如果你需要支援，聯絡 IDCARE" },
+      "body": {
+        "en": "IDCARE is free. The Protect guide links to it. Do not search for copies of the posted information. Report scam approaches to Scamwatch.",
+        "zh-hant": "IDCARE 是免費的。自保指南有它的連結。不要搜尋已公開資料的副本。請把詐騙接觸報告給 Scamwatch。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": { "en": "Authorities ABC News says Genea named", "zh-hant": "ABC News 說 Genea 點名的機構" },
+      "value": {
+        "en": "The OAIC, the Australian Federal Police, the national cyber security coordinator and the ACSC.",
+        "zh-hant": "OAIC、澳洲聯邦警察、國家網絡安全協調官及 ACSC。"
+      }
+    },
+    {
+      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. These reports do not give one.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。這些報道沒有提供這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-02-01",
+      "text": {
+        "en": "ABC News and CHOICE place the incident in February 2025. They do not name a day. This line uses the first of that month.",
+        "zh-hant": "ABC News 及 CHOICE 把事件放在 2025年2月。它們沒有指出日子。這一行用該月的第一天。"
+      }
+    },
+    {
+      "date": "2025-07-01",
+      "text": {
+        "en": "ABC News reports that in July 2025 Genea confirmed the types of information posted. The article does not name the day in July. This line uses the first of that month.",
+        "zh-hant": "ABC News 報道，Genea 在 2025年7月確認了被公開的資料種類。文章沒有指出 7 月裡的日子。這一行用該月的第一天。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Page published from ABC News and CHOICE. Patient stories and a count of people who contacted a law firm are left out. Genea has not published a total.",
+        "zh-hant": "本頁根據 ABC News 及 CHOICE 刊登。病人的個人故事，以及聯絡律師行的人數，都沒有寫入。Genea 沒有公布總數。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司新聞",
+      "title": "Genea patients want IVF giant held to account as cybersecurity expert raises ongoing concerns",
+      "url": "https://www.abc.net.au/news/2025-11-12/genea-ivf-data-breach-fallout-ongoing-cyber-concerns-raised/105984716",
+      "accessed": "2026-12-14"
+    },
+    {
+      "tier": 2,
+      "publisher": "CHOICE",
+      "publisherZh": "澳洲消費者組織 CHOICE",
+      "title": "Victim of IVF data hack says company has kept them in the dark",
+      "url": "https://www.choice.com.au/consumers-and-data/protecting-your-data/data-privacy-and-safety/articles/ivf-data-hack",
+      "accessed": "2026-12-14"
+    }
+  ]
+}

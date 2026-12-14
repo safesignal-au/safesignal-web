@@ -3,7 +3,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { feature } from 'topojson-client';
-import { geoMercator, geoPath } from 'd3-geo';
+import { geoContains, geoMercator, geoPath } from 'd3-geo';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const require = createRequire(import.meta.url);
@@ -36,6 +36,7 @@ try {
   pins = readdirSync(incidentsDir)
     .filter((name) => name.endsWith('.json'))
     .map((name) => JSON.parse(readFileSync(join(incidentsDir, name), 'utf8')))
+    .filter((item) => item.status !== 'draft')
     .map((item) => {
       const [x, y] = projection([item.pin.lon, item.pin.lat]);
       return { slug: item.slug, x: Math.round(x * 10) / 10, y: Math.round(y * 10) / 10 };
@@ -44,14 +45,37 @@ try {
   if (error.code !== 'ENOENT') throw error;
 }
 
+function onLand(x, y) {
+  const lonLat = projection.invert([x, y]);
+  return Boolean(lonLat && geoContains(australia, lonLat));
+}
+
 const nudged = [];
 for (const pin of pins) {
-  let { x, y } = pin;
-  while (nudged.some((other) => Math.hypot(other.x - x, other.y - y) < 28)) {
-    x -= 16;
-    y += 10;
+  let placed = null;
+  for (let radius = 0; radius <= 220 && !placed; radius += 16) {
+    const samples = radius === 0 ? [[0, 0]] : [];
+    if (radius > 0) {
+      const count = Math.max(10, Math.round((2 * Math.PI * radius) / 16));
+      for (let index = 0; index < count; index += 1) {
+        const angle = (index / count) * Math.PI * 2;
+        samples.push([Math.cos(angle) * radius, Math.sin(angle) * radius]);
+      }
+    }
+    for (const [dx, dy] of samples) {
+      const x = pin.x + dx;
+      const y = pin.y + dy;
+      if (!onLand(x, y)) continue;
+      if (nudged.some((other) => Math.hypot(other.x - x, other.y - y) < 22)) continue;
+      placed = {
+        ...pin,
+        x: Math.round(x * 10) / 10,
+        y: Math.round(y * 10) / 10,
+      };
+      break;
+    }
   }
-  nudged.push({ ...pin, x, y });
+  nudged.push(placed ?? { ...pin, x: pin.x, y: pin.y });
 }
 
 const outDir = join(root, 'src/generated');

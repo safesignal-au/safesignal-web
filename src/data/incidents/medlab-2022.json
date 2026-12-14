@@ -1,0 +1,143 @@
+{
+  "slug": "medlab-2022",
+  "published": "2022-02-01",
+  "updated": "2026-12-14",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "pin": { "lat": -33.9, "lon": 150.78 },
+  "dataTypes": ["health", "name-address"],
+  "keep": ["Medlab", "OAIC", "223,000", "5.8"],
+  "title": {
+    "en": "Medlab Pathology — personal information taken in February 2022",
+    "zh-hant": "Medlab Pathology — 2022年2月被取走的個人資料"
+  },
+  "summary": {
+    "en": "The OAIC says the Federal Court ordered Australian Clinical Labs to pay 5.8 million dollars in penalties over a February 2022 breach at its Medlab Pathology business. The court found personal information of more than 223,000 people was accessed and taken. The OAIC release dates the breach to February 2022 and does not name one day. The date on this card is the first day of that month.",
+    "zh-hant": "OAIC 說，聯邦法院命令 Australian Clinical Labs 就其 Medlab Pathology 業務在 2022年2月的外洩支付 5.8百萬元罰款。法院裁定超過 223,000 人的個人資料被存取及取走。OAIC 的新聞稿把外洩日期寫為 2022年2月，沒有指出單一日子。這張卡片上的日期是該月的第一天。"
+  },
+  "known": [
+    {
+      "en": "The OAIC says these are the first civil penalties ordered under the Privacy Act 1988. It says the court ordered 4.2 million dollars for a failure to take reasonable steps to protect the personal information, 800,000 dollars for failing to assess the suspected breach quickly enough, and 800,000 dollars for failing to prepare and give the Commissioner a statement as soon as practicable.",
+      "zh-hant": "OAIC 說，這些是《1988年私隱法》下首次被判處的民事罰款。它說法院就未能採取合理步驟保護個人資料判罰 4.2百萬元，就未能盡快評估這宗可疑外洩判罰 800,000 元，以及就未能在切實可行範圍內盡快擬備並向專員提交說明再判罰 800,000 元。"
+    },
+    {
+      "en": "The OAIC says Justice Halley described the contraventions as extensive and significant, and said they had the potential to cause significant harm, including financial harm, distress and inconvenience. It says Australian Clinical Labs admitted the contraventions, cooperated, and apologised. The orders were announced on 8 October 2025.",
+      "zh-hant": "OAIC 說，Halley 法官形容這些違規廣泛而且嚴重，並說它們有可能造成重大傷害，包括金錢損失、困擾及不便。它說 Australian Clinical Labs 承認違規、予以合作，並作出道歉。這些命令在 2025年10月8日公布。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The OAIC media release does not list the data fields. It does not describe how the access happened. This page does not add that from commentaries on the judgment.",
+      "zh-hant": "OAIC 的新聞稿沒有列出資料欄位。它沒有描述存取是怎樣發生的。本頁沒有從判決的評論文章補上這些內容。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": { "en": "Personal information", "zh-hant": "個人資料" },
+      "detail": {
+        "en": "The OAIC says personal information of more than 223,000 people was accessed and taken.",
+        "zh-hant": "OAIC 說，超過 223,000 人的個人資料被存取及取走。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": { "en": "Which fields", "zh-hant": "哪些欄位" },
+      "detail": {
+        "en": "The media release does not say whether the information included test results, Medicare numbers or card details.",
+        "zh-hant": "新聞稿沒有說資料是否包括檢驗結果、Medicare 號碼或卡資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Health-related information can be used in calls that sound official. The useful steps now are still the same.",
+    "zh-hant": "與健康有關的資料可能被用在聽起來很官方的電話裡。現在有用的步驟仍然一樣。"
+  },
+  "forecast": [
+    {
+      "title": { "en": "A call about a test result", "zh-hant": "關於檢驗結果的來電" },
+      "sign": {
+        "en": "The caller mentions a pathology test and asks for a Medicare number or a payment.",
+        "zh-hant": "來電者提到病理檢驗，並索取 Medicare 號碼或付款。"
+      },
+      "detail": {
+        "en": "Hang up. Call the clinic or your doctor on a number you look up.",
+        "zh-hant": "掛線。請用你自己查到的號碼致電診所或你的醫生。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": { "en": "Do not discuss a result with an unexpected caller", "zh-hant": "不要與突然打來的人討論檢驗結果" },
+      "body": {
+        "en": "Call the pathology provider or your doctor using a number from their own website.",
+        "zh-hant": "請用病理服務或你的醫生自己網站上的號碼致電他們。"
+      }
+    },
+    {
+      "title": { "en": "Ask about a free credit ban if you are worried about identity misuse", "zh-hant": "如果你擔心身份被濫用，查詢免費信貸凍結" },
+      "body": {
+        "en": "Equifax and Experian bans are free. See the Protect guide. The OAIC release does not say card numbers were included.",
+        "zh-hant": "Equifax 及 Experian 的凍結是免費的。見自保指南。OAIC 的新聞稿沒有說包括了卡號。"
+      }
+    },
+    {
+      "title": { "en": "Contact IDCARE if the information is causing distress", "zh-hant": "如果這些資料令你困擾，聯絡 IDCARE" },
+      "body": {
+        "en": "IDCARE is a free identity and cyber support service. The Protect guide links to it. Report scam approaches to Scamwatch.",
+        "zh-hant": "IDCARE 是免費的身份及網絡支援服務。自保指南有它的連結。請把詐騙接觸報告給 Scamwatch。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": { "en": "Company name", "zh-hant": "公司名稱" },
+      "value": {
+        "en": "Australian Clinical Labs, for its Medlab Pathology business.",
+        "zh-hant": "Australian Clinical Labs，涉及其 Medlab Pathology 業務。"
+      }
+    },
+    {
+      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. The OAIC release does not give one.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。OAIC 的新聞稿沒有提供這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2022-02-01",
+      "text": {
+        "en": "The OAIC dates the Medlab breach to February 2022. This line uses the first day of that month because the release does not name a day.",
+        "zh-hant": "OAIC 把 Medlab 外洩日期寫為 2022年2月。因為新聞稿沒有指出日子，這一行用該月的第一天。"
+      }
+    },
+    {
+      "date": "2025-10-08",
+      "text": {
+        "en": "The OAIC announced the Federal Court penalty orders.",
+        "zh-hant": "OAIC 公布了聯邦法院的罰款命令。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Page published from the OAIC media release about the court orders. The judgment's description of the intrusion is not copied.",
+        "zh-hant": "本頁根據 OAIC 關於法院命令的新聞稿刊登。判決書對入侵過程的描述沒有被抄寫。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "OAIC",
+      "publisherZh": "澳洲資訊專員辦公室",
+      "title": "Australian Clinical Labs ordered to pay penalties in relation to Medlab Pathology data breach in first for Privacy Act",
+      "url": "https://www.oaic.gov.au/news/media-centre/australian-clinical-labs-ordered-to-pay-penalties-in-relation-to-medlab-pathology-data-breach-in-first-for-privacy-act",
+      "accessed": "2026-12-14"
+    }
+  ]
+}

@@ -25,6 +25,8 @@ export interface Incident {
   slug: string;
   published: string;
   updated: string;
+  /** Omitted or "published" is public. "draft" stays out of pages until it is switched on. */
+  status?: 'published' | 'draft';
   tag: 'officially-confirmed' | 'media-reported' | 'hacker-claim-unverified' | 'clarified-false';
   risk: 'high' | 'medium';
   pin: { lat: number; lon: number };
@@ -69,9 +71,12 @@ function unwrap<T>(mod: unknown): T {
 const incidentModules = import.meta.glob('../data/incidents/*.json', { eager: true });
 const scamModules = import.meta.glob('../data/scams/*.json', { eager: true });
 
-export const incidents: Incident[] = Object.values(incidentModules)
+const loadedIncidents: Incident[] = Object.values(incidentModules)
   .map((mod) => unwrap<Incident>(mod))
   .sort((a, b) => b.published.localeCompare(a.published));
+
+/** Draft incidents stay in the repo so a later approval can switch them on without a code change. */
+export const incidents: Incident[] = loadedIncidents.filter((item) => item.status !== 'draft');
 
 export const scams: Scam[] = Object.values(scamModules)
   .map((mod) => unwrap<Scam>(mod))
@@ -110,6 +115,19 @@ export function swapLang(pathname: string, lang: Lang): string {
   if (!pathname || pathname === '/') return `/${lang}/`;
   const next = pathname.replace(/^\/(en|zh-hant)\//, `/${lang}/`);
   return next.endsWith('/') ? next : `${next}/`;
+}
+
+export function badgeClass(tag: Incident['tag']): string {
+  switch (tag) {
+    case 'officially-confirmed':
+      return 'confirmed';
+    case 'media-reported':
+      return 'media';
+    case 'hacker-claim-unverified':
+      return 'unverified';
+    case 'clarified-false':
+      return 'false-alarm';
+  }
 }
 
 export function latestHighRisk(): Incident {

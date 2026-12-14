@@ -88,7 +88,22 @@
   "alerts": {
     "kicker": "警示",
     "title": "澳洲事件警示",
-    "lede": "已確認的澳洲資料外洩，用短文說明。每項事實都連到官方或新聞來源。",
+    "lede": "2018年至今的澳洲事件。每張卡片都顯示核實標記。最新的年份排在最前。",
+    "filterYear": "年份",
+    "filterAll": "全部年份",
+    "filterType": "提及的資料",
+    "filterAny": "全部",
+    "filterNote": "篩選只會隱藏部分項目。完整名單仍在這一頁。",
+    "types": {
+      "name-address": "姓名或地址",
+      "email": "電郵",
+      "phone": "電話",
+      "dob": "出生日期",
+      "id-document": "身份證件",
+      "health": "健康資料",
+      "employment": "工作資料",
+      "financial-statement": "帳戶結單"
+    },
     "mapTitle": "澳洲",
     "mapNote": "圓點用來打開澳洲的事件。它們不是事發地址，也不是受影響人士的地圖。",
     "mapCredit": "地圖輪廓來自公有領域的 Natural Earth 數據。"

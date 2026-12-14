@@ -16,5 +16,17 @@
   { "url": "https://www.cyber.gov.au/report-and-recover/report", "note": "ReportCyber URL linked from the current Scamwatch investment page" },
   { "url": "https://www.cyber.gov.au/protect-yourself/resources-protect-yourself/personal-cyber-security-guides/protect-yourself-multi-factor-authentication", "note": "MFA guide linked from the current Scamwatch takeover page" },
   { "url": "https://www.cyber.gov.au/sites/default/files/2026-10/Annual%20Cyber%20Threat%20Report%202025-26.pdf", "note": "ASD Annual Cyber Threat Report 2025-26, hotline 1300 292 371" },
-  { "url": "https://www.creditsmart.org.au/otherhelpfulservices/credit-reporting-bodies/changes-to-the-experian-and-illion-credit-reporting-bodies", "note": "CreditSmart: illion and Experian one CRB from 1 April 2026" }
+  { "url": "https://www.creditsmart.org.au/otherhelpfulservices/credit-reporting-bodies/changes-to-the-experian-and-illion-credit-reporting-bodies", "note": "CreditSmart: illion and Experian one CRB from 1 April 2026" },
+  { "url": "https://www.oaic.gov.au/__data/assets/pdf_file/0016/2356/ndb-scheme-12month-insights-report.pdf", "note": "OAIC NDB 12-month insights, PageUp case study confirmed 2026-12-14" },
+  { "url": "https://www.oaic.gov.au/news/media-centre/statement-on-hwl-ebsworth-data-breach", "note": "OAIC HWL Ebsworth statement, content confirmed 2026-12-14" },
+  { "url": "https://www.oaic.gov.au/news/media-centre/statement-on-qantas-cyber-incident", "note": "OAIC Qantas statement, content confirmed 2026-12-14" },
+  { "url": "https://www.oaic.gov.au/news/media-centre/australian-clinical-labs-ordered-to-pay-penalties-in-relation-to-medlab-pathology-data-breach-in-first-for-privacy-act", "note": "OAIC Medlab penalty release, content confirmed 2026-12-14" },
+  { "url": "https://www.service.nsw.gov.au/services/cyber-security/service-nsw-cyber-incident", "note": "Service NSW incident page, content confirmed 2026-12-14" },
+  { "url": "https://www.tollgroup.com/toll-it-systems-updates", "note": "Toll IT updates, content confirmed 2026-12-14" },
+  { "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/a-message-from-our-ceo.html", "note": "Woolworths CEO message, content confirmed 2026-12-14" },
+  { "url": "https://www.theguardian.com/australia-news/2019/oct/02/anu-says-blaming-china-for-massive-data-breach-is-speculative-and-harmful", "note": "Guardian ANU follow-up quoting the vice-chancellor, content confirmed 2026-12-14" },
+  { "url": "https://www.reuters.com/technology/cybersecurity/police-investigate-cyber-incident-australia-ports-operator-2023-11-11/", "note": "Reuters DP World report, content confirmed 2026-12-14" },
+  { "url": "https://www.thenewdaily.com.au/life/health/2024/07/19/medisecure-hack", "note": "The New Daily MediSecure report, content confirmed 2026-12-14" },
+  { "url": "https://www.computerweekly.com/news/366587532/Ticketek-Australia-hit-by-data-breach", "note": "Computer Weekly Ticketek report, content confirmed 2026-12-14" },
+  { "url": "https://www.bloomberg.com/news/articles/2026-12-07/woolworths-says-customer-data-sample-published-online-after-hack", "note": "Bloomberg Woolworths report, content confirmed 2026-12-14" }
 ]

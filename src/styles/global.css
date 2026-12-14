@@ -565,6 +565,92 @@ summary:focus-visible { outline-offset: 4px; }
 
 .incident-card p { color: var(--muted); }
 
+.filters {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.filters fieldset {
+  border: 1px solid var(--border);
+  border-radius: 0.8rem;
+  margin: 0;
+  padding: 0.7rem 0.8rem 0.8rem;
+}
+
+.filters legend {
+  padding: 0 0.3rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.filters label {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  margin: 0.25rem 0.35rem 0.25rem 0;
+  padding: 0.2rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.55);
+}
+
+.filters input:focus-visible + label {
+  outline: 3px solid #f8fafc;
+  outline-offset: 2px;
+}
+
+.filters input:checked + label {
+  color: #f8fafc;
+  background: #0e7490;
+  border-color: #0e7490;
+}
+
+.year-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.8rem;
+  margin-top: 0.4rem;
+}
+
+.year-head h2 { margin: 0; }
+
+.year-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+
+body:has(#year-2018:checked) .year-group:not([data-year="2018"]),
+body:has(#year-2019:checked) .year-group:not([data-year="2019"]),
+body:has(#year-2020:checked) .year-group:not([data-year="2020"]),
+body:has(#year-2021:checked) .year-group:not([data-year="2021"]),
+body:has(#year-2022:checked) .year-group:not([data-year="2022"]),
+body:has(#year-2023:checked) .year-group:not([data-year="2023"]),
+body:has(#year-2024:checked) .year-group:not([data-year="2024"]),
+body:has(#year-2025:checked) .year-group:not([data-year="2025"]),
+body:has(#year-2026:checked) .year-group:not([data-year="2026"]) {
+  display: none;
+}
+
+body:has(#type-name-address:checked) .incident-card:not(.type-name-address),
+body:has(#type-email:checked) .incident-card:not(.type-email),
+body:has(#type-phone:checked) .incident-card:not(.type-phone),
+body:has(#type-dob:checked) .incident-card:not(.type-dob),
+body:has(#type-id-document:checked) .incident-card:not(.type-id-document),
+body:has(#type-health:checked) .incident-card:not(.type-health),
+body:has(#type-employment:checked) .incident-card:not(.type-employment),
+body:has(#type-financial-statement:checked) .incident-card:not(.type-financial-statement) {
+  display: none;
+}
+
+body:has(#type-name-address:checked) .year-group:not(:has(.type-name-address)),
+body:has(#type-email:checked) .year-group:not(:has(.type-email)),
+body:has(#type-phone:checked) .year-group:not(:has(.type-phone)),
+body:has(#type-dob:checked) .year-group:not(:has(.type-dob)),
+body:has(#type-id-document:checked) .year-group:not(:has(.type-id-document)),
+body:has(#type-health:checked) .year-group:not(:has(.type-health)),
+body:has(#type-employment:checked) .year-group:not(:has(.type-employment)),
+body:has(#type-financial-statement:checked) .year-group:not(:has(.type-financial-statement)) {
+  display: none;
+}
+
 ul.plain { padding-left: 1.2rem; }
 
 ul.plain li { margin: 0.35rem 0; }

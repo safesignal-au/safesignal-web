@@ -1,7 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Sources from '../../../components/Sources.astro';
-import { formatDate, incidents, isLang, languages, t, tx, type Lang } from '../../../lib/site';
+import { badgeClass, formatDate, incidents, isLang, languages, t, tx, type Lang } from '../../../lib/site';
 
 export function getStaticPaths() {
   return languages.flatMap((lang) => incidents.map((item) => ({ params: { lang, slug: item.slug } })));
@@ -25,7 +25,7 @@ const levelClass: Record<string, string> = {
   <div class="wrap">
     <p class="kicker">{t(pageLang, 'common.summary')}</p>
     <div class="meta">
-      <span class="badge confirmed">{t(pageLang, `tag.${item.tag}`)}</span>
+      <span class={`badge ${badgeClass(item.tag)}`}>{t(pageLang, `tag.${item.tag}`)}</span>
       <span>{t(pageLang, 'common.published')} {formatDate(item.published, pageLang)}</span>
       <span>{t(pageLang, 'common.updated')} {formatDate(item.updated, pageLang)}</span>
     </div>

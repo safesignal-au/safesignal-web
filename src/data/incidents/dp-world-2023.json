@@ -1,0 +1,151 @@
+{
+  "slug": "dp-world-2023",
+  "published": "2023-11-10",
+  "updated": "2026-12-14",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "pin": { "lat": -37.9, "lon": 145.45 },
+  "dataTypes": ["name-address"],
+  "keep": ["DP World", "ABC News", "Reuters"],
+  "title": {
+    "en": "DP World Australia — port terminals paused",
+    "zh-hant": "DP World Australia — 碼頭暫停運作"
+  },
+  "summary": {
+    "en": "ABC News reports that DP World Australia paused terminals in Melbourne, Sydney, Brisbane and Fremantle after a cyber incident it began responding to on 10 November 2023. The company said it was still checking whether personal information was affected. Reuters reports the Australian government called the incident serious and ongoing.",
+    "zh-hant": "ABC News 報道，DP World Australia 在 2023年11月10日開始應對一宗網絡事件後，暫停了墨爾本、悉尼、布里斯本及費利曼圖的碼頭。該公司說它仍在檢查個人資料有沒有受影響。Reuters 報道，澳洲政府稱事件嚴重且仍在處理。"
+  },
+  "known": [
+    {
+      "en": "ABC News reports that DP World said it was working with cyber security experts and had made progress restoring landside freight. It reports the company said a key question was whether data had been accessed or stolen, and that it had contacted the OAIC while it assessed personal information. ABC News reports the company handles about 40 per cent of Australia's maritime freight.",
+      "zh-hant": "ABC News 報道，DP World 說它正與網絡安全專家合作，並在恢復陸側貨運方面有進展。報道說，該公司表示一個關鍵問題是資料有沒有被存取或盜取，而且它在評估個人資料的同時已聯絡 OAIC。ABC News 報道，該公司處理澳洲約 40% 的海運貨物。"
+    },
+    {
+      "en": "Reuters reports that Home Affairs Minister Clare O'Neil described the incident as serious and ongoing, and that the Australian Federal Police were investigating. It reports that operations at the Melbourne, Sydney, Brisbane and Fremantle terminals had been suspended since that Friday.",
+      "zh-hant": "Reuters 報道，內政部長 Clare O'Neil 形容事件嚴重且仍在處理，澳洲聯邦警察正在調查。報道說，墨爾本、悉尼、布里斯本及費利曼圖碼頭自該星期五起暫停運作。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The reports do not say that personal information was confirmed stolen. They do not name who was responsible. This page does not describe how the access happened.",
+      "zh-hant": "這些報道沒有說個人資料已被確認盜取。它們沒有說出是誰所為。本頁沒有描述存取是怎樣發生的。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": { "en": "Personal information", "zh-hant": "個人資料" },
+      "detail": {
+        "en": "ABC News reports DP World was still assessing whether any personal information was affected.",
+        "zh-hant": "ABC News 報道，DP World 仍在評估有沒有個人資料受影響。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": { "en": "Terminal operations", "zh-hant": "碼頭運作" },
+      "detail": {
+        "en": "ABC News and Reuters report that freight terminals in four cities were paused.",
+        "zh-hant": "ABC News 及 Reuters 報道，四個城市的貨運碼頭暫停運作。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A port outage does not by itself mean your details were stolen. Scam messages may still use the news.",
+    "zh-hant": "碼頭暫停本身不代表你的資料被盜。詐騙訊息仍可能借用這則新聞。"
+  },
+  "forecast": [
+    {
+      "title": { "en": "A delivery or customs message", "zh-hant": "送遞或海關訊息" },
+      "sign": {
+        "en": "A text says a parcel is stuck because of the port incident and asks for a fee.",
+        "zh-hant": "短訊說包裹因為碼頭事件被卡住，並索取費用。"
+      },
+      "detail": {
+        "en": "Check the delivery with the company whose site you already use. Do not pay through a link in a text.",
+        "zh-hant": "請用你已經在用的公司網站核對送遞。不要經短訊裡的連結付款。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": { "en": "Do not pay a fee from a text", "zh-hant": "不要按短訊繳費" },
+      "body": {
+        "en": "A message about a stuck parcel is a common scam pattern. Open the courier or retailer yourself.",
+        "zh-hant": "關於包裹被卡的訊息是常見詐騙模式。請自己打開速遞或商店的網站。"
+      }
+    },
+    {
+      "title": { "en": "Wait for a direct notice before you assume your data was included", "zh-hant": "在假設你的資料被包括之前，先等直接通知" },
+      "body": {
+        "en": "DP World had not confirmed personal information was affected in the reports read for this page.",
+        "zh-hant": "在本頁所讀的報道裡，DP World 尚未確認個人資料受影響。"
+      }
+    },
+    {
+      "title": { "en": "Report a payment demand", "zh-hant": "報告付款要求" },
+      "body": {
+        "en": "Report it to Scamwatch. If you already paid, call your bank on the number on your card.",
+        "zh-hant": "請向 Scamwatch 報告。如果你已經付款，請打你卡上的號碼給銀行。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": { "en": "Places named", "zh-hant": "點名的地方" },
+      "value": {
+        "en": "Melbourne, Sydney, Brisbane and Fremantle.",
+        "zh-hant": "墨爾本、悉尼、布里斯本及費利曼圖。"
+      }
+    },
+    {
+      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. These reports do not give one.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。這些報道沒有提供這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2023-11-10",
+      "text": {
+        "en": "ABC News reports DP World began responding that Friday. 10 November 2023 was the Friday before the Sunday report.",
+        "zh-hant": "ABC News 報道 DP World 在該星期五開始應對。2023年11月10日是星期日報道之前的星期五。"
+      }
+    },
+    {
+      "date": "2023-11-12",
+      "text": {
+        "en": "Reuters reported the government description of the incident.",
+        "zh-hant": "Reuters 報道了政府對事件的描述。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Page published from ABC News and Reuters. Personal information stays not reported because the company said it was still checking.",
+        "zh-hant": "本頁根據 ABC News 及 Reuters 刊登。個人資料維持為未見報道，因為該公司說它仍在檢查。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司新聞",
+      "title": "Government says cyber incident that shut down Australia's second largest port operator 'serious and ongoing'",
+      "url": "https://www.abc.net.au/news/2023-11-12/government-respond-to-port-cyber-hack-dp-world/103095182",
+      "accessed": "2026-12-14"
+    },
+    {
+      "tier": 2,
+      "publisher": "Reuters",
+      "publisherZh": "路透社",
+      "title": "Australia says ports operator cyber incident 'serious'",
+      "url": "https://www.reuters.com/technology/cybersecurity/police-investigate-cyber-incident-australia-ports-operator-2023-11-11/",
+      "accessed": "2026-12-14"
+    }
+  ]
+}

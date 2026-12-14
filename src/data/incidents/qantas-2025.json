@@ -1,0 +1,143 @@
+{
+  "slug": "qantas-2025",
+  "published": "2025-07-02",
+  "updated": "2026-12-14",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "pin": { "lat": -33.93, "lon": 150.82 },
+  "dataTypes": ["name-address"],
+  "keep": ["Qantas", "OAIC", "ACSC"],
+  "title": {
+    "en": "Qantas — customer data from a contact centre",
+    "zh-hant": "Qantas — 聯絡中心的客戶資料"
+  },
+  "summary": {
+    "en": "The OAIC says Qantas notified it of an eligible data breach after a cyber incident in one of its contact centres. The statement says customer data was affected. It does not list the fields or a count of people. Qantas is working with the National Cyber Security Coordinator, the ACSC and the Australian Federal Police.",
+    "zh-hant": "OAIC 說，Qantas 在其中一個聯絡中心發生網絡事件後，向它通報了一次須通報的資料外洩。聲明說客戶資料受影響。它沒有列出欄位或人數。Qantas 正與國家網絡安全協調官、ACSC 及澳洲聯邦警察合作。"
+  },
+  "known": [
+    {
+      "en": "The OAIC statement, published on 2 July 2025 and updated on 24 July 2025, says the office is engaging with Qantas about its Notifiable Data Breaches obligations. It says people who are concerned should check the Qantas website, including the dedicated support line.",
+      "zh-hant": "OAIC 的聲明在 2025年7月2日刊登，並在 2025年7月24日更新。聲明說該辦公室正與 Qantas 跟進其《須通報資料外洩》責任。它說感到擔心的人應查看 Qantas 網站，包括專設的支援熱線。"
+    },
+    {
+      "en": "The OAIC says a privacy complaint has to be lodged with Qantas first. It says Qantas should be given at least 30 days to respond. This page does not describe how the contact-centre access happened.",
+      "zh-hant": "OAIC 說，私隱投訴必須先向 Qantas 提出。它說應給予 Qantas 至少 30 日回應。本頁沒有描述聯絡中心的存取是怎樣發生的。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "This OAIC statement does not say which customer fields were included, how many people were affected, or whether passwords or passports were involved.",
+      "zh-hant": "這份 OAIC 聲明沒有說包括了哪些客戶欄位、有多少人受影響，或是否涉及密碼或護照。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": { "en": "Customer data", "zh-hant": "客戶資料" },
+      "detail": {
+        "en": "The OAIC says the incident impacted customer data. It does not list the fields in this statement.",
+        "zh-hant": "OAIC 說事件影響了客戶資料。這份聲明沒有列出欄位。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": { "en": "Passwords, passports and card numbers", "zh-hant": "密碼、護照及卡號" },
+      "detail": {
+        "en": "Those categories are not stated in the OAIC statement read for this page.",
+        "zh-hant": "本頁所讀的 OAIC 聲明沒有寫出這些類別。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact-centre data is often a name, a phone number and an email. Messages can sound personal even when other fields were not listed.",
+    "zh-hant": "聯絡中心的資料往往是姓名、電話號碼及電郵。即使其他欄位沒有被列出，訊息仍可以聽起來很個人。"
+  },
+  "forecast": [
+    {
+      "title": { "en": "A Qantas booking message", "zh-hant": "關於 Qantas 訂位的訊息" },
+      "sign": {
+        "en": "A text or email says a booking changed and asks you to open a link or pay a fee.",
+        "zh-hant": "短訊或電郵說訂位有變，並要你打開連結或繳費。"
+      },
+      "detail": {
+        "en": "Open Qantas by typing the address or using the app you installed. Do not use the link.",
+        "zh-hant": "請輸入網址或使用你已安裝的應用程式打開 Qantas。不要使用該連結。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": { "en": "Check Qantas on its own site", "zh-hant": "在 Qantas 自己的網站上核對" },
+      "body": {
+        "en": "The OAIC says to use the Qantas website for support details. Do not use a number from an unexpected text.",
+        "zh-hant": "OAIC 說支援資料以 Qantas 網站為準。不要使用突然收到的短訊裡的號碼。"
+      }
+    },
+    {
+      "title": { "en": "Do not confirm extra identity details", "zh-hant": "不要確認額外的身份資料" },
+      "body": {
+        "en": "A caller who knows your name has not proved they are from the airline.",
+        "zh-hant": "知道你姓名的來電者，並未證明自己來自航空公司。"
+      }
+    },
+    {
+      "title": { "en": "Report a payment demand", "zh-hant": "報告付款要求" },
+      "body": {
+        "en": "If money moved, call your bank first. Then report the approach to Scamwatch.",
+        "zh-hant": "如果金錢已轉出，先打給你的銀行。然後把這次接觸報告給 Scamwatch。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": { "en": "Where the OAIC says it happened", "zh-hant": "OAIC 說事件發生的地方" },
+      "value": {
+        "en": "One of Qantas's contact centres. The statement does not name the centre.",
+        "zh-hant": "Qantas 的其中一個聯絡中心。聲明沒有寫出中心的名稱。"
+      }
+    },
+    {
+      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. The OAIC statement does not give one.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。OAIC 的聲明沒有提供這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-07-02",
+      "text": {
+        "en": "The OAIC published its statement.",
+        "zh-hant": "OAIC 刊登了它的聲明。"
+      }
+    },
+    {
+      "date": "2025-07-24",
+      "text": {
+        "en": "The OAIC updated the statement.",
+        "zh-hant": "OAIC 更新了聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Page published from the OAIC statement. Later breakdowns of customer fields were not copied because this page did not retrieve the Qantas newsroom update.",
+        "zh-hant": "本頁根據 OAIC 的聲明刊登。其後對客戶欄位的分項沒有被抄寫，因為本頁沒有取得 Qantas 新聞室的更新。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "OAIC",
+      "publisherZh": "澳洲資訊專員辦公室",
+      "title": "Statement on Qantas cyber incident",
+      "url": "https://www.oaic.gov.au/news/media-centre/statement-on-qantas-cyber-incident",
+      "accessed": "2026-12-14"
+    }
+  ]
+}
