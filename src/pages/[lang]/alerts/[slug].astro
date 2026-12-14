@@ -1,0 +1,138 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Sources from '../../../components/Sources.astro';
+import { badgeClass, formatDate, incidents, isLang, languages, t, tx, type Lang } from '../../../lib/site';
+
+export function getStaticPaths() {
+  return languages.flatMap((lang) => incidents.map((item) => ({ params: { lang, slug: item.slug } })));
+}
+
+const { lang, slug } = Astro.params;
+if (!isLang(lang)) throw new Error('Unsupported language');
+const item = incidents.find((entry) => entry.slug === slug);
+if (!item) throw new Error(`Missing incident ${slug}`);
+const pageLang = lang as Lang;
+
+const levelClass: Record<string, string> = {
+  exposed: 'exposed',
+  partial: 'partial',
+  'not-accessed': 'not-accessed',
+  'not-reported': 'not-reported',
+};
+---
+
+<Base lang={pageLang} title={tx(item.title, pageLang)} description={tx(item.summary, pageLang)} section="alerts">
+  <div class="wrap">
+    <p class="kicker">{t(pageLang, 'common.summary')}</p>
+    <div class="meta">
+      <span class={`badge ${badgeClass(item.tag)}`}>{t(pageLang, `tag.${item.tag}`)}</span>
+      <span>{t(pageLang, 'common.published')} {formatDate(item.published, pageLang)}</span>
+      <span>{t(pageLang, 'common.updated')} {formatDate(item.updated, pageLang)}</span>
+    </div>
+    <h1>{tx(item.title, pageLang)}</h1>
+    <p class="tag-note">{t(pageLang, `tagDef.${item.tag}`)}</p>
+    <p class="lede">{tx(item.summary, pageLang)}</p>
+    <p class="notice">
+      {pageLang === 'zh-hant' ? (
+        <a href={`/${pageLang}/ai/`}>{t(pageLang, 'common.aiZh')}</a>
+      ) : (
+        <a href={`/${pageLang}/ai/`}>{t(pageLang, 'common.aiEn')}</a>
+      )}
+    </p>
+
+    <h2>{t(pageLang, 'common.exposure')}</h2>
+    <div class="exposure">
+      {
+        item.exposure.map((card) => (
+          <article class={levelClass[card.level]}>
+            <p class={`level ${levelClass[card.level]}`}>{t(pageLang, `level.${card.level}`)}</p>
+            <h3>{tx(card.title, pageLang)}</h3>
+            <p>{tx(card.detail, pageLang)}</p>
+          </article>
+        ))
+      }
+    </div>
+
+    <h2>{t(pageLang, 'common.known')}</h2>
+    {item.known.map((paragraph) => <p>{tx(paragraph, pageLang)}</p>)}
+
+    {
+      item.claim && (
+        <section class="claim" aria-labelledby="claim-heading">
+          <h2 id="claim-heading">{t(pageLang, 'common.claimed')}</h2>
+          <p class="meta">
+            <span class="badge unverified">{t(pageLang, 'common.claimLabel')}</span>
+          </p>
+          <p>{tx(item.claim, pageLang)}</p>
+        </section>
+      )
+    }
+
+    <h2>{t(pageLang, 'common.unknown')}</h2>
+    {item.unknown.map((paragraph) => <p>{tx(paragraph, pageLang)}</p>)}
+
+    <section class="forecast">
+      <h2>{t(pageLang, 'common.forecast')}</h2>
+      <p>{tx(item.forecastIntro, pageLang)}</p>
+      {
+        item.forecast.map((entry) => (
+          <div>
+            <h3>{tx(entry.title, pageLang)}</h3>
+            <p><strong>{t(pageLang, 'common.sign')}</strong> {tx(entry.sign, pageLang)}</p>
+            <p>{tx(entry.detail, pageLang)}</p>
+          </div>
+        ))
+      }
+    </section>
+
+    <h2>{t(pageLang, 'common.checklist')}</h2>
+    <ol class="steps">
+      {
+        item.steps.map((step, index) => (
+          <li>
+            <span class="num">{index + 1}</span>
+            <div>
+              <h3>{tx(step.title, pageLang)}</h3>
+              <p>{tx(step.body, pageLang)}</p>
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+
+    <h2>{t(pageLang, 'common.technical')}</h2>
+    <details>
+      <summary>{t(pageLang, 'common.technicalSummary')}</summary>
+      <ul class="plain">
+        {
+          item.technical.map((row) => (
+            <li>
+              <strong>{tx(row.label, pageLang)}: </strong>
+              {tx(row.value, pageLang)}
+            </li>
+          ))
+        }
+      </ul>
+      <h3>{t(pageLang, 'common.timeline')}</h3>
+      <ul class="plain">
+        {item.timeline.map((entry) => (
+          <li>
+            <strong>{formatDate(entry.date, pageLang)}.</strong> {tx(entry.text, pageLang)}
+          </li>
+        ))}
+      </ul>
+    </details>
+
+    <h2>{t(pageLang, 'common.changelog')}</h2>
+    <ul class="plain">
+      {item.changelog.map((entry) => (
+        <li>
+          <strong>{formatDate(entry.date, pageLang)}.</strong> {tx(entry.text, pageLang)}
+        </li>
+      ))}
+    </ul>
+
+    <Sources lang={pageLang} sources={item.sources} />
+    <p class="spaced"><a href={`/${pageLang}/corrections/`}>{t(pageLang, 'common.correction')}</a></p>
+  </div>
+</Base>

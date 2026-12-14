@@ -1,0 +1,174 @@
+{
+  "slug": "service-nsw-2020",
+  "published": "2020-05-28",
+  "updated": "2026-12-14",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "pin": { "lat": -33.75, "lon": 150.85 },
+  "dataTypes": ["name-address", "email", "id-document", "financial-statement", "employment"],
+  "keep": ["Service NSW", "IDCARE", "137788", "186,000", "104,000"],
+  "title": {
+    "en": "Service NSW — documents from staff email accounts",
+    "zh-hant": "Service NSW — 員工電郵帳戶裡的文件"
+  },
+  "summary": {
+    "en": "Service NSW says that in March 2020 a criminal attack compromised 47 staff email accounts. It says 730 GB of data was taken, made up of 3.8 million documents. A later review reduced the customer count from up to 186,000 to about 104,000.",
+    "zh-hant": "Service NSW 表示，2020年3月的一宗刑事攻擊影響了 47 個員工電郵帳戶。它說被取走 730 GB 資料，共 3.8百萬份文件。其後的覆核把客戶人數由最多 186,000 人改為約 104,000 人。"
+  },
+  "known": [
+    {
+      "en": "Service NSW says the information included driver licences, birth certificates, passports, police checks, bank account details, names and email addresses. For staff and former staff, it says the information could also include recruitment records, tax file numbers, and sensitive employment matters such as disciplinary and health information.",
+      "zh-hant": "Service NSW 說，資料包括駕駛執照、出生證明、護照、警察檢查、銀行帳戶資料、姓名及電郵地址。就員工及前任員工而言，它說資料亦可能包括招聘紀錄、稅務檔案號碼，以及紀律及健康資料等敏感的僱傭事項。"
+    },
+    {
+      "en": "On 5 February 2021, Service NSW said the analysis was complete and the number of customers with data stolen was about 104,000, revised down from about 186,000. It says the attack did not compromise the Service NSW app, the MyServiceNSW Account, or the databases that store licence information.",
+      "zh-hant": "2021年2月5日，Service NSW 說分析已經完成，資料被盜的客戶約為 104,000 人，由約 186,000 人下調。它說這次攻擊沒有影響 Service NSW 應用程式、MyServiceNSW Account，或儲存執照資料的數據庫。"
+    },
+    {
+      "en": "Service NSW says it will not call or email you out of the blue to ask for personal or payment information. It says that if you want to check a message, call 137788.",
+      "zh-hant": "Service NSW 說，它不會突然致電或發電郵向你索取個人或付款資料。它說如果要核對一則訊息，請致電 137788。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Service NSW's public page does not list each person affected. It does not say that every customer had every type of document.",
+      "zh-hant": "Service NSW 的公開頁面沒有列出每一位受影響的人。它沒有說每位客戶都有每一種證件。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": { "en": "Identity documents", "zh-hant": "身份證件" },
+      "detail": {
+        "en": "Service NSW says driver licences, birth certificates and passports were among the information compromised.",
+        "zh-hant": "Service NSW 說，被影響的資料包括駕駛執照、出生證明及護照。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": { "en": "Names, email and bank details", "zh-hant": "姓名、電郵及銀行資料" },
+      "detail": {
+        "en": "Service NSW says names, email addresses and bank account details were included.",
+        "zh-hant": "Service NSW 說，資料包括姓名、電郵地址及銀行帳戶資料。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": { "en": "Staff employment records", "zh-hant": "員工僱傭紀錄" },
+      "detail": {
+        "en": "Service NSW says staff and former staff records could include tax file numbers and health or disciplinary information.",
+        "zh-hant": "Service NSW 說，員工及前任員工的紀錄可能包括稅務檔案號碼，以及健康或紀律資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": { "en": "The public apps and licence databases", "zh-hant": "公開應用程式及執照數據庫" },
+      "detail": {
+        "en": "Service NSW says the app, MyServiceNSW Account and licence databases were not compromised.",
+        "zh-hant": "Service NSW 說，應用程式、MyServiceNSW Account 及執照數據庫沒有被入侵。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Identity documents from 2020 can still be used to sound convincing. Service NSW has said it will not ask for this information out of the blue.",
+    "zh-hant": "2020 年的身份證件仍可能被用來令訊息聽起來可信。Service NSW 已表示它不會突然索取這些資料。"
+  },
+  "forecast": [
+    {
+      "title": { "en": "A Service NSW call or email", "zh-hant": "聲稱來自 Service NSW 的電話或電郵" },
+      "sign": {
+        "en": "The message already knows your name and asks for a licence number or a payment.",
+        "zh-hant": "訊息已經知道你的姓名，並索取執照號碼或付款。"
+      },
+      "detail": {
+        "en": "Hang up or ignore the link. Call 137788 yourself.",
+        "zh-hant": "掛線或不要理該連結。請你自己致電 137788。"
+      }
+    },
+    {
+      "title": { "en": "Credit in your name", "zh-hant": "用你的名義申請信貸" },
+      "sign": {
+        "en": "A lender contacts you about an application you did not make.",
+        "zh-hant": "貸款機構就一份不是你提出的申請聯絡你。"
+      },
+      "detail": {
+        "en": "Ask Equifax and Experian about a free credit ban. See the Protect guide.",
+        "zh-hant": "向 Equifax 及 Experian 查詢免費信貸凍結。見自保指南。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": { "en": "Replace a document only through the issuer", "zh-hant": "只透過發證機構更換證件" },
+      "body": {
+        "en": "If Service NSW told you a licence, birth certificate or passport was included, contact that agency on a number from its own website.",
+        "zh-hant": "如果 Service NSW 告訴你駕駛執照、出生證明或護照被包括在內，請用該機構自己網站上的號碼聯絡它。"
+      }
+    },
+    {
+      "title": { "en": "Ask about a free credit ban", "zh-hant": "查詢免費信貸凍結" },
+      "body": {
+        "en": "Equifax and Experian can place a free ban. IDCARE can also help with identity support. The Protect guide has the official pages.",
+        "zh-hant": "Equifax 及 Experian 可以設定免費凍結。IDCARE 亦可以協助身份支援。官方頁面見自保指南。"
+      }
+    },
+    {
+      "title": { "en": "Check Service NSW yourself", "zh-hant": "自己向 Service NSW 核對" },
+      "body": {
+        "en": "Do not use a link or a number that arrived in a message. Call 137788.",
+        "zh-hant": "不要使用訊息裡帶來的連結或號碼。請致電 137788。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": { "en": "What was not affected", "zh-hant": "沒有受影響的部分" },
+      "value": {
+        "en": "Service NSW says the attack was limited to the contents of 47 staff email accounts.",
+        "zh-hant": "Service NSW 說，攻擊只限於 47 個員工電郵帳戶的內容。"
+      }
+    },
+    {
+      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. The Service NSW page does not give one.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。Service NSW 的頁面沒有提供這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2020-03-01",
+      "text": {
+        "en": "Service NSW says the attack was in March 2020. The page does not give a single day, so this timeline uses the first of that month.",
+        "zh-hant": "Service NSW 說攻擊發生在 2020年3月。頁面沒有給出單一日子，所以這條時間線用該月的第一天。"
+      }
+    },
+    {
+      "date": "2021-02-05",
+      "text": {
+        "en": "Service NSW said the customer count was about 104,000.",
+        "zh-hant": "Service NSW 說客戶人數約為 104,000 人。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Page published from Service NSW's incident page. The checklist focuses on replacing a document, a credit ban, and scam calls, which are still useful years later.",
+        "zh-hant": "本頁根據 Service NSW 的事件頁刊登。清單集中在更換證件、信貸凍結及詐騙電話。這些在多年後仍然有用。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Service NSW",
+      "publisherZh": "新南威爾士州服務部門",
+      "title": "Service NSW cyber incident",
+      "url": "https://www.service.nsw.gov.au/services/cyber-security/service-nsw-cyber-incident",
+      "accessed": "2026-12-14"
+    }
+  ]
+}

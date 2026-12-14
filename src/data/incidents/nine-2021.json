@@ -1,0 +1,151 @@
+{
+  "slug": "nine-2021",
+  "published": "2021-03-28",
+  "updated": "2026-12-14",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "pin": { "lat": -33.82, "lon": 150.95 },
+  "dataTypes": ["email"],
+  "keep": ["Nine", "Mumbrella", "iTnews"],
+  "title": {
+    "en": "Nine — broadcast systems disrupted",
+    "zh-hant": "Nine — 廣播系統受阻"
+  },
+  "summary": {
+    "en": "Mumbrella reports that on 28 March 2021 Nine told staff a cyber attack had disrupted live broadcasts from its Sydney studios. iTnews reports that the next day Nine said the attack was contained and that restoring systems would take time. Neither report says that viewers' personal information was taken.",
+    "zh-hant": "Mumbrella 報道，2021年3月28日，Nine 告訴員工，一次網絡攻擊中斷了悉尼廠房的直播。iTnews 報道，翌日 Nine 說攻擊已受控，而恢復系統需要時間。兩篇報道都沒有說觀眾的個人資料被取走。"
+  },
+  "known": [
+    {
+      "en": "Mumbrella reports that Nine's director of people and culture, Vanessa Morley, told staff the attack disrupted live broadcasts from Nine Sydney. She said Weekend Today could not go to air that morning. She said contingencies were in place so the NRL coverage and the 6pm bulletins could proceed. She said publishing and radio systems were still operating, and that staff were asked to work from home.",
+      "zh-hant": "Mumbrella 報道，Nine 的人事及文化總監 Vanessa Morley 告訴員工，攻擊中斷了 Nine 悉尼的直播。她說當天早上 Weekend Today 無法播出。她說已有應變安排，令 NRL 轉播及下午 6 時的新聞可以繼續。她說出版及電台系統仍在運作，並要求員工在家工作。"
+    },
+    {
+      "en": "iTnews reports that chief information and technology officer Damian Cronan told staff the attack had been contained, including by separating the corporate network from other parts of the company. It reports that chief executive Mike Sneesby said a number of core systems were still offline, and that Cronan said full recovery would take time.",
+      "zh-hant": "iTnews 報道，資訊及科技總監 Damian Cronan 告訴員工，攻擊已受控，做法包括把企業網絡與公司其他部分分開。報道說，行政總裁 Mike Sneesby 說多個核心系統仍然離線，Cronan 說完全恢復需要時間。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "These reports do not say that customer or staff personal information was taken. They do not confirm a name for the software used. This page leaves that out.",
+      "zh-hant": "這些報道沒有說客戶或員工的個人資料被取走。它們沒有確認所用軟件的名稱。本頁沒有寫入這部分。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": { "en": "Personal information", "zh-hant": "個人資料" },
+      "detail": {
+        "en": "Mumbrella and iTnews describe a disruption to broadcast systems. They do not report that names, emails or payment details were taken.",
+        "zh-hant": "Mumbrella 及 iTnews 描述的是廣播系統受阻。它們沒有報道姓名、電郵或付款資料被取走。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": { "en": "Some on-air systems", "zh-hant": "部分播出系統" },
+      "detail": {
+        "en": "Mumbrella reports that Weekend Today could not go to air, and that other bulletins were protected with backup plans.",
+        "zh-hant": "Mumbrella 報道，Weekend Today 無法播出，其他新聞則有後備安排。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "After a public outage, scam messages often pretend to be the company. That can happen even when no customer list was reported stolen.",
+    "zh-hant": "公開的服務中斷之後，詐騙訊息常常假裝是該公司。即使沒有報道客戶名單被盜，這種情況仍可能發生。"
+  },
+  "forecast": [
+    {
+      "title": { "en": "An email about the outage", "zh-hant": "關於這次中斷的電郵" },
+      "sign": {
+        "en": "A message says your Nine account is locked and asks you to sign in through a link.",
+        "zh-hant": "訊息說你的 Nine 帳戶被鎖，並要你經連結登入。"
+      },
+      "detail": {
+        "en": "Open the service by typing the address yourself. Do not use the link.",
+        "zh-hant": "請自己輸入網址打開服務。不要使用該連結。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": { "en": "Do not use a link about this incident", "zh-hant": "不要使用關於這宗事件的連結" },
+      "body": {
+        "en": "A message that mentions Nine has not proved it is from Nine.",
+        "zh-hant": "提到 Nine 的訊息，並未證明它來自 Nine。"
+      }
+    },
+    {
+      "title": { "en": "Open Nine yourself if you need to check", "zh-hant": "如果要核對，請自己打開 Nine" },
+      "body": {
+        "en": "Type the address or use the app you already installed. Do not call a number from a text.",
+        "zh-hant": "輸入網址，或使用你已經安裝的應用程式。不要打短訊裡的號碼。"
+      }
+    },
+    {
+      "title": { "en": "Report a request for money or passwords", "zh-hant": "報告索取金錢或密碼的要求" },
+      "body": {
+        "en": "Report that approach to Scamwatch. Nine's statements quoted here do not ask the public for passwords.",
+        "zh-hant": "請把這次接觸報告給 Scamwatch。這裡引述的 Nine 聲明沒有向公眾索取密碼。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": { "en": "What is not in this page", "zh-hant": "本頁沒有寫的內容" },
+      "value": {
+        "en": "A software name was reported by one newspaper. iTnews reports that Nine had not confirmed it. This page does not repeat it.",
+        "zh-hant": "有一份報紙報道了一個軟件名稱。iTnews 報道 Nine 沒有確認。本頁沒有重複該名稱。"
+      }
+    },
+    {
+      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. These reports do not give one.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。這些報道沒有提供這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2021-03-28",
+      "text": {
+        "en": "Mumbrella reported Nine's staff note about the disrupted broadcast.",
+        "zh-hant": "Mumbrella 報道了 Nine 發給員工、關於廣播中斷的通知。"
+      }
+    },
+    {
+      "date": "2021-03-29",
+      "text": {
+        "en": "iTnews reported Nine's update that recovery would take time.",
+        "zh-hant": "iTnews 報道了 Nine 的更新，指恢復需要時間。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Page published from Mumbrella and iTnews. Personal-information fields are marked not reported because the articles do not describe them.",
+        "zh-hant": "本頁根據 Mumbrella 及 iTnews 刊登。個人資料欄位標為未見報道，因為文章沒有描述它們。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Mumbrella",
+      "publisherZh": "澳洲傳媒業新聞網站 Mumbrella",
+      "title": "Nine confirms cyber attack on systems disrupted Sunday broadcast",
+      "url": "https://mumbrella.com.au/nine-confirms-cyber-attack-on-systems-disrupted-sunday-broadcast-675640",
+      "accessed": "2026-12-14"
+    },
+    {
+      "tier": 2,
+      "publisher": "iTnews",
+      "publisherZh": "澳洲科技新聞網站 iTnews",
+      "title": "Nine Entertainment warns ransomware recovery 'will take time'",
+      "url": "https://www.itnews.com.au/news/nine-entertainment-warns-ransomware-recovery-will-take-time-562755",
+      "accessed": "2026-12-14"
+    }
+  ]
+}

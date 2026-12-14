@@ -1,0 +1,144 @@
+{
+  "slug": "ticketek-2024",
+  "published": "2024-05-31",
+  "updated": "2026-12-14",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "pin": { "lat": -33.86, "lon": 150.92 },
+  "dataTypes": ["name-address", "email", "dob"],
+  "keep": ["Ticketek", "ABC News", "Computer Weekly"],
+  "title": {
+    "en": "Ticketek Australia — names, emails and dates of birth",
+    "zh-hant": "Ticketek Australia — 姓名、電郵及出生日期"
+  },
+  "summary": {
+    "en": "ABC News reports that on 31 May 2024 Ticketek Australia said some customers' names, email addresses and dates of birth may have been accessed. The company said the information was stored by a third-party supplier. It said passwords, customer accounts and payment details were not compromised.",
+    "zh-hant": "ABC News 報道，2024年5月31日，Ticketek Australia 說部分客戶的姓名、電郵地址及出生日期可能被存取。該公司說資料存放在第三方供應商。它說密碼、客戶帳戶及付款資料沒有被入侵。"
+  },
+  "known": [
+    {
+      "en": "ABC News reports Ticketek said it had started notifying customers who may have been affected, and that it apologised for the concern. Computer Weekly reports the same account: names, dates of birth and email addresses may have been impacted, and passwords and credit card information were not compromised.",
+      "zh-hant": "ABC News 報道，Ticketek 說它已開始通知可能受影響的客戶，並為這次憂慮道歉。Computer Weekly 報道了相同說法：姓名、出生日期及電郵地址可能受影響，密碼及信用卡資料沒有被入侵。"
+    },
+    {
+      "en": "ABC News reports the National Cyber Security Coordinator said Ticketek had advised her of the incident, and that the Australian Signals Directorate and the Australian Federal Police were aware of it. Home Affairs Minister Clare O'Neil asked people to watch for suspicious emails.",
+      "zh-hant": "ABC News 報道，國家網絡安全協調官說 Ticketek 已向她通報這宗事件，澳洲信號局及澳洲聯邦警察知悉此事。內政部長 Clare O'Neil 請大家留意可疑電郵。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The reports say the details may have been accessed. They do not say how many customers were affected, or that every Ticketek account was included.",
+      "zh-hant": "報道說這些資料可能被存取。它們沒有說有多少客戶受影響，也沒有說每個 Ticketek 帳戶都被包括。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": { "en": "Name, email and date of birth", "zh-hant": "姓名、電郵及出生日期" },
+      "detail": {
+        "en": "Ticketek said these may have been accessed for some customers. ABC News and Computer Weekly both report that wording.",
+        "zh-hant": "Ticketek 說，部分客戶的這些資料可能被存取。ABC News 及 Computer Weekly 都報道了這個說法。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": { "en": "Passwords and payment details", "zh-hant": "密碼及付款資料" },
+      "detail": {
+        "en": "Ticketek said passwords, customer accounts and payment details were not compromised.",
+        "zh-hant": "Ticketek 說密碼、客戶帳戶及付款資料沒有被入侵。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A name, an email and a date of birth are enough for a message to look personal.",
+    "zh-hant": "姓名、電郵及出生日期已足以令一則訊息看起來很個人。"
+  },
+  "forecast": [
+    {
+      "title": { "en": "A ticket or refund message", "zh-hant": "門票或退款訊息" },
+      "sign": {
+        "en": "An email uses your name and says a ticket or refund needs you to open a link.",
+        "zh-hant": "電郵用了你的姓名，並說門票或退款需要你打開連結。"
+      },
+      "detail": {
+        "en": "Open Ticketek by typing the address yourself. Do not enter a password on a page you reached from the email.",
+        "zh-hant": "請自己輸入網址打開 Ticketek。不要在從電郵打開的頁面輸入密碼。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": { "en": "Do not use a link in an unexpected email", "zh-hant": "不要使用突然收到的電郵裡的連結" },
+      "body": {
+        "en": "Open the ticket site by typing the address or using the app you already have.",
+        "zh-hant": "請輸入網址，或使用你已經有的應用程式，打開購票網站。"
+      }
+    },
+    {
+      "title": { "en": "Treat a caller who knows your date of birth as unproven", "zh-hant": "把已經知道你出生日期的來電者視為未經證實" },
+      "body": {
+        "en": "Do not give extra identity numbers to confirm who you are.",
+        "zh-hant": "不要提供額外的身份號碼來證明你是誰。"
+      }
+    },
+    {
+      "title": { "en": "Report a payment demand", "zh-hant": "報告付款要求" },
+      "body": {
+        "en": "Ticketek said payment details were not compromised. A demand for a fee is still a reason to call your bank if you paid, and to tell Scamwatch.",
+        "zh-hant": "Ticketek 說付款資料沒有被入侵。如果有人索取費用而你已付款，仍然應該打給銀行，並告訴 Scamwatch。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": { "en": "Where Ticketek said the data was stored", "zh-hant": "Ticketek 說資料存放的地方" },
+      "value": {
+        "en": "A cloud platform hosted by a third-party supplier. The reports do not name the supplier.",
+        "zh-hant": "由第三方供應商託管的雲端平台。報道沒有寫出供應商的名稱。"
+      }
+    },
+    {
+      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. These reports do not give one.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。這些報道沒有提供這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2024-05-31",
+      "text": {
+        "en": "ABC News reported Ticketek's statement.",
+        "zh-hant": "ABC News 報道了 Ticketek 的聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Page published from ABC News and Computer Weekly, which quote Ticketek's statement. A separate claim about another ticketing company is not included.",
+        "zh-hant": "本頁根據引述 Ticketek 聲明的 ABC News 及 Computer Weekly 刊登。關於另一家購票公司的說法沒有寫入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司新聞",
+      "title": "Ticketek Australia says customers' names, emails and dates of birth may have been accessed in cyber security breach",
+      "url": "https://www.abc.net.au/news/2024-05-31/ticketek-australia-cyber-security-data-breach-names-emails-leak/103921986",
+      "accessed": "2026-12-14"
+    },
+    {
+      "tier": 2,
+      "publisher": "Computer Weekly",
+      "publisherZh": "英國科技新聞網站 Computer Weekly",
+      "title": "Ticketek Australia hit by data breach",
+      "url": "https://www.computerweekly.com/news/366587532/Ticketek-Australia-hit-by-data-breach",
+      "accessed": "2026-12-14"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+---
+import Base from '../../layouts/Base.astro';
+import { badgeClass, formatDate, isLang, languages, latestHighRisk, t, tx } from '../../lib/site';
+
+export function getStaticPaths() {
+  return languages.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+if (!isLang(lang)) throw new Error('Unsupported language');
+const alert = latestHighRisk();
+---
+
+<Base lang={lang} title={t(lang, 'home.title')} description={t(lang, 'home.lede')} section="home">
+  <div class="wrap">
+    <h1 class="visually-hidden">{t(lang, 'home.title')}</h1>
+    <div class="home-grid stack">
+      <article class="card feature">
+        <p class="kicker">{t(lang, 'home.latest')}</p>
+        <div class="meta">
+          <span class={`badge ${badgeClass(alert.tag)}`}>{t(lang, `tag.${alert.tag}`)}</span>
+          <span>{formatDate(alert.published, lang)}</span>
+        </div>
+        <h2>{tx(alert.title, lang)}</h2>
+        <p>{tx(alert.summary, lang)}</p>
+        <a class="button" href={`/${lang}/alerts/${alert.slug}/`}>{t(lang, 'home.read')}</a>
+      </article>
+      <aside class="card cta">
+        <h2>{t(lang, 'home.scammedTitle')}</h2>
+        <p>{t(lang, 'home.scammedBody')}</p>
+        <a class="button" href={`/${lang}/protect/during/`}>{t(lang, 'home.scammedCta')}</a>
+      </aside>
+    </div>
+  </div>
+</Base>

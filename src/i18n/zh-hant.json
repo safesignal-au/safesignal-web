@@ -1,0 +1,141 @@
+{
+  "skip": "跳到正文",
+  "brand": { "sub": "澳洲" },
+  "nav": {
+    "label": "主要目錄",
+    "language": "語言",
+    "alerts": "警示",
+    "scams": "詐騙",
+    "protect": "自保"
+  },
+  "footer": {
+    "blurb": "SafeSignal 是一個獨立、由 AI 協助的社區項目。它不是政府服務，亦與本站提及的任何政府機構、銀行或公司沒有關係。",
+    "advice": "這不是法律、財務或保安意見。SafeSignal 不會向你索取密碼、卡號或付款。",
+    "emergency": "緊急情況請打 000。",
+    "more": "關於本站",
+    "about": "關於",
+    "methodology": "我們怎樣核對",
+    "ai": "AI 的使用",
+    "corrections": "更正",
+    "privacy": "私隱",
+    "contact": "聯絡"
+  },
+  "home": {
+    "kicker": "SafeSignal",
+    "title": "用淺白中文講澳洲網絡安全。",
+    "lede": "免費說明資料外洩、常見詐騙，以及下一步可以做什麼。不用開戶。不用安裝任何東西。",
+    "latest": "最新的高風險警示",
+    "read": "閱讀這則警示",
+    "scammedTitle": "你覺得自己可能被騙了？",
+    "scammedBody": "先看要記下什麼、可以打給誰，以及不要把什麼交出去。本站不會儲存你輸入的內容。",
+    "scammedCta": "現在可以做的步驟",
+    "afterLink": "事後處理同信貸凍結"
+  },
+  "tag": {
+    "officially-confirmed": "官方已確認",
+    "media-reported": "傳媒報道",
+    "hacker-claim-unverified": "黑客聲稱 · 未核實",
+    "clarified-false": "已澄清／不成立"
+  },
+  "tagDef": {
+    "officially-confirmed": "涉事機構或政府部門已確認這宗事件。",
+    "media-reported": "新聞機構有報道。涉事機構尚未確認有關細節。",
+    "hacker-claim-unverified": "有人聲稱發生事件。涉事機構尚未確認。不要把聲稱當成事實。",
+    "clarified-false": "後來的官方說明更正或否定了早前報道。頁面會保留，讓更正可以被看見。"
+  },
+  "level": {
+    "exposed": "已外洩",
+    "partial": "部分人士",
+    "not-accessed": "沒有被存取",
+    "not-reported": "沒有提及"
+  },
+  "common": {
+    "summary": "30 秒摘要",
+    "published": "刊登",
+    "updated": "更新",
+    "aiEn": "這是 AI 協助起草的版本。倚賴本頁之前，請先看下方來源。",
+    "aiZh": "AI 翻譯。名稱、數字及網址與英文版相同。",
+    "exposure": "外洩了什麼",
+    "known": "已知的事",
+    "claimed": "聲稱的內容（未經核實）",
+    "claimLabel": "黑客聲稱，未經核實",
+    "unknown": "尚未知道的事",
+    "forecast": "之後可能出現的詐騙",
+    "sign": "一個警號：",
+    "checklist": "30 秒行動清單",
+    "technical": "技術及來源備註",
+    "technicalSummary": "打開技術備註",
+    "timeline": "時間線",
+    "changelog": "變更紀錄",
+    "sources": "來源",
+    "tier1": "官方來源",
+    "tier2": "新聞報道",
+    "accessed": "查閱日期",
+    "correction": "報告一則更正",
+    "example": "訊息例子",
+    "exampleBadge": "只是例子",
+    "notReal": "這不是真的訊息。我們寫出來，是為了顯示手法。",
+    "tactics": "用到的手法",
+    "how": "它怎樣運作",
+    "actions": "你可以做什麼",
+    "pageDate": "本頁更新日期：2026年12月14日。"
+  },
+  "tactic": {
+    "urgency": "催促",
+    "authority": "權威",
+    "fear": "恐懼",
+    "familiarity": "熟悉感",
+    "reward": "承諾的回報"
+  },
+  "alerts": {
+    "kicker": "警示",
+    "title": "澳洲事件警示",
+    "lede": "2018年至今的澳洲事件。每張卡片都顯示核實標記。最新的年份排在最前。",
+    "filterYear": "年份",
+    "filterAll": "全部年份",
+    "filterType": "提及的資料",
+    "filterAny": "全部",
+    "filterNote": "篩選只會隱藏部分項目。完整名單仍在這一頁。",
+    "types": {
+      "name-address": "姓名或地址",
+      "email": "電郵",
+      "phone": "電話",
+      "dob": "出生日期",
+      "id-document": "身份證件",
+      "health": "健康資料",
+      "employment": "工作資料",
+      "financial-statement": "帳戶結單"
+    },
+    "mapTitle": "澳洲",
+    "mapNote": "圓點用來打開澳洲的事件。它們不是事發地址，也不是受影響人士的地圖。",
+    "mapCredit": "地圖輪廓來自公有領域的 Natural Earth 數據。"
+  },
+  "scams": {
+    "kicker": "詐騙",
+    "title": "常見詐騙手法",
+    "lede": "八種 Scamwatch 及其他官方來源描述過的手法。每個例子都有標示。它不是該機構發出的真訊息。"
+  },
+  "protect": {
+    "kicker": "自保",
+    "title": "事前、事發時、事後",
+    "lede": "日常生活可以用的步驟。這些頁面不會上載或儲存任何東西。",
+    "open": "打開這份指南"
+  },
+  "protectPhase": {
+    "before": {
+      "kicker": "事前",
+      "title": "事情發生之前",
+      "summary": "登入的第二步、家人約定的一句話，以及怎樣核對來電而不用對方給你的號碼。"
+    },
+    "during": {
+      "kicker": "事發時",
+      "title": "剛剛遇上",
+      "summary": "趁記得清楚，記下什麼、告訴誰。資料留在你自己的電話。"
+    },
+    "after": {
+      "kicker": "事後",
+      "title": "之後數天",
+      "summary": "你的銀行、免費信貸凍結、IDCARE，以及安全地檢查外洩電郵的方法。"
+    }
+  }
+}

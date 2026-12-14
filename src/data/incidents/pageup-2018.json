@@ -1,0 +1,151 @@
+{
+  "slug": "pageup-2018",
+  "published": "2018-06-01",
+  "updated": "2026-12-14",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "pin": { "lat": -37.86, "lon": 145.35 },
+  "dataTypes": ["name-address", "email"],
+  "keep": ["PageUp", "OAIC", "ACSC", "IDCARE"],
+  "title": {
+    "en": "PageUp — unauthorised access reported to clients",
+    "zh-hant": "PageUp — 向客戶通報的未授權存取"
+  },
+  "summary": {
+    "en": "The OAIC describes a 2018 incident at the recruitment company PageUp. PageUp told client organisations on 1 June 2018 that an unauthorised person had accessed its systems. The OAIC case study does not list which kinds of information were involved.",
+    "zh-hant": "OAIC 描述招聘公司 PageUp 在 2018 年的一宗事件。PageUp 在 2018年6月1日告訴客戶機構，有未獲授權的人存取了它的系統。OAIC 的個案說明沒有列出涉及哪幾類資料。"
+  },
+  "known": [
+    {
+      "en": "The OAIC's 12-month insights report says PageUp People Ltd notified its corporate clients on 1 June 2018 about a data incident in which an unauthorised individual gained access to its systems. It says PageUp also notified the OAIC, the ACSC, and data protection authorities in other countries.",
+      "zh-hant": "OAIC 的 12 個月回顧報告說，PageUp People Ltd 在 2018年6月1日通知企業客戶，有未獲授權的人存取了它的系統。報告說 PageUp 亦通知了 OAIC、ACSC，以及其他國家的資料保護機構。"
+    },
+    {
+      "en": "The same report says that between April and June 2018 the OAIC received more than 50 notifications from PageUp and its clients about this incident. It says the OAIC, the ACSC and IDCARE issued a joint statement on 18 June 2018.",
+      "zh-hant": "同一份報告說，2018年4月至6月，OAIC 收到 PageUp 及其客戶就這宗事件作出的通知超過 50 次。報告說 OAIC、ACSC 及 IDCARE 在 2018年6月18日發表了聯合聲明。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The OAIC case study does not say which personal details were accessed, how many people were affected, or whether the information was later misused.",
+      "zh-hant": "OAIC 的個案說明沒有說存取了哪些個人資料、影響了多少人，或這些資料其後有沒有被濫用。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": { "en": "Which details", "zh-hant": "哪些資料" },
+      "detail": {
+        "en": "The OAIC report confirms unauthorised access. It does not list names, contact details, or other fields.",
+        "zh-hant": "OAIC 報告確認有未授權存取。它沒有列出姓名、聯絡資料或其他欄位。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": { "en": "How many people", "zh-hant": "多少人" },
+      "detail": {
+        "en": "The report counts notifications from organisations. It does not give a number of affected people.",
+        "zh-hant": "報告計算的是機構作出的通知次數。它沒有提供受影響人數。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Old recruitment records can still be used in messages that look personal. These are patterns to watch, not a prediction.",
+    "zh-hant": "舊的招聘紀錄仍可能被用在看起來很個人的訊息裡。以下是值得留意的模式，不是預測。"
+  },
+  "forecast": [
+    {
+      "title": { "en": "A job or employer message", "zh-hant": "求職或僱主訊息" },
+      "sign": {
+        "en": "A message uses your name and talks about an application or a payroll change.",
+        "zh-hant": "訊息用了你的姓名，並談及申請或薪酬更改。"
+      },
+      "detail": {
+        "en": "Open the employer's site yourself. Do not use a link in the message, and do not send identity documents.",
+        "zh-hant": "請自己打開僱主的網站。不要使用訊息裡的連結，也不要傳送身份證件。"
+      }
+    },
+    {
+      "title": { "en": "A call that already knows your name", "zh-hant": "已經知道你姓名的來電" },
+      "sign": {
+        "en": "The caller says they are from a job site or an employer and asks you to confirm more details.",
+        "zh-hant": "來電者說自己來自招聘網站或僱主，並要你確認更多資料。"
+      },
+      "detail": {
+        "en": "Hang up and call a number you look up. A person who knows your name has not proved who they are.",
+        "zh-hant": "掛線，然後打一個你自己查到的號碼。知道你姓名的人並未證明自己是誰。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": { "en": "Treat old job messages as unproven", "zh-hant": "把舊的求職訊息視為未經證實" },
+      "body": {
+        "en": "Do not send identity documents or bank details because a message mentions an application.",
+        "zh-hant": "不要因為訊息提到一份申請，就傳送身份證件或銀行資料。"
+      }
+    },
+    {
+      "title": { "en": "Use a number you look up", "zh-hant": "使用你自己查到的號碼" },
+      "body": {
+        "en": "If you need to check a message, contact the employer or recruiter on a number from their own website.",
+        "zh-hant": "如果要核對一則訊息，請用僱主或招聘方自己網站上的號碼聯絡他們。"
+      }
+    },
+    {
+      "title": { "en": "Report a scam approach", "zh-hant": "報告詐騙接觸" },
+      "body": {
+        "en": "If someone asks for money or more personal details, report it to Scamwatch. This incident is years old. The useful step now is to ignore rushed links.",
+        "zh-hant": "如果有人索取金錢或更多個人資料，請向 Scamwatch 報告。這宗事件已過了多年。現在有用的做法是不理會催促你的連結。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": { "en": "Organisation name in the report", "zh-hant": "報告中的機構名稱" },
+      "value": { "en": "PageUp People Ltd.", "zh-hant": "PageUp People Ltd." }
+    },
+    {
+      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. The OAIC case study does not give one.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。OAIC 的個案說明沒有提供這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2018-06-01",
+      "text": {
+        "en": "The OAIC says PageUp notified corporate clients on this date.",
+        "zh-hant": "OAIC 說 PageUp 在這一天通知了企業客戶。"
+      }
+    },
+    {
+      "date": "2018-06-18",
+      "text": {
+        "en": "The OAIC says it issued a joint statement with the ACSC and IDCARE.",
+        "zh-hant": "OAIC 說它與 ACSC 及 IDCARE 發表了聯合聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Page published from the OAIC 12-month insights report. The report does not list data fields, so this page does not invent them.",
+        "zh-hant": "本頁根據 OAIC 的 12 個月回顧報告刊登。報告沒有列出資料欄位，所以本頁沒有自行補上。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "OAIC",
+      "publisherZh": "澳洲資訊專員辦公室",
+      "title": "Notifiable Data Breaches Scheme 12-month Insights Report",
+      "url": "https://www.oaic.gov.au/__data/assets/pdf_file/0016/2356/ndb-scheme-12month-insights-report.pdf",
+      "accessed": "2026-12-14"
+    }
+  ]
+}

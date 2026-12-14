@@ -1,0 +1,177 @@
+{
+  "slug": "toll-group-2020",
+  "published": "2020-05-05",
+  "updated": "2026-12-14",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "pin": { "lat": -37.72, "lon": 145.4 },
+  "dataTypes": ["name-address", "dob", "employment", "financial-statement"],
+  "keep": ["Toll", "ACSC", "AFP"],
+  "title": {
+    "en": "Toll Group — staff details on a corporate server",
+    "zh-hant": "Toll Group — 企業伺服器上的員工資料"
+  },
+  "summary": {
+    "en": "Toll says that on 5 May 2020 it confirmed a ransomware attack and shut down some IT systems. It later said a corporate server holding staff and contract information had been accessed, and that some stolen information was published. It said there was no evidence at that stage that the staff personal details had been taken.",
+    "zh-hant": "Toll 說，2020年5月5日它確認遭受勒索軟件攻擊，並關閉了部分資訊系統。它其後說，一部載有員工及合約資料的企業伺服器被存取，而且部分被盜資料被公開。它說在該階段沒有證據顯示那些員工個人資料已被取走。"
+  },
+  "known": [
+    {
+      "en": "Toll's update of 12 May 2020 says the attacker accessed at least one corporate server. Toll says that server held information about some past and present employees, and details of commercial agreements with some current and former enterprise customers. It says the server was not a store for customer operational data. Toll says it told the ACSC and the AFP.",
+      "zh-hant": "Toll 在 2020年5月12日的更新說，攻擊者存取了至少一部企業伺服器。Toll 說該伺服器載有部分前任及現職員工的資料，以及與部分現有及前任企業客戶的商業協議細節。它說該伺服器不是用來存放客戶運作資料的。Toll 說它已通知 ACSC 及 AFP。"
+    },
+    {
+      "en": "On 20 May 2020, Toll said the attacker had published some of the stolen information. On 28 May 2020, Toll said the staff information included name, residential address, age or birthdate, and payroll information, including salary, superannuation and tax file number. It said this related to some current and former employees in countries including Australia and New Zealand. It also said there was no evidence at that stage that this personal information had been taken.",
+      "zh-hant": "2020年5月20日，Toll 說攻擊者已公開部分被盜資料。2020年5月28日，Toll 說員工資料包括姓名、住址、年齡或出生日期，以及薪酬資料，當中包括薪金、退休金及稅務檔案號碼。它說這涉及包括澳洲及新西蘭在內的一些現職及前任員工。它亦說，在該階段沒有證據顯示這些個人資料已被取走。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Toll's page does not say how many employees were affected. It does not list customer parcel records as part of this server. This page does not link to any published copy of the information.",
+      "zh-hant": "Toll 的頁面沒有說有多少員工受影響。它沒有把客戶包裹紀錄列為這部伺服器的一部分。本頁不會連結到任何已公開的資料副本。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": { "en": "Staff name, address and date of birth", "zh-hant": "員工姓名、地址及出生日期" },
+      "detail": {
+        "en": "Toll says the server files included name, residential address, and age or birthdate for some employees.",
+        "zh-hant": "Toll 說，伺服器檔案包括部分員工的姓名、住址，以及年齡或出生日期。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": { "en": "Pay, superannuation and tax file number", "zh-hant": "薪酬、退休金及稅務檔案號碼" },
+      "detail": {
+        "en": "Toll says payroll information included salary, superannuation and tax file number.",
+        "zh-hant": "Toll 說，薪酬資料包括薪金、退休金及稅務檔案號碼。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": { "en": "Whether those staff details were taken", "zh-hant": "這些員工資料有沒有被取走" },
+      "detail": {
+        "en": "On 28 May 2020 Toll said there was no evidence at that stage that this personal information had been taken, after saying on 20 May 2020 that some stolen information had been published.",
+        "zh-hant": "2020年5月28日，Toll 說在該階段沒有證據顯示這些個人資料已被取走。它在 2020年5月20日曾說部分被盜資料已被公開。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": { "en": "Customer delivery records", "zh-hant": "客戶送遞紀錄" },
+      "detail": {
+        "en": "Toll says the server was not designed as a store for customer operational data.",
+        "zh-hant": "Toll 說，該伺服器的設計不是用來存放客戶運作資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Payroll and tax file details can be reused in messages that pretend to be an employer or a fund.",
+    "zh-hant": "薪酬及稅務檔案資料可能被重用在假裝是僱主或基金的訊息裡。"
+  },
+  "forecast": [
+    {
+      "title": { "en": "A pay or superannuation change", "zh-hant": "薪酬或退休金更改" },
+      "sign": {
+        "en": "A message asks you to confirm bank details for pay or superannuation.",
+        "zh-hant": "訊息要你確認薪酬或退休金的銀行資料。"
+      },
+      "detail": {
+        "en": "Check with the fund or payroll team on a number you look up. Do not reply to the message.",
+        "zh-hant": "請用你自己查到的號碼向基金或薪酬部門核對。不要回覆該訊息。"
+      }
+    },
+    {
+      "title": { "en": "A tax message", "zh-hant": "稅務訊息" },
+      "sign": {
+        "en": "Someone quotes a tax file number and asks you to move money or send a code.",
+        "zh-hant": "有人說出稅務檔案號碼，並要你轉帳或傳送驗證碼。"
+      },
+      "detail": {
+        "en": "Contact the ATO using a number from its own website. Report the approach to Scamwatch.",
+        "zh-hant": "請用 ATO 自己網站上的號碼聯絡它。把這次接觸報告給 Scamwatch。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": { "en": "Check pay questions on a number you look up", "zh-hant": "用你自己查到的號碼核對薪酬問題" },
+      "body": {
+        "en": "If you worked at Toll around that time, do not confirm bank details by email or text.",
+        "zh-hant": "如果你在那段時間任職 Toll，不要用電郵或短訊確認銀行資料。"
+      }
+    },
+    {
+      "title": { "en": "Consider a free credit ban", "zh-hant": "考慮免費信貸凍結" },
+      "body": {
+        "en": "A tax file number plus a date of birth can be misused. Equifax and Experian bans are free. See the Protect guide.",
+        "zh-hant": "稅務檔案號碼加上出生日期可能被濫用。Equifax 及 Experian 的凍結是免費的。見自保指南。"
+      }
+    },
+    {
+      "title": { "en": "Do not go looking for the published files", "zh-hant": "不要去找已公開的檔案" },
+      "body": {
+        "en": "Toll said some stolen information was published. This page does not link to it. Report scam approaches to Scamwatch.",
+        "zh-hant": "Toll 說部分被盜資料已被公開。本頁不會連結到那些資料。請把詐騙接觸報告給 Scamwatch。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": { "en": "Authorities Toll named", "zh-hant": "Toll 點名的機構" },
+      "value": {
+        "en": "Toll says it notified the ACSC and the AFP.",
+        "zh-hant": "Toll 說它已通知 ACSC 及 AFP。"
+      }
+    },
+    {
+      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. Toll's updates do not give one.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。Toll 的更新沒有提供這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2020-05-05",
+      "text": {
+        "en": "Toll said it had confirmed a ransomware attack and shut down some systems.",
+        "zh-hant": "Toll 說它已確認遭受勒索軟件攻擊，並關閉了部分系統。"
+      }
+    },
+    {
+      "date": "2020-05-12",
+      "text": {
+        "en": "Toll said a corporate server with employee and contract information had been accessed.",
+        "zh-hant": "Toll 說一部載有員工及合約資料的企業伺服器被存取。"
+      }
+    },
+    {
+      "date": "2020-05-28",
+      "text": {
+        "en": "Toll described the staff fields, including salary, superannuation and tax file number.",
+        "zh-hant": "Toll 描述了員工資料欄位，包括薪金、退休金及稅務檔案號碼。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Page published from Toll's IT systems updates. The 20 May and 28 May statements are both included so the difference between them stays visible.",
+        "zh-hant": "本頁根據 Toll 的資訊系統更新刊登。5月20日及5月28日的說法都寫入，令兩者的分別仍然可見。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Toll Group",
+      "publisherZh": "Toll 集團",
+      "title": "Toll IT systems update",
+      "url": "https://www.tollgroup.com/toll-it-systems-updates",
+      "accessed": "2026-12-14"
+    }
+  ]
+}

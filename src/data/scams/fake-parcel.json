@@ -1,0 +1,124 @@
+{
+  "order": 2,
+  "slug": "fake-parcel-sms",
+  "keep": [
+    "Australia Post",
+    "Scamwatch",
+    "auspost.com.au"
+  ],
+  "title": {
+    "en": "Fake parcel texts",
+    "zh-hant": "假的包裹短訊"
+  },
+  "summary": {
+    "en": "A text says a parcel is waiting and asks for a small redelivery fee. Australia Post says not to share card details, passwords or verification codes from a message. Scamwatch describes the same pattern: a trusted name, a link, and a hurry.",
+    "zh-hant": "短訊說包裹在等候，並要求支付小額重新派遞費。Australia Post 說，不要因為一則訊息而交出卡資料、密碼或驗證碼。Scamwatch 描述同一種手法：一個可信的名字、一個連結，以及催促。"
+  },
+  "tactics": [
+    "urgency",
+    "authority",
+    "familiarity"
+  ],
+  "exampleFrom": {
+    "en": "Delivery update",
+    "zh-hant": "派遞更新"
+  },
+  "exampleBody": {
+    "en": "We could not deliver your parcel. Pay a $2.50 fee within 12 hours: https://parcel-fee.example/d",
+    "zh-hant": "我們未能派遞你的包裹。請在 12 小時內支付 $2.50：https://parcel-fee.example/d"
+  },
+  "flags": [
+    {
+      "title": {
+        "en": "A fee inside a text",
+        "zh-hant": "短訊裡的費用"
+      },
+      "body": {
+        "en": "Australia Post's incident advice says not to provide card or banking details to an unexpected message.",
+        "zh-hant": "Australia Post 的事件建議說，不要向突如其來的訊息提供卡或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "The link is not auspost.com.au",
+        "zh-hant": "連結不是 auspost.com.au"
+      },
+      "body": {
+        "en": "parcel-fee.example is a made-up address for this example. The real site is auspost.com.au.",
+        "zh-hant": "parcel-fee.example 是這個例子用的虛構地址。真正的網站是 auspost.com.au。"
+      }
+    },
+    {
+      "title": {
+        "en": "Your name does not prove it",
+        "zh-hant": "你的名字不能證明它是真的"
+      },
+      "body": {
+        "en": "Australia Post says scammers may already know some of your details. A correct name is not proof the sender is Australia Post.",
+        "zh-hant": "Australia Post 說，騙徒可能已經知道你的一些資料。名字正確，並不能證明發送者是 Australia Post。"
+      }
+    }
+  ],
+  "how": [
+    {
+      "title": {
+        "en": "A parcel is ordinary",
+        "zh-hant": "包裹很平常"
+      },
+      "body": {
+        "en": "Many people are waiting on a delivery, so the story feels plausible. The hurry is the late fee. The payment page is the aim.",
+        "zh-hant": "很多人都在等派遞，所以這個說法聽起來合理。催促來自遲付費用。付款頁面才是目的。"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "title": {
+        "en": "Use the app or type the address",
+        "zh-hant": "用應用程式，或自己輸入網址"
+      },
+      "body": {
+        "en": "Check the parcel in the Australia Post app, or type auspost.com.au. Do not use the link in the text.",
+        "zh-hant": "在 Australia Post 應用程式查看包裹，或自己輸入 auspost.com.au。不要用短訊裡的連結。"
+      }
+    },
+    {
+      "title": {
+        "en": "If you paid",
+        "zh-hant": "如果你已付款"
+      },
+      "body": {
+        "en": "Call the bank on the number on your card and say the payment was not for Australia Post. Then tell Scamwatch.",
+        "zh-hant": "用卡上的號碼致電銀行，說明這筆付款不是給 Australia Post 的。然後告訴 Scamwatch。"
+      }
+    },
+    {
+      "title": {
+        "en": "Staff and former staff",
+        "zh-hant": "現職及前任員工"
+      },
+      "body": {
+        "en": "If a message is about pay or superannuation, use a number you already have for that fund or for Australia Post. Do not confirm bank details by replying.",
+        "zh-hant": "如果訊息是關於薪酬或退休金，請用你已經有的基金或 Australia Post 號碼。不要在回覆中確認銀行資料。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Australia Post",
+      "title": "Cyber security incident — what to do with a suspicious message",
+      "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
+      "accessed": "2026-12-14",
+      "publisherZh": "澳洲郵政"
+    },
+    {
+      "tier": 1,
+      "publisher": "Scamwatch",
+      "title": "Phishing scams",
+      "url": "https://www.scamwatch.gov.au/types-of-scams/phishing-scams",
+      "accessed": "2026-12-14",
+      "publisherZh": "澳洲競爭及消費者委員會的詐騙資訊網站"
+    }
+  ]
+}

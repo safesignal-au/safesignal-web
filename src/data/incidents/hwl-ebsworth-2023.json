@@ -1,0 +1,166 @@
+{
+  "slug": "hwl-ebsworth-2023",
+  "published": "2023-05-08",
+  "updated": "2026-12-14",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "pin": { "lat": -37.84, "lon": 145.55 },
+  "dataTypes": ["name-address"],
+  "keep": ["HWL Ebsworth", "OAIC", "The Guardian"],
+  "title": {
+    "en": "HWL Ebsworth — a reported breach of client files",
+    "zh-hant": "HWL Ebsworth — 已通報的客戶檔案外洩"
+  },
+  "summary": {
+    "en": "The OAIC says HWL Ebsworth reported a data breach to it on 8 May 2023. On 10 June 2023 the firm told the OAIC that documents for a limited number of OAIC files were included. The OAIC says its own systems were not compromised. The statement does not list the kinds of information involved for other clients.",
+    "zh-hant": "OAIC 說，HWL Ebsworth 在 2023年5月8日向它通報了一宗資料外洩。2023年6月10日，該律師行告訴 OAIC，少數 OAIC 檔案的文件被包括在內。OAIC 說它自己的系統沒有被入侵。這份聲明沒有列出其他客戶涉及哪幾類資料。"
+  },
+  "known": [
+    {
+      "en": "The OAIC says HWL Ebsworth provides legal services to a range of Commonwealth clients, including the OAIC. It says it will review the documents to see whether they contain personal information and will notify affected people where the Notifiable Data Breaches scheme requires it.",
+      "zh-hant": "OAIC 說，HWL Ebsworth 向多個聯邦客戶提供法律服務，當中包括 OAIC。它說它會覆核那些文件，看看是否載有個人資料，並在《須通報資料外洩》計劃要求時通知受影響的人。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The OAIC statement does not say how many people were affected, which other clients' documents were included, or which fields were involved.",
+      "zh-hant": "OAIC 的聲明沒有說有多少人受影響、還有哪些客戶的文件被包括，或涉及哪些欄位。"
+    }
+  ],
+  "claim": {
+    "en": "The Guardian reports that the group which posted the files claimed it held a large volume of them and made a payment demand. HWL Ebsworth and the OAIC have not confirmed that claim. This page does not link to the files.",
+    "zh-hant": "The Guardian 報道，公開那些檔案的組織聲稱持有大量檔案，並提出付款要求。HWL Ebsworth 及 OAIC 尚未確認這項聲稱。本頁不會連結到那些檔案。"
+  },
+  "exposure": [
+    {
+      "level": "partial",
+      "title": { "en": "Some OAIC files", "zh-hant": "部分 OAIC 檔案" },
+      "detail": {
+        "en": "The OAIC says documents relating to a limited number of its files were included. It was still checking whether they contained personal information.",
+        "zh-hant": "OAIC 說，與少數檔案有關的文件被包括在內。它當時仍在檢查這些文件是否載有個人資料。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": { "en": "Other clients' information", "zh-hant": "其他客戶的資料" },
+      "detail": {
+        "en": "This OAIC statement does not describe other clients' documents.",
+        "zh-hant": "這份 OAIC 聲明沒有描述其他客戶的文件。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": { "en": "OAIC systems", "zh-hant": "OAIC 的系統" },
+      "detail": {
+        "en": "The OAIC says its systems were not compromised.",
+        "zh-hant": "OAIC 說它的系統沒有被入侵。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Legal files can contain identity details. A message that mentions a court matter is still unproven.",
+    "zh-hant": "法律檔案可能載有身份資料。提到法庭事宜的訊息仍然未經證實。"
+  },
+  "forecast": [
+    {
+      "title": { "en": "A message about a legal file", "zh-hant": "關於法律檔案的訊息" },
+      "sign": {
+        "en": "Someone says they have your file and asks for money or more documents.",
+        "zh-hant": "有人說持有你的檔案，並索取金錢或更多文件。"
+      },
+      "detail": {
+        "en": "Contact the firm or the agency on a number you look up. Do not send identity documents to the sender.",
+        "zh-hant": "請用你自己查到的號碼聯絡律師行或該機構。不要把身份證件發給對方。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": { "en": "Do not send documents to an unexpected sender", "zh-hant": "不要把文件發給突然出現的寄件人" },
+      "body": {
+        "en": "A message that mentions HWL Ebsworth or a court file has not proved who sent it.",
+        "zh-hant": "提到 HWL Ebsworth 或法庭檔案的訊息，並未證明寄件人是誰。"
+      }
+    },
+    {
+      "title": { "en": "Use a number you look up", "zh-hant": "使用你自己查到的號碼" },
+      "body": {
+        "en": "If you are a client and you need to ask what was included, call the firm or your agency on a published number.",
+        "zh-hant": "如果你是客戶，並且需要詢問包括了什麼，請用已公布的號碼致電律師行或你的機構。"
+      }
+    },
+    {
+      "title": { "en": "Consider a credit ban if identity documents were in a file", "zh-hant": "如果檔案裡有身份證件，考慮信貸凍結" },
+      "body": {
+        "en": "The OAIC statement does not say identity documents were included. If you later learn they were, ask Equifax and Experian about a free ban. See the Protect guide.",
+        "zh-hant": "OAIC 的聲明沒有說包括了身份證件。如果你其後得知有，可以向 Equifax 及 Experian 查詢免費凍結。見自保指南。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": { "en": "What this page leaves out", "zh-hant": "本頁略去的內容" },
+      "value": {
+        "en": "The claim section quotes The Guardian on a volume and a payment demand. HWL Ebsworth and the OAIC have not confirmed it. No number from the claim is repeated.",
+        "zh-hant": "聲稱部分引述 The Guardian 關於大量資料及付款要求的報道。HWL Ebsworth 及 OAIC 尚未確認。聲稱裡的數字沒有重複。"
+      }
+    },
+    {
+      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. The OAIC statement does not give one.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。OAIC 的聲明沒有提供這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2023-05-08",
+      "text": {
+        "en": "The OAIC says HWL Ebsworth reported the breach on this date.",
+        "zh-hant": "OAIC 說 HWL Ebsworth 在這一天通報了外洩。"
+      }
+    },
+    {
+      "date": "2023-06-10",
+      "text": {
+        "en": "The OAIC says the firm advised that some OAIC documents were included.",
+        "zh-hant": "OAIC 說該律師行表示部分 OAIC 文件被包括在內。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Page published from the OAIC statement. The page tag is Officially confirmed.",
+        "zh-hant": "本頁根據 OAIC 的聲明刊登。頁面標記是官方已確認。"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Maintainer approved a separate unverified claim line, attributed to The Guardian. It says the group which posted the files claimed a large volume and made a payment demand. HWL Ebsworth and the OAIC have not confirmed that. No number from the claim is included, and there is no link to the files.",
+        "zh-hant": "維護者批准了一行分開的未經核實聲稱，歸於 The Guardian。內容是公開那些檔案的組織聲稱持有大量檔案，並提出付款要求。HWL Ebsworth 及 OAIC 尚未確認。聲稱裡的數字沒有寫入，也沒有連結到那些檔案。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "OAIC",
+      "publisherZh": "澳洲資訊專員辦公室",
+      "title": "Statement on HWL Ebsworth data breach",
+      "url": "https://www.oaic.gov.au/news/media-centre/statement-on-hwl-ebsworth-data-breach",
+      "accessed": "2026-12-14"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Guardian",
+      "publisherZh": "衛報",
+      "title": "NDIS agency scrambles over risk of leaked sensitive client information in HWL Ebsworth hack",
+      "url": "https://www.theguardian.com/australia-news/2023/jun/20/ndis-agency-scrambles-over-risk-of-leaked-sensitive-client-information-in-hwl-ebsworth-hack",
+      "accessed": "2026-12-14"
+    }
+  ]
+}

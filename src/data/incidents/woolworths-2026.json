@@ -1,0 +1,178 @@
+{
+  "slug": "woolworths-2026",
+  "published": "2026-12-04",
+  "updated": "2026-12-14",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "pin": { "lat": -33.85, "lon": 150.9 },
+  "dataTypes": ["name-address", "email", "phone", "dob"],
+  "keep": ["Woolworths", "Everyday Rewards", "ABC News", "Bloomberg"],
+  "title": {
+    "en": "Woolworths — Everyday Rewards customer details",
+    "zh-hant": "Woolworths — Everyday Rewards 客戶資料"
+  },
+  "summary": {
+    "en": "On 4 December 2026, Woolworths chief executive Amanda Bardwell said customer data had been stolen from the company's customer database. She said it included names, email addresses, phone numbers, addresses, dates of birth and Everyday Rewards card numbers. She said it did not include credit cards, banking details, passwords, transaction histories, passports or driver licences.",
+    "zh-hant": "2026年12月4日，Woolworths 行政總裁 Amanda Bardwell 說，客戶資料已從公司的客戶數據庫被盜走。她說資料包括姓名、電郵地址、電話號碼、地址、出生日期及 Everyday Rewards 卡號碼。她說資料不包括信用卡、銀行資料、密碼、交易紀錄、護照或駕駛執照。"
+  },
+  "known": [
+    {
+      "en": "The chief executive said the database had been contained and would stay offline until investigations finished. She said Woolworths was working with government agencies and external cyber security experts. She said New Zealand customers and business customers were not affected. She said Woolworths will not call or message you to ask for a password or banking details.",
+      "zh-hant": "行政總裁說，數據庫已受控，並會保持離線直至調查完成。她說 Woolworths 正與政府機關及外部網絡安全專家合作。她說新西蘭客戶及商業客戶沒有受影響。她說 Woolworths 不會致電或發訊息向你索取密碼或銀行資料。"
+    },
+    {
+      "en": "ABC News and Bloomberg report that the database held about 14 million customers. That count is not in the chief executive's message read for this page, so it is attributed to those two reports.",
+      "zh-hant": "ABC News 及 Bloomberg 報道，該數據庫約有 14百萬名客戶。本頁所讀的行政總裁訊息沒有這個數字，所以把它歸於這兩篇報道。"
+    }
+  ],
+  "claim": {
+    "en": "ABC News and Bloomberg report that an online listing claimed to offer customer records. They report that Woolworths said the sample had not been verified. This page does not link to the listing.",
+    "zh-hant": "ABC News 及 Bloomberg 報道，一個網上放售訊息聲稱提供客戶紀錄。它們報道，Woolworths 說該樣本尚未核實。本頁不會連結到該放售訊息。"
+  },
+  "unknown": [
+    {
+      "en": "The chief executive's message does not say how many of the customer records were stolen.",
+      "zh-hant": "行政總裁的訊息沒有說有多少客戶紀錄被盜走。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": { "en": "Name, address and contact details", "zh-hant": "姓名、地址及聯絡資料" },
+      "detail": {
+        "en": "Woolworths says the stolen data includes names, addresses, email addresses and phone numbers.",
+        "zh-hant": "Woolworths 說，被盜資料包括姓名、地址、電郵地址及電話號碼。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": { "en": "Date of birth and rewards card number", "zh-hant": "出生日期及積分卡號碼" },
+      "detail": {
+        "en": "Woolworths says dates of birth and Everyday Rewards card numbers were included.",
+        "zh-hant": "Woolworths 說，資料包括出生日期及 Everyday Rewards 卡號碼。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": { "en": "Cards, banking, passwords and identity documents", "zh-hant": "信用卡、銀行、密碼及身份證件" },
+      "detail": {
+        "en": "Woolworths says credit cards, banking details, passwords, transaction histories, passports and driver licences were not included.",
+        "zh-hant": "Woolworths 說，信用卡、銀行資料、密碼、交易紀錄、護照及駕駛執照不包括在內。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Woolworths says the main risk is messages or calls pretending to be Woolworths or Everyday Rewards.",
+    "zh-hant": "Woolworths 說，主要風險是假裝成 Woolworths 或 Everyday Rewards 的訊息或電話。"
+  },
+  "forecast": [
+    {
+      "title": { "en": "A rewards or refund message", "zh-hant": "積分或退款訊息" },
+      "sign": {
+        "en": "A text uses your name and asks for a password, a code, or a card number.",
+        "zh-hant": "短訊用了你的姓名，並索取密碼、驗證碼或卡號。"
+      },
+      "detail": {
+        "en": "Woolworths says it will not ask for a password or banking details. Open the app you already have, or call a number you look up.",
+        "zh-hant": "Woolworths 說它不會索取密碼或銀行資料。請打開你已經有的應用程式，或打一個你查到的號碼。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": { "en": "Do not use a link in an unexpected message", "zh-hant": "不要使用突然收到的訊息裡的連結" },
+      "body": {
+        "en": "A message that knows your name has not proved it is from Woolworths.",
+        "zh-hant": "知道你姓名的訊息，並未證明它來自 Woolworths。"
+      }
+    },
+    {
+      "title": { "en": "Open Woolworths yourself", "zh-hant": "自己打開 Woolworths" },
+      "body": {
+        "en": "Use the app you installed, or type the company's address. Do not call a number from a text.",
+        "zh-hant": "使用你已安裝的應用程式，或輸入公司的網址。不要打短訊裡的號碼。"
+      }
+    },
+    {
+      "title": { "en": "Report a request for a password or a payment", "zh-hant": "報告索取密碼或付款的要求" },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report the approach to Scamwatch.",
+        "zh-hant": "如果金錢已轉出，請打你卡上的號碼給銀行。把這次接觸報告給 Scamwatch。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": { "en": "Who Woolworths says was not affected", "zh-hant": "Woolworths 說沒有受影響的人" },
+      "value": {
+        "en": "New Zealand customers and business customers.",
+        "zh-hant": "新西蘭客戶及商業客戶。"
+      }
+    },
+    {
+      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. The chief executive's message does not give one.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。行政總裁的訊息沒有提供這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-04",
+      "text": {
+        "en": "Woolworths published the chief executive's message.",
+        "zh-hant": "Woolworths 刊登了行政總裁的訊息。"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "text": {
+        "en": "ABC News and Bloomberg reported an online listing. Woolworths said the sample had not been verified. The seller's count and price are not included.",
+        "zh-hant": "ABC News 及 Bloomberg 報道了一個網上放售訊息。Woolworths 說該樣本尚未核實。放售者的人數及價錢沒有寫入。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Page published from the chief executive's message. The 14 million figure is attributed to ABC News and Bloomberg.",
+        "zh-hant": "本頁根據行政總裁的訊息刊登。14百萬這個數字歸於 ABC News 及 Bloomberg。"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Maintainer approved a separate unverified claim line. It says an online listing claimed to offer customer records, and that Woolworths said the sample had not been verified. Attributed to ABC News and Bloomberg. The seller's count and price are not included.",
+        "zh-hant": "維護者批准了一行分開的未經核實聲稱。內容是一個網上放售訊息聲稱提供客戶紀錄，以及 Woolworths 說該樣本尚未核實。歸於 ABC News 及 Bloomberg。放售者的人數及價錢沒有寫入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Woolworths Group",
+      "publisherZh": "Woolworths 集團",
+      "title": "A message from our CEO",
+      "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/a-message-from-our-ceo.html",
+      "accessed": "2026-12-14"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司新聞",
+      "title": "Woolworths hack: company says a published sample is not yet verified",
+      "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
+      "accessed": "2026-12-14"
+    },
+    {
+      "tier": 2,
+      "publisher": "Bloomberg",
+      "publisherZh": "彭博",
+      "title": "Woolworths Says Customer Data Sample Published Online After Hack",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/woolworths-says-customer-data-sample-published-online-after-hack",
+      "accessed": "2026-12-14"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+---
+import Base from '../../../layouts/Base.astro';
+import map from '../../../generated/map.json';
+import { badgeClass, formatDate, incidents, isLang, languages, t, tx } from '../../../lib/site';
+
+export function getStaticPaths() {
+  return languages.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+if (!isLang(lang)) throw new Error('Unsupported language');
+const pins = new Map(map.pins.map((pin) => [pin.slug, pin]));
+const years = [...new Set(incidents.map((item) => item.published.slice(0, 4)))];
+const groups = years.map((year) => {
+  const items = incidents.filter((item) => item.published.startsWith(year));
+  const tags = [...new Set(items.map((item) => item.tag))];
+  return { year, items, tags };
+});
+const typeFilters = [
+  'name-address',
+  'email',
+  'phone',
+  'dob',
+  'id-document',
+  'health',
+  'employment',
+  'financial-statement',
+] as const;
+---
+
+<Base lang={lang} title={t(lang, 'alerts.title')} description={t(lang, 'alerts.lede')} section="alerts">
+  <div class="wrap stack">
+    <div>
+      <p class="kicker">{t(lang, 'alerts.kicker')}</p>
+      <h1>{t(lang, 'alerts.title')}</h1>
+      <p class="lede">{t(lang, 'alerts.lede')}</p>
+    </div>
+    <section class="map-panel" aria-labelledby="map-heading">
+      <h2 id="map-heading" class="kicker">{t(lang, 'alerts.mapTitle')}</h2>
+      <div class="map-canvas">
+        <svg viewBox={map.viewBox} role="group" aria-labelledby="map-heading">
+          <path class="land" d={map.australia}></path>
+          {
+            incidents.map((item) => {
+              const pin = pins.get(item.slug);
+              if (!pin) return null;
+              return (
+                <a class="pin-link" href={`/${lang}/alerts/${item.slug}/`}>
+                  <title>{tx(item.title, lang)}</title>
+                  <circle class="pin-dot" cx={pin.x} cy={pin.y} r="11"></circle>
+                </a>
+              );
+            })
+          }
+        </svg>
+      </div>
+      <p class="map-note">{t(lang, 'alerts.mapNote')}</p>
+      <p class="dim">{t(lang, 'alerts.mapCredit')}</p>
+      <div class="legend">
+        <span><i class="dot emerald" aria-hidden="true"></i>{t(lang, 'level.not-accessed')}</span>
+        <span><i class="dot amber" aria-hidden="true"></i>{t(lang, 'level.partial')}</span>
+        <span><i class="dot rose" aria-hidden="true"></i>{t(lang, 'level.exposed')}</span>
+        <span><i class="dot slate" aria-hidden="true"></i>{t(lang, 'level.not-reported')}</span>
+      </div>
+    </section>
+    <div class="filters">
+      <fieldset>
+        <legend>{t(lang, 'alerts.filterYear')}</legend>
+        <input class="visually-hidden" type="radio" name="year" id="year-all" checked />
+        <label for="year-all">{t(lang, 'alerts.filterAll')}</label>
+        {
+          years.map((year) => (
+            <>
+              <input class="visually-hidden" type="radio" name="year" id={`year-${year}`} />
+              <label for={`year-${year}`}>{year}</label>
+            </>
+          ))
+        }
+      </fieldset>
+      <fieldset>
+        <legend>{t(lang, 'alerts.filterType')}</legend>
+        <input class="visually-hidden" type="radio" name="dtype" id="type-any" checked />
+        <label for="type-any">{t(lang, 'alerts.filterAny')}</label>
+        {
+          typeFilters.map((type) => (
+            <>
+              <input class="visually-hidden" type="radio" name="dtype" id={`type-${type}`} />
+              <label for={`type-${type}`}>{t(lang, `alerts.types.${type}`)}</label>
+            </>
+          ))
+        }
+      </fieldset>
+      <p class="dim">{t(lang, 'alerts.filterNote')}</p>
+    </div>
+    <div class="stack">
+      {
+        groups.map((group) => (
+          <section class="year-group stack" data-year={group.year} aria-labelledby={`year-heading-${group.year}`}>
+            <div class="year-head">
+              <h2 id={`year-heading-${group.year}`}>{group.year}</h2>
+              <div class="year-tags">
+                {
+                  group.tags.map((tag) => (
+                    <span class={`badge ${badgeClass(tag)}`}>{t(lang, `tag.${tag}`)}</span>
+                  ))
+                }
+              </div>
+            </div>
+            {
+              group.items.map((item) => (
+                <article class:list={['card', 'incident-card', ...item.dataTypes.map((type) => `type-${type}`)]}>
+                  <div class="meta">
+                    <span class={`badge ${badgeClass(item.tag)}`}>{t(lang, `tag.${item.tag}`)}</span>
+                    <span>{formatDate(item.published, lang)}</span>
+                  </div>
+                  <h2>
+                    <a href={`/${lang}/alerts/${item.slug}/`}>{tx(item.title, lang)}</a>
+                  </h2>
+                  <p>{tx(item.summary, lang)}</p>
+                </article>
+              ))
+            }
+          </section>
+        ))
+      }
+    </div>
+  </div>
+</Base>

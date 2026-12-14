@@ -1,0 +1,222 @@
+{
+  "about": {
+    "title": { "en": "About SafeSignal", "zh-hant": "關於 SafeSignal" },
+    "description": {
+      "en": "What SafeSignal is, and what it is not.",
+      "zh-hant": "SafeSignal 是什麼，以及它不是什麼。"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "text": {
+          "en": "SafeSignal is a free website that explains Australian data breaches and common scams in plain language. It is for people who are not in IT, including older people and younger people using a phone.",
+          "zh-hant": "SafeSignal 是一個免費網站，用淺白的話說明澳洲的資料外洩和常見詐騙。它是給不從事資訊科技的人，包括用電話的長者和年輕人。"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "en": "It is an independent, AI-assisted community project. It is not a government service. It is not affiliated with any government agency, bank, or company named on the site. Naming an organisation in an alert is not an accusation of character.",
+          "zh-hant": "它是一個獨立、由 AI 協助的社區項目。它不是政府服務。它與本站提及的任何政府機構、銀行或公司沒有關係。在警示中寫出一個機構的名字，不是對其品格的指控。"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "en": "This is not legal, financial or security advice. In an emergency, call 000. SafeSignal never asks for your password, card number, payment, or copies of identity documents.",
+          "zh-hant": "這不是法律、財務或保安意見。緊急情況請打 000。SafeSignal 不會向你索取密碼、卡號、付款，或身份證件的副本。"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "en": "The public site is safesignal.au. Messages that use another address, or that ask you to log in, are not from this project.",
+          "zh-hant": "公開網站是 safesignal.au。使用其他網址，或叫你登入的訊息，不是來自這個項目。"
+        }
+      }
+    ]
+  },
+  "methodology": {
+    "title": { "en": "How we check", "zh-hant": "我們怎樣核對" },
+    "description": {
+      "en": "How SafeSignal decides a fact is solid enough to publish.",
+      "zh-hant": "SafeSignal 怎樣決定一項事實夠穩妥，可以刊登。"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "text": {
+          "en": "Each factual sentence on an alert should trace to an official source, or to two independent news reports. Official sources include the organisation's own notice, the OAIC, Scamwatch, the ACSC and other government pages. News reports are used when they name their own source. We do not copy tracker websites, and we do not link to leak sites or stolen data.",
+          "zh-hant": "警示上的每一句事實，都應追溯到官方來源，或兩篇獨立新聞。官方來源包括機構自己的公告、OAIC、Scamwatch、ACSC 及其他政府頁面。新聞報道在它們寫明自己的來源時才使用。我們不抄錄追蹤網站，也不連結到外洩網站或被盜資料。"
+        }
+      },
+      {
+        "type": "h2",
+        "text": { "en": "Tags", "zh-hant": "標記" }
+      },
+      {
+        "type": "ul",
+        "items": [
+          {
+            "en": "Officially confirmed — the organisation or an authority has confirmed the incident.",
+            "zh-hant": "官方已確認 — 機構或主管部門已確認事件。"
+          },
+          {
+            "en": "Media reported — news reports exist, and the organisation has not confirmed the detail. Those sentences are attributed.",
+            "zh-hant": "傳媒報道 — 有新聞報道，而機構尚未確認細節。那些句子會註明出處。"
+          },
+          {
+            "en": "Hacker claim, unverified — written as a claim. The page says the organisation has not confirmed it. Phase 1 does not include any page with this tag.",
+            "zh-hant": "黑客聲稱、未核實 — 以聲稱來寫。頁面會說明機構尚未確認。第 1 階段沒有任何頁面使用這個標記。"
+          },
+          {
+            "en": "Clarified or false — a later statement corrected the record. The page stays so the correction is visible.",
+            "zh-hant": "已澄清或不成立 — 後來的說明更正了紀錄。頁面會保留，讓更正可以被看見。"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": {
+          "en": "If a number is only in a news report, the page says so. Counts for the Australia Post incident are an example: the company's notice describes the kinds of data, and ABC News and Inside Retail report the counts.",
+          "zh-hant": "如果一個數字只出現在新聞報道，頁面會這樣說明。Australia Post 事件的數目就是例子：公司公告描述資料種類，數目則由 ABC News 及 Inside Retail 報道。"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "en": "Court cases are described as allegations until a judgment says otherwise. We do not describe how an intrusion was carried out.",
+          "zh-hant": "在判決另有說明之前，訴訟會被描述為指控。我們不描述入侵是怎樣進行的。"
+        }
+      }
+    ]
+  },
+  "ai": {
+    "title": { "en": "How AI is used", "zh-hant": "AI 怎樣被使用" },
+    "description": {
+      "en": "What is drafted with AI, and what a person still has to check.",
+      "zh-hant": "什麼由 AI 起草，以及什麼仍要由人核對。"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "text": {
+          "en": "AI tools helped draft the English pages and translate them into Traditional Chinese for Hong Kong readers. AI does not choose what is true. A person has to compare each factual sentence with the linked source before treating the page as finished.",
+          "zh-hant": "AI 工具協助起草英文頁，並翻譯成給香港讀者的繁體中文。AI 不決定什麼是真的。在把頁面視為完成之前，人必須把每一句事實跟連結的來源比較。"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "en": "Chinese pages are labelled AI-translated. Company names, product names, regulator names, web addresses and figures are kept the same as in English.",
+          "zh-hant": "中文頁會標明 AI 翻譯。公司名稱、產品名稱、監管機構名稱、網址及數字與英文版保持相同。"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "en": "SafeSignal does not present this text as an official source. The sources at the bottom of a page are the record. If a sentence and its source disagree, believe the source and tell us.",
+          "zh-hant": "SafeSignal 不把這些文字當成官方來源。頁面底部的來源才是紀錄。如果句子和來源不一致，請相信來源，並告訴我們。"
+        }
+      },
+      {
+        "type": "link",
+        "label": { "en": "How to report an error", "zh-hant": "怎樣報告錯誤" },
+        "url": "/en/corrections/"
+      }
+    ]
+  },
+  "corrections": {
+    "title": { "en": "Corrections", "zh-hant": "更正" },
+    "description": {
+      "en": "How to tell SafeSignal that a page is wrong.",
+      "zh-hant": "怎樣告訴 SafeSignal 某一頁是錯的。"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "text": {
+          "en": "Email hello@safesignal.au with the page address, the sentence you think is wrong, and a link to a better source if you have one. Please do not attach stolen personal information or copies of identity documents.",
+          "zh-hant": "請電郵 hello@safesignal.au，寫上頁面網址、你認為錯誤的句子，以及如果你有的話，一個更好來源的連結。請不要附上被盜的個人資料或身份證件副本。"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "en": "We aim to send a first reply within 5 business days. If the maintainer is away, it can take longer. If you believe a page is seriously wrong, or names an organisation unfairly, put that in the subject line so it is seen first.",
+          "zh-hant": "我們目標是在 5 個工作天內發出第一封回覆。如果維護的人不在，可能需要更久。如果你認為某一頁嚴重錯誤，或不公平地點名一個機構，請寫在主題，以便先被看到。"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "en": "A correction is shown on the page with a date. Pages are not quietly deleted when the record can be fixed. A page that cannot be supported may be removed while it is reviewed.",
+          "zh-hant": "更正會連同日期顯示在頁面上。如果紀錄可以修正，頁面不會被悄悄刪除。無法支持的頁面，可能會在覆核期間先被移除。"
+        }
+      }
+    ]
+  },
+  "privacy": {
+    "title": { "en": "Privacy", "zh-hant": "私隱" },
+    "description": {
+      "en": "What SafeSignal does not collect.",
+      "zh-hant": "SafeSignal 不收集什麼。"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "text": {
+          "en": "SafeSignal does not have accounts, comments, or forms. It does not ask for your name, email, phone number, or identity documents. The evidence checklist on the Protect pages stays on your phone.",
+          "zh-hant": "SafeSignal 沒有帳戶、留言或表格。它不要求你的姓名、電郵、電話號碼或身份證件。自保頁的證據清單留在你的電話。"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "en": "The site does not set its own cookies and does not load advertising or third-party analytics. A placeholder exists in the page source for Cloudflare Web Analytics, which does not use cookies, but that beacon is not turned on.",
+          "zh-hant": "本站不自行設置 cookie，也不載入廣告或第三方分析。頁面原始碼裡有 Cloudflare Web Analytics 的預留位置。該服務不使用 cookie，但這個信標目前沒有開啟。"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "en": "Email you send to hello@safesignal.au is read so we can answer. Do not include other people's personal information unless you need it to explain a correction, and never send a set of stolen records.",
+          "zh-hant": "你寄到 hello@safesignal.au 的電郵會被閱讀，以便我們回覆。除非你需要它來解釋一則更正，否則不要加入其他人的個人資料，亦永遠不要寄出一整套被盜紀錄。"
+        }
+      }
+    ]
+  },
+  "contact": {
+    "title": { "en": "Contact", "zh-hant": "聯絡" },
+    "description": {
+      "en": "How to reach SafeSignal, and where to report a scam instead.",
+      "zh-hant": "怎樣聯絡 SafeSignal，以及應該到哪裡報告詐騙。"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "text": {
+          "en": "For a correction or a question about this website, email hello@safesignal.au. We aim to send a first reply within 5 business days.",
+          "zh-hant": "如果是關於本網站的更正或問題，請電郵 hello@safesignal.au。我們目標是在 5 個工作天內發出第一封回覆。"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "en": "SafeSignal cannot take a scam report, freeze an account, or investigate a crime. Call your bank if money moved. Call 000 if you are in danger. Use ReportCyber and Scamwatch for official reports.",
+          "zh-hant": "SafeSignal 不能接受詐騙報告、凍結帳戶或調查罪案。如果錢已轉出，請打給你的銀行。如果你有危險，請打 000。官方報告請用 ReportCyber 及 Scamwatch。"
+        }
+      },
+      {
+        "type": "link",
+        "label": { "en": "ReportCyber", "zh-hant": "ReportCyber" },
+        "url": "https://www.cyber.gov.au/report-and-recover/report"
+      },
+      {
+        "type": "link",
+        "label": { "en": "Scamwatch", "zh-hant": "Scamwatch" },
+        "url": "https://www.scamwatch.gov.au/report-a-scam"
+      }
+    ]
+  }
+}

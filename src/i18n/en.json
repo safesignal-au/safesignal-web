@@ -1,0 +1,141 @@
+{
+  "skip": "Skip to content",
+  "brand": { "sub": "Australia" },
+  "nav": {
+    "label": "Primary",
+    "language": "Language",
+    "alerts": "Alerts",
+    "scams": "Scams",
+    "protect": "Protect"
+  },
+  "footer": {
+    "blurb": "SafeSignal is an independent, AI-assisted community project. It is not a government service and is not affiliated with any government agency, bank or company named on this site.",
+    "advice": "This is not legal, financial or security advice. SafeSignal never asks for your password, card number or payment.",
+    "emergency": "In an emergency, call 000.",
+    "more": "About this site",
+    "about": "About",
+    "methodology": "How we check",
+    "ai": "AI use",
+    "corrections": "Corrections",
+    "privacy": "Privacy",
+    "contact": "Contact"
+  },
+  "home": {
+    "kicker": "SafeSignal",
+    "title": "Plain-language cyber safety for Australians.",
+    "lede": "Free guides on data breaches, common scams, and what to do next. No account. Nothing to install.",
+    "latest": "Latest high-risk alert",
+    "read": "Read this alert",
+    "scammedTitle": "Think you've been scammed?",
+    "scammedBody": "Start with what to write down, who to call, and what not to send. This site stores nothing you type.",
+    "scammedCta": "Steps for right now",
+    "afterLink": "Aftercare and credit bans"
+  },
+  "tag": {
+    "officially-confirmed": "Officially confirmed",
+    "media-reported": "Media reported",
+    "hacker-claim-unverified": "Hacker claim – unverified",
+    "clarified-false": "Clarified / false"
+  },
+  "tagDef": {
+    "officially-confirmed": "The organisation or a government authority has confirmed this incident.",
+    "media-reported": "News organisations report this. The organisation has not confirmed the detail.",
+    "hacker-claim-unverified": "Someone claims an incident. The organisation has not confirmed it. Do not treat the claim as fact.",
+    "clarified-false": "A later official statement corrected or rejected an earlier report. The page stays up so the correction is visible."
+  },
+  "level": {
+    "exposed": "Exposed",
+    "partial": "Some people",
+    "not-accessed": "Not accessed",
+    "not-reported": "Not reported"
+  },
+  "common": {
+    "summary": "30-second summary",
+    "published": "Published",
+    "updated": "Updated",
+    "aiEn": "AI-assisted draft. Read the sources below before you rely on this page.",
+    "aiZh": "AI-translated. Names, numbers and web addresses match the English page.",
+    "exposure": "What was exposed",
+    "known": "What is known",
+    "claimed": "What is claimed (unverified)",
+    "claimLabel": "Hacker claim, unverified",
+    "unknown": "What is not known",
+    "forecast": "Scams that may follow",
+    "sign": "A warning sign:",
+    "checklist": "30-second action checklist",
+    "technical": "Technical and source notes",
+    "technicalSummary": "Open the technical notes",
+    "timeline": "Timeline",
+    "changelog": "Change log",
+    "sources": "Sources",
+    "tier1": "Official source",
+    "tier2": "News report",
+    "accessed": "Accessed",
+    "correction": "Report a correction",
+    "example": "Example message",
+    "exampleBadge": "Example only",
+    "notReal": "This is not a real message. We wrote it to show the pattern.",
+    "tactics": "Tactics used",
+    "how": "How it works",
+    "actions": "What you can do",
+    "pageDate": "Page updated 14 December 2026."
+  },
+  "tactic": {
+    "urgency": "Urgency",
+    "authority": "Authority",
+    "fear": "Fear",
+    "familiarity": "Familiarity",
+    "reward": "A promised reward"
+  },
+  "alerts": {
+    "kicker": "Alerts",
+    "title": "Australian incident alerts",
+    "lede": "Australian incidents from 2018 onward. Each card shows how it was checked. The newest year is first.",
+    "filterYear": "Year",
+    "filterAll": "All years",
+    "filterType": "Information mentioned",
+    "filterAny": "Any",
+    "filterNote": "Filters only hide rows. The full list is still in the page.",
+    "types": {
+      "name-address": "Name or address",
+      "email": "Email",
+      "phone": "Phone",
+      "dob": "Date of birth",
+      "id-document": "Identity document",
+      "health": "Health",
+      "employment": "Work details",
+      "financial-statement": "Account statement"
+    },
+    "mapTitle": "Australia",
+    "mapNote": "Pins mark Australian incidents so you can open them. They are not the address of the incident, and they are not a map of people affected.",
+    "mapCredit": "Map outline: Natural Earth, public domain."
+  },
+  "scams": {
+    "kicker": "Scams",
+    "title": "Common scam patterns",
+    "lede": "Eight patterns Scamwatch and other official sources describe. Each example is labelled. It is not a real message from that organisation."
+  },
+  "protect": {
+    "kicker": "Protect",
+    "title": "Before, during and after",
+    "lede": "Practical steps for everyday life. Nothing on these pages is uploaded or stored.",
+    "open": "Open this guide"
+  },
+  "protectPhase": {
+    "before": {
+      "kicker": "Before",
+      "title": "Before anything happens",
+      "summary": "A second login step, a family word, and how to check a caller without using the number they give you."
+    },
+    "during": {
+      "kicker": "During",
+      "title": "Just been hit",
+      "summary": "What to write down, and who to tell, while it is still fresh. Keep it on your own phone."
+    },
+    "after": {
+      "kicker": "After",
+      "title": "The days after",
+      "summary": "Your bank, a free credit ban, IDCARE, and a safe way to check a leaked email address."
+    }
+  }
+}

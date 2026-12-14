@@ -1,0 +1,114 @@
+{
+  "order": 7,
+  "slug": "bank-impersonation",
+  "keep": [
+    "Scamwatch"
+  ],
+  "title": {
+    "en": "Bank impersonation calls",
+    "zh-hant": "假冒銀行的來電"
+  },
+  "summary": {
+    "en": "Scamwatch says scammers can make calls and texts look like your bank, including a text that appears in the same thread as real bank messages. They may ask you to move money to a “safe account”, or to read out a one-time code.",
+    "zh-hant": "Scamwatch 說，騙徒可以令來電和短訊看起來像你的銀行，包括一則出現在真銀行訊息同一串對話裡的短訊。他們可能叫你把錢轉到一個「安全帳戶」，或讀出一次性驗證碼。"
+  },
+  "tactics": [
+    "authority",
+    "fear",
+    "urgency"
+  ],
+  "exampleFrom": {
+    "en": "Security",
+    "zh-hant": "保安"
+  },
+  "exampleBody": {
+    "en": "We stopped a payment. Move your savings to a safe account, or call the number in this message. Do not use the app until we say so. Example: https://bank-secure.example/help",
+    "zh-hant": "我們已攔截一筆付款。請把存款轉到一個安全帳戶，或致電這則訊息裡的號碼。在我們說可以之前，不要使用應用程式。例子：https://bank-secure.example/help"
+  },
+  "flags": [
+    {
+      "title": {
+        "en": "A “safe account”",
+        "zh-hant": "一個「安全帳戶」"
+      },
+      "body": {
+        "en": "Scamwatch says a request to transfer money to another account to keep it safe is a scam. Your bank does not need you to do that.",
+        "zh-hant": "Scamwatch 說，要求把錢轉到另一個帳戶以保安全，就是詐騙。你的銀行不需要你這樣做。"
+      }
+    },
+    {
+      "title": {
+        "en": "A code, read aloud",
+        "zh-hant": "把驗證碼讀出來"
+      },
+      "body": {
+        "en": "Scamwatch says a one-time password or security PIN is used by the caller to get into the account. A code is for you, on a login you started.",
+        "zh-hant": "Scamwatch 說，一次性密碼或保安 PIN 會被來電者用來進入帳戶。驗證碼是給你的，用在你自己開始的登入。"
+      }
+    },
+    {
+      "title": {
+        "en": "The same message thread",
+        "zh-hant": "同一串訊息"
+      },
+      "body": {
+        "en": "Scamwatch says a fake text can sit with genuine bank messages. The thread does not prove the new text is real.",
+        "zh-hant": "Scamwatch 說，假短訊可以和真的銀行訊息放在一起。同一串對話不能證明新短訊是真的。"
+      }
+    }
+  ],
+  "how": [
+    {
+      "title": {
+        "en": "Fear, then instructions",
+        "zh-hant": "先製造恐懼，再給指示"
+      },
+      "body": {
+        "en": "The story is a suspicious payment or a locked account. The instructions — move money, install an app, stay on the line — are the theft. Scamwatch says banks do not ask you to do those things.",
+        "zh-hant": "說法是一筆可疑付款或一個被鎖的帳戶。那些指示——轉錢、安裝應用程式、留在線上——才是盜竊。Scamwatch 說，銀行不會叫你做這些事。"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "title": {
+        "en": "Hang up",
+        "zh-hant": "掛線"
+      },
+      "body": {
+        "en": "Use the number on the back of your card, or in the bank app you open yourself. Do not use the number in the message.",
+        "zh-hant": "用卡背面的號碼，或你自己打開的銀行應用程式裡的號碼。不要用訊息裡的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not move the money",
+        "zh-hant": "不要轉走那些錢"
+      },
+      "body": {
+        "en": "Leave the savings where they are until your bank, reached on your own number, tells you otherwise.",
+        "zh-hant": "把存款留在原處，直到你用自己找到的號碼聯絡到的銀行另有說明。"
+      }
+    },
+    {
+      "title": {
+        "en": "If you did transfer or share a code",
+        "zh-hant": "如果你已轉帳或交出驗證碼"
+      },
+      "body": {
+        "en": "Call the bank immediately on the card number and say what happened. Then report it to Scamwatch. IDCARE can help you plan the next calls: 1800 595 160.",
+        "zh-hant": "立即用卡上的號碼致電銀行，說明發生了什麼。然後報告給 Scamwatch。IDCARE 可以幫你計劃接下來的電話：1800 595 160。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Scamwatch",
+      "title": "Phishing scams — bank impersonation",
+      "url": "https://www.scamwatch.gov.au/types-of-scams/phishing-scams",
+      "accessed": "2026-12-14",
+      "publisherZh": "澳洲競爭及消費者委員會的詐騙資訊網站"
+    }
+  ]
+}

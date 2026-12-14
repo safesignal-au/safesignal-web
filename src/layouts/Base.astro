@@ -1,0 +1,55 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { htmlLang, swapLang, t, type Lang } from '../lib/site';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  section?: 'home' | 'alerts' | 'scams' | 'protect' | 'more';
+}
+const { lang, title, description, section = 'more' } = Astro.props;
+const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
+const enHref = new URL(swapLang(path, 'en'), Astro.site).href;
+const zhHref = new URL(swapLang(path, 'zh-hant'), Astro.site).href;
+const canonical = new URL(path, Astro.site).href;
+const fullTitle = `${title} · SafeSignal.au`;
+---
+
+<!doctype html>
+<html lang={htmlLang(lang)}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="en" href={enHref} />
+    <link rel="alternate" hreflang="zh-Hant" href={zhHref} />
+    <link rel="alternate" hreflang="x-default" href={enHref} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SafeSignal.au" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={lang === 'zh-hant' ? 'zh_Hant' : 'en_AU'} />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <!-- Cloudflare Web Analytics placeholder.
+         When the owner adds a token, load only the Cloudflare beacon and
+         extend script-src and connect-src in public/_headers for
+         static.cloudflareinsights.com. Do not add any other analytics. -->
+  </head>
+  <body>
+    <a class="skip" href="#main">{t(lang, 'skip')}</a>
+    <Header lang={lang} section={section} />
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <Footer lang={lang} />
+  </body>
+</html>

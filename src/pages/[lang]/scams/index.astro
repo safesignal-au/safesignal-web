@@ -1,0 +1,31 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { isLang, languages, scams, t, tx } from '../../../lib/site';
+
+export function getStaticPaths() {
+  return languages.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+if (!isLang(lang)) throw new Error('Unsupported language');
+---
+
+<Base lang={lang} title={t(lang, 'scams.title')} description={t(lang, 'scams.lede')} section="scams">
+  <div class="wrap stack">
+    <div>
+      <p class="kicker">{t(lang, 'scams.kicker')}</p>
+      <h1>{t(lang, 'scams.title')}</h1>
+      <p class="lede">{t(lang, 'scams.lede')}</p>
+    </div>
+    {
+      scams.map((item) => (
+        <article class="card">
+          <h2>
+            <a href={`/${lang}/scams/${item.slug}/`}>{tx(item.title, lang)}</a>
+          </h2>
+          <p>{tx(item.summary, lang)}</p>
+        </article>
+      ))
+    }
+  </div>
+</Base>

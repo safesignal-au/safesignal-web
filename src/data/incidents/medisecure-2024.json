@@ -1,0 +1,167 @@
+{
+  "slug": "medisecure-2024",
+  "published": "2024-07-18",
+  "updated": "2026-12-14",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "pin": { "lat": -37.78, "lon": 145.5 },
+  "dataTypes": ["name-address", "phone", "dob", "id-document", "health"],
+  "keep": ["MediSecure", "ABC News", "The New Daily", "12.9", "6.5"],
+  "title": {
+    "en": "MediSecure — prescription information for 12.9 million people",
+    "zh-hant": "MediSecure — 12.9百萬人的處方資料"
+  },
+  "summary": {
+    "en": "ABC News reports that MediSecure said about 12.9 million Australians who used its prescription service from March 2019 to November 2023 were affected. It reports the stolen information included names, phone numbers, dates of birth, addresses, Medicare numbers and some medication details. Credit card details were not included. Current electronic prescriptions were not affected.",
+    "zh-hant": "ABC News 報道，MediSecure 說，2019年3月至2023年11月使用其處方服務的約 12.9百萬名澳洲人受影響。報道說被盜資料包括姓名、電話號碼、出生日期、地址、Medicare 號碼及部分藥物細節。信用卡資料不包括在內。現行的電子處方沒有受影響。"
+  },
+  "known": [
+    {
+      "en": "ABC News reports MediSecure said it could not identify the specific people affected, despite reasonable efforts, because of the complexity of the data and a cost it could not meet. It reports the company said 6.5 terabytes of data were stolen. The New Daily reports the same 12.9 million figure and says MediSecure had ceased the investigation.",
+      "zh-hant": "ABC News 報道，MediSecure 說由於資料複雜，以及一筆它無力承擔的費用，它即使已作出合理努力，仍未能識別具體受影響的人。報道說該公司表示被盜資料有 6.5 TB。The New Daily 報道了相同的 12.9百萬這個數字，並說 MediSecure 已停止調查。"
+    },
+    {
+      "en": "ABC News reports the National Cyber Security Coordinator said people should keep filling prescriptions, because the current national prescription service was not affected. She said people should not go looking for the stolen information.",
+      "zh-hant": "ABC News 報道，國家網絡安全協調官說，大家應繼續配藥，因為現行的全國處方服務沒有受影響。她說大家不應去尋找被盜資料。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "MediSecure said it could not name the individuals. The reports do not say that every person had every medication field.",
+      "zh-hant": "MediSecure 說它未能指出個別人士。報道沒有說每個人都有每一項藥物欄位。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": { "en": "Name, contact details and date of birth", "zh-hant": "姓名、聯絡資料及出生日期" },
+      "detail": {
+        "en": "ABC News reports MediSecure listed full names, phone numbers, dates of birth and home addresses.",
+        "zh-hant": "ABC News 報道，MediSecure 列出了全名、電話號碼、出生日期及住址。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": { "en": "Medicare number and medication details", "zh-hant": "Medicare 號碼及藥物細節" },
+      "detail": {
+        "en": "ABC News reports Medicare numbers and expiry dates were included, and some information about prescribed medicines.",
+        "zh-hant": "ABC News 報道，資料包括 Medicare 號碼及到期日，以及部分處方藥物資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": { "en": "Credit card details", "zh-hant": "信用卡資料" },
+      "detail": {
+        "en": "ABC News reports credit card details were not included.",
+        "zh-hant": "ABC News 報道，信用卡資料不包括在內。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": { "en": "Current prescriptions", "zh-hant": "現行處方" },
+      "detail": {
+        "en": "ABC News reports the coordinator said the current national prescription service was not affected.",
+        "zh-hant": "ABC News 報道，協調官說現行的全國處方服務沒有受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Medicine names and Medicare numbers can make a scam call sound informed. Keep using your normal pharmacy.",
+    "zh-hant": "藥物名稱及 Medicare 號碼可以令詐騙電話聽起來很了解你。請繼續使用你平常的藥房。"
+  },
+  "forecast": [
+    {
+      "title": { "en": "A call about a prescription", "zh-hant": "關於處方的來電" },
+      "sign": {
+        "en": "The caller names a medicine and asks for a Medicare number or a payment.",
+        "zh-hant": "來電者說出一種藥物，並索取 Medicare 號碼或付款。"
+      },
+      "detail": {
+        "en": "Hang up. Call your pharmacy or doctor on a number you look up. Do not stop a prescribed medicine because of a call.",
+        "zh-hant": "掛線。請用你自己查到的號碼致電藥房或醫生。不要因為一通電話而停用已處方的藥物。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": { "en": "Keep filling prescriptions as usual", "zh-hant": "照常配藥" },
+      "body": {
+        "en": "ABC News reports the current national service was not affected. Do not search for copies of the stolen information.",
+        "zh-hant": "ABC News 報道現行的全國服務沒有受影響。不要搜尋被盜資料的副本。"
+      }
+    },
+    {
+      "title": { "en": "Call your doctor or pharmacy yourself", "zh-hant": "自己致電醫生或藥房" },
+      "body": {
+        "en": "Do not discuss a medicine with an unexpected caller, and do not read out a Medicare number.",
+        "zh-hant": "不要與突然打來的人討論藥物，也不要讀出 Medicare 號碼。"
+      }
+    },
+    {
+      "title": { "en": "Ask about a credit ban if you are worried about the Medicare number", "zh-hant": "如果你擔心 Medicare 號碼，查詢信貸凍結" },
+      "body": {
+        "en": "A free ban with Equifax and Experian is described in the Protect guide. Report scam approaches to Scamwatch. IDCARE can help if you are distressed.",
+        "zh-hant": "向 Equifax 及 Experian 申請免費凍結的做法見自保指南。請把詐騙接觸報告給 Scamwatch。如果你感到困擾，IDCARE 可以協助。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": { "en": "Period named by MediSecure", "zh-hant": "MediSecure 點名的時期" },
+      "value": {
+        "en": "About March 2019 to November 2023, as reported by ABC News.",
+        "zh-hant": "約 2019年3月至2023年11月，按 ABC News 的報道。"
+      }
+    },
+    {
+      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. These reports do not give one.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。這些報道沒有提供這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2024-04-13",
+      "text": {
+        "en": "The New Daily reports MediSecure first became aware of the breach on 13 April 2024.",
+        "zh-hant": "The New Daily 報道，MediSecure 在 2024年4月13日首次知悉這宗外洩。"
+      }
+    },
+    {
+      "date": "2024-07-18",
+      "text": {
+        "en": "ABC News reported MediSecure's figures, including 12.9 million people.",
+        "zh-hant": "ABC News 報道了 MediSecure 的數字，包括 12.9百萬人。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Page published from ABC News and The New Daily quoting MediSecure's statement. A group's claim of responsibility is not repeated.",
+        "zh-hant": "本頁根據引述 MediSecure 聲明的 ABC News 及 The New Daily 刊登。某個組織聲稱負責的說法沒有被重複。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司新聞",
+      "title": "MediSecure reveals 12.9 million Australians had personal data stolen in cyber attack earlier this year",
+      "url": "https://www.abc.net.au/news/2024-07-18/medisecure-data-cyber-hack-12-million/104112736",
+      "accessed": "2026-12-14"
+    },
+    {
+      "tier": 2,
+      "publisher": "The New Daily",
+      "publisherZh": "澳洲新聞網站 The New Daily",
+      "title": "Health cyber attack hit nearly 13m Australians",
+      "url": "https://www.thenewdaily.com.au/life/health/2024/07/19/medisecure-hack",
+      "accessed": "2026-12-14"
+    }
+  ]
+}
