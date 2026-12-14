@@ -57,6 +57,8 @@
     "aiZh": "AI-translated. Names, numbers and web addresses match the English page.",
     "exposure": "What was exposed",
     "known": "What is known",
+    "claimed": "What is claimed (unverified)",
+    "claimLabel": "Hacker claim, unverified",
     "unknown": "What is not known",
     "forecast": "Scams that may follow",
     "sign": "A warning sign:",

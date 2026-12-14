@@ -6,7 +6,7 @@
   "risk": "medium",
   "pin": { "lat": -37.84, "lon": 145.55 },
   "dataTypes": ["name-address"],
-  "keep": ["HWL Ebsworth", "OAIC"],
+  "keep": ["HWL Ebsworth", "OAIC", "The Guardian"],
   "title": {
     "en": "HWL Ebsworth — a reported breach of client files",
     "zh-hant": "HWL Ebsworth — 已通報的客戶檔案外洩"
@@ -23,10 +23,14 @@
   ],
   "unknown": [
     {
-      "en": "The OAIC statement does not say how many people were affected, which other clients' documents were included, or which fields were involved. This page does not repeat claims about file sizes or demands.",
-      "zh-hant": "OAIC 的聲明沒有說有多少人受影響、還有哪些客戶的文件被包括，或涉及哪些欄位。本頁沒有重複關於檔案大小或索求的說法。"
+      "en": "The OAIC statement does not say how many people were affected, which other clients' documents were included, or which fields were involved.",
+      "zh-hant": "OAIC 的聲明沒有說有多少人受影響、還有哪些客戶的文件被包括，或涉及哪些欄位。"
     }
   ],
+  "claim": {
+    "en": "The Guardian reports that the group which posted the files claimed it held a large volume of them and made a payment demand. HWL Ebsworth and the OAIC have not confirmed that claim. This page does not link to the files.",
+    "zh-hant": "The Guardian 報道，公開那些檔案的組織聲稱持有大量檔案，並提出付款要求。HWL Ebsworth 及 OAIC 尚未確認這項聲稱。本頁不會連結到那些檔案。"
+  },
   "exposure": [
     {
       "level": "partial",
@@ -97,8 +101,8 @@
     {
       "label": { "en": "What this page leaves out", "zh-hant": "本頁略去的內容" },
       "value": {
-        "en": "News reports describe a large amount of data and a demand. Those figures are not in the OAIC statement, so they are not repeated here.",
-        "zh-hant": "新聞報道描述了大量資料及一項索求。那些數字不在 OAIC 的聲明裡，所以這裡沒有重複。"
+        "en": "The claim section quotes The Guardian on a volume and a payment demand. HWL Ebsworth and the OAIC have not confirmed it. No number from the claim is repeated.",
+        "zh-hant": "聲稱部分引述 The Guardian 關於大量資料及付款要求的報道。HWL Ebsworth 及 OAIC 尚未確認。聲稱裡的數字沒有重複。"
       }
     },
     {
@@ -129,8 +133,15 @@
     {
       "date": "2026-12-14",
       "text": {
-        "en": "Page published from the OAIC statement only. Claims about volume and demands are left for the maintainer's unpublished list if they rest on a leak-site post.",
-        "zh-hant": "本頁只根據 OAIC 的聲明刊登。關於數量及索求的說法，如果只建基於洩漏網站的帖文，則留給維護者的未刊登清單。"
+        "en": "Page published from the OAIC statement. The page tag is Officially confirmed.",
+        "zh-hant": "本頁根據 OAIC 的聲明刊登。頁面標記是官方已確認。"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Maintainer approved a separate unverified claim line, attributed to The Guardian. It says the group which posted the files claimed a large volume and made a payment demand. HWL Ebsworth and the OAIC have not confirmed that. No number from the claim is included, and there is no link to the files.",
+        "zh-hant": "維護者批准了一行分開的未經核實聲稱，歸於 The Guardian。內容是公開那些檔案的組織聲稱持有大量檔案，並提出付款要求。HWL Ebsworth 及 OAIC 尚未確認。聲稱裡的數字沒有寫入，也沒有連結到那些檔案。"
       }
     }
   ],
@@ -141,6 +152,14 @@
       "publisherZh": "澳洲資訊專員辦公室",
       "title": "Statement on HWL Ebsworth data breach",
       "url": "https://www.oaic.gov.au/news/media-centre/statement-on-hwl-ebsworth-data-breach",
+      "accessed": "2026-12-14"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Guardian",
+      "publisherZh": "衛報",
+      "title": "NDIS agency scrambles over risk of leaked sensitive client information in HWL Ebsworth hack",
+      "url": "https://www.theguardian.com/australia-news/2023/jun/20/ndis-agency-scrambles-over-risk-of-leaked-sensitive-client-information-in-hwl-ebsworth-hack",
       "accessed": "2026-12-14"
     }
   ]

@@ -33,7 +33,7 @@ npm run preview
 7. Do not link to leak sites, and do not paste stolen records.
 8. Run `npm run validate` and then `npm run build`.
 
-Use `officially-confirmed` when the organisation or an authority has confirmed the incident. Use `media-reported` when credible news reports it and the organisation has not confirmed the detail. Attribute every sentence on a media-reported page, and prefer two independent reports. A court filing is an allegation until there is a judgment. Do not describe attack techniques. If a claim comes only from a threat actor or a leak site, leave it unpublished.
+Use `officially-confirmed` when the organisation or an authority has confirmed the incident. Use `media-reported` when credible news reports it and the organisation has not confirmed the detail. Attribute every sentence on a media-reported page, and prefer two independent reports. A court filing is an allegation until there is a judgment. Do not describe attack techniques. If a claim comes only from a threat actor or a leak site, leave it unpublished until the maintainer approves it. An approved claim can be a `claim` paragraph on a confirmed incident. Write it as a claim, say it is not confirmed, do not repeat the seller's counts or price, and do not link to a leak site.
 
 ## Add a scam pattern
 

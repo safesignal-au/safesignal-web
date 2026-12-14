@@ -23,16 +23,16 @@
     {
       "en": "ABC News and Bloomberg report that the database held about 14 million customers. That count is not in the chief executive's message read for this page, so it is attributed to those two reports.",
       "zh-hant": "ABC News 及 Bloomberg 報道，該數據庫約有 14百萬名客戶。本頁所讀的行政總裁訊息沒有這個數字，所以把它歸於這兩篇報道。"
-    },
-    {
-      "en": "ABC News reports that Woolworths later said a sample claimed to be customer data had been published online and had not been verified. This page does not repeat a seller's counts or prices, and it does not link to any copy of the data.",
-      "zh-hant": "ABC News 報道，Woolworths 其後說，一份聲稱是客戶資料的樣本已被放到網上，而且尚未核實。本頁沒有重複放售者的人數或價錢，也不會連結到任何資料副本。"
     }
   ],
+  "claim": {
+    "en": "ABC News and Bloomberg report that an online listing claimed to offer customer records. They report that Woolworths said the sample had not been verified. This page does not link to the listing.",
+    "zh-hant": "ABC News 及 Bloomberg 報道，一個網上放售訊息聲稱提供客戶紀錄。它們報道，Woolworths 說該樣本尚未核實。本頁不會連結到該放售訊息。"
+  },
   "unknown": [
     {
-      "en": "The chief executive's message does not say how many of the customer records were stolen. Woolworths told ABC News that a published sample had not been verified.",
-      "zh-hant": "行政總裁的訊息沒有說有多少客戶紀錄被盜走。Woolworths 告訴 ABC News，一份已公開的樣本尚未核實。"
+      "en": "The chief executive's message does not say how many of the customer records were stolen.",
+      "zh-hant": "行政總裁的訊息沒有說有多少客戶紀錄被盜走。"
     }
   ],
   "exposure": [
@@ -128,8 +128,8 @@
     {
       "date": "2026-12-07",
       "text": {
-        "en": "ABC News reported that Woolworths said a published sample had not been verified.",
-        "zh-hant": "ABC News 報道，Woolworths 說一份已公開的樣本尚未核實。"
+        "en": "ABC News and Bloomberg reported an online listing. Woolworths said the sample had not been verified. The seller's count and price are not included.",
+        "zh-hant": "ABC News 及 Bloomberg 報道了一個網上放售訊息。Woolworths 說該樣本尚未核實。放售者的人數及價錢沒有寫入。"
       }
     }
   ],
@@ -137,8 +137,15 @@
     {
       "date": "2026-12-14",
       "text": {
-        "en": "Page published from the chief executive's message. The 14 million figure is attributed to ABC News and Bloomberg. A seller's count and price are not published.",
-        "zh-hant": "本頁根據行政總裁的訊息刊登。14百萬這個數字歸於 ABC News 及 Bloomberg。放售者的人數及價錢沒有刊登。"
+        "en": "Page published from the chief executive's message. The 14 million figure is attributed to ABC News and Bloomberg.",
+        "zh-hant": "本頁根據行政總裁的訊息刊登。14百萬這個數字歸於 ABC News 及 Bloomberg。"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Maintainer approved a separate unverified claim line. It says an online listing claimed to offer customer records, and that Woolworths said the sample had not been verified. Attributed to ABC News and Bloomberg. The seller's count and price are not included.",
+        "zh-hant": "維護者批准了一行分開的未經核實聲稱。內容是一個網上放售訊息聲稱提供客戶紀錄，以及 Woolworths 說該樣本尚未核實。歸於 ABC News 及 Bloomberg。放售者的人數及價錢沒有寫入。"
       }
     }
   ],

@@ -164,7 +164,14 @@ for (const { path, data } of incidents) {
     bilingual(step.body, `${label} step body`);
   }
   assertSources(data.sources, label);
+  if (data.claim !== undefined) bilingual(data.claim, `${label} claim`);
   assertLangPair(data, label);
+  if (data.claim) {
+    const claimText = `${data.claim.en} ${data.claim['zh-hant']}`.toLowerCase();
+    if (!/not confirmed|not been verified|尚未確認|尚未核實/.test(claimText)) {
+      fail(`${label}: unverified claim must say it has not been confirmed`);
+    }
+  }
   if (data.tag === 'hacker-claim-unverified') {
     const en = [];
     walkStrings(data, 'en', en);

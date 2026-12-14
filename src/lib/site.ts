@@ -43,6 +43,8 @@ export interface Incident {
   technical: { label: Bilingual; value: Bilingual }[];
   timeline: { date: string; text: Bilingual }[];
   changelog: { date: string; text: Bilingual }[];
+  /** Approved leak-site claim, shown apart from the confirmed facts. */
+  claim?: Bilingual;
   sources: Source[];
 }
 

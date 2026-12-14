@@ -56,6 +56,18 @@ const levelClass: Record<string, string> = {
     <h2>{t(pageLang, 'common.known')}</h2>
     {item.known.map((paragraph) => <p>{tx(paragraph, pageLang)}</p>)}
 
+    {
+      item.claim && (
+        <section class="claim" aria-labelledby="claim-heading">
+          <h2 id="claim-heading">{t(pageLang, 'common.claimed')}</h2>
+          <p class="meta">
+            <span class="badge unverified">{t(pageLang, 'common.claimLabel')}</span>
+          </p>
+          <p>{tx(item.claim, pageLang)}</p>
+        </section>
+      )
+    }
+
     <h2>{t(pageLang, 'common.unknown')}</h2>
     {item.unknown.map((paragraph) => <p>{tx(paragraph, pageLang)}</p>)}
 
