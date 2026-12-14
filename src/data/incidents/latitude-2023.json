@@ -4,25 +4,41 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "high",
-  "pin": { "lat": -34.4, "lon": 139.4 },
-  "dataTypes": ["name-address", "phone", "dob", "id-document", "financial-statement"],
-  "keep": ["Latitude", "ACSC", "IDCARE", "Scamwatch", "ReportCyber", "7.9 million", "3.2 million", "53,000", "6.1 million", "5.7 million"],
+  "pin": {
+    "lat": -34.4,
+    "lon": 139.4
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "dob",
+    "id-document",
+    "financial-statement"
+  ],
+  "keep": [
+    "Latitude",
+    "ACSC",
+    "IDCARE",
+    "Scamwatch",
+    "ReportCyber",
+    "53,000"
+  ],
   "title": {
     "en": "Latitude — driver licence and passport numbers (2023)",
     "zh-hant": "Latitude — 駕駛執照及護照號碼（2023）"
   },
   "summary": {
     "en": "On 27 March 2023, Latitude said about 7.9 million Australian and New Zealand driver licence numbers were stolen, along with about 53,000 passport numbers. It also described about 6.1 million older records with some contact details. Latitude said it was working with the Australian Federal Police and the ACSC.",
-    "zh-hant": "2023年3月27日，Latitude 表示約 7.9 million 個澳洲及新西蘭駕駛執照號碼被盜，另有約 53,000 個護照號碼。它亦描述約 6.1 million 項較舊紀錄，當中有部分聯絡資料。Latitude 表示正與澳洲聯邦警察及 ACSC 合作。"
+    "zh-hant": "2023年3月27日，Latitude 表示約 7.9百萬個澳洲及新西蘭駕駛執照號碼被盜，另有約 53,000 個護照號碼。它亦描述約 6.1百萬項較舊紀錄，當中有部分聯絡資料。Latitude 表示正與澳洲聯邦警察及 ACSC 合作。"
   },
   "known": [
     {
       "en": "Latitude said about 7.9 million Australian and New Zealand driver licence numbers were stolen. It said about 3.2 million of those, which it described as 40%, had been provided in the previous 10 years. It said about 53,000 passport numbers were stolen, and that fewer than 100 customers had a monthly financial statement stolen.",
-      "zh-hant": "Latitude 表示，約 7.9 million 個澳洲及新西蘭駕駛執照號碼被盜。它說其中約 3.2 million 個（它描述為 40%）是在之前 10 年內提供的。它說約 53,000 個護照號碼被盜，少於 100 名客戶有一份月結單被盜。"
+      "zh-hant": "Latitude 表示，約 7.9百萬個澳洲及新西蘭駕駛執照號碼被盜。它說其中約 3.2百萬個（它描述為 40%）是在之前 10 年內提供的。它說約 53,000 個護照號碼被盜，少於 100 名客戶有一份月結單被盜。"
     },
     {
       "en": "Latitude said a further about 6.1 million records, dating back to at least 2005, were stolen. It said about 5.7 million of those, which it described as 94%, were provided before 2013. It said those records include some, but not all, of name, address, telephone and date of birth.",
-      "zh-hant": "Latitude 表示，另外約 6.1 million 項紀錄被盜，最早可追溯至至少 2005 年。它說其中約 5.7 million 項（它描述為 94%）是在 2013 年之前提供的。它說這些紀錄包括姓名、地址、電話及出生日期當中的一部分，但不是全部。"
+      "zh-hant": "Latitude 表示，另外約 6.1百萬項紀錄被盜，最早可追溯至至少 2005 年。它說其中約 5.7百萬項（它描述為 94%）是在 2013 年之前提供的。它說這些紀錄包括姓名、地址、電話及出生日期當中的一部分，但不是全部。"
     },
     {
       "en": "Latitude said that, to the best of its knowledge at that update, no suspicious activity had been observed in its systems since 16 March 2023. It said it would reimburse customers who choose to replace a stolen identity document. It pointed customers to IDCARE on 1800 595 160, and to ReportCyber and Scamwatch.",
@@ -31,22 +47,28 @@
   ],
   "unknown": [
     {
-      "en": "This page uses Latitude's 27 March 2023 update. It does not add later commentary that is not in the sources below. Latitude did not, in that update, publish a CVE or describe the break-in step by step.",
-      "zh-hant": "本頁使用 Latitude 在 2023年3月27日 的更新。它沒有加入下方來源以外的後來評論。在該次更新中，Latitude 沒有公布 CVE，亦沒有逐步描述入侵過程。"
+    "en": "This page uses Latitude's 27 March 2023 update. It does not add later commentary that is not in the sources below. Latitude did not, in that update, publish a CVE (a public catalogue number for a known software flaw) or describe the break-in step by step.",
+    "zh-hant": "本頁使用 Latitude 在 2023年3月27日 的更新。它沒有加入下方來源以外的後來評論。在該次更新中，Latitude 沒有公布 CVE（已知軟件漏洞的公開編號），亦沒有逐步描述入侵過程。"
     }
   ],
   "exposure": [
     {
       "level": "exposed",
-      "title": { "en": "Driver licence numbers", "zh-hant": "駕駛執照號碼" },
+      "title": {
+        "en": "Driver licence numbers",
+        "zh-hant": "駕駛執照號碼"
+      },
       "detail": {
         "en": "Latitude said about 7.9 million Australian and New Zealand licence numbers were stolen.",
-        "zh-hant": "Latitude 表示約 7.9 million 個澳洲及新西蘭執照號碼被盜。"
+        "zh-hant": "Latitude 表示約 7.9百萬個澳洲及新西蘭執照號碼被盜。"
       }
     },
     {
       "level": "exposed",
-      "title": { "en": "Passport numbers", "zh-hant": "護照號碼" },
+      "title": {
+        "en": "Passport numbers",
+        "zh-hant": "護照號碼"
+      },
       "detail": {
         "en": "Latitude said about 53,000 passport numbers were stolen.",
         "zh-hant": "Latitude 表示約 53,000 個護照號碼被盜。"
@@ -54,7 +76,10 @@
     },
     {
       "level": "partial",
-      "title": { "en": "Name, address, phone, date of birth", "zh-hant": "姓名、地址、電話、出生日期" },
+      "title": {
+        "en": "Name, address, phone, date of birth",
+        "zh-hant": "姓名、地址、電話、出生日期"
+      },
       "detail": {
         "en": "Latitude said the older records include some, but not all, of those fields.",
         "zh-hant": "Latitude 表示，較舊的紀錄包括這些欄目的一部分，但不是全部。"
@@ -62,7 +87,10 @@
     },
     {
       "level": "partial",
-      "title": { "en": "Financial statements", "zh-hant": "財務月結單" },
+      "title": {
+        "en": "Financial statements",
+        "zh-hant": "財務月結單"
+      },
       "detail": {
         "en": "Latitude said fewer than 100 customers had a monthly financial statement stolen.",
         "zh-hant": "Latitude 表示，少於 100 名客戶有一份月結單被盜。"
@@ -70,7 +98,10 @@
     },
     {
       "level": "not-reported",
-      "title": { "en": "Passwords", "zh-hant": "密碼" },
+      "title": {
+        "en": "Passwords",
+        "zh-hant": "密碼"
+      },
       "detail": {
         "en": "The 27 March 2023 update does not say passwords were stolen. Latitude said it will not contact customers to ask for a password.",
         "zh-hant": "2023年3月27日 的更新沒有說密碼被盜。Latitude 說它不會聯絡客戶索取密碼。"
@@ -83,7 +114,10 @@
   },
   "forecast": [
     {
-      "title": { "en": "Calls that know your name", "zh-hant": "知道你姓名的來電" },
+      "title": {
+        "en": "Calls that know your name",
+        "zh-hant": "知道你姓名的來電"
+      },
       "sign": {
         "en": "A caller mentions Latitude, a licence, or a replacement document, and asks for a password or a code.",
         "zh-hant": "來電者提及 Latitude、執照或補領證件，並索取密碼或驗證碼。"
@@ -96,21 +130,30 @@
   ],
   "steps": [
     {
-      "title": { "en": "Talk to the agency that issued the document", "zh-hant": "聯絡發出該證件的機構" },
+      "title": {
+        "en": "Talk to the agency that issued the document",
+        "zh-hant": "聯絡發出該證件的機構"
+      },
       "body": {
         "en": "If your driver licence or passport number was among the records Latitude described, contact that agency on a number from its website. Latitude said it would reimburse customers who choose to replace a stolen identity document.",
         "zh-hant": "如果你的駕駛執照或護照號碼在 Latitude 描述的紀錄之中，請用該機構網站上的號碼聯絡它。Latitude 說會發還選擇更換被盜身份證件的客戶的費用。"
       }
     },
     {
-      "title": { "en": "Ask for a credit ban if you are worried", "zh-hant": "如果你擔心，可以申請信貸凍結" },
+      "title": {
+        "en": "Ask for a credit ban if you are worried",
+        "zh-hant": "如果你擔心，可以申請信貸凍結"
+      },
       "body": {
         "en": "Latitude told customers they can ask a credit reporting body for a ban. Equifax and Experian both explain how. It is free. A lender may not see your report while a ban is on.",
         "zh-hant": "Latitude 告訴客戶，可以向信貸資料機構申請凍結。Equifax 及 Experian 都有說明方法。這是免費的。凍結期間，貸款機構可能看不到你的報告。"
       }
     },
     {
-      "title": { "en": "Use IDCARE, Scamwatch and ReportCyber", "zh-hant": "使用 IDCARE、Scamwatch 及 ReportCyber" },
+      "title": {
+        "en": "Use IDCARE, Scamwatch and ReportCyber",
+        "zh-hant": "使用 IDCARE、Scamwatch 及 ReportCyber"
+      },
       "body": {
         "en": "Latitude gave IDCARE's Australian number as 1800 595 160. Report scam approaches to Scamwatch. Report cybercrime at ReportCyber on cyber.gov.au.",
         "zh-hant": "Latitude 提供的 IDCARE 澳洲電話是 1800 595 160。把詐騙接觸報告給 Scamwatch。在 cyber.gov.au 的 ReportCyber 報告網絡罪案。"
@@ -119,24 +162,33 @@
   ],
   "technical": [
     {
-      "label": { "en": "Organisation", "zh-hant": "機構" },
+      "label": {
+        "en": "Organisation",
+        "zh-hant": "機構"
+      },
       "value": {
         "en": "Latitude, in its own 27 March 2023 cybercrime update.",
         "zh-hant": "Latitude，見其 2023年3月27日 的網絡犯罪更新。"
       }
     },
     {
-      "label": { "en": "Authorities Latitude named", "zh-hant": "Latitude 點名的機構" },
+      "label": {
+        "en": "Authorities Latitude named",
+        "zh-hant": "Latitude 點名的機構"
+      },
       "value": {
         "en": "Australian Federal Police and the ACSC.",
         "zh-hant": "澳洲聯邦警察及 ACSC。"
       }
     },
     {
-      "label": { "en": "CVE", "zh-hant": "CVE" },
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
       "value": {
-        "en": "The update does not give a CVE.",
-        "zh-hant": "該更新沒有提供 CVE。"
+        "en": "A CVE is a public catalogue number for a known software flaw. Latitude’s update does not give one.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。Latitude 的更新沒有提供這個編號。"
       }
     }
   ],
@@ -171,7 +223,8 @@
       "publisher": "Latitude",
       "title": "Cybercrime update, 27 March 2023",
       "url": "https://www.latitudefinancial.com.au/about-us/media-releases/cybercrime-update-27-03-2023.html",
-      "accessed": "2026-12-14"
+      "accessed": "2026-12-14",
+      "publisherZh": "消費金融公司 Latitude"
     }
   ]
 }

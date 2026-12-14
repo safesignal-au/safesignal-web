@@ -1,35 +1,57 @@
 {
   "order": 1,
   "slug": "fake-toll-sms",
-  "keep": ["Scamwatch", "Linkt"],
-  "title": { "en": "Fake toll texts", "zh-hant": "假的道路收費短訊" },
+  "keep": [
+    "Scamwatch",
+    "Linkt"
+  ],
+  "title": {
+    "en": "Fake toll texts",
+    "zh-hant": "假的道路收費短訊"
+  },
   "summary": {
     "en": "Scamwatch describes texts that pretend to be from a toll company. They say a toll is unpaid and include a link. The link is there to collect card or bank details.",
     "zh-hant": "Scamwatch 描述一些假裝來自道路收費公司的短訊。它們說有一筆收費未付，並附上連結。連結是用來收集卡或銀行資料的。"
   },
-  "tactics": ["urgency", "authority", "fear"],
-  "exampleFrom": { "en": "Toll notice", "zh-hant": "收費通知" },
+  "tactics": [
+    "urgency",
+    "authority",
+    "fear"
+  ],
+  "exampleFrom": {
+    "en": "Toll notice",
+    "zh-hant": "收費通知"
+  },
   "exampleBody": {
     "en": "Unpaid toll $6.40. Pay within 24 hours to avoid a late fee: https://toll-pay.example/pay",
     "zh-hant": "未付道路收費 $6.40。請在 24 小時內付款，以免遲付費用：https://toll-pay.example/pay"
   },
   "flags": [
     {
-      "title": { "en": "A deadline", "zh-hant": "一個期限" },
+      "title": {
+        "en": "A deadline",
+        "zh-hant": "一個期限"
+      },
       "body": {
         "en": "The 24 hours is there to stop you checking. Scamwatch says this kind of message is written so you act before you look it up.",
         "zh-hant": "24 小時是為了阻止你先去核對。Scamwatch 說，這類訊息是寫來讓你在查找之前就行動。"
       }
     },
     {
-      "title": { "en": "A link that is not the toll company", "zh-hant": "不是收費公司的連結" },
+      "title": {
+        "en": "A link that is not the toll company",
+        "zh-hant": "不是收費公司的連結"
+      },
       "body": {
         "en": "The real Linkt site is linkt.com.au. In the example, the site is toll-pay.example. The word before .example is not the company.",
         "zh-hant": "真正的 Linkt 網站是 linkt.com.au。在例子裡，網站是 toll-pay.example。.example 前面的字不是該公司。"
       }
     },
     {
-      "title": { "en": "A payment inside the text", "zh-hant": "短訊裡就要付款" },
+      "title": {
+        "en": "A payment inside the text",
+        "zh-hant": "短訊裡就要付款"
+      },
       "body": {
         "en": "Scamwatch says the link asks for credit card or bank details, which can then be used for payments you did not make.",
         "zh-hant": "Scamwatch 說，連結會索取信用卡或銀行資料，之後可以用來做你沒有授權的付款。"
@@ -38,14 +60,20 @@
   ],
   "how": [
     {
-      "title": { "en": "Authority and a small amount", "zh-hant": "權威，加上一個小金額" },
+      "title": {
+        "en": "Authority and a small amount",
+        "zh-hant": "權威，加上一個小金額"
+      },
       "body": {
         "en": "A toll brand is familiar. A few dollars feels too small to argue about. Scamwatch says the goal is the card or bank details, not the toll.",
         "zh-hant": "道路收費的牌子很常見。幾塊錢會令人覺得不值得爭拗。Scamwatch 說，目標是卡或銀行資料，不是那筆收費。"
       }
     },
     {
-      "title": { "en": "The name at the top of the text", "zh-hant": "短訊頂部的名稱" },
+      "title": {
+        "en": "The name at the top of the text",
+        "zh-hant": "短訊頂部的名稱"
+      },
       "body": {
         "en": "Scamwatch says a message can be made to look like it comes from a business you use. A sender name is not proof.",
         "zh-hant": "Scamwatch 說，訊息可以被做成看起來像你常用的公司發出。發送者名稱不是證據。"
@@ -54,21 +82,30 @@
   ],
   "actions": [
     {
-      "title": { "en": "Do not tap the link", "zh-hant": "不要點擊連結" },
+      "title": {
+        "en": "Do not tap the link",
+        "zh-hant": "不要點擊連結"
+      },
       "body": {
         "en": "Open your toll account by typing the address yourself, such as linkt.com.au, or use the official app.",
         "zh-hant": "自己輸入網址打開收費帳戶，例如 linkt.com.au，或使用官方應用程式。"
       }
     },
     {
-      "title": { "en": "If you entered card details", "zh-hant": "如果你已輸入卡資料" },
+      "title": {
+        "en": "If you entered card details",
+        "zh-hant": "如果你已輸入卡資料"
+      },
       "body": {
         "en": "Call your bank on the number on the card. Ask them to stop the card. Then report the text to Scamwatch.",
         "zh-hant": "用卡上的號碼致電你的銀行。請他們停用該卡。然後把短訊報告給 Scamwatch。"
       }
     },
     {
-      "title": { "en": "Keep a copy for yourself", "zh-hant": "為自己留一份副本" },
+      "title": {
+        "en": "Keep a copy for yourself",
+        "zh-hant": "為自己留一份副本"
+      },
       "body": {
         "en": "A screenshot on your phone is enough. Do not send the screenshot to this website. We cannot receive it.",
         "zh-hant": "在你的電話留一張截圖就夠。不要把截圖寄來這個網站。我們收不到。"
@@ -81,7 +118,8 @@
       "publisher": "Scamwatch",
       "title": "Phishing scams — toll road scams",
       "url": "https://www.scamwatch.gov.au/types-of-scams/phishing-scams",
-      "accessed": "2026-12-14"
+      "accessed": "2026-12-14",
+      "publisherZh": "澳洲競爭及消費者委員會的詐騙資訊網站"
     }
   ]
 }

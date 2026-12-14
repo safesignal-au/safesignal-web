@@ -15,5 +15,6 @@
   { "url": "https://moneysmart.gov.au/financial-scams/investment-scams", "note": "Moneysmart page linked from Scamwatch investment scams" },
   { "url": "https://www.cyber.gov.au/report-and-recover/report", "note": "ReportCyber URL linked from the current Scamwatch investment page" },
   { "url": "https://www.cyber.gov.au/protect-yourself/resources-protect-yourself/personal-cyber-security-guides/protect-yourself-multi-factor-authentication", "note": "MFA guide linked from the current Scamwatch takeover page" },
-  { "url": "https://www.cyber.gov.au/sites/default/files/2026-10/Annual%20Cyber%20Threat%20Report%202025-26.pdf", "note": "ASD Annual Cyber Threat Report 2025-26, hotline 1300 292 371" }
+  { "url": "https://www.cyber.gov.au/sites/default/files/2026-10/Annual%20Cyber%20Threat%20Report%202025-26.pdf", "note": "ASD Annual Cyber Threat Report 2025-26, hotline 1300 292 371" },
+  { "url": "https://www.creditsmart.org.au/otherhelpfulservices/credit-reporting-bodies/changes-to-the-experian-and-illion-credit-reporting-bodies", "note": "CreditSmart: illion and Experian one CRB from 1 April 2026" }
 ]

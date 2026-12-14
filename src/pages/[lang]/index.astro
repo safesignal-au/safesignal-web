@@ -13,9 +13,7 @@ const alert = latestHighRisk();
 
 <Base lang={lang} title={t(lang, 'home.title')} description={t(lang, 'home.lede')} section="home">
   <div class="wrap">
-    <p class="kicker">{t(lang, 'home.kicker')}</p>
-    <h1>{t(lang, 'home.title')}</h1>
-    <p class="lede">{t(lang, 'home.lede')}</p>
+    <h1 class="visually-hidden">{t(lang, 'home.title')}</h1>
     <div class="home-grid stack">
       <article class="card feature">
         <p class="kicker">{t(lang, 'home.latest')}</p>
@@ -31,9 +29,7 @@ const alert = latestHighRisk();
         <h2>{t(lang, 'home.scammedTitle')}</h2>
         <p>{t(lang, 'home.scammedBody')}</p>
         <a class="button" href={`/${lang}/protect/during/`}>{t(lang, 'home.scammedCta')}</a>
-        <a class="button secondary" href={`/${lang}/protect/after/`}>{t(lang, 'home.afterLink')}</a>
       </aside>
     </div>
-    <p class="dim spaced">{t(lang, 'footer.emergency')}</p>
   </div>
 </Base>

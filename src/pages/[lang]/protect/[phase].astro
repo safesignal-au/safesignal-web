@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import Sources from '../../../components/Sources.astro';
 import { isLang, languages, protect, protectPhases, t, tx } from '../../../lib/site';
 
 export function getStaticPaths() {
@@ -47,6 +48,7 @@ const page = protect[phase as keyof typeof protect];
         </section>
       ))
     }
+    <Sources lang={lang} sources={page.sources} />
     <p class="spaced"><strong>{t(lang, 'footer.emergency')}</strong></p>
   </div>
 </Base>

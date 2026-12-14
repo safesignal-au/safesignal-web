@@ -11,11 +11,11 @@
     },
     "sections": [
       {
-        "title": { "en": "A second step when you sign in", "zh-hant": "登入時的第二步" },
+        "title": { "en": "A second sign-in step", "zh-hant": "登入的第二步" },
         "paragraphs": [
           {
-            "en": "Multi-factor authentication means a password is not enough on its own. The service also asks for something you have, such as a prompt in an app or a code. Scamwatch points people to the Australian Cyber Security Centre guide for this.",
-            "zh-hant": "Multi-factor authentication 的意思是，單靠密碼不足夠。服務還會要求你擁有的東西，例如應用程式裡的提示或一個驗證碼。Scamwatch 指引人查看澳洲網絡安全中心的這份指南。"
+            "en": "A second sign-in step (sometimes called two-step or multi-factor login) means a password is not enough on its own. The service also asks for something you have, such as a prompt in an app or a code. Scamwatch points people to the Australian Cyber Security Centre guide for this.",
+            "zh-hant": "第二步登入（有時叫做兩步登入或多重身份驗證）的意思是，單靠密碼不足夠。服務還會要求你擁有的東西，例如應用程式裡的提示或一個驗證碼。Scamwatch 指引人查看澳洲網絡安全中心的這份指南。"
           },
           {
             "en": "Turn it on for email, banking, and myGov if those services offer it. The code is for a login you started. Do not read a code out to someone who called you.",
@@ -24,22 +24,22 @@
         ],
         "links": [
           {
-            "label": { "en": "ACSC guide to multi-factor authentication", "zh-hant": "ACSC 的 multi-factor authentication 指南" },
+            "label": { "en": "ACSC guide to a second sign-in step", "zh-hant": "ACSC 的第二步登入指南" },
             "url": "https://www.cyber.gov.au/protect-yourself/resources-protect-yourself/personal-cyber-security-guides/protect-yourself-multi-factor-authentication"
           }
         ]
       },
       {
-        "title": { "en": "A passphrase you can remember", "zh-hant": "一句你記得住的 passphrase" },
+        "title": { "en": "A password made of a few words", "zh-hant": "由幾個詞組成的密碼" },
         "paragraphs": [
           {
-            "en": "Scamwatch says to choose passwords or passphrases that other people would find hard to guess, and to update them. A passphrase is a few ordinary words in a row. Use a different one for email and for banking. Do not reuse the one you use for a parcel account.",
-            "zh-hant": "Scamwatch 說，要選擇別人難以猜到的密碼或 passphrase，並更新它們。Passphrase 是一連串普通的詞。電郵和銀行要用不同的一句。不要再用你在包裹帳戶用的那句。"
+            "en": "A passphrase is a password made of a few ordinary words you can remember. Scamwatch says to choose one that other people would find hard to guess, and to use a different one for email and for banking.",
+            "zh-hant": "密碼短語就是由幾個日常詞語組成、你記得住的密碼。Scamwatch 說，要選一句別人難以猜到的，電郵和銀行各用不同的一句。"
           }
         ],
         "links": [
           {
-            "label": { "en": "Scamwatch on passwords and passphrases", "zh-hant": "Scamwatch 關於密碼及 passphrase" },
+            "label": { "en": "Scamwatch on passwords and passphrases", "zh-hant": "Scamwatch 關於密碼及密碼短語" },
             "url": "https://www.scamwatch.gov.au/types-of-scams/account-or-identity-takeover-scams"
           }
         ]
@@ -97,6 +97,40 @@
           }
         ]
       }
+    ],
+    "sources": [
+      {
+        "tier": 1,
+        "publisher": "Australian Cyber Security Centre",
+        "publisherZh": "澳洲網絡安全中心",
+        "title": "Protect yourself: multi-factor authentication",
+        "url": "https://www.cyber.gov.au/protect-yourself/resources-protect-yourself/personal-cyber-security-guides/protect-yourself-multi-factor-authentication",
+        "accessed": "2026-12-14"
+      },
+      {
+        "tier": 1,
+        "publisher": "Scamwatch",
+        "publisherZh": "澳洲競爭及消費者委員會的詐騙資訊網站",
+        "title": "Account or identity takeover scams",
+        "url": "https://www.scamwatch.gov.au/types-of-scams/account-or-identity-takeover-scams",
+        "accessed": "2026-12-14"
+      },
+      {
+        "tier": 1,
+        "publisher": "Scamwatch",
+        "publisherZh": "澳洲競爭及消費者委員會的詐騙資訊網站",
+        "title": "Phishing scams",
+        "url": "https://www.scamwatch.gov.au/types-of-scams/phishing-scams",
+        "accessed": "2026-12-14"
+      },
+      {
+        "tier": 1,
+        "publisher": "Scamwatch",
+        "publisherZh": "澳洲競爭及消費者委員會的詐騙資訊網站",
+        "title": "ACCC warning of suspicious messages as Hi Mum scams spike",
+        "url": "https://www.scamwatch.gov.au/about-us/news-and-alerts/accc-warning-of-suspicious-messages-as-%E2%80%9Chi-mum%E2%80%9D-scams-spike",
+        "accessed": "2026-12-14"
+      }
     ]
   },
   "during": {
@@ -144,7 +178,7 @@
         "paragraphs": [
           {
             "en": "ReportCyber, at cyber.gov.au, is the national place to report cybercrime. Scamwatch's investment page links to it. Reports are passed to the police agency for your state or territory. You can also call the Australian Cyber Security Hotline on 1300 292 371. The ASD's Annual Cyber Threat Report 2025–26 gives that number as 1300 CYBER1.",
-            "zh-hant": "ReportCyber（cyber.gov.au）是報告網絡罪案的全國渠道。Scamwatch 的投資頁有連結到它。報告會轉交你所在州或領地的警方。你也可以致電澳洲網絡安全熱線 1300 292 371。ASD 的 Annual Cyber Threat Report 2025–26 把這個號碼寫成 1300 CYBER1。"
+            "zh-hant": "ReportCyber（cyber.gov.au）是報告網絡罪案的全國渠道。Scamwatch 的投資頁有連結到它。報告會轉交你所在州或領地的警方。你也可以致電澳洲網絡安全熱線 1300 292 371。澳洲信號局的 2025–26 年度網絡威脅報告把這個號碼寫成 1300 CYBER1。"
           },
           {
             "en": "Scamwatch collects reports so patterns can be seen. It does not replace the bank, and it does not replace ReportCyber. If you are in danger, or a crime is happening now, call 000.",
@@ -161,10 +195,36 @@
             "url": "https://www.scamwatch.gov.au/report-a-scam"
           },
           {
-            "label": { "en": "ASD Annual Cyber Threat Report 2025–26 (hotline)", "zh-hant": "ASD Annual Cyber Threat Report 2025–26（熱線）" },
+            "label": { "en": "ASD Annual Cyber Threat Report 2025–26 (hotline)", "zh-hant": "澳洲信號局年度網絡威脅報告（熱線）" },
             "url": "https://www.cyber.gov.au/sites/default/files/2026-10/Annual%20Cyber%20Threat%20Report%202025-26.pdf"
           }
         ]
+      }
+    ],
+    "sources": [
+      {
+        "tier": 1,
+        "publisher": "Australian Cyber Security Centre",
+        "publisherZh": "澳洲網絡安全中心",
+        "title": "Report a cybercrime (ReportCyber)",
+        "url": "https://www.cyber.gov.au/report-and-recover/report",
+        "accessed": "2026-12-14"
+      },
+      {
+        "tier": 1,
+        "publisher": "Scamwatch",
+        "publisherZh": "澳洲競爭及消費者委員會的詐騙資訊網站",
+        "title": "Report a scam",
+        "url": "https://www.scamwatch.gov.au/report-a-scam",
+        "accessed": "2026-12-14"
+      },
+      {
+        "tier": 1,
+        "publisher": "Australian Signals Directorate",
+        "publisherZh": "澳洲信號局",
+        "title": "Annual Cyber Threat Report 2025–26",
+        "url": "https://www.cyber.gov.au/sites/default/files/2026-10/Annual%20Cyber%20Threat%20Report%202025-26.pdf",
+        "accessed": "2026-12-14"
       }
     ]
   },
@@ -197,8 +257,8 @@
             "zh-hant": "信貸凍結是要求信貸資料機構在一段時間內不向貸款機構提供你的信貸報告。Equifax 說，首段時期是 21 日，你可以申請延長最多 12 個月。它說至少在凍結結束前 5 日提出。Experian 說，首段時期是 21 日，延長是 12 個月，延長次數沒有上限，而且免費。Experian 請你在凍結結束前 10 日聯絡他們。"
           },
           {
-            "en": "Experian's ban page says illion is now part of Experian. illion.com.au opens Experian's website. That page also says a ban request can be shared with Equifax. Place a ban with Equifax and with Experian, and ask them to pass it on. While a ban is on, a lender may not see your report, so tell them if you are applying for credit yourself.",
-            "zh-hant": "Experian 的凍結頁說，illion 現已屬於 Experian。illion.com.au 會打開 Experian 的網站。該頁亦說，凍結申請可以轉交 Equifax。請向 Equifax 及 Experian 各申請一次，並請他們轉交。凍結期間，貸款機構可能看不到你的報告，所以如果你自己申請信貸，要告訴他們。"
+            "en": "CreditSmart says that from 1 April 2026 there are two credit reporting bodies, and illion and Experian operate as a single Experian body. From that date, an Experian credit report includes the information previously held by illion and by Experian. Place a ban with Experian and with Equifax. CreditSmart says a ban placed only on the old Experian report before 1 April 2026 is probably on a report lenders no longer use, so place a new ban if you still need one. While a ban is on, a lender may not see your report, so tell them if you are applying for credit yourself.",
+            "zh-hant": "CreditSmart 說，由 2026年4月1日 起，信貸資料機構只剩兩家，illion 與 Experian 合併為單一的 Experian。由該日起，Experian 的信貸報告包含原先由 illion 及 Experian 持有的資料。請向 Experian 及 Equifax 申請凍結。CreditSmart 說，如果凍結只在 2026年4月1日 之前放在舊的 Experian 報告上，貸款機構很可能已不再使用那份報告，所以如果你仍然需要，請重新申請。凍結期間，貸款機構可能看不到你的報告，所以如果你自己申請信貸，要告訴他們。"
           }
         ],
         "links": [
@@ -213,6 +273,10 @@
           {
             "label": { "en": "Experian: place, extend or lift a ban", "zh-hant": "Experian：申請、延長或解除凍結" },
             "url": "https://www.experian.com.au/consumer/request-a-ban"
+          },
+          {
+            "label": { "en": "CreditSmart: Experian and illion from 1 April 2026", "zh-hant": "CreditSmart：2026年4月1日起的 Experian 與 illion" },
+            "url": "https://www.creditsmart.org.au/otherhelpfulservices/credit-reporting-bodies/changes-to-the-experian-and-illion-credit-reporting-bodies"
           }
         ]
       },
@@ -272,6 +336,80 @@
             "url": "https://haveibeenpwned.com/"
           }
         ]
+      }
+    ],
+    "sources": [
+      {
+        "tier": 1,
+        "publisher": "Equifax",
+        "publisherZh": "信貸資料機構 Equifax",
+        "title": "Credit report ban",
+        "url": "https://www.equifax.com.au/personal/help-centre/credit-report-ban",
+        "accessed": "2026-12-14"
+      },
+      {
+        "tier": 1,
+        "publisher": "Equifax",
+        "publisherZh": "信貸資料機構 Equifax",
+        "title": "Ban my Equifax credit report",
+        "url": "https://www.equifax.com.au/ban",
+        "accessed": "2026-12-14"
+      },
+      {
+        "tier": 1,
+        "publisher": "Experian",
+        "publisherZh": "信貸資料機構 Experian",
+        "title": "Place, extend or lift a ban on your credit report",
+        "url": "https://www.experian.com.au/consumer/request-a-ban",
+        "accessed": "2026-12-14"
+      },
+      {
+        "tier": 1,
+        "publisher": "CreditSmart",
+        "publisherZh": "澳洲信貸業界的公眾教育網站",
+        "title": "Changes to the Experian and illion credit reporting bodies",
+        "url": "https://www.creditsmart.org.au/otherhelpfulservices/credit-reporting-bodies/changes-to-the-experian-and-illion-credit-reporting-bodies",
+        "accessed": "2026-12-14"
+      },
+      {
+        "tier": 1,
+        "publisher": "IDCARE",
+        "publisherZh": "全國身份及網絡支援服務",
+        "title": "IDCARE",
+        "url": "https://www.idcare.org/",
+        "accessed": "2026-12-14"
+      },
+      {
+        "tier": 1,
+        "publisher": "Australian Cyber Security Centre",
+        "publisherZh": "澳洲網絡安全中心",
+        "title": "Report a cybercrime (ReportCyber)",
+        "url": "https://www.cyber.gov.au/report-and-recover/report",
+        "accessed": "2026-12-14"
+      },
+      {
+        "tier": 1,
+        "publisher": "Scamwatch",
+        "publisherZh": "澳洲競爭及消費者委員會的詐騙資訊網站",
+        "title": "Report a scam",
+        "url": "https://www.scamwatch.gov.au/report-a-scam",
+        "accessed": "2026-12-14"
+      },
+      {
+        "tier": 1,
+        "publisher": "OAIC",
+        "publisherZh": "澳洲資訊專員辦公室",
+        "title": "Act quickly if you're affected by a data breach",
+        "url": "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/act-quickly-if-youre-affected-by-a-data-breach",
+        "accessed": "2026-12-14"
+      },
+      {
+        "tier": 1,
+        "publisher": "Have I Been Pwned",
+        "publisherZh": "用電郵地址查公開資料外洩的網站",
+        "title": "Have I Been Pwned",
+        "url": "https://haveibeenpwned.com/",
+        "accessed": "2026-12-14"
       }
     ]
   }

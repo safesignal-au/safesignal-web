@@ -58,11 +58,19 @@ function figures(text) {
   return [...text.matchAll(/\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+\.\d+|\d{2,}/g)].map((match) => match[0]);
 }
 
+function collectLang(value, lang, bucket) {
+  if (!value || typeof value !== 'object') return;
+  if (typeof value[lang] === 'string') bucket.push(value[lang]);
+  for (const child of Object.values(value)) {
+    if (child && typeof child === 'object') collectLang(child, lang, bucket);
+  }
+}
+
 function assertLangPair(doc, label) {
   const en = [];
   const zh = [];
-  walkStrings(doc, 'en', en);
-  walkStrings(doc, 'zh-hant', zh);
+  collectLang(doc, 'en', en);
+  collectLang(doc, 'zh-hant', zh);
   const zhText = zh.join('\n');
   const enText = en.join('\n');
   if (/[\u4e00-\u9fff]/.test(enText)) {
@@ -92,6 +100,7 @@ function assertSources(sources, label) {
       if (!source[field]) fail(`${label}: source missing ${field}`);
     }
     if (![1, 2].includes(source.tier)) fail(`${label}: source tier must be 1 or 2`);
+    if (!source.publisherZh || !source.publisherZh.trim()) fail(`${label}: source needs a Chinese publisher description`);
     if (source.tier === 1) tier1 += 1;
     if (source.tier === 2) tier2 += 1;
     if (!/^https:\/\//.test(source.url ?? '')) fail(`${label}: source URL must be https`);

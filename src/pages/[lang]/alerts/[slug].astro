@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import Sources from '../../../components/Sources.astro';
 import { formatDate, incidents, isLang, languages, t, tx, type Lang } from '../../../lib/site';
 
 export function getStaticPaths() {
@@ -119,18 +120,7 @@ const levelClass: Record<string, string> = {
       ))}
     </ul>
 
-    <h2>{t(pageLang, 'common.sources')}</h2>
-    <ul class="sources">
-      {
-        item.sources.map((source) => (
-          <li>
-            <div class="tier">{source.tier === 1 ? t(pageLang, 'common.tier1') : t(pageLang, 'common.tier2')}</div>
-            <a href={source.url}>{source.publisher}: {source.title}</a>
-            <div class="dim">{t(pageLang, 'common.accessed')} {formatDate(source.accessed, pageLang)}</div>
-          </li>
-        ))
-      }
-    </ul>
+    <Sources lang={pageLang} sources={item.sources} />
     <p class="spaced"><a href={`/${pageLang}/corrections/`}>{t(pageLang, 'common.correction')}</a></p>
   </div>
 </Base>

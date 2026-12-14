@@ -4,16 +4,31 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "high",
-  "pin": { "lat": -27.4, "lon": 152.6 },
-  "dataTypes": ["name-address", "email", "phone", "dob", "id-document", "health"],
-  "keep": ["Medibank", "ahm", "OAIC", "9.7 million", "Medicare"],
+  "pin": {
+    "lat": -27.4,
+    "lon": 152.6
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "id-document",
+    "health"
+  ],
+  "keep": [
+    "Medibank",
+    "ahm",
+    "OAIC",
+    "Medicare"
+  ],
   "title": {
     "en": "Medibank — customer and health claims information (2022)",
     "zh-hant": "Medibank — 客戶及健康索償資料（2022）"
   },
   "summary": {
     "en": "Medibank notified the OAIC on 25 October 2022 about a cyber attack that accessed personal information of current and former customers, including its ahm brand. The Information Commissioner has filed a Federal Court case alleging serious interference with the privacy of 9.7 million Australians. That is an allegation, not a finding on this page.",
-    "zh-hant": "Medibank 在 2022年10月25日 就一次網絡攻擊通知 OAIC。攻擊存取了現有及前任客戶的個人資料，包括其 ahm 品牌。資訊專員已向聯邦法院提出訴訟，指控嚴重干預 9.7 million 名澳洲人的私隱。這是指控，不是本頁上的判決。"
+    "zh-hant": "Medibank 在 2022年10月25日 就一次網絡攻擊通知 OAIC。攻擊存取了現有及前任客戶的個人資料，包括其 ahm 品牌。資訊專員已向聯邦法院提出訴訟，指控嚴重干預 9.7百萬名澳洲人的私隱。這是指控，不是本頁上的判決。"
   },
   "known": [
     {
@@ -34,7 +49,10 @@
   "exposure": [
     {
       "level": "exposed",
-      "title": { "en": "Contact details", "zh-hant": "聯絡資料" },
+      "title": {
+        "en": "Contact details",
+        "zh-hant": "聯絡資料"
+      },
       "detail": {
         "en": "The OAIC summary lists names, addresses, email addresses and phone numbers.",
         "zh-hant": "OAIC 摘要列出姓名、地址、電郵地址及電話號碼。"
@@ -42,7 +60,10 @@
     },
     {
       "level": "exposed",
-      "title": { "en": "Medicare and visa details", "zh-hant": "Medicare 及簽證資料" },
+      "title": {
+        "en": "Medicare and visa details",
+        "zh-hant": "Medicare 及簽證資料"
+      },
       "detail": {
         "en": "The OAIC summary lists Medicare numbers and visa details among information it says was released online.",
         "zh-hant": "OAIC 摘要把 Medicare 號碼及簽證資料列在它說已在網上公開的資料之中。"
@@ -50,7 +71,10 @@
     },
     {
       "level": "exposed",
-      "title": { "en": "Health claims", "zh-hant": "健康索償" },
+      "title": {
+        "en": "Health claims",
+        "zh-hant": "健康索償"
+      },
       "detail": {
         "en": "The OAIC summary says health claims data was released, including treatment dates and procedure codes. No person's diagnosis is repeated here.",
         "zh-hant": "OAIC 摘要指健康索償資料被公開，包括治療日期及程序代碼。這裡不會複述任何人的診斷。"
@@ -58,7 +82,10 @@
     },
     {
       "level": "not-reported",
-      "title": { "en": "Passwords and card numbers", "zh-hant": "密碼及卡號" },
+      "title": {
+        "en": "Passwords and card numbers",
+        "zh-hant": "密碼及卡號"
+      },
       "detail": {
         "en": "The OAIC summary we used does not list account passwords or payment card numbers. We do not mark them safe, because the summary simply does not mention them.",
         "zh-hant": "我們採用的 OAIC 摘要沒有列出帳戶密碼或付款卡號。我們不把它們標成安全，因為摘要只是沒有提及。"
@@ -71,7 +98,10 @@
   },
   "forecast": [
     {
-      "title": { "en": "Calls about a claim or a refund", "zh-hant": "關於索償或退款的來電" },
+      "title": {
+        "en": "Calls about a claim or a refund",
+        "zh-hant": "關於索償或退款的來電"
+      },
       "sign": {
         "en": "Someone talks about a health claim, Medicare, or a refund, and asks you to read out a code.",
         "zh-hant": "有人談及健康索償、Medicare 或退款，並叫你讀出驗證碼。"
@@ -84,21 +114,30 @@
   ],
   "steps": [
     {
-      "title": { "en": "Use Medibank's own number", "zh-hant": "使用 Medibank 自己的號碼" },
+      "title": {
+        "en": "Use Medibank's own number",
+        "zh-hant": "使用 Medibank 自己的號碼"
+      },
       "body": {
         "en": "If a call or text is about your cover, hang up and use the number on your Medibank or ahm card, or look up medibank.com.au.",
         "zh-hant": "如果來電或短訊是關於你的保險，請掛線，然後用 Medibank 或 ahm 卡上的號碼，或自己查找 medibank.com.au。"
       }
     },
     {
-      "title": { "en": "Contact Medicare if your number was involved", "zh-hant": "如果號碼涉及在內，聯絡 Medicare" },
+      "title": {
+        "en": "Contact Medicare if your number was involved",
+        "zh-hant": "如果號碼涉及在內，聯絡 Medicare"
+      },
       "body": {
         "en": "If your notice said a Medicare number was involved, contact Services Australia using a number on its website, not a number from a text.",
         "zh-hant": "如果你的通知說 Medicare 號碼涉及在內，請用 Services Australia 網站上的號碼聯絡它，不要用短訊裡的號碼。"
       }
     },
     {
-      "title": { "en": "Ask IDCARE if you are worried", "zh-hant": "如果你擔心，可以問 IDCARE" },
+      "title": {
+        "en": "Ask IDCARE if you are worried",
+        "zh-hant": "如果你擔心，可以問 IDCARE"
+      },
       "body": {
         "en": "IDCARE offers free guidance on 1800 595 160. Report scam approaches to Scamwatch. This page is not medical advice.",
         "zh-hant": "IDCARE 提供免費指導，電話 1800 595 160。把詐騙接觸報告給 Scamwatch。本頁不是醫療意見。"
@@ -107,21 +146,33 @@
   ],
   "technical": [
     {
-      "label": { "en": "Organisation", "zh-hant": "機構" },
+      "label": {
+        "en": "Organisation",
+        "zh-hant": "機構"
+      },
       "value": {
         "en": "Medibank Private Limited, including the ahm brand, as named by the OAIC.",
         "zh-hant": "Medibank Private Limited，包括 ahm 品牌，按 OAIC 所點名。"
       }
     },
     {
-      "label": { "en": "Notified to the OAIC", "zh-hant": "通知 OAIC 的日期" },
-      "value": { "en": "25 October 2022.", "zh-hant": "2022年10月25日。" }
+      "label": {
+        "en": "Notified to the OAIC",
+        "zh-hant": "通知 OAIC 的日期"
+      },
+      "value": {
+        "en": "25 October 2022.",
+        "zh-hant": "2022年10月25日。"
+      }
     },
     {
-      "label": { "en": "CVE", "zh-hant": "CVE" },
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
       "value": {
-        "en": "The OAIC notices used here do not give a CVE.",
-        "zh-hant": "這裡採用的 OAIC 公告沒有提供 CVE。"
+        "en": "A CVE is a public catalogue number for a known software flaw. The OAIC notices used here do not give one.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。這裡採用的 OAIC 公告沒有提供這個編號。"
       }
     }
   ],
@@ -156,14 +207,16 @@
       "publisher": "OAIC",
       "title": "OAIC takes civil penalty action against Medibank",
       "url": "https://www.oaic.gov.au/news/media-centre/oaic-takes-civil-penalty-action-against-medibank",
-      "accessed": "2026-12-14"
+      "accessed": "2026-12-14",
+      "publisherZh": "澳洲資訊專員辦公室"
     },
     {
       "tier": 1,
       "publisher": "OAIC",
       "title": "Medibank civil penalty action overview",
       "url": "https://www.oaic.gov.au/__data/assets/pdf_file/0029/228980/Medibank-civil-penalty-action-overview-infographic.pdf",
-      "accessed": "2026-12-14"
+      "accessed": "2026-12-14",
+      "publisherZh": "澳洲資訊專員辦公室"
     }
   ]
 }

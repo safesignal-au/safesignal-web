@@ -15,6 +15,7 @@ export interface Bilingual {
 export interface Source {
   tier: 1 | 2;
   publisher: string;
+  publisherZh: string;
   title: string;
   url: string;
   accessed: string;

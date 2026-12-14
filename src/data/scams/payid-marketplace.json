@@ -1,35 +1,58 @@
 {
   "order": 5,
   "slug": "payid-marketplace",
-  "keep": ["Scamwatch", "PayID", "58.7%"],
-  "title": { "en": "PayID and marketplace payments", "zh-hant": "PayID 及買賣平台付款" },
+  "keep": [
+    "Scamwatch",
+    "PayID",
+    "58.7%"
+  ],
+  "title": {
+    "en": "PayID and marketplace payments",
+    "zh-hant": "PayID 及買賣平台付款"
+  },
   "summary": {
     "en": "Scamwatch says buying and selling scams were 58.7% of its reports that involved a loss in the first nine months of 2026. Sellers are told a buyer has paid, then sent to a link to “receive” the money. Shoppers are asked to pay in unusual ways, including more than one PayID.",
     "zh-hant": "Scamwatch 說，在 2026 年首九個月，涉及損失的報告中有 58.7% 是買賣詐騙。賣家被通知買家已付款，然後被帶到一個連結去「收取」款項。購物的人則被要求用異常方式付款，包括多於一個 PayID。"
   },
-  "tactics": ["urgency", "reward", "familiarity"],
-  "exampleFrom": { "en": "Buyer", "zh-hant": "買家" },
+  "tactics": [
+    "urgency",
+    "reward",
+    "familiarity"
+  ],
+  "exampleFrom": {
+    "en": "Buyer",
+    "zh-hant": "買家"
+  },
   "exampleBody": {
     "en": "Your item sold. To release the PayID payment, confirm your account: https://pay-receive.example/v",
     "zh-hant": "你的物品已售出。要發放 PayID 付款，請確認帳戶：https://pay-receive.example/v"
   },
   "flags": [
     {
-      "title": { "en": "You must open a link to be paid", "zh-hant": "你必須打開連結才能收款" },
+      "title": {
+        "en": "You must open a link to be paid",
+        "zh-hant": "你必須打開連結才能收款"
+      },
       "body": {
         "en": "Scamwatch's November 2026 update says those links led to pages that asked for banking credentials, security codes or identity documents.",
         "zh-hant": "Scamwatch 在 2026年11月 的更新說，那些連結通往索取銀行登入資料、安全碼或身份證件的頁面。"
       }
     },
     {
-      "title": { "en": "An up-front PayID payment", "zh-hant": "事先的 PayID 付款" },
+      "title": {
+        "en": "An up-front PayID payment",
+        "zh-hant": "事先的 PayID 付款"
+      },
       "body": {
         "en": "Scamwatch has warned against arrangements that ask for up-front payment by PayID, bank transfer or cryptocurrency. Receiving money should not start with you sending money.",
         "zh-hant": "Scamwatch 曾警告，不要接受要求先用 PayID、銀行轉帳或加密貨幣付款的安排。收款不應該由你先匯錢開始。"
       }
     },
     {
-      "title": { "en": "The page is not the marketplace", "zh-hant": "那個頁面不是買賣平台" },
+      "title": {
+        "en": "The page is not the marketplace",
+        "zh-hant": "那個頁面不是買賣平台"
+      },
       "body": {
         "en": "pay-receive.example is not the site where you listed the item. Go back to the app you normally use, without the link.",
         "zh-hant": "pay-receive.example 不是你刊登物品的網站。不要用那個連結，回到你平時使用的應用程式。"
@@ -38,7 +61,10 @@
   ],
   "how": [
     {
-      "title": { "en": "A sale you hope is real", "zh-hant": "一宗你希望是真的交易" },
+      "title": {
+        "en": "A sale you hope is real",
+        "zh-hant": "一宗你希望是真的交易"
+      },
       "body": {
         "en": "The message arrives when you are waiting for a buyer. Scamwatch says familiar branding and a chat that looks like the marketplace make the link feel like the last step of a normal sale.",
         "zh-hant": "訊息在你等待買家時出現。Scamwatch 說，熟悉的牌子，以及看起來像買賣平台的對話，會令連結好像是正常交易的最後一步。"
@@ -47,21 +73,30 @@
   ],
   "actions": [
     {
-      "title": { "en": "Stay inside the app you opened yourself", "zh-hant": "留在你自己打開的應用程式" },
+      "title": {
+        "en": "Stay inside the app you opened yourself",
+        "zh-hant": "留在你自己打開的應用程式"
+      },
       "body": {
         "en": "Check the sale there. Do not move to a link from a message to “verify” or to receive PayID money.",
         "zh-hant": "在那裡查看交易。不要為了「驗證」或收取 PayID 款項而前往訊息裡的連結。"
       }
     },
     {
-      "title": { "en": "If you entered a code or a password", "zh-hant": "如果你已輸入驗證碼或密碼" },
+      "title": {
+        "en": "If you entered a code or a password",
+        "zh-hant": "如果你已輸入驗證碼或密碼"
+      },
       "body": {
         "en": "Call your bank on the number on your card. Change the marketplace password from the real app. Tell Scamwatch.",
         "zh-hant": "用卡上的號碼致電你的銀行。在真正的應用程式更改買賣平台的密碼。告訴 Scamwatch。"
       }
     },
     {
-      "title": { "en": "Buying something", "zh-hant": "買東西的時候" },
+      "title": {
+        "en": "Buying something",
+        "zh-hant": "買東西的時候"
+      },
       "body": {
         "en": "Scamwatch says to pause on large discounts and pressure to pay immediately. Look up the seller away from the advertisement.",
         "zh-hant": "Scamwatch 說，遇到大幅折扣和催你立即付款時，先停一停。在廣告以外查找賣家。"
@@ -74,21 +109,24 @@
       "publisher": "Scamwatch",
       "title": "Media update: When the shopfront is a scam",
       "url": "https://www.scamwatch.gov.au/about-us/news-and-alerts/media-update-when-the-shopfront-is-a-scam",
-      "accessed": "2026-12-14"
+      "accessed": "2026-12-14",
+      "publisherZh": "澳洲競爭及消費者委員會的詐騙資訊網站"
     },
     {
       "tier": 1,
       "publisher": "Scamwatch",
       "title": "Scam alert: Online shopping scams",
       "url": "https://www.scamwatch.gov.au/about-us/news-and-alerts/online-shopping-scams",
-      "accessed": "2026-12-14"
+      "accessed": "2026-12-14",
+      "publisherZh": "澳洲競爭及消費者委員會的詐騙資訊網站"
     },
     {
       "tier": 1,
       "publisher": "Scamwatch",
       "title": "Scams Awareness Week 2023 — up-front PayID payments",
       "url": "https://www.scamwatch.gov.au/about-us/news-and-alerts/scams-awareness-week-2023-empowers-consumers-to-ask-whos-really-there",
-      "accessed": "2026-12-14"
+      "accessed": "2026-12-14",
+      "publisherZh": "澳洲競爭及消費者委員會的詐騙資訊網站"
     }
   ]
 }

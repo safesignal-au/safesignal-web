@@ -17,7 +17,12 @@ const problems = [];
 for (const file of htmlFiles) {
   const html = readFileSync(file, 'utf8');
   const rel = file.slice(root.length);
-  if (/<script\b/i.test(html)) problems.push(`${rel} contains a script`);
+  const scriptTags = html.match(/<script\b[^>]*>[\s\S]*?<\/script>/gi) ?? [];
+  const onlyLangScript =
+    scriptTags.length === 1 &&
+    /<script\s+src="\/404-lang\.js"><\/script>/.test(scriptTags[0]) &&
+    rel.endsWith('/404.html');
+  if (scriptTags.length && !onlyLangScript) problems.push(`${rel} contains a script`);
   if (/\sstyle\s*=/i.test(html)) problems.push(`${rel} contains an inline style`);
   if (/\son[a-z]+\s*=/i.test(html)) problems.push(`${rel} contains an inline event handler`);
   if (/Winson/i.test(html)) problems.push(`${rel} names the site owner`);

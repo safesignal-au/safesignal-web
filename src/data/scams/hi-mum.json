@@ -1,35 +1,58 @@
 {
   "order": 4,
   "slug": "hi-mum",
-  "keep": ["Scamwatch", "ACCC", "1,150", "$2.6 million"],
-  "title": { "en": "“Hi Mum” family messages", "zh-hant": "「Hi Mum」家人訊息" },
+  "keep": [
+    "Scamwatch",
+    "ACCC",
+    "1,150"
+  ],
+  "title": {
+    "en": "“Hi Mum” family messages",
+    "zh-hant": "「Hi Mum」家人訊息"
+  },
   "summary": {
     "en": "Scamwatch describes messages that pretend to be a child, parent or friend on a new number. They say the phone is lost, then ask for money. In the first seven months of 2022, the ACCC warning on Scamwatch reported losses of $2.6 million from more than 1,150 reports. The pattern is still listed on Scamwatch's phishing page.",
-    "zh-hant": "Scamwatch 描述一些訊息，假裝是用新號碼聯絡的子女、父母或朋友。它們說電話丟了，然後要錢。在 2022 年首七個月，Scamwatch 上的 ACCC 警告報道，超過 1,150 宗報告的損失為 $2.6 million。這個手法仍列在 Scamwatch 的釣魚頁。"
+    "zh-hant": "Scamwatch 描述一些訊息，假裝是用新號碼聯絡的子女、父母或朋友。它們說電話丟了，然後要錢。在 2022 年首七個月，Scamwatch 上的 ACCC 警告報道，超過 1,150 宗報告的損失為 $2.6百萬。這個手法仍列在 Scamwatch 的釣魚頁。"
   },
-  "tactics": ["urgency", "fear", "familiarity"],
-  "exampleFrom": { "en": "New number", "zh-hant": "新號碼" },
+  "tactics": [
+    "urgency",
+    "fear",
+    "familiarity"
+  ],
+  "exampleFrom": {
+    "en": "New number",
+    "zh-hant": "新號碼"
+  },
   "exampleBody": {
     "en": "Hi Mum, I dropped my phone. This is my new number. Can you pay a bill for me today? I can't get into my banking app. Example only.",
     "zh-hant": "Hi Mum，我掉了電話。這是我的新號碼。你今天可以幫我付一張帳單嗎？我進不了銀行應用程式。"
   },
   "flags": [
     {
-      "title": { "en": "A new number", "zh-hant": "一個新號碼" },
+      "title": {
+        "en": "A new number",
+        "zh-hant": "一個新號碼"
+      },
       "body": {
         "en": "Scamwatch says the sender claims the old phone is lost or broken. That is the reason they give for not being on the number you already have.",
         "zh-hant": "Scamwatch 說，發送者聲稱舊電話丟了或壞了。這就是他們解釋為什麼不用你已有的號碼的理由。"
       }
     },
     {
-      "title": { "en": "Money, once the chat feels normal", "zh-hant": "對話變得平常之後就要錢" },
+      "title": {
+        "en": "Money, once the chat feels normal",
+        "zh-hant": "對話變得平常之後就要錢"
+      },
       "body": {
         "en": "The ACCC warning said the request often comes after a short chat: a bill, a replacement phone, or something that cannot wait.",
         "zh-hant": "ACCC 的警告說，要求往往在短短對話之後出現：一張帳單、一部替換電話，或一件不能等的事。"
       }
     },
     {
-      "title": { "en": "They avoid a voice you know", "zh-hant": "他們避開你認得的聲音" },
+      "title": {
+        "en": "They avoid a voice you know",
+        "zh-hant": "他們避開你認得的聲音"
+      },
       "body": {
         "en": "Scamwatch's advice is to call the person on the number already stored in your phone. If they answer, the new message is not them.",
         "zh-hant": "Scamwatch 的建議是，用你電話裡已儲存的號碼打給那個人。如果對方接聽，新訊息就不是他們。"
@@ -38,14 +61,20 @@
   ],
   "how": [
     {
-      "title": { "en": "Care, used as pressure", "zh-hant": "關懷被用來施壓" },
+      "title": {
+        "en": "Care, used as pressure",
+        "zh-hant": "關懷被用來施壓"
+      },
       "body": {
         "en": "The message is written to a parent or friend who wants to help quickly. The ACCC described it as a pull on that care. Pausing to make one phone call breaks the pattern.",
         "zh-hant": "訊息是寫給想快點幫忙的父母或朋友。ACCC 把它描述為利用這份關懷。停下來打一通電話，就可以打斷這個手法。"
       }
     },
     {
-      "title": { "en": "A question only your family knows", "zh-hant": "只有家人知道的問題" },
+      "title": {
+        "en": "A question only your family knows",
+        "zh-hant": "只有家人知道的問題"
+      },
       "body": {
         "en": "The same ACCC warning suggested asking something a stranger could not know, if you cannot reach the person on their old number. Agree that question in person, before anyone needs it. That is a family safe word.",
         "zh-hant": "同一則 ACCC 警告建議，如果你用舊號碼聯絡不到對方，就問一件陌生人不會知道的事。在有需要之前，當面約定這個問題。這就是家人安全詞。"
@@ -54,21 +83,30 @@
   ],
   "actions": [
     {
-      "title": { "en": "Call the saved number", "zh-hant": "打給已儲存的號碼" },
+      "title": {
+        "en": "Call the saved number",
+        "zh-hant": "打給已儲存的號碼"
+      },
       "body": {
         "en": "Do not reply to the new message first. Call the number already in your phone.",
         "zh-hant": "不要先回覆新訊息。打給你電話裡已有的號碼。"
       }
     },
     {
-      "title": { "en": "Do not send money on the new thread", "zh-hant": "不要在新對話裡匯款" },
+      "title": {
+        "en": "Do not send money on the new thread",
+        "zh-hant": "不要在新對話裡匯款"
+      },
       "body": {
         "en": "Scamwatch says not to send money until you are sure who it is. A familiar story is not that proof.",
         "zh-hant": "Scamwatch 說，在你確定對方是誰之前，不要匯款。一個熟悉的故事不是那個證明。"
       }
     },
     {
-      "title": { "en": "If money has gone", "zh-hant": "如果錢已轉出" },
+      "title": {
+        "en": "If money has gone",
+        "zh-hant": "如果錢已轉出"
+      },
       "body": {
         "en": "Call your bank on the number on your card. Then report it to Scamwatch. The 2022 figures above are from that year, not a count of this week.",
         "zh-hant": "用卡上的號碼致電你的銀行。然後報告給 Scamwatch。上面的 2022 年數字屬於那一年，不是本週的統計。"
@@ -81,14 +119,16 @@
       "publisher": "Scamwatch",
       "title": "Phishing scams — friends and family (Hi Mum)",
       "url": "https://www.scamwatch.gov.au/types-of-scams/phishing-scams",
-      "accessed": "2026-12-14"
+      "accessed": "2026-12-14",
+      "publisherZh": "澳洲競爭及消費者委員會的詐騙資訊網站"
     },
     {
       "tier": 1,
       "publisher": "Scamwatch",
       "title": "ACCC warning of suspicious messages as Hi Mum scams spike",
       "url": "https://www.scamwatch.gov.au/about-us/news-and-alerts/accc-warning-of-suspicious-messages-as-%E2%80%9Chi-mum%E2%80%9D-scams-spike",
-      "accessed": "2026-12-14"
+      "accessed": "2026-12-14",
+      "publisherZh": "澳洲競爭及消費者委員會的詐騙資訊網站"
     }
   ]
 }

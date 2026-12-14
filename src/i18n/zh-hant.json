@@ -66,8 +66,8 @@
     "timeline": "時間線",
     "changelog": "變更紀錄",
     "sources": "來源",
-    "tier1": "第 1 級 · 官方",
-    "tier2": "第 2 級 · 新聞",
+    "tier1": "官方來源",
+    "tier2": "新聞報道",
     "accessed": "查閱日期",
     "correction": "報告一則更正",
     "example": "訊息例子",
@@ -91,7 +91,7 @@
     "lede": "已確認的澳洲資料外洩，用短文說明。每項事實都連到官方或新聞來源。",
     "mapTitle": "澳洲",
     "mapNote": "圓點用來打開澳洲的事件。它們不是事發地址，也不是受影響人士的地圖。",
-    "mapCredit": "地圖輪廓：Natural Earth，公有領域。"
+    "mapCredit": "地圖輪廓來自公有領域的 Natural Earth 數據。"
   },
   "scams": {
     "kicker": "詐騙",

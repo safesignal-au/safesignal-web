@@ -1,35 +1,58 @@
 {
   "order": 6,
   "slug": "investment-crypto",
-  "keep": ["Scamwatch", "ASIC", "Moneysmart", "$837.7 million"],
-  "title": { "en": "Investment and crypto approaches", "zh-hant": "投資及加密貨幣接觸" },
+  "keep": [
+    "Scamwatch",
+    "ASIC",
+    "Moneysmart"
+  ],
+  "title": {
+    "en": "Investment and crypto approaches",
+    "zh-hant": "投資及加密貨幣接觸"
+  },
   "summary": {
     "en": "Scamwatch says investment scams promise big returns and are built to take the money. In its Targeting scams report for 2025, investment scams were the largest combined reported loss, at $837.7 million. Crypto is one of the forms Scamwatch describes.",
-    "zh-hant": "Scamwatch 說，投資詐騙承諾高回報，目的是拿走金錢。在其 2025 年 Targeting scams 報告中，投資詐騙是合併報告損失最高的一類，為 $837.7 million。加密貨幣是 Scamwatch 描述的形式之一。"
+    "zh-hant": "Scamwatch 說，投資詐騙承諾高回報，目的是拿走金錢。在其 2025 年詐騙報告中，投資詐騙是合併報告損失最高的一類，為 $837.7百萬。加密貨幣是 Scamwatch 描述的形式之一。"
   },
-  "tactics": ["reward", "urgency", "authority"],
-  "exampleFrom": { "en": "New contact", "zh-hant": "新聯絡人" },
+  "tactics": [
+    "reward",
+    "urgency",
+    "authority"
+  ],
+  "exampleFrom": {
+    "en": "New contact",
+    "zh-hant": "新聯絡人"
+  },
   "exampleBody": {
     "en": "A private crypto fund has a place left. Returns have been fast. I can hold it until tonight if you start with a small amount. Example only: https://fund-invite.example/join",
     "zh-hant": "一個私人加密貨幣基金還有一個名額。回報一直很快。如果你先放一小筆，我可以幫你留到今晚。例子：https://fund-invite.example/join"
   },
   "flags": [
     {
-      "title": { "en": "A promise of fast returns", "zh-hant": "承諾快速回報" },
+      "title": {
+        "en": "A promise of fast returns",
+        "zh-hant": "承諾快速回報"
+      },
       "body": {
         "en": "Scamwatch lists over-the-top promises of big returns, and pressure so you do not miss out, as warning signs.",
         "zh-hant": "Scamwatch 把誇大的高回報承諾，以及催你不要錯過的壓力，列為警號。"
       }
     },
     {
-      "title": { "en": "Someone you have not met", "zh-hant": "一個你沒有見過的人" },
+      "title": {
+        "en": "Someone you have not met",
+        "zh-hant": "一個你沒有見過的人"
+      },
       "body": {
         "en": "Scamwatch describes contacts, including romantic interests, who move the chat toward an investment. A friendly chat is not a licence.",
         "zh-hant": "Scamwatch 描述一些聯絡人，包括戀愛對象，把對話帶向投資。友善的對話不是牌照。"
       }
     },
     {
-      "title": { "en": "A small withdrawal, then a stop", "zh-hant": "先讓你提取一小筆，然後停止" },
+      "title": {
+        "en": "A small withdrawal, then a stop",
+        "zh-hant": "先讓你提取一小筆，然後停止"
+      },
       "body": {
         "en": "Scamwatch says some schemes allow a small withdrawal to build trust, then give reasons when you try to take the rest.",
         "zh-hant": "Scamwatch 說，有些計劃容許小額提取來建立信任，當你想取回其餘款項時就提出各種理由。"
@@ -38,14 +61,20 @@
   ],
   "how": [
     {
-      "title": { "en": "The screen can be fake", "zh-hant": "畫面可以是假的" },
+      "title": {
+        "en": "The screen can be fake",
+        "zh-hant": "畫面可以是假的"
+      },
       "body": {
         "en": "Scamwatch says criminals show fake figures so the investment looks like it is growing. Crypto is used, Scamwatch says, because it is hard to track. Money sent that way is often not returned. That is a reason to check first.",
         "zh-hant": "Scamwatch 說，罪犯會展示假數字，令投資看起來在增長。Scamwatch 說加密貨幣被使用，是因為難以追蹤。這樣送出的錢往往不能取回。這是先核對的理由。"
       }
     },
     {
-      "title": { "en": "A real licence can be copied", "zh-hant": "真的牌照可以被抄襲" },
+      "title": {
+        "en": "A real licence can be copied",
+        "zh-hant": "真的牌照可以被抄襲"
+      },
       "body": {
         "en": "Scamwatch says to check the person and the company on registers you open yourself, including ASIC's professional registers and the Moneysmart investor alert list. Do not use a link they send.",
         "zh-hant": "Scamwatch 說，要在你自己打開的登記冊核對該人及該公司，包括 ASIC 的專業登記冊及 Moneysmart 投資者警示名單。不要用他們發來的連結。"
@@ -54,21 +83,30 @@
   ],
   "actions": [
     {
-      "title": { "en": "Pause", "zh-hant": "停一停" },
+      "title": {
+        "en": "Pause",
+        "zh-hant": "停一停"
+      },
       "body": {
         "en": "A same-day deadline is a sign to stop, not to send money. Talk to someone you know, or to an adviser you find on ASIC's register.",
         "zh-hant": "當天的期限是停下來的訊號，不是匯錢的訊號。跟你認識的人談談，或找一位你在 ASIC 登記冊上找到的顧問。"
       }
     },
     {
-      "title": { "en": "Check the lists yourself", "zh-hant": "自己查看名單" },
+      "title": {
+        "en": "Check the lists yourself",
+        "zh-hant": "自己查看名單"
+      },
       "body": {
         "en": "Open moneysmart.gov.au and search the investor alert list. Open asic.gov.au and search the professional registers. Compare the phone number with one you look up, not one in the message.",
         "zh-hant": "打開 moneysmart.gov.au，搜尋投資者警示名單。打開 asic.gov.au，搜尋專業登記冊。把電話號碼跟你自己查到的號碼比較，而不是跟訊息裡的號碼比較。"
       }
     },
     {
-      "title": { "en": "If you already sent money", "zh-hant": "如果你已經匯了錢" },
+      "title": {
+        "en": "If you already sent money",
+        "zh-hant": "如果你已經匯了錢"
+      },
       "body": {
         "en": "Call your bank. Scamwatch also says to be wary of a new person who offers to recover the money for a fee. Report what happened to Scamwatch, and use ReportCyber for the cybercrime report.",
         "zh-hant": "致電你的銀行。Scamwatch 亦說，要小心新出現、聲稱收費就能幫你追回金錢的人。把經過報告給 Scamwatch，並用 ReportCyber 報告網絡罪案。"
@@ -81,21 +119,24 @@
       "publisher": "Scamwatch",
       "title": "Investment scams",
       "url": "https://www.scamwatch.gov.au/types-of-scams/investment-scams",
-      "accessed": "2026-12-14"
+      "accessed": "2026-12-14",
+      "publisherZh": "澳洲競爭及消費者委員會的詐騙資訊網站"
     },
     {
       "tier": 1,
       "publisher": "Scamwatch",
       "title": "Targeting scams report",
       "url": "https://www.scamwatch.gov.au/research-and-resources/targeting-scams-report",
-      "accessed": "2026-12-14"
+      "accessed": "2026-12-14",
+      "publisherZh": "澳洲競爭及消費者委員會的詐騙資訊網站"
     },
     {
       "tier": 1,
       "publisher": "Moneysmart",
       "title": "Investment scams",
       "url": "https://moneysmart.gov.au/financial-scams/investment-scams",
-      "accessed": "2026-12-14"
+      "accessed": "2026-12-14",
+      "publisherZh": "澳洲證券及投資委員會的理財網站"
     }
   ]
 }

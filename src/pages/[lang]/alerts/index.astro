@@ -22,7 +22,7 @@ const pins = new Map(map.pins.map((pin) => [pin.slug, pin]));
     <section class="map-panel" aria-labelledby="map-heading">
       <h2 id="map-heading" class="kicker">{t(lang, 'alerts.mapTitle')}</h2>
       <div class="map-canvas">
-        <svg viewBox={map.viewBox} role="img" aria-labelledby="map-heading">
+        <svg viewBox={map.viewBox} role="group" aria-labelledby="map-heading">
           <path class="land" d={map.australia}></path>
           {
             incidents.map((item) => {

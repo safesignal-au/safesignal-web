@@ -4,16 +4,33 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "high",
-  "pin": { "lat": -37.7, "lon": 144.8 },
-  "dataTypes": ["name-address", "email", "phone", "dob", "employment"],
-  "keep": ["Australia Post", "ABC News", "Inside Retail", "OAIC", "IDCARE", "Scamwatch", "5 million", "335,000", "tax file number", "superannuation"],
+  "pin": {
+    "lat": -37.7,
+    "lon": 144.8
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "employment"
+  ],
+  "keep": [
+    "Australia Post",
+    "ABC News",
+    "Inside Retail",
+    "OAIC",
+    "IDCARE",
+    "Scamwatch",
+    "335,000"
+  ],
   "title": {
     "en": "Australia Post — customer and team member contact details",
     "zh-hant": "Australia Post — 客戶及團隊成員的聯絡資料"
   },
   "summary": {
     "en": "On 4 December 2026, Australia Post found unauthorised access to some customer and team member information. It says services are running. Customer data was limited to name, address and email. Bank details, card numbers, tax file numbers, passports and driver licences were not accessed.",
-    "zh-hant": "2026年12月4日，Australia Post 發現有人在未獲許可下存取部分客戶及團隊成員資料。該公司表示服務照常。客戶資料只限姓名、地址及電郵。銀行資料、卡號、tax file number、護照及駕駛執照沒有被存取。"
+    "zh-hant": "2026年12月4日，Australia Post 發現有人在未獲許可下存取部分客戶及團隊成員資料。該公司表示服務照常。客戶資料只限姓名、地址及電郵。銀行資料、卡號、稅務檔案號碼、護照及駕駛執照沒有被存取。"
   },
   "known": [
     {
@@ -22,11 +39,11 @@
     },
     {
       "en": "For customers, Australia Post says the data was limited to name, address and email. For team members, it says the information may include name, email address, phone number, address and date of birth, and in some cases salary information and a superannuation fund name.",
-      "zh-hant": "就客戶而言，Australia Post 表示資料只限姓名、地址及電郵。就團隊成員而言，它表示資料可能包括姓名、電郵地址、電話號碼、地址及出生日期，在某些情況下亦包括薪酬資料及 superannuation 基金名稱。"
+      "zh-hant": "就客戶而言，Australia Post 表示資料只限姓名、地址及電郵。就團隊成員而言，它表示資料可能包括姓名、電郵地址、電話號碼、地址及出生日期，在某些情況下亦包括薪酬資料及退休金 基金名稱。"
     },
     {
       "en": "Australia Post says no banking or credit card details, tax file numbers, or identity documents such as passports or driver licences were accessed. It says it has told the OAIC. On 11 December 2026 it said some further emails were going out, and that this was not a new incident.",
-      "zh-hant": "Australia Post 表示，銀行或信用卡資料、tax file number，以及護照或駕駛執照等身份證件，都沒有被存取。它表示已通知 OAIC。2026年12月11日，它說會再發出一些電郵，而這不是一宗新事件。"
+      "zh-hant": "Australia Post 表示，銀行或信用卡資料、稅務檔案號碼，以及護照或駕駛執照等身份證件，都沒有被存取。它表示已通知 OAIC。2026年12月11日，它說會再發出一些電郵，而這不是一宗新事件。"
     },
     {
       "en": "On 14 December 2026, Australia Post said it is aware of reports that data relating to customers and current and former team members is being offered for sale. It said it is still working with regulators and cyber security experts. This page does not link to any copy of that data.",
@@ -34,7 +51,7 @@
     },
     {
       "en": "ABC News reported that Australia Post told it the incident involved about 5 million customers and employment details for 335,000 current and former staff. Inside Retail reported the same figures. Those counts are not repeated on the Australia Post incident page we read on 14 December 2026, so we attribute them to those two news reports.",
-      "zh-hant": "ABC News 報道，Australia Post 向它表示，事件涉及約 5 million 名客戶，以及 335,000 名現職及前任員工的僱傭資料。Inside Retail 報道了相同數字。我們在 2026年12月14日讀到的 Australia Post 事件頁沒有重複這些數目，所以把它們歸於這兩篇新聞。"
+      "zh-hant": "ABC News 報道，Australia Post 向它表示，事件涉及約 5百萬名客戶，以及 335,000 名現職及前任員工的僱傭資料。Inside Retail 報道了相同數字。我們在 2026年12月14日讀到的 Australia Post 事件頁沒有重複這些數目，所以把它們歸於這兩篇新聞。"
     }
   ],
   "unknown": [
@@ -46,7 +63,10 @@
   "exposure": [
     {
       "level": "exposed",
-      "title": { "en": "Name and address", "zh-hant": "姓名及地址" },
+      "title": {
+        "en": "Name and address",
+        "zh-hant": "姓名及地址"
+      },
       "detail": {
         "en": "Australia Post says customer data included name and address, and team member data may have too.",
         "zh-hant": "Australia Post 表示，客戶資料包括姓名及地址，團隊成員資料亦可能包括。"
@@ -54,7 +74,10 @@
     },
     {
       "level": "exposed",
-      "title": { "en": "Email", "zh-hant": "電郵" },
+      "title": {
+        "en": "Email",
+        "zh-hant": "電郵"
+      },
       "detail": {
         "en": "Australia Post says email addresses were part of the customer data, and may have been part of team member data.",
         "zh-hant": "Australia Post 表示，電郵地址屬於客戶資料，亦可能屬於團隊成員資料。"
@@ -62,7 +85,10 @@
     },
     {
       "level": "partial",
-      "title": { "en": "Phone number", "zh-hant": "電話號碼" },
+      "title": {
+        "en": "Phone number",
+        "zh-hant": "電話號碼"
+      },
       "detail": {
         "en": "Australia Post says a phone number may have been involved for team members. It says customer data was name, address and email only.",
         "zh-hant": "Australia Post 表示，團隊成員的電話號碼可能涉及在內。它說客戶資料只有姓名、地址及電郵。"
@@ -70,23 +96,32 @@
     },
     {
       "level": "partial",
-      "title": { "en": "Date of birth and work details", "zh-hant": "出生日期及工作資料" },
+      "title": {
+        "en": "Date of birth and work details",
+        "zh-hant": "出生日期及工作資料"
+      },
       "detail": {
         "en": "For some team members, date of birth and, in some cases, salary or a superannuation fund name may have been involved. Australia Post did not describe those fields for customers.",
-        "zh-hant": "對部分團隊成員來說，出生日期以及在某些情況下的薪酬或 superannuation 基金名稱，可能涉及在內。Australia Post 沒有說客戶資料包含這些欄目。"
+        "zh-hant": "對部分團隊成員來說，出生日期以及在某些情況下的薪酬或退休金 基金名稱，可能涉及在內。Australia Post 沒有說客戶資料包含這些欄目。"
       }
     },
     {
       "level": "not-accessed",
-      "title": { "en": "Cards and identity documents", "zh-hant": "卡資料及身份證件" },
+      "title": {
+        "en": "Cards and identity documents",
+        "zh-hant": "卡資料及身份證件"
+      },
       "detail": {
         "en": "Australia Post says bank details, card numbers, tax file numbers, passports and driver licences were not accessed.",
-        "zh-hant": "Australia Post 表示，銀行資料、卡號、tax file number、護照及駕駛執照沒有被存取。"
+        "zh-hant": "Australia Post 表示，銀行資料、卡號、稅務檔案號碼、護照及駕駛執照沒有被存取。"
       }
     },
     {
       "level": "not-reported",
-      "title": { "en": "Passwords", "zh-hant": "密碼" },
+      "title": {
+        "en": "Passwords",
+        "zh-hant": "密碼"
+      },
       "detail": {
         "en": "The notice does not say whether any account passwords were accessed. It does say not to share passwords or verification codes with unexpected callers.",
         "zh-hant": "公告沒有說有沒有帳戶密碼被存取。它確實說，不要把密碼或驗證碼交給突然聯絡你的人。"
@@ -99,7 +134,10 @@
   },
   "forecast": [
     {
-      "title": { "en": "Parcel texts and emails", "zh-hant": "包裹短訊及電郵" },
+      "title": {
+        "en": "Parcel texts and emails",
+        "zh-hant": "包裹短訊及電郵"
+      },
       "sign": {
         "en": "A message about a missed delivery or a small fee, with a link.",
         "zh-hant": "一則關於派遞失敗或小額費用的訊息，裡面有連結。"
@@ -110,10 +148,13 @@
       }
     },
     {
-      "title": { "en": "Calls that already know your name", "zh-hant": "已經知道你姓名的來電" },
+      "title": {
+        "en": "Calls that already know your name",
+        "zh-hant": "已經知道你姓名的來電"
+      },
       "sign": {
         "en": "A caller mentions your address, date of birth, pay, or superannuation, then asks you to confirm bank details.",
-        "zh-hant": "來電者提到你的地址、出生日期、薪酬或 superannuation，然後叫你確認銀行資料。"
+        "zh-hant": "來電者提到你的地址、出生日期、薪酬或退休金，然後叫你確認銀行資料。"
       },
       "detail": {
         "en": "Australia Post says scammers may already know some personal details, so a correct detail does not prove the caller is genuine. Hang up and use a number you look up.",
@@ -123,21 +164,30 @@
   ],
   "steps": [
     {
-      "title": { "en": "Check parcels on the official app or site", "zh-hant": "在官方應用程式或網站查看包裹" },
+      "title": {
+        "en": "Check parcels on the official app or site",
+        "zh-hant": "在官方應用程式或網站查看包裹"
+      },
       "body": {
         "en": "Do not tap links in unexpected texts or emails. Open the Australia Post app, or type auspost.com.au yourself.",
         "zh-hant": "不要點擊突如其來的短訊或電郵裡的連結。打開 Australia Post 應用程式，或自己輸入 auspost.com.au。"
       }
     },
     {
-      "title": { "en": "Use the numbers Australia Post published", "zh-hant": "使用 Australia Post 公布的號碼" },
+      "title": {
+        "en": "Use the numbers Australia Post published",
+        "zh-hant": "使用 Australia Post 公布的號碼"
+      },
       "body": {
         "en": "Customers can call 1800 867 025 (7 days, 9am–5pm AEDT). Team members can call 1800 867 019. If someone else contacts you, hang up and use one of those numbers, or a number from auspost.com.au.",
         "zh-hant": "客戶可致電 1800 867 025（每日，上午 9 時至下午 5 時 AEDT）。團隊成員可致電 1800 867 019。如果是其他人聯絡你，請掛線，然後用上述號碼，或 auspost.com.au 上的號碼。"
       }
     },
     {
-      "title": { "en": "Report a scam approach", "zh-hant": "報告詐騙接觸" },
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "報告詐騙接觸"
+      },
       "body": {
         "en": "If money or a card is involved, contact your bank on the number on your card. Report the approach to Scamwatch. Australia Post points people to IDCARE for personal guidance.",
         "zh-hant": "如果牽涉金錢或卡，請用卡上的號碼聯絡你的銀行。把這次接觸報告給 Scamwatch。Australia Post 指引人向 IDCARE 尋求個人指導。"
@@ -146,18 +196,30 @@
   ],
   "technical": [
     {
-      "label": { "en": "Organisation", "zh-hant": "機構" },
-      "value": { "en": "Australia Post", "zh-hant": "Australia Post" }
-    },
-    {
-      "label": { "en": "CVE", "zh-hant": "CVE" },
+      "label": {
+        "en": "Organisation",
+        "zh-hant": "機構"
+      },
       "value": {
-        "en": "Australia Post has not published a CVE for this incident.",
-        "zh-hant": "Australia Post 沒有就這宗事件公布 CVE。"
+        "en": "Australia Post",
+        "zh-hant": "Australia Post"
       }
     },
     {
-      "label": { "en": "Regulator told", "zh-hant": "已通知的監管機構" },
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. Australia Post has not published one for this incident.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。Australia Post 沒有就這宗事件公布這個編號。"
+      }
+    },
+    {
+      "label": {
+        "en": "Regulator told",
+        "zh-hant": "已通知的監管機構"
+      },
       "value": {
         "en": "Australia Post says it notified the OAIC.",
         "zh-hant": "Australia Post 表示已通知 OAIC。"
@@ -199,7 +261,7 @@
       "date": "2026-12-14",
       "text": {
         "en": "Page published from Australia Post's notice, including the 14 December update. Counts of 5 million and 335,000 are attributed to ABC News and Inside Retail.",
-        "zh-hant": "本頁根據 Australia Post 的公告刊登，包括 12月14日 的更新。5 million 及 335,000 這兩個數目歸於 ABC News 及 Inside Retail。"
+        "zh-hant": "本頁根據 Australia Post 的公告刊登，包括 12月14日 的更新。5百萬及 335,000 這兩個數目歸於 ABC News 及 Inside Retail。"
       }
     }
   ],
@@ -209,21 +271,24 @@
       "publisher": "Australia Post",
       "title": "Cyber security incident",
       "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
-      "accessed": "2026-12-14"
+      "accessed": "2026-12-14",
+      "publisherZh": "澳洲郵政"
     },
     {
       "tier": 2,
       "publisher": "ABC News",
       "title": "Australia Post hack exposes data of 5 million Australians",
       "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284",
-      "accessed": "2026-12-14"
+      "accessed": "2026-12-14",
+      "publisherZh": "澳洲廣播公司的新聞"
     },
     {
       "tier": 2,
       "publisher": "Inside Retail",
       "title": "Australia Post hack exposes data of 5 million customers",
       "url": "https://insideretail.com.au/digital/australia-post-hack-exposes-data-of-5-million-customers-202612",
-      "accessed": "2026-12-14"
+      "accessed": "2026-12-14",
+      "publisherZh": "澳洲零售業新聞網站"
     }
   ]
 }
