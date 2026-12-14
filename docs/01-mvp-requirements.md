@@ -6,7 +6,7 @@
 | Product | SafeSignal (`safesignal.au`) |
 | Version | 0.1 (draft for build) |
 | Date | 11 December 2026 |
-| Author / Product owner | Winson Chan |
+| Author / Product owner | the maintainer |
 | Repositories | `safesignal-au/safesignal-web` (public), `safesignal-au/safesignal-ops` (private) |
 | Related docs | 02 Verification & Governance, 03 Risk Register, 04 Incident Response Playbook |
 
@@ -14,7 +14,7 @@
 
 SafeSignal is a **free public website** that explains cyber security incidents and scams in plain English. It is **Australia-first**, covers **Hong Kong** as a second focus market, and is written for a **global English-reading audience**. A Traditional Chinese version ships in the MVP.
 
-SafeSignal is presented honestly as **Winson Chan's AI-assisted personal experiment**. It is not a company, not a government service and not professional security, legal or financial advice. AI tools help with research, drafting and translation; **a human (Winson) approves what is published**.
+SafeSignal is presented honestly as **an independent, AI-assisted community project**. It is not a company, not a government service and not professional security, legal or financial advice. AI tools help with research, drafting and translation; **a human maintainer approves what is published**.
 
 ### 1.1 Problem statement
 When a breach is announced, ordinary readers get either (a) a corporate notice that says little, or (b) technical coverage that assumes security knowledge. Readers rarely learn *what was taken*, *what scams are likely to follow*, or *what to do in the next hour*.
@@ -35,7 +35,7 @@ When a breach is announced, ordinary readers get either (a) a corporate notice t
 | Stakeholder | Interest |
 |---|---|
 | Public readers (AU, HK, global) | Fast, plain-English understanding and practical next steps |
-| Winson Chan (owner / editor / approver) | Credible, sustainable, safe publishing; portfolio artefact |
+| Maintainer | Credible, sustainable, safe publishing |
 | Named organisations in articles | Fair, accurate, correctable coverage |
 | Source publishers (official bodies, media, trackers) | Attribution and respect for their terms |
 
@@ -115,7 +115,7 @@ The site publishes one page per incident using a fixed template.
 ### FR-08 Static pages: About, Methodology, AI disclosure, Corrections, Contact (Must)
 - **AC-08.1** Given any page, when it renders, then the footer links to all five pages.
 - **AC-08.2** Given the Corrections page, when a reader wants to report an error, then it explains how to email `hello@safesignal.au` and states the target timeframe for a first reply.
-- **AC-08.3** Given the About page, when it renders, then it states that SafeSignal is an AI-assisted personal experiment and is not professional advice.
+- **AC-08.3** Given the About page, when it renders, then it states that SafeSignal is an independent, AI-assisted community project and is not professional advice.
 
 ### FR-09 Incident index and navigation (Must)
 - **AC-09.1** Given at least one published incident, when the reader opens the home page, then incidents are listed newest first with date, title and tag.
@@ -136,7 +136,7 @@ The site publishes one page per incident using a fixed template.
 
 ### FR-13 Editorial content workflow in the repository (Must)
 - **AC-13.1** Given a new article file in `safesignal-web`, when a pull request is opened, then automated checks validate required fields (tag, sources, dates, languages, data types).
-- **AC-13.2** Given a pull request, when checks pass, then it still cannot merge to the default branch without Winson's approval (branch protection).
+- **AC-13.2** Given a pull request, when checks pass, then it still cannot merge to the default branch without the maintainer's approval (branch protection).
 
 ## 5. Non-functional requirements (mandatory)
 
@@ -167,7 +167,7 @@ flowchart TD
     D --> E{Facts verified<br/>and tag assigned?}
     E -- No --> F[Park or discard lead<br/>re-check later]
     E -- Yes --> G[3. Drafting and Translation<br/>AI-assisted EN draft, checklists, zh-Hant]
-    G --> H[4. Human Approval / Governance Gate<br/>Winson reviews facts, tag, tone, disclosure]
+    G --> H[4. Human Approval / Governance Gate<br/>the maintainer reviews facts, tag, tone, disclosure]
     H --> I{Approved?}
     I -- Changes needed --> G
     I -- No --> F
@@ -181,7 +181,7 @@ flowchart TD
 
 ## 7. Assumptions, constraints and dependencies
 
-- **Constraint:** one maintainer (Winson). Designs favour low-maintenance, static solutions.
+- **Constraint:** one maintainer. Designs favour low-maintenance, static solutions.
 - **Constraint:** MVP due before 25 December 2026. Phase 2 starts January 2027.
 - **Dependency:** DNS and hosting on Cloudflare (Free plan); source control on GitHub; domain registrar VentraIP.
 - **Dependency:** official APIs (Meta) for Phase 2 only; no scraping of social platforms.

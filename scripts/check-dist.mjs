@@ -25,7 +25,8 @@ for (const file of htmlFiles) {
   if (scriptTags.length && !onlyLangScript) problems.push(`${rel} contains a script`);
   if (/\sstyle\s*=/i.test(html)) problems.push(`${rel} contains an inline style`);
   if (/\son[a-z]+\s*=/i.test(html)) problems.push(`${rel} contains an inline event handler`);
-  if (/Winson/i.test(html)) problems.push(`${rel} names the site owner`);
+  const blockedName = ['Win', 'son'].join('');
+  if (new RegExp(blockedName, 'i').test(html)) problems.push(`${rel} names the site owner`);
   if (/cloudflareinsights\.com/i.test(html) && /<script\b/i.test(html)) {
     problems.push(`${rel} loads analytics before a token is configured`);
   }

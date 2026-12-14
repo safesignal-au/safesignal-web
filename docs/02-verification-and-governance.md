@@ -6,12 +6,12 @@
 | Product | SafeSignal (`safesignal.au`) |
 | Version | 0.1 (draft for build) |
 | Date | 11 December 2026 |
-| Owner / approver | Winson Chan |
+| Owner / approver | the maintainer |
 | Related docs | 01 MVP Requirements, 03 Risk Register, 04 Incident Response Playbook |
 
 ## 1. Purpose
 
-This document defines how SafeSignal decides what is true enough to publish, how it labels uncertainty, and how AI is controlled. SafeSignal is an **AI-assisted personal experiment**: AI drafts and translates, but a human is accountable for every published statement.
+This document defines how SafeSignal decides what is true enough to publish, how it labels uncertainty, and how AI is controlled. SafeSignal is an **independent, AI-assisted community project**: AI drafts and translates, but a human is accountable for every published statement.
 
 ## 2. Source hierarchy
 
@@ -60,7 +60,7 @@ Every incident page carries exactly one tag. The tag is set by the human approve
 |---|---|---|---|
 | **Officially Confirmed** | The affected organisation or a competent authority has confirmed the incident. | Tier 1 source (organisation's notice, regulator, ACSC/OAIC/PCPD/HKCERT or similar). | State confirmed facts as facts; state clearly what is not yet known. |
 | **Media Reported** | Credible media report the incident; the organisation has not (yet) confirmed details. | At least one Tier 2 report that cites its own sources (two independent reports preferred). | Attribute each statement ("X reports that…"). Do not present as established fact. |
-| **Hacker Claim – Unverified** | A threat actor or leak-site claims responsibility; no confirmation from the organisation or an authority. | A lead only. | **Always requires Winson's manual approval.** Describe as "claimed"; say the organisation has not confirmed; do not repeat the actor's numbers as fact; do not link to the claim. |
+| **Hacker Claim – Unverified** | A threat actor or leak-site claims responsibility; no confirmation from the organisation or an authority. | A lead only. | **Always requires the maintainer's manual approval.** Describe as "claimed"; say the organisation has not confirmed; do not repeat the actor's numbers as fact; do not link to the claim. |
 | **Clarified / False** | The organisation or an authority has denied, corrected or shown the claim to be wrong, or the incident was different from first reported. | Tier 1 statement or strong Tier 2 reporting. | Keep the page (do not silently delete); show what was claimed, what was found, and the date of the clarification. |
 
 **Tag changes** are logged on the page with a date. A tag may move up (e.g. Media Reported → Officially Confirmed) or to Clarified / False as new evidence appears.
@@ -79,27 +79,27 @@ Every incident page carries exactly one tag. The tag is set by the human approve
 ### 5.1 Where AI may be used
 | Task | AI allowed? | Human check |
 |---|---|---|
-| Finding and summarising leads | Yes | Winson checks that the lead is real and the source is primary |
-| Drafting English article from verified facts | Yes | Winson reviews every claim against sources |
-| Drafting checklists and scam forecast | Yes, from approved templates | Winson reviews |
+| Finding and summarising leads | Yes | the maintainer checks that the lead is real and the source is primary |
+| Drafting English article from verified facts | Yes | the maintainer reviews every claim against sources |
+| Drafting checklists and scam forecast | Yes, from approved templates | the maintainer reviews |
 | Translating to Traditional Chinese (and JP/KR from Jan 2027) | Yes | Spot check of names, numbers and CVEs (kept untranslated); see 5.5 |
-| Choosing the verification tag | AI may propose | Winson sets the tag |
+| Choosing the verification tag | AI may propose | the maintainer sets the tag |
 | Publishing | Not in the first 2–4 weeks; limited later (see 5.2) | Owner approval gate |
 
 ### 5.2 Approval phases
-**Phase A — 100% manual approval (first 2–4 weeks after launch).** Every article, translation, correction and tag needs Winson's explicit approval. The phase ends only when Winson decides, after reviewing the error log and corrections made.
+**Phase A — 100% manual approval (first 2–4 weeks after launch).** Every article, translation, correction and tag needs the maintainer's explicit approval. The phase ends only when the maintainer decides, after reviewing the error log and corrections made.
 
-**Phase B — score-based auto-publish (from Phase 2, January 2027 at the earliest).** An automated score may allow low-risk items to publish without a manual read-through. The scoring rules are drafted in `safesignal-ops` and reviewed by Winson before activation. Suggested inputs: source tier, number of independent sources, whether the organisation confirmed, template completeness and link checks. No numeric threshold is fixed until it has been tested against real, previously approved items.
+**Phase B — score-based auto-publish (from Phase 2, January 2027 at the earliest).** An automated score may allow low-risk items to publish without a manual read-through. The scoring rules are drafted in `safesignal-ops` and reviewed by the maintainer before activation. Suggested inputs: source tier, number of independent sources, whether the organisation confirmed, template completeness and link checks. No numeric threshold is fixed until it has been tested against real, previously approved items.
 
 **Hard rules that override any score (always in force):**
-1. **Any unverified incident that names a company ALWAYS requires Winson's manual approval.** This includes every item tagged *Hacker Claim – Unverified*, and any *Media Reported* item with a single Tier 2 source.
+1. **Any unverified incident that names a company ALWAYS requires the maintainer's manual approval.** This includes every item tagged *Hacker Claim – Unverified*, and any *Media Reported* item with a single Tier 2 source.
 2. Auto-publish is never allowed for corrections, takedown responses or tag changes to *Clarified / False*.
 3. Auto-publish is never allowed for a page that has changed since it was last approved.
 4. If any check fails or is missing, the item falls back to manual approval.
-5. Winson can pause all automation at any time, and an unpublish is always possible (see doc 04, Scenario B).
+5. The maintainer can pause all automation at any time, and an unpublish is always possible (see doc 04, Scenario B).
 
 ### 5.3 Transparency and disclosure rules
-- The About page and every footer state that SafeSignal is an **AI-assisted personal experiment**.
+- The About page and every footer state that SafeSignal is an **independent, AI-assisted community project**.
 - Articles drafted with AI assistance carry a short "AI-assisted, human-approved" label with a link to the AI disclosure page.
 - Translations carry an **"AI translated"** label. Japanese and Korean pages (from January 2027) are labelled "AI translated" until a qualified human reviewer has checked them.
 - The AI disclosure page explains: what AI does, what a human does, the source rules, how to report an error, and that content is not professional advice.
@@ -116,7 +116,7 @@ Every incident page carries exactly one tag. The tag is set by the human approve
 - Keep **CVE identifiers, company names, product names, regulator names, URLs and figures untranslated** (copy exactly).
 - Translate meaning, not word-for-word; keep sentences short.
 - Run an automatic check that every CVE ID, number and company name in the translation matches the English source.
-- Winson spot-checks the Traditional Chinese for tone and accuracy before publishing during Phase A.
+- The maintainer spot-checks the Traditional Chinese for tone and accuracy before publishing during Phase A.
 
 ## 6. Quality control and metrics
 
@@ -129,12 +129,12 @@ Metrics are for management only. No target figure is stated here until real data
 Review monthly; adjust the approval phase and checklists according to what the record shows.
 
 ## 7. Roles and responsibilities (RACI-style)
-| Activity | Winson Chan | AI tools | Notes |
+| Activity | the maintainer | AI tools | Notes |
 |---|---|---|---|
-| Source selection and verification | Accountable and responsible | Assists | Winson makes the final call |
+| Source selection and verification | Accountable and responsible | Assists | the maintainer makes the final call |
 | Drafting | Accountable | Responsible (first draft) | |
 | Verification tag | Accountable and responsible | Proposes | |
-| Translation | Accountable | Responsible (first draft) | Spot check by Winson |
+| Translation | Accountable | Responsible (first draft) | Spot check by the maintainer |
 | Publishing | Accountable and responsible | None in Phase A | |
 | Corrections / takedowns | Accountable and responsible | Assists with drafts | See doc 04 Scenario B |
 | Security operations | Accountable and responsible | Assists with analysis | See doc 04 |

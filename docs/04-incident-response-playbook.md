@@ -6,7 +6,7 @@
 | Product | SafeSignal (`safesignal.au`) |
 | Version | 0.1 (draft for build) |
 | Date | 11 December 2026 |
-| Incident commander | Winson Chan (sole maintainer) |
+| Incident commander | the maintainer (sole maintainer) |
 | Related docs | 01 MVP Requirements, 02 Verification & Governance, 03 Risk Register |
 
 > Menu names in Cloudflare and GitHub change from time to time. Treat the paths below as a guide and confirm them in the dashboard during the pre-launch rehearsal (section 9).
@@ -25,7 +25,7 @@
 
 ## 2. Roles, severity and ground rules
 
-**Roles.** Winson Chan is incident commander, investigator and approver. AI tools may help analyse logs or draft messages, but they never hold credentials needed to change production during an incident.
+**Roles.** The maintainer is incident commander, investigator and approver. AI tools may help analyse logs or draft messages, but they never hold credentials needed to change production during an incident.
 
 **Severity levels**
 | Level | Meaning | Examples | Target first action |
@@ -42,7 +42,7 @@
 5. Be honest in public statements: say what happened and what was done; avoid speculation.
 6. Not legal advice. For legal threats, get qualified advice before sending detailed replies.
 
-**Contact and escalation list (to fill in before launch, held in `safesignal-ops`):** Cloudflare support/status, GitHub support/status, VentraIP support, Meta Business support, an Australian defamation/media lawyer (to be chosen), and a trusted backup person who can reach Winson.
+**Contact and escalation list (to fill in before launch, held in `safesignal-ops`):** Cloudflare support/status, GitHub support/status, VentraIP support, Meta Business support, an Australian defamation/media lawyer (to be chosen), and a trusted backup person who can reach the maintainer.
 
 ## 3. Common first five minutes (all scenarios)
 
@@ -88,7 +88,7 @@
 
 ## 5. Scenario B — Inaccurate or disputed article; defamation or takedown request
 
-**Triggers:** an email to `hello@safesignal.au` or a social message from an organisation, individual or lawyer (a "concerns notice", takedown demand, or correction request); a reader reports an error; a source retracts or changes its report; Winson notices an error.
+**Triggers:** an email to `hello@safesignal.au` or a social message from an organisation, individual or lawyer (a "concerns notice", takedown demand, or correction request); a reader reports an error; a source retracts or changes its report; the maintainer notices an error.
 
 ### Triage (first hour)
 1. **Acknowledge receipt** with a short, neutral message ("We have received your message and are reviewing the article. We take accuracy seriously."). Do not admit liability or argue.
@@ -102,7 +102,7 @@
 - **B3 or any serious doubt about accuracy: unpublish immediately**, then review. Unpublishing is reversible; continued publication may not be.
 - How to unpublish the page (usual path):
   1. In `safesignal-web` create a branch that removes the page or sets it to "draft/unpublished" in its front matter (and removes it from the index, sitemap and translations).
-  2. Open a PR; expedited approval by Winson; merge; Cloudflare Pages deploys.
+  2. Open a PR; expedited approval by the maintainer; merge; Cloudflare Pages deploys.
   3. Confirm the URL no longer serves the article (it should return a simple "removed for review" or 404 page) and that all language versions are removed.
 - **If the site must be fixed faster than the PR flow:** in Cloudflare → **Workers & Pages → safesignal-web → Deployments**, **roll back** (promote) the last deployment that did not contain the disputed page. Then fix the repo so the next build does not bring it back.
 - Cloudflare cache: purge the affected URLs (Caching → Configuration → Purge Cache → Custom purge) if the old page still appears.
@@ -124,7 +124,7 @@
 - Adjust checklists, prompts or approval rules; update the Risk Register (R-01 to R-03, R-10, R-11).
 - If the same cause appears twice, tighten Phase A requirements (pause score-based auto-publish).
 
-**Target response times** are recorded in the Corrections page; set only targets that can be met while the maintainer is travelling.
+**Target response times** are recorded in the Corrections page; set only targets that can be met while the maintainer is away.
 
 ---
 
@@ -188,7 +188,7 @@
 - Revert or remove the malicious commit; if a collaborator's account is suspected, remove access and review their activity.
 
 ### Prevent recurrence (GitHub controls to verify)
-- **Branch protection / rulesets** on the default branch of `safesignal-web`: require a pull request, require status checks (lint, SAST, dependency review), require Winson's approval, block force pushes, block branch deletion.
+- **Branch protection / rulesets** on the default branch of `safesignal-web`: require a pull request, require status checks (lint, SAST, dependency review), require the maintainer's approval, block force pushes, block branch deletion.
 - Pin third-party GitHub Actions to commit SHAs; restrict workflow permissions to read-only by default.
 - Keep Dependabot alerts and security updates on; review every update PR.
 - Keep secret scanning and push protection on.
@@ -224,7 +224,7 @@
 | 5 | Dependabot, secret scanning, push protection and the SAST/lint workflow enabled | ☐ |
 | 6 | 2FA on GitHub, Cloudflare, VentraIP, Google (project email), Meta; recovery codes stored offline | ☐ |
 | 7 | Test the unpublish procedure on a dummy article | ☐ |
-| 8 | Confirm `hello@safesignal.au` forwarding works and who monitors it while Winson is travelling | ☐ |
+| 8 | Confirm `hello@safesignal.au` forwarding works and who monitors it while the maintainer is away | ☐ |
 | 9 | Fill in the contact list (support links, backup person, lawyer to be identified) | ☐ |
 | 10 | Store the incident log template in `safesignal-ops` | ☐ |
 
