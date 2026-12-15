@@ -46,5 +46,6 @@
   { "url": "https://www.thestandard.com.hk/news/article/350490/Suspected-cyberattack-at-HKMU-compromises-personal-data-of-over-670000-people", "note": "verified manually by the SafeSignal Publisher; site blocks bots, 2026-12-15" },
   { "url": "https://www.thestandard.com.hk/news/article/350564/Manulife-reports-unauthorized-app-access-exposing-customer-and-agent-data", "note": "verified manually by the SafeSignal Publisher; site blocks bots, 2026-12-15" },
   { "url": "https://www.thestandard.com.hk/news/article/349168/Police-warn-of-fake-refund-scams-using-leaked-customer-purchase-data", "note": "verified manually by the SafeSignal Publisher; site blocks bots, 2026-12-15" },
-  { "url": "https://www.usatoday.com/story/tech/2024/08/17/social-security-hack-national-public-data-confirms/74843810007/", "note": "verified manually by the SafeSignal Publisher; site blocks bots, 2026-12-15" }
+  { "url": "https://www.usatoday.com/story/tech/2024/08/17/social-security-hack-national-public-data-confirms/74843810007/", "note": "verified manually by the SafeSignal Publisher; site blocks bots, 2026-12-15" },
+  { "url": "https://crp.police.gov.hk/crp001/?lang=en", "note": "Hong Kong Police e-Report Centre, title confirmed 2026-12-15; link check timed out" }
 ]

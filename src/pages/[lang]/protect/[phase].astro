@@ -1,7 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Sources from '../../../components/Sources.astro';
-import { isLang, languages, protect, protectPhases, t, tx } from '../../../lib/site';
+import { formatDate, isLang, languages, protect, protectPhases, t, tx } from '../../../lib/site';
 
 export function getStaticPaths() {
   return languages.flatMap((lang) => protectPhases.map((phase) => ({ params: { lang, phase } })));
@@ -20,7 +20,7 @@ const page = protect[phase as keyof typeof protect];
     <p class="notice"><a href={`/${lang}/ai/`}>{lang === 'zh-hant' ? t(lang, 'common.aiZh') : t(lang, 'common.aiEn')}</a></p>
     {
       page.sections.map((section) => (
-        <section>
+        <section class:list={['box' in section && section.box && lang === 'en' && 'now-box']}>
           <h2>{tx(section.title, lang)}</h2>
           {section.paragraphs.map((paragraph) => (
             <p>{tx(paragraph, lang)}</p>
@@ -49,6 +49,20 @@ const page = protect[phase as keyof typeof protect];
       ))
     }
     <Sources lang={lang} sources={page.sources} />
+    {
+      page.changelog.length > 0 && (
+        <>
+          <h2>{t(lang, 'common.changelog')}</h2>
+          <ul class="plain">
+            {page.changelog.map((entry) => (
+              <li>
+                <strong>{formatDate(entry.date, lang)}.</strong> {tx(entry.text, lang)}
+              </li>
+            ))}
+          </ul>
+        </>
+      )
+    }
     <p class="spaced"><strong>{t(lang, 'footer.emergency')}</strong></p>
   </div>
 </Base>

@@ -11,6 +11,52 @@
     },
     "sections": [
       {
+        "box": true,
+        "title": { "en": "If you're in Hong Kong", "zh-hant": "身處香港" },
+        "paragraphs": [
+          {
+            "en": "Check a suspicious phone number, link, email or payment account on Scameter, the search tool on CyberDefender. A result of “no record” is not proof that it is safe. If you are unsure about a call or a message, call the Police Anti-Scam Helpline 18222. That line is for advice, not for emergencies. In an emergency, call 000. In Hong Kong, call 999.",
+            "zh-hant": "可以先用警方「守網者」的「防騙視伏器」，查可疑電話、網址、電郵或收款帳戶。搜尋結果如果是紫色「未有記錄」，不代表一定安全。不肯定一通來電或一則訊息時，可打反詐騙協調中心「防騙易」熱線 18222。這是 24 小時諮詢熱線，不是緊急電話。人有危險，或罪案正在發生，香港緊急情況請打 999；身處澳洲請打 000。"
+          },
+          {
+            "en": "The HKMA says banks do not ask for a password or a one-time code by phone, email or text. Use the number on your card, or the hotline list published by the Hong Kong Association of Banks. Do not use a number from the message.",
+            "zh-hant": "香港金融管理局說，金管局和銀行不會在電話、電郵或短訊裡向你索取登入密碼或一次性密碼。請用卡背面或銀行自己網站上的號碼核對，不要用訊息裡的號碼。香港銀行公會網站有一份零售銀行熱線名單，用來核對自稱銀行職員的來電。"
+          }
+        ],
+        "links": [
+          {
+            "label": { "en": "Scameter on CyberDefender", "zh-hant": "守網者「防騙視伏器」" },
+            "url": "https://cyberdefender.hk/en-us/scameter/"
+          },
+          {
+            "label": { "en": "Anti-Scam Helpline 18222", "zh-hant": "「防騙易」熱線 18222" },
+            "url": "https://www.adcc.gov.hk/en-hk/contact-us.html"
+          },
+          {
+            "label": { "en": "HKMA: beware of fraudsters", "zh-hant": "金管局：提防騙子" },
+            "url": "https://www.hkma.gov.hk/eng/smart-consumers/beware-of-fraudsters/"
+          },
+          {
+            "label": { "en": "Hong Kong Association of Banks: hotlines to check a caller", "zh-hant": "香港銀行公會：核對來電的熱線名單" },
+            "url": "https://www.hkab.org.hk/en/useful-information/smart-consumer"
+          },
+          {
+            "label": { "en": "GovHK: emergency help, call 999", "zh-hant": "香港政府一站通：緊急求助請打 999" },
+            "url": "https://www.gov.hk/en/nonresidents/visitinghk/usefulinfo/emergency.htm"
+          }
+        ]
+      },
+      {
+        "title": { "en": "If you're in Australia", "zh-hant": "身處澳洲" },
+        "paragraphs": [
+          {
+            "en": "The steps below are for people in Australia. They name Australian services.",
+            "zh-hant": "下面的步驟是給身處澳洲的人。當中提到的是澳洲的服務。"
+          }
+        ],
+        "links": []
+      },
+      {
         "title": { "en": "A second sign-in step", "zh-hant": "登入的第二步" },
         "paragraphs": [
           {
@@ -130,8 +176,58 @@
         "title": "ACCC warning of suspicious messages as Hi Mum scams spike",
         "url": "https://www.scamwatch.gov.au/about-us/news-and-alerts/accc-warning-of-suspicious-messages-as-%E2%80%9Chi-mum%E2%80%9D-scams-spike",
         "accessed": "2026-12-14"
+      },
+      {
+        "tier": 1,
+        "publisher": "CyberDefender",
+        "publisherZh": "香港警務處守網者",
+        "title": "Scameter",
+        "url": "https://cyberdefender.hk/en-us/scameter/",
+        "accessed": "2026-12-15"
+      },
+      {
+        "tier": 1,
+        "publisher": "Hong Kong Police Force Anti-Deception Coordination Centre",
+        "publisherZh": "香港警務處反詐騙協調中心",
+        "title": "Anti-Scam Helpline 18222",
+        "url": "https://www.adcc.gov.hk/en-hk/contact-us.html",
+        "accessed": "2026-12-15"
+      },
+      {
+        "tier": 1,
+        "publisher": "Hong Kong Monetary Authority",
+        "publisherZh": "香港金融管理局",
+        "title": "Beware of Fraudsters!",
+        "url": "https://www.hkma.gov.hk/eng/smart-consumers/beware-of-fraudsters/",
+        "accessed": "2026-12-15"
+      },
+      {
+        "tier": 1,
+        "publisher": "Hong Kong Association of Banks",
+        "publisherZh": "香港銀行公會",
+        "title": "Smart Consumer: hotlines to check a caller",
+        "url": "https://www.hkab.org.hk/en/useful-information/smart-consumer",
+        "accessed": "2026-12-15"
+      },
+      {
+        "tier": 1,
+        "publisher": "GovHK",
+        "publisherZh": "香港政府一站通",
+        "title": "Getting Emergency Help",
+        "url": "https://www.gov.hk/en/nonresidents/visitinghk/usefulinfo/emergency.htm",
+        "accessed": "2026-12-15"
+      }
+    ],
+    "changelog": [
+      {
+        "date": "2026-12-15",
+        "text": {
+          "en": "Added a Hong Kong section with official help channels, and named 999 for Hong Kong and 000 for Australia.",
+          "zh-hant": "加入「身處香港」一節及官方求助渠道，並寫明香港 999、澳洲 000。"
+        }
       }
     ]
+
   },
   "during": {
     "title": { "en": "Just been hit", "zh-hant": "剛剛遇上" },
@@ -144,6 +240,60 @@
       "zh-hant": "你可以慢慢來。趁你記得的時候寫下來。這個網站沒有表格。它收不到照片、號碼或檔案。"
     },
     "sections": [
+      {
+        "box": true,
+        "title": { "en": "If you're in Hong Kong", "zh-hant": "身處香港" },
+        "paragraphs": [
+          {
+            "en": "If money has left your account, or you entered a card number, call your bank on the number on your card or on the bank's own website. Do not use a number the other person gave you.",
+            "zh-hant": "如果錢已轉出，或你已交出卡的資料，先用卡背面或銀行自己網站上的號碼打給銀行。不要用對方給你的號碼。"
+          },
+          {
+            "en": "Report a scam at the Hong Kong Police e-Report Centre, using the form for technology crime and deception. Police say an email acknowledgement follows about 15 minutes later. This is not an instant emergency service. In an emergency, call 000. In Hong Kong, call 999. You can also report at the nearest police station.",
+            "zh-hant": "騙案可以到警務處網上報案中心舉報，表格是「舉報科技罪案及騙案」。警方說，提交成功後大約 15 分鐘會以電郵確認。這不是即時求助。人有危險，或罪案正在發生，香港緊急情況請打 999；身處澳洲請打 000。如果你認為自己已經被騙，也可以到就近警署報案。"
+          },
+          {
+            "en": "To ask whether a message looks like a scam, call 18222. The Anti-Deception Coordination Centre says that line gives advice only. For a hacked account, malware or a phishing site, report it to HKCERT on 8105 6060. If the line is busy, leave a message and they will call you back.",
+            "zh-hant": "只是想問一則訊息是否可疑，可打「防騙易」18222。反詐騙協調中心說明，這條熱線只提供諮詢。電腦中了惡意程式、遇上釣魚網站，或帳戶被盜用，可向香港網絡安全事故協調中心（HKCERT）報告。熱線是 8105 6060。如果忙線，可以留言，職員會再打給你。"
+          }
+        ],
+        "links": [
+          {
+            "label": { "en": "Hong Kong Police e-Report Centre", "zh-hant": "警務處網上報案中心" },
+            "url": "https://crp.police.gov.hk/crp001/?lang=en"
+          },
+          {
+            "label": { "en": "About the e-Report Centre", "zh-hant": "關於網上報案中心" },
+            "url": "https://www.police.gov.hk/ppp_en/13_faqs/faq_erc.html"
+          },
+          {
+            "label": { "en": "Anti-Scam Helpline 18222", "zh-hant": "「防騙易」熱線 18222" },
+            "url": "https://www.adcc.gov.hk/en-hk/contact-us.html"
+          },
+          {
+            "label": { "en": "HKCERT: report an incident", "zh-hant": "香港網絡安全事故協調中心：報告事故" },
+            "url": "https://www.hkcert.org/form/incident-report-end-user-sme/entry"
+          },
+          {
+            "label": { "en": "HKMA: beware of fraudsters", "zh-hant": "金管局：提防騙子" },
+            "url": "https://www.hkma.gov.hk/eng/smart-consumers/beware-of-fraudsters/"
+          },
+          {
+            "label": { "en": "GovHK: emergency help, call 999", "zh-hant": "香港政府一站通：緊急求助請打 999" },
+            "url": "https://www.gov.hk/en/nonresidents/visitinghk/usefulinfo/emergency.htm"
+          }
+        ]
+      },
+      {
+        "title": { "en": "If you're in Australia", "zh-hant": "身處澳洲" },
+        "paragraphs": [
+          {
+            "en": "The steps below are for people in Australia. They name Australian services.",
+            "zh-hant": "下面的步驟是給身處澳洲的人。當中提到的是澳洲的服務。"
+          }
+        ],
+        "links": []
+      },
       {
         "title": { "en": "Call the bank if money moved", "zh-hant": "如果錢已轉出，先打給銀行" },
         "paragraphs": [
@@ -181,8 +331,8 @@
             "zh-hant": "ReportCyber（cyber.gov.au）是報告網絡罪案的全國渠道。Scamwatch 的投資頁有連結到它。報告會轉交你所在州或領地的警方。你也可以致電澳洲網絡安全熱線 1300 292 371。澳洲信號局的 2025–26 年度網絡威脅報告把這個號碼寫成 1300 CYBER1。"
           },
           {
-            "en": "Scamwatch collects reports so patterns can be seen. It does not replace the bank, and it does not replace ReportCyber. If you are in danger, or a crime is happening now, call 000.",
-            "zh-hant": "Scamwatch 收集報告，以便看見手法。它不能取代銀行，也不能取代 ReportCyber。如果你有危險，或罪案正在發生，在澳洲請打 000，在香港請打 999。香港警方反詐騙熱線是 18222。"
+            "en": "Scamwatch collects reports so patterns can be seen. It does not replace the bank, and it does not replace ReportCyber. If you are in danger, or a crime is happening now, call 000. In Hong Kong, call 999.",
+            "zh-hant": "Scamwatch 收集報告，以便看見手法。它不能取代銀行，也不能取代 ReportCyber。如果你有危險，或罪案正在發生，香港緊急情況請打 999；身處澳洲請打 000。"
           }
         ],
         "links": [
@@ -225,8 +375,66 @@
         "title": "Annual Cyber Threat Report 2025–26",
         "url": "https://www.cyber.gov.au/sites/default/files/2026-10/Annual%20Cyber%20Threat%20Report%202025-26.pdf",
         "accessed": "2026-12-14"
+      },
+      {
+        "tier": 1,
+        "publisher": "Hong Kong Police Force",
+        "publisherZh": "香港警務處",
+        "title": "e-Report Centre: report technology crime and deception",
+        "url": "https://crp.police.gov.hk/crp001/?lang=en",
+        "accessed": "2026-12-15"
+      },
+      {
+        "tier": 1,
+        "publisher": "Hong Kong Police Force",
+        "publisherZh": "香港警務處",
+        "title": "About the e-Report Centre",
+        "url": "https://www.police.gov.hk/ppp_en/13_faqs/faq_erc.html",
+        "accessed": "2026-12-15"
+      },
+      {
+        "tier": 1,
+        "publisher": "Hong Kong Police Force Anti-Deception Coordination Centre",
+        "publisherZh": "香港警務處反詐騙協調中心",
+        "title": "Anti-Scam Helpline 18222",
+        "url": "https://www.adcc.gov.hk/en-hk/contact-us.html",
+        "accessed": "2026-12-15"
+      },
+      {
+        "tier": 1,
+        "publisher": "HKCERT",
+        "publisherZh": "香港網絡安全事故協調中心",
+        "title": "Incident reporting",
+        "url": "https://www.hkcert.org/form/incident-report-end-user-sme/entry",
+        "accessed": "2026-12-15"
+      },
+      {
+        "tier": 1,
+        "publisher": "Hong Kong Monetary Authority",
+        "publisherZh": "香港金融管理局",
+        "title": "Beware of Fraudsters!",
+        "url": "https://www.hkma.gov.hk/eng/smart-consumers/beware-of-fraudsters/",
+        "accessed": "2026-12-15"
+      },
+      {
+        "tier": 1,
+        "publisher": "GovHK",
+        "publisherZh": "香港政府一站通",
+        "title": "Getting Emergency Help",
+        "url": "https://www.gov.hk/en/nonresidents/visitinghk/usefulinfo/emergency.htm",
+        "accessed": "2026-12-15"
+      }
+    ],
+    "changelog": [
+      {
+        "date": "2026-12-15",
+        "text": {
+          "en": "Added a Hong Kong section with official help channels, and named 999 for Hong Kong and 000 for Australia.",
+          "zh-hant": "加入「身處香港」一節及官方求助渠道，並寫明香港 999、澳洲 000。"
+        }
       }
     ]
+
   },
   "after": {
     "title": { "en": "The days after", "zh-hant": "之後數天" },
@@ -239,6 +447,60 @@
       "zh-hant": "如果牽涉金錢或卡，先打給銀行。其他步驟可以隨後做。你不需要付錢給私人公司代辦。"
     },
     "sections": [
+      {
+        "box": true,
+        "title": { "en": "If you're in Hong Kong", "zh-hant": "身處香港" },
+        "paragraphs": [
+          {
+            "en": "If another payment appears, call your bank again on the number on your card. To check a caller who says they are from a bank, use that number or the Hong Kong Association of Banks hotline list. Do not use a number from a message.",
+            "zh-hant": "如果又出現可疑付款，用卡上的號碼再聯絡銀行。核對自稱銀行的來電時，用卡背面的號碼，或香港銀行公會的熱線名單，不要用訊息裡的號碼。"
+          },
+          {
+            "en": "If a notice says your personal data was involved, ask that organisation first. You can also call the PCPD Personal Data Fraud Prevention Hotline on 3423 6611, or make a written complaint using the PCPD's procedure. The PCPD says to raise it with the organisation before you complain. The data-breach form on that site is for organisations, not for you.",
+            "zh-hant": "如果通知說你的個人資料外洩，先向該機構查問。仍有疑問，可打個人資料私隱專員公署的「個人資料防騙熱線」3423 6611。你也可以按公署的程序，以書面投訴。公署說，應先向涉事機構提出，不滿意才向公署投訴。機構用來通報外洩的表格是給機構填的，不是給你填的。"
+          },
+          {
+            "en": "If you have not reported the crime, use the Police e-Report Centre. Check later suspicious numbers or links with Scameter. Report a cyber incident to HKCERT on 8105 6060. The credit ban further down this page is an Australian step. It does not apply to a Hong Kong bank account.",
+            "zh-hant": "尚未報案的話，可以用網上報案中心。之後出現的可疑電話或連結，可以用「防騙視伏器」再查。網絡事故可向香港網絡安全事故協調中心（HKCERT）報告，熱線是 8105 6060。下面的免費信貸凍結是澳洲的做法，不適用於香港的銀行帳戶。"
+          }
+        ],
+        "links": [
+          {
+            "label": { "en": "PCPD: contact and fraud-prevention hotline", "zh-hant": "私隱專員公署：聯絡及防騙熱線" },
+            "url": "https://www.pcpd.org.hk/english/contact_us/contact_us.html"
+          },
+          {
+            "label": { "en": "PCPD: how to make a complaint", "zh-hant": "私隱專員公署：怎樣投訴" },
+            "url": "https://www.pcpd.org.hk/english/complaints/how_complaint/procedure/complaint_proced.html"
+          },
+          {
+            "label": { "en": "Hong Kong Association of Banks: hotlines to check a caller", "zh-hant": "香港銀行公會：核對來電的熱線名單" },
+            "url": "https://www.hkab.org.hk/en/useful-information/smart-consumer"
+          },
+          {
+            "label": { "en": "Hong Kong Police e-Report Centre", "zh-hant": "警務處網上報案中心" },
+            "url": "https://crp.police.gov.hk/crp001/?lang=en"
+          },
+          {
+            "label": { "en": "Scameter on CyberDefender", "zh-hant": "守網者「防騙視伏器」" },
+            "url": "https://cyberdefender.hk/en-us/scameter/"
+          },
+          {
+            "label": { "en": "HKCERT: report an incident", "zh-hant": "香港網絡安全事故協調中心：報告事故" },
+            "url": "https://www.hkcert.org/form/incident-report-end-user-sme/entry"
+          }
+        ]
+      },
+      {
+        "title": { "en": "If you're in Australia", "zh-hant": "身處澳洲" },
+        "paragraphs": [
+          {
+            "en": "The steps below are for people in Australia. They name Australian services.",
+            "zh-hant": "下面的步驟是給身處澳洲的人。當中提到的是澳洲的服務。"
+          }
+        ],
+        "links": []
+      },
       {
         "title": { "en": "Stay with your bank", "zh-hant": "繼續跟你的銀行跟進" },
         "paragraphs": [
@@ -410,7 +672,65 @@
         "title": "Have I Been Pwned",
         "url": "https://haveibeenpwned.com/",
         "accessed": "2026-12-14"
+      },
+      {
+        "tier": 1,
+        "publisher": "PCPD",
+        "publisherZh": "個人資料私隱專員公署",
+        "title": "Contact us",
+        "url": "https://www.pcpd.org.hk/english/contact_us/contact_us.html",
+        "accessed": "2026-12-15"
+      },
+      {
+        "tier": 1,
+        "publisher": "PCPD",
+        "publisherZh": "個人資料私隱專員公署",
+        "title": "Complaint handling procedure",
+        "url": "https://www.pcpd.org.hk/english/complaints/how_complaint/procedure/complaint_proced.html",
+        "accessed": "2026-12-15"
+      },
+      {
+        "tier": 1,
+        "publisher": "Hong Kong Association of Banks",
+        "publisherZh": "香港銀行公會",
+        "title": "Smart Consumer: hotlines to check a caller",
+        "url": "https://www.hkab.org.hk/en/useful-information/smart-consumer",
+        "accessed": "2026-12-15"
+      },
+      {
+        "tier": 1,
+        "publisher": "Hong Kong Police Force",
+        "publisherZh": "香港警務處",
+        "title": "e-Report Centre: report technology crime and deception",
+        "url": "https://crp.police.gov.hk/crp001/?lang=en",
+        "accessed": "2026-12-15"
+      },
+      {
+        "tier": 1,
+        "publisher": "CyberDefender",
+        "publisherZh": "香港警務處守網者",
+        "title": "Scameter",
+        "url": "https://cyberdefender.hk/en-us/scameter/",
+        "accessed": "2026-12-15"
+      },
+      {
+        "tier": 1,
+        "publisher": "HKCERT",
+        "publisherZh": "香港網絡安全事故協調中心",
+        "title": "Incident reporting",
+        "url": "https://www.hkcert.org/form/incident-report-end-user-sme/entry",
+        "accessed": "2026-12-15"
+      }
+    ],
+    "changelog": [
+      {
+        "date": "2026-12-15",
+        "text": {
+          "en": "Added a Hong Kong section with official help channels, and named 999 for Hong Kong and 000 for Australia.",
+          "zh-hant": "加入「身處香港」一節及官方求助渠道，並寫明香港 999、澳洲 000。"
+        }
       }
     ]
+
   }
 }
