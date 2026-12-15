@@ -9,6 +9,10 @@
   "country": "HK",
   "city": "Hong Kong",
   "organisation": "JC Volunteer Together platform",
+  "aliases": [
+    "Social Career",
+    "Jockey Club"
+  ],
   "category": "network-intrusion",
   "line": {
     "en": "data of about 38,646 volunteers may be affected",
@@ -17,7 +21,8 @@
   "dataTypes": [
     "name-address",
     "phone",
-    "email"
+    "email",
+    "dob"
   ],
   "keep": [
     "JC Volunteer Together",

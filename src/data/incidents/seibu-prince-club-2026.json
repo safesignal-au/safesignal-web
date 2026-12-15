@@ -8,6 +8,10 @@
   "region": "JP",
   "country": "JP",
   "organisation": "Seibu Prince Hotels",
+  "aliases": [
+    "SEIBU PRINCE CLUB",
+    "Seibu Holdings"
+  ],
   "category": "data-breach",
   "line": {
     "en": "SEIBU PRINCE CLUB member information of about 2.86 million people",

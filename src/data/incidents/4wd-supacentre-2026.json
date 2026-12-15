@@ -9,6 +9,9 @@
   "country": "AU",
   "city": "Sydney",
   "organisation": "4WD Supacentre",
+  "aliases": [
+    "Adventure Kings"
+  ],
   "category": "data-breach",
   "line": {
     "en": "customer contact and payment card details may have been accessed",

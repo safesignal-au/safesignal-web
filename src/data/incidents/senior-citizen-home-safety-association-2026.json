@@ -9,6 +9,10 @@
   "country": "HK",
   "city": "Hong Kong",
   "organisation": "Senior Citizen Home Safety Association",
+  "aliases": [
+    "EasyHome",
+    "管家易"
+  ],
   "category": "data-breach",
   "line": {
     "en": "data of about 40,000 EasyHome app users",

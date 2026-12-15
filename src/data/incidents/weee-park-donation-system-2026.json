@@ -9,6 +9,9 @@
   "country": "HK",
   "city": "Hong Kong",
   "organisation": "WEEE·PARK donation system",
+  "aliases": [
+    "WEEE PARK"
+  ],
   "category": "network-intrusion",
   "line": {
     "en": "data of about 5,400 applicants in a contractor's system",
