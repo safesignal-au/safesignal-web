@@ -26,14 +26,19 @@
     return search ? search.value.trim() : '';
   }
 
+  function token(value, fallback) {
+    var text = String(value == null ? '' : value).toLowerCase();
+    return /^[a-z0-9-]{1,48}$/.test(text) ? text : fallback;
+  }
+
   function buildUrl(region, category, q, zoom) {
-    var next = new URLSearchParams();
-    var slug = region || 'au';
-    next.set('region', slug);
-    if (category && category !== 'all') next.set('category', category);
-    if (q) next.set('q', q);
-    var hash = zoom || slug !== 'au' ? '#region-' + slug : '';
-    return '?' + next.toString() + hash;
+    var slug = token(region, 'au');
+    var cat = token(category, 'all');
+    var parts = ['region=' + encodeURIComponent(slug)];
+    if (cat !== 'all') parts.push('category=' + encodeURIComponent(cat));
+    if (q) parts.push('q=' + encodeURIComponent(String(q).slice(0, 80)));
+    var hash = zoom || slug !== 'au' ? '#region-' + encodeURIComponent(slug) : '';
+    return location.pathname + '?' + parts.join('&') + hash;
   }
 
   function visibleRows() {
@@ -141,7 +146,7 @@
       apply(true);
       return;
     }
-    var region = hashRegion() || params().get('region') || 'au';
+    var region = token(hashRegion() || params().get('region'), 'au');
     var zoom = Boolean(hashRegion());
     history.replaceState(null, '', buildUrl(region, categoryValue(), queryValue(), zoom));
     apply(true);
@@ -149,7 +154,7 @@
 
   if (search) {
     search.addEventListener('input', function () {
-      var region = hashRegion() || params().get('region') || 'au';
+      var region = token(hashRegion() || params().get('region'), 'au');
       history.replaceState(null, '', buildUrl(region, categoryValue(), queryValue(), Boolean(hashRegion())));
       apply(true);
     });
@@ -160,7 +165,7 @@
   });
 
   var initial = params();
-  var region = initial.get('region');
+  var region = token(initial.get('region'), '');
   if (region && region !== 'au' && location.hash !== '#region-' + region) {
     location.replace(buildUrl(region, initial.get('category') || 'all', initial.get('q') || '', true));
     return;
