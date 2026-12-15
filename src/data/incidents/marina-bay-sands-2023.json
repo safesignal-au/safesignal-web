@@ -1,0 +1,132 @@
+{
+  "slug": "marina-bay-sands-2023",
+  "published": "2025-10-28",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "SG",
+  "country": "SG",
+  "city": "Singapore",
+  "organisation": "Marina Bay Sands",
+  "organisationZh": "濱海灣金沙",
+  "category": "data-breach",
+  "line": {
+    "en": "665,495 patrons' names and contact details",
+    "zh-hant": "665,495 名賓客的姓名及聯絡資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [],
+  "title": {
+    "en": "Marina Bay Sands — 665,495 patrons' names and contact details",
+    "zh-hant": "濱海灣金沙 — 665,495 名賓客的姓名及聯絡資料"
+  },
+  "summary": {
+    "en": "On 28 October 2025 Singapore's Personal Data Protection Commission said that in October 2023 the personal data of 665,495 Marina Bay Sands patrons was illegally accessed and taken. It said the data included names and contact details, and that it later was offered for sale. The commission imposed a financial penalty of 315,000 Singapore dollars.",
+    "zh-hant": "2025年10月28日，新加坡個人資料保護委員會說，2023年10月，濱海灣金沙 665,495 名賓客的個人資料被非法存取及取走。它說資料包括姓名及聯絡資料，其後被放上出售。委員會判處罰款 315,000 新加坡元。"
+  },
+  "known": [
+    {
+      "en": "The commission said the failure happened during a software migration in March 2023, when one identifier for a webpage was left out and security policies were not applied to it. Marina Bay Sands admitted the breach. The commission said the company reactivated security measures the same day it learned of the incident. This page does not name any patron.",
+      "zh-hant": "委員會說問題發生在2023年3月的軟件遷移，一個網頁的識別碼被遺漏，保安政策沒有套用到該頁。濱海灣金沙承認違規。委員會說公司在得悉事件當天重新啟用保安措施。本頁不會點名任何賓客。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names and contact details",
+        "zh-hant": "姓名及聯絡資料"
+      },
+      "detail": {
+        "en": "The commission said those details of 665,495 patrons were taken.",
+        "zh-hant": "委員會說 665,495 名賓客的這些資料被取走。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. People in Australia and Hong Kong who deal with the organisation can receive the same kind of message.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。與該機構有往來的澳洲及香港人士，也可能收到同類訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Marina Bay Sands and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及濱海灣金沙，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A message that uses your name or an account number has not proved who sent it.",
+        "zh-hant": "用了你姓名或帳戶號碼的訊息，並未證明發送者是誰。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，用卡上的號碼致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2025-10-28",
+      "text": {
+        "en": "The commission published this decision. It said the access was in October 2023.",
+        "zh-hant": "委員會公布這項決定。它說存取發生在2023年10月。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the commission's decision. No patron is named.",
+        "zh-hant": "本頁根據委員會的決定加入。沒有點名任何賓客。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Personal Data Protection Commission",
+      "publisherZh": "個人資料保護委員會",
+      "title": "Breach of the Protection Obligation by Marina Bay Sands Pte Ltd",
+      "url": "https://www.pdpc.gov.sg/all-commissions-decisions/2025/10/breach-of-the-protection-obligation-by-marina-bay-sands-pte-ltd",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

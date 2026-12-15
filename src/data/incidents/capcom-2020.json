@@ -1,0 +1,145 @@
+{
+  "slug": "capcom-2020",
+  "published": "2020-11-16",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "JP",
+  "country": "JP",
+  "organisation": "Capcom",
+  "organisationZh": "卡普空",
+  "category": "ransomware",
+  "line": {
+    "en": "up to about 350,000 personal-information items",
+    "zh-hant": "最多約 350,000 項個人資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob"
+  ],
+  "keep": [
+    "ICO"
+  ],
+  "title": {
+    "en": "Capcom — up to about 350,000 personal-information items",
+    "zh-hant": "卡普空 — 最多約 350,000 項個人資料"
+  },
+  "summary": {
+    "en": "On 16 November 2020 Capcom said a ransomware attack followed unauthorised access to its network, and that some personal information had been compromised. It said the maximum number of personal-information items that might have been affected was about 350,000, including about 134,000 Japan customer-service records with names, addresses, phone numbers and email addresses. It said none of the at-risk data contained credit card information.",
+    "zh-hant": "2020年11月16日，卡普空說網絡遭未經授權存取後發生勒索軟件攻擊，部分個人資料已被入侵。它說可能受影響的個人資料最多約 350,000 項，其中包括約 134,000 項日本顧客服務紀錄，有姓名、地址、電話及電郵。它說受風險的資料沒有信用卡資料。"
+  },
+  "known": [
+    {
+      "en": "Capcom said it detected network trouble in the early hours of 2 November 2020, shut systems down, and later found that a criminal group was demanding a ransom. It reported the incident to the ICO in the United Kingdom and to Japan's Personal Information Protection Commission. It said customers could still play its games online. The notice lists support contacts for Japan, North America and Europe. This page does not name any customer or employee.",
+      "zh-hant": "卡普空說它在2020年11月2日凌晨發現網絡異常並關閉系統，其後發現有犯罪集團要求贖金。它向英國 ICO 及日本個人資料保護委員會報告。它說顧客仍可網上玩其遊戲。通知列出日本、北美及歐洲的支援聯絡方法。本頁不會點名任何顧客或員工。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Customer-service and other records",
+        "zh-hant": "顧客服務及其他紀錄"
+      },
+      "detail": {
+        "en": "Capcom said up to about 350,000 items might have been affected, and that some employee records were confirmed compromised.",
+        "zh-hant": "卡普空說最多約 350,000 項可能受影響，並已確認部分員工紀錄被入侵。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Credit card information",
+        "zh-hant": "信用卡資料"
+      },
+      "detail": {
+        "en": "Capcom said the at-risk data did not contain credit card information.",
+        "zh-hant": "卡普空說受風險的資料沒有信用卡資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. People in Australia and Hong Kong who deal with the organisation can receive the same kind of message.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。與該機構有往來的澳洲及香港人士，也可能收到同類訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Capcom and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及卡普空，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A message that uses your name or an account number has not proved who sent it.",
+        "zh-hant": "用了你姓名或帳戶號碼的訊息，並未證明發送者是誰。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，用卡上的號碼致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2020-11-16",
+      "text": {
+        "en": "Capcom published this update.",
+        "zh-hant": "卡普空公布這則更新。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from Capcom's update. No customer is named.",
+        "zh-hant": "本頁根據卡普空的更新加入。沒有點名任何顧客。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Capcom",
+      "publisherZh": "卡普空",
+      "title": "Update regarding data security incident due to unauthorized access",
+      "url": "https://www.capcom.co.jp/ir/english/news/html/e201116.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

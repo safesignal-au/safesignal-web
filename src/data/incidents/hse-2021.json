@@ -1,0 +1,140 @@
+{
+  "slug": "hse-2021",
+  "published": "2025-12-01",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "IE",
+  "country": "IE",
+  "organisation": "Health Service Executive",
+  "organisationZh": "愛爾蘭衛生服務執行局",
+  "category": "ransomware",
+  "line": {
+    "en": "2021 attack, 90,000 people later notified",
+    "zh-hant": "2021年攻擊，其後通知 90,000 人"
+  },
+  "dataTypes": [
+    "health"
+  ],
+  "keep": [],
+  "title": {
+    "en": "Health Service Executive — 2021 attack, 90,000 people later notified",
+    "zh-hant": "愛爾蘭衛生服務執行局 — 2021年攻擊，其後通知 90,000 人"
+  },
+  "summary": {
+    "en": "The Health Service Executive said its health service was targeted by a criminal cyber-attack in 2021. It said a phishing email in March 2021 led to malware, and that the attackers triggered ransomware in May 2021. It said it notified 90,000 people, starting in November 2022. The page was last reviewed on 1 December 2025.",
+    "zh-hant": "愛爾蘭衛生服務執行局說，醫療服務在2021年遭受刑事網絡攻擊。它說2021年3月一封釣魚電郵引入惡意程式，攻擊者在2021年5月啟動勒索軟件。它說通知了 90,000 人，由2022年11月開始。該頁最後檢視日期是2025年12月1日。"
+  },
+  "known": [
+    {
+      "en": "The HSE said no ransom was paid, and that after more than 4 years of investigation it had no evidence the information had been used in scams or fraud. It said a small amount of information appeared online immediately after the attack and was later taken down. It said people it did not write to do not need to contact it. This page does not describe anyone's health or name any patient.",
+      "zh-hant": "衛生服務執行局說沒有支付贖金，經過超過 4 年調查，沒有證據顯示資料被用於騙案或欺詐。它說攻擊後不久有少量資料出現在網上，其後被移除。它說沒有收到信件的人不必聯絡它。本頁不會描述任何人的健康狀況，也不會點名任何病人。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Copied documents for people who were notified",
+        "zh-hant": "已通知人士的被複製文件"
+      },
+      "detail": {
+        "en": "The HSE said it wrote to 90,000 people about documents that were copied. It does not list the fields on this page.",
+        "zh-hant": "衛生服務執行局說就被複製的文件去信 90,000 人。本頁沒有列出欄位。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Use in fraud",
+        "zh-hant": "是否用於欺詐"
+      },
+      "detail": {
+        "en": "The HSE said it had no evidence the information was used in scams or fraud.",
+        "zh-hant": "衛生服務執行局說沒有證據顯示資料被用於騙案或欺詐。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. People in Australia and Hong Kong who deal with the organisation can receive the same kind of message.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。與該機構有往來的澳洲及香港人士，也可能收到同類訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Health Service Executive and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及愛爾蘭衛生服務執行局，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Follow the letter, if you got one",
+        "zh-hant": "如果收到信件，就按信件辦理"
+      },
+      "body": {
+        "en": "The HSE says people it did not write to do not need to contact it. If you received a letter, use the HSE's own website, not a link in an unexpected message.",
+        "zh-hant": "衛生服務執行局說，沒有收到信件的人不必聯絡它。如果收到信件，請用該局自己的網站，不要用突然收到的訊息裡的連結。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not send health details to a surprise message",
+        "zh-hant": "不要向突然收到的訊息交出健康資料"
+      },
+      "body": {
+        "en": "Do not send medical information, a password or a one-time code because a message mentions the health service.",
+        "zh-hant": "不要因為訊息提及醫療服務，就交出醫療資料、密碼或一次性驗證碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，用卡上的號碼致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2025-12-01",
+      "text": {
+        "en": "The HSE marked this page as last reviewed. The page says the ransomware was triggered in May 2021.",
+        "zh-hant": "衛生服務執行局把這頁標為最後檢視。該頁說勒索軟件在2021年5月啟動。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the HSE's explainer, last reviewed on 1 December 2025. No patient's health is described.",
+        "zh-hant": "本頁根據衛生服務執行局的說明加入，該頁最後檢視日期是2025年12月1日。沒有描述任何病人的健康狀況。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Health Service Executive",
+      "publisherZh": "愛爾蘭衛生服務執行局",
+      "title": "Cyber-attack and HSE response",
+      "url": "https://www2.hse.ie/services/cyber-attack/what-happened/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

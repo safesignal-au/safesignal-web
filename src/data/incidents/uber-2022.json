@@ -1,0 +1,139 @@
+{
+  "slug": "uber-2022",
+  "published": "2022-09-16",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "US",
+  "country": "US",
+  "organisation": "Uber",
+  "category": "network-intrusion",
+  "line": {
+    "en": "internal systems accessed, no user data seen",
+    "zh-hant": "內部系統被存取，未見使用者資料"
+  },
+  "dataTypes": [
+    "name-address"
+  ],
+  "keep": [],
+  "title": {
+    "en": "Uber — internal systems accessed, no user data seen",
+    "zh-hant": "Uber — 內部系統被存取，未見使用者資料"
+  },
+  "summary": {
+    "en": "On 16 September 2022 Uber said it was responding to a cybersecurity incident. An update on 19 September 2022 said an attacker compromised a contractor's account after the contractor accepted a login prompt, then reached internal tools including email and Slack. Uber said it had not seen access to the production systems that power its apps, to user accounts, or to databases holding card numbers, bank details or trip history.",
+    "zh-hant": "2022年9月16日，Uber 說正在處理一宗網絡保安事件。2022年9月19日的更新說，攻擊者在承辦商接受登入提示後進入其帳戶，再到達包括電郵及 Slack 在內的內部工具。Uber 說未見有人進入驅動應用程式的正式系統、使用者帳戶，或存放卡號、銀行資料或行程紀錄的資料庫。"
+  },
+  "known": [
+    {
+      "en": "Uber said the attacker appeared to have downloaded some internal Slack messages and accessed or downloaded information from an internal finance tool used for some invoices. It said public Uber, Uber Eats and Uber Freight services stayed up. It said it was working with law enforcement. The investigation was still going on when the 19 September update was posted. This page does not name any rider, driver or contractor.",
+      "zh-hant": "Uber 說攻擊者似乎下載了部分內部 Slack 訊息，並存取或下載了財務團隊用來處理部分發票的內部工具資料。它說 Uber、Uber Eats 及 Uber Freight 的公開服務維持運作。它說正與執法部門合作。9月19日更新刊登時調查仍在進行。本頁不會點名任何乘客、司機或承辦商。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Some internal messages and invoice-tool information",
+        "zh-hant": "部分內部訊息及發票工具資料"
+      },
+      "detail": {
+        "en": "Uber said those internal materials appeared to have been downloaded. It was still analysing them.",
+        "zh-hant": "Uber 說這些內部資料似乎被下載。它仍在分析。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Rider accounts, cards and trip history",
+        "zh-hant": "乘客帳戶、卡及行程紀錄"
+      },
+      "detail": {
+        "en": "Uber said it had not seen access to those.",
+        "zh-hant": "Uber 說未見有人存取這些。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. People in Australia and Hong Kong who deal with the organisation can receive the same kind of message.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。與該機構有往來的澳洲及香港人士，也可能收到同類訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Uber and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及Uber，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A message that uses your name or an account number has not proved who sent it.",
+        "zh-hant": "用了你姓名或帳戶號碼的訊息，並未證明發送者是誰。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，用卡上的號碼致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2022-09-19",
+      "text": {
+        "en": "Uber posted the update quoted on this page.",
+        "zh-hant": "Uber 刊登本頁引述的更新。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from Uber's security update. No rider or driver is named.",
+        "zh-hant": "本頁根據 Uber 的保安更新加入。沒有點名任何乘客或司機。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Uber",
+      "publisherZh": "Uber",
+      "title": "Security update, 16 and 19 September 2022",
+      "url": "https://www.uber.com/newsroom/security-update/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}
