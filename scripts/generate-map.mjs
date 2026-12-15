@@ -456,6 +456,24 @@ for (const item of landInput) {
   if (d) land.push({ code: item.code, d });
 }
 
+const detail = [];
+for (const item of landInput) {
+  const drawn = path({ type: 'Feature', geometry: item.geometry });
+  if (!drawn) continue;
+  const [[x0, y0], [x1, y1]] = path.bounds({ type: 'Feature', geometry: item.geometry });
+  const span = Math.max(x1 - x0, y1 - y0);
+  const epsilon =
+    item.iso === 'HK' || item.iso === 'MO'
+      ? 0.012
+      : span < 30
+        ? Math.max(0.01, span * 0.012)
+        : Math.min(0.28, Math.max(0.08, span * 0.0009));
+  const d = simplifyPath(drawn, epsilon, span < 40 ? 2 : 1, span < 2 ? 0 : 0.08);
+  if (d) detail.push({ code: item.code || '', d });
+}
+writeFileSync(join(root, 'public', 'map-detail.json'), JSON.stringify(detail));
+console.log(`Wrote zoom coastline (${detail.length} shapes, ${Buffer.byteLength(JSON.stringify(detail))} bytes).`);
+
 function pathEast(d, lat) {
   let best = -Infinity;
   for (const points of parseSubpaths(d)) {

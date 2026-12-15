@@ -74,61 +74,181 @@
     return name.indexOf('bubbles-country') !== -1;
   }
 
+  function textWidth(text, font) {
+    var width = 0;
+    for (var i = 0; i < text.length; i += 1) width += text.charCodeAt(i) > 255 ? font : font * 0.56;
+    return width;
+  }
+
+  function boxesHit(a, b) {
+    return a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+  }
+
+  function circleHitsBox(cx, cy, r, box) {
+    var x = Math.max(box.x, Math.min(cx, box.x + box.w));
+    var y = Math.max(box.y, Math.min(cy, box.y + box.h));
+    return (x - cx) * (x - cx) + (y - cy) * (y - cy) < r * r;
+  }
+
   function scaleBubbles(view) {
     if (!svg || !svg.clientWidth) return;
     var vb = svg.viewBox.baseVal;
     if (!vb.width) return;
     var unit = svg.clientWidth / vb.width;
-    var pad = 6 / unit;
+    var font = 13 / unit;
+    var gap = 4 / unit;
+    var pad = 8 / unit;
     var groups = svg.querySelectorAll('g');
-    var labels = [];
+    var shown = [];
     for (var g = 0; g < groups.length; g += 1) {
-      var visible = groupOn(groups[g].getAttribute('class') || '', view);
+      var active = groupOn(groups[g].getAttribute('class') || '', view);
       var links = groups[g].querySelectorAll('a[data-bubble]');
       for (var i = 0; i < links.length; i += 1) {
         var link = links[i];
-        var show = visible && (view === 'world' || view === 'au' || link.getAttribute('data-map-view') === view);
-        link.toggleAttribute('hidden', !show);
-        if (!show) continue;
         var count = Number(link.getAttribute('data-count') || '1');
-        var r = radiusFor(count) / unit;
-        var font = 13 / unit;
+        var rPx = radiusFor(count);
+        var r = rPx / unit;
         var dot = link.querySelector('.bubble');
         var hit = link.querySelector('.bubble-hit');
         var num = link.querySelector('.bubble-count');
         var label = link.querySelector('.bubble-label');
+        var cx = dot ? Number(dot.getAttribute('cx')) : 0;
+        var cy = dot ? Number(dot.getAttribute('cy')) : 0;
         if (dot) dot.setAttribute('r', String(r));
         if (hit) hit.setAttribute('r', String(Math.max(r, 16 / unit)));
-        if (num) num.setAttribute('font-size', String(font));
-        if (label) {
-          var cx = Number(dot.getAttribute('cx'));
-          var cy = Number(dot.getAttribute('cy'));
-          label.setAttribute('x', String(cx + r + 4 / unit));
-          label.setAttribute('y', String(cy));
-          label.setAttribute('font-size', String(font));
-          label.removeAttribute('hidden');
-          if (visible) labels.push({ el: label, count: count, x: cx + r + 4 / unit, y: cy, w: font * label.textContent.length * 0.55, h: font });
+        if (num) num.setAttribute('font-size', String(Math.min(font, r * 0.85)));
+        var inView = cx + r > vb.x && cx - r < vb.x + vb.width && cy + r > vb.y && cy - r < vb.y + vb.height;
+        if (!active || !inView) {
+          link.setAttribute('data-off', '');
+          continue;
         }
+        link.removeAttribute('data-off');
+        if (label) label.removeAttribute('hidden');
+        shown.push({ cx: cx, cy: cy, r: r, count: count, label: label, text: label ? label.textContent || '' : '' });
       }
     }
-    labels.sort(function (a, b) { return b.count - a.count; });
-    var kept = [];
-    for (var n = 0; n < labels.length; n += 1) {
-      var item = labels[n];
-      var outside = item.x < vb.x + pad || item.y - item.h < vb.y + pad || item.x + item.w > vb.x + vb.width - pad || item.y + item.h * 0.3 > vb.y + vb.height - pad;
-      var hitLabel = false;
-      for (var k = 0; k < kept.length; k += 1) {
-        var other = kept[k];
-        if (item.x < other.x + other.w && other.x < item.x + item.w && item.y - item.h < other.y + other.h * 0.3 && other.y - other.h < item.y + item.h * 0.3) {
-          hitLabel = true;
+    shown.sort(function (a, b) { return b.count - a.count; });
+    var placed = [];
+    for (var n = 0; n < shown.length; n += 1) {
+      var bubble = shown[n];
+      if (!bubble.label) continue;
+      var w = textWidth(bubble.text, font);
+      var h = font * 1.15;
+      var options = [
+        { x: bubble.cx + bubble.r + gap, y: bubble.cy },
+        { x: bubble.cx - bubble.r - gap - w, y: bubble.cy },
+        { x: bubble.cx - w / 2, y: bubble.cy - bubble.r - gap - h * 0.2 },
+        { x: bubble.cx - w / 2, y: bubble.cy + bubble.r + gap + h * 0.85 },
+      ];
+      var chosen = null;
+      for (var o = 0; o < options.length; o += 1) {
+        var box = { x: options[o].x, y: options[o].y - h * 0.7, w: w, h: h };
+        if (box.x < vb.x + pad || box.y < vb.y + pad || box.x + box.w > vb.x + vb.width - pad || box.y + box.h > vb.y + vb.height - pad) continue;
+        var blocked = false;
+        for (var p = 0; p < placed.length; p += 1) if (boxesHit(box, placed[p])) blocked = true;
+        for (var s = 0; s < shown.length; s += 1) {
+          if (s === n) continue;
+          if (circleHitsBox(shown[s].cx, shown[s].cy, shown[s].r, box)) blocked = true;
+        }
+        if (!blocked) {
+          chosen = { x: options[o].x, y: options[o].y, box: box };
+          break;
         }
       }
-      if (outside || hitLabel) item.el.setAttribute('hidden', '');
-      else kept.push(item);
+      bubble.label.setAttribute('font-size', String(font));
+      bubble.label.setAttribute('text-anchor', 'start');
+      if (!chosen) bubble.label.setAttribute('hidden', '');
+      else {
+        bubble.label.removeAttribute('hidden');
+        bubble.label.setAttribute('x', String(chosen.x));
+        bubble.label.setAttribute('y', String(chosen.y));
+        placed.push(chosen.box);
+      }
     }
   }
 
+  var detailReady = false;
+  var detailPromise = null;
+
+  function coastStroke(d) {
+    var out = [];
+    var parts = d.split(/(?=[MZ])/);
+    for (var p = 0; p < parts.length; p += 1) {
+      var part = parts[p];
+      if (part.charAt(0) !== 'M') continue;
+      var nums = part.slice(1).replace(/Z/g, '').trim().split(/[\s,L]+/).filter(Boolean).map(Number);
+      if (nums.length < 4) continue;
+      var pts = [];
+      for (var i = 0; i < nums.length; i += 2) pts.push([nums[i], nums[i + 1]]);
+      if (part.indexOf('Z') !== -1) pts.push([nums[0], nums[1]]);
+      var at = 0;
+      while (at < pts.length - 1) {
+        var dx = pts[at + 1][0] - pts[at][0];
+        var dy = pts[at + 1][1] - pts[at][1];
+        var end = at + 1;
+        if (Math.abs(dx) < 0.85 || Math.abs(dy) < 0.85) {
+          while (end < pts.length - 1) {
+            var ndx = pts[end + 1][0] - pts[end][0];
+            var ndy = pts[end + 1][1] - pts[end][1];
+            var same = (Math.abs(dx) < 0.85 && Math.abs(ndx) < 0.85) || (Math.abs(dy) < 0.85 && Math.abs(ndy) < 0.85);
+            if (!same) break;
+            end += 1;
+          }
+        }
+        var run = Math.hypot(pts[end][0] - pts[at][0], pts[end][1] - pts[at][1]);
+        if (run <= 14) {
+          out.push('M' + pts[at][0] + ',' + pts[at][1]);
+          for (var k = at + 1; k <= end; k += 1) out.push('L' + pts[k][0] + ',' + pts[k][1]);
+        }
+        at = end;
+      }
+    }
+    return out.join('');
+  }
+
+  function applyDetail(shapes) {
+    var ns = 'http://www.w3.org/2000/svg';
+    var old = svg.querySelectorAll('path.land, path.land-stroke');
+    for (var i = 0; i < old.length; i += 1) old[i].parentNode.removeChild(old[i]);
+    var before = svg.querySelector('g');
+    for (var n = 0; n < shapes.length; n += 1) {
+      var el = document.createElementNS(ns, 'path');
+      var cls = 'land';
+      if (shapes[n].code === 'AU') cls += ' land-au';
+      if (shapes[n].code === 'HK') cls += ' land-hk';
+      el.setAttribute('class', cls);
+      el.setAttribute('d', shapes[n].d);
+      el.style.stroke = 'none';
+      var stroke = document.createElementNS(ns, 'path');
+      stroke.setAttribute('class', 'land-stroke');
+      stroke.setAttribute('d', coastStroke(shapes[n].d));
+      svg.insertBefore(el, before);
+      svg.insertBefore(stroke, before);
+    }
+    detailReady = true;
+  }
+
+  function loadDetail() {
+    if (!detailPromise) {
+      detailPromise = fetch('/map-detail.json')
+        .then(function (response) { return response.json(); })
+        .then(applyDetail);
+    }
+    return detailPromise;
+  }
+
+  function paintMap(view) {
+    var box = svg.getAttribute('data-view-' + view);
+    if (box) svg.setAttribute('viewBox', box);
+    svg.setAttribute('data-view', view);
+    scaleBubbles(view);
+    drawnView = view;
+    var canvas = svg.parentNode;
+    if (canvas && canvas.classList) canvas.classList.add('is-ready');
+  }
+
   var drawnView = '';
+  var paintToken = 0;
 
   function apply(announce) {
     var slug = hashRegion();
@@ -138,13 +258,23 @@
     var chip = root.querySelector('.region-menu [data-region="' + active + '"]');
     var view = chip ? chip.getAttribute('data-map-view') || 'au' : 'au';
     if (active === 'all') view = 'world';
-    if (svg) {
-      var box = svg.getAttribute('data-view-' + view);
-      if (box) svg.setAttribute('viewBox', box);
-      svg.setAttribute('data-view', view);
-      if (view !== drawnView && svg.clientWidth) {
-        scaleBubbles(view);
-        drawnView = view;
+    if (svg && svg.clientWidth) {
+      var zoomed = view !== 'world' && view !== 'au';
+      if (zoomed && !detailReady) {
+        var hold = svg.parentNode;
+        if (hold && hold.classList) hold.classList.remove('is-ready');
+        var token = ++paintToken;
+        var wanted = view;
+        loadDetail().then(function () {
+          if (token !== paintToken) return;
+          paintMap(wanted);
+        }).catch(function () {
+          if (token !== paintToken) return;
+          paintMap(wanted);
+        });
+      } else if (view !== drawnView) {
+        paintToken += 1;
+        paintMap(view);
       }
     }
     var links = root.querySelectorAll('[data-region]');

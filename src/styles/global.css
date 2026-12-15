@@ -792,6 +792,7 @@ html.js-map .map-primary:not([data-view="world"]):not([data-view="au"]):not([dat
 html.js-map .map-primary:not([data-view="world"]):not([data-view="au"]):not([data-view="hk"]) .bubbles-hk { display: none; }
 html.js-map .map-primary:not([data-view="world"]):not([data-view="au"]):not([data-view="hk"]) .bubbles-country { display: block; }
 
+.land-stroke { fill: none; stroke: #67e8f9; stroke-width: 1; vector-effect: non-scaling-stroke; }
 .land-au { fill: #1d4e73; }
 .land-hk { fill: #3d8eb4; }
 
@@ -911,6 +912,7 @@ a[data-bubble]:focus-visible {
 .feed-row.region-miss,
 .feed-row.cat-miss { display: none !important; }
 .bubble-label { fill: #e2e8f0; font-weight: 700; font-family: var(--sans); }
+a[data-bubble][data-off] { display: none; }
 .region-chips {
   display: flex;
   gap: 0.4rem;
