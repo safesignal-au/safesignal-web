@@ -127,9 +127,24 @@
         "en": "Draft prepared for maintainer review. Not published.",
         "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
       }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Added National Public Data's breach notification letter, hosted by the California Attorney General, as a Tier 1 source. The existing secondary sources still support the totals.",
+        "zh-hant": "已加入由加利福尼亞州總檢察長辦公室刊登的 National Public Data 外洩通知信，作為第一級來源。現有的次級來源仍然支持總數。"
+      }
     }
   ],
   "sources": [
+    {
+      "tier": 1,
+      "publisher": "National Public Data (California Attorney General)",
+      "publisherZh": "National Public Data（加利福尼亞州總檢察長辦公室）",
+      "title": "Breach Notification Letter",
+      "url": "https://oag.ca.gov/system/files/NPD%20Breach%20Notification%20Letter%208_10.pdf",
+      "accessed": "2026-12-15"
+    },
     {
       "tier": 2,
       "publisher": "USA Today",

@@ -126,9 +126,24 @@
         "en": "Draft prepared for maintainer review. Not published.",
         "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
       }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Added Conduent Business Services' notice to consumers, hosted by the Vermont Attorney General, as a Tier 1 source. The notice covers the dates. The existing secondary sources still support the totals.",
+        "zh-hant": "已加入由佛蒙特州總檢察長辦公室刊登的 Conduent Business Services 消費者通知，作為第一級來源。該通知涵蓋日期。現有的次級來源仍然支持總數。"
+      }
     }
   ],
   "sources": [
+    {
+      "tier": 1,
+      "publisher": "Conduent Business Services (Vermont Attorney General)",
+      "publisherZh": "Conduent Business Services（佛蒙特州總檢察長辦公室）",
+      "title": "Data Breach Notice to Consumers",
+      "url": "https://ago.vermont.gov/sites/ago/files/documents/2026-03-24%20Conduent%20Business%20Services%2C%20LLC%20-%20Data%20Breach%20Notice%20to%20Consumers.pdf",
+      "accessed": "2026-12-15"
+    },
     {
       "tier": 2,
       "publisher": "HIPAA Journal",
