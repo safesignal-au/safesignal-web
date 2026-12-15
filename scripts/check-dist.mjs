@@ -27,6 +27,7 @@ for (const file of htmlFiles) {
   const is404 = rel.endsWith('/404.html');
   const usesSite = rel.startsWith('/en/') || rel.startsWith('/zh-hant/');
   const feedPage = /^\/(en|zh-hant)\/index\.html$/.test(rel) || /^\/(en|zh-hant)\/alerts\/index\.html$/.test(rel);
+  const checkPage = /^\/(en|zh-hant)\/check\/index\.html$/.test(rel);
   if (srcs.some((src) => !src)) problems.push(`${rel} contains a script`);
   if (is404) {
     if (srcs.length !== 1 || srcs[0] !== '/404-lang.js') problems.push(`${rel} is missing its language script`);
@@ -34,12 +35,16 @@ for (const file of htmlFiles) {
     if (srcs.length) problems.push(`${rel} contains a script`);
   } else {
     if (!srcs.includes('/region.js')) problems.push(`${rel} is missing the region script`);
-    const extra = srcs.filter((src) => src !== '/region.js' && src !== '/feed.js');
+    const extra = srcs.filter((src) => src !== '/region.js' && src !== '/feed.js' && src !== '/check.js');
     if (extra.length) problems.push(`${rel} contains a script`);
     if (!feedPage && srcs.includes('/feed.js')) problems.push(`${rel} contains a script`);
+    if (!checkPage && srcs.includes('/check.js')) problems.push(`${rel} contains a script`);
   }
   if (feedPage && !srcs.includes('/feed.js')) {
     problems.push(`${rel} is missing the map script`);
+  }
+  if (checkPage && !srcs.includes('/check.js')) {
+    problems.push(`${rel} is missing the check script`);
   }
   if (/\sstyle\s*=/i.test(html)) problems.push(`${rel} contains an inline style`);
   if (/\son[a-z]+\s*=/i.test(html)) problems.push(`${rel} contains an inline event handler`);

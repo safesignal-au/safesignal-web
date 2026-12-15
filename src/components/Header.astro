@@ -3,7 +3,7 @@ import { countryName, readerMenuRegions, swapLang, t, type Lang } from '../lib/s
 
 interface Props {
   lang: Lang;
-  section: 'home' | 'alerts' | 'scams' | 'protect' | 'more';
+  section: 'home' | 'alerts' | 'check' | 'scams' | 'protect' | 'more';
 }
 const { lang, section } = Astro.props;
 const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
@@ -11,6 +11,7 @@ const other = lang === 'en' ? 'zh-hant' : 'en';
 const menuRegions = readerMenuRegions(lang);
 const items = [
   { id: 'alerts', href: `/${lang}/alerts/`, label: t(lang, 'nav.alerts') },
+  { id: 'check', href: `/${lang}/check/`, label: t(lang, 'nav.check') },
   { id: 'scams', href: `/${lang}/scams/`, label: t(lang, 'nav.scams') },
   { id: 'protect', href: `/${lang}/protect/`, label: t(lang, 'nav.protect') },
 ] as const;

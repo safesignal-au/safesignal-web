@@ -266,6 +266,74 @@ export function organisationName(item: Incident, lang: Lang): string {
   return lang === 'zh-hant' && item.organisationZh ? item.organisationZh : item.organisation;
 }
 
+const checkHighTypes = new Set(['id-document', 'health', 'financial-statement']);
+const checkMediumTypes = new Set(['dob', 'phone', 'name-address', 'employment']);
+
+export type CheckRisk = 'high' | 'medium' | 'low' | 'unknown';
+
+/** Identity, health, and account details rank above contact details, which rank above an email address. Not-stated is unknown, not low. */
+export function checkRisk(types: string[]): CheckRisk {
+  const stated = types.filter((type) => type !== 'not-stated');
+  if (stated.length === 0) return 'unknown';
+  if (stated.some((type) => checkHighTypes.has(type))) return 'high';
+  if (stated.some((type) => checkMediumTypes.has(type))) return 'medium';
+  return 'low';
+}
+
+/** Claim-only pages and entries that never name the organisation stay off the self-check list. */
+export function isCheckableIncident(item: Incident): boolean {
+  if (item.attribution) return false;
+  return !/^an?\s/i.test(item.organisation.trim());
+}
+
+export interface CheckIncident {
+  slug: string;
+  date: string;
+  tag: Incident['tag'];
+  types: string[];
+  risk: CheckRisk;
+}
+
+export interface CheckOrg {
+  id: string;
+  name: string;
+  search: string;
+  incidents: CheckIncident[];
+}
+
+export function checkOrganisations(lang: Lang): CheckOrg[] {
+  const groups = new Map<string, CheckOrg>();
+  const used = new Set<string>();
+  for (const item of incidents) {
+    if (!isCheckableIncident(item)) continue;
+    let group = groups.get(item.organisation);
+    if (!group) {
+      let id = citySlug(item.organisation) || 'org';
+      if (used.has(id)) id = `${id}-${groups.size}`;
+      used.add(id);
+      group = {
+        id,
+        name: organisationName(item, lang),
+        search: `${item.organisation} ${item.organisationZh ?? ''}`.toLowerCase(),
+        incidents: [],
+      };
+      groups.set(item.organisation, group);
+    }
+    group.incidents.push({
+      slug: item.slug,
+      date: item.published,
+      tag: item.tag,
+      types: item.dataTypes,
+      risk: checkRisk(item.dataTypes),
+    });
+  }
+  for (const group of groups.values()) {
+    group.incidents.sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
+  }
+  const locale = lang === 'zh-hant' ? 'zh-Hant' : 'en';
+  return [...groups.values()].sort((a, b) => a.name.localeCompare(b.name, locale));
+}
+
 /** Place shown on a feed row or incident page: city and country, country, or the region when no country is known. */
 export function placeName(item: Incident, lang: Lang): string {
   if (!item.country) return item.region === 'World' ? t(lang, 'feed.world') : item.region;

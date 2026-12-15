@@ -47,6 +47,7 @@ for (const category of categories) {
 }
 if (dates.length) summaryParts.push(`${formatDate(dates[0], lang)} – ${formatDate(dates[dates.length - 1], lang)}`);
 const missingCity = noCityCount(incidents);
+// not-stated is a real data type, but it is not an "Information mentioned" filter and is not counted here.
 const typeFilters = [
   'name-address',
   'email',

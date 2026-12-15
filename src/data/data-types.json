@@ -54,5 +54,12 @@
       "Read statements for payments you do not recognise.",
       "Report cybercrime through ReportCyber."
     ]
+  },
+  "not-stated": {
+    "steps": [
+      "The report has not confirmed that any particular information was exposed.",
+      "Still treat unexpected calls and messages with care, and reply only on a number you look up yourself.",
+      "Read the incident page before you decide what to do."
+    ]
   }
 }

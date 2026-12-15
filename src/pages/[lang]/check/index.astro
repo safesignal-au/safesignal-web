@@ -1,0 +1,108 @@
+---
+import Base from '../../../layouts/Base.astro';
+import HelpChannels from '../../../components/HelpChannels.astro';
+import { checkOrganisations, formatDate, isLang, languages, readerMenuRegions, t, type Lang } from '../../../lib/site';
+
+export function getStaticPaths() {
+  return languages.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+if (!isLang(lang)) throw new Error('Unsupported language');
+const pageLang = lang as Lang;
+const orgs = checkOrganisations(pageLang).map((org) => ({
+  ...org,
+  incidents: org.incidents.map((incident) => ({
+    ...incident,
+    dateLabel: formatDate(incident.date, pageLang),
+    tagLabel: t(pageLang, `tag.${incident.tag}`),
+    typeLabels: incident.types.map((type) => t(pageLang, `alerts.types.${type}`)),
+  })),
+}));
+const payload = {
+  orgs,
+  copy: {
+    empty: t(pageLang, 'check.empty'),
+    none: t(pageLang, 'check.none'),
+    incidents: t(pageLang, 'check.incidents'),
+    exposed: t(pageLang, 'check.exposed'),
+    steps: t(pageLang, 'check.steps'),
+    read: t(pageLang, 'check.read'),
+    risk: {
+      high: t(pageLang, 'check.risk.high'),
+      medium: t(pageLang, 'check.risk.medium'),
+      low: t(pageLang, 'check.risk.low'),
+      unknown: t(pageLang, 'check.risk.unknown'),
+    },
+    riskBody: {
+      high: t(pageLang, 'check.riskBody.high'),
+      medium: t(pageLang, 'check.riskBody.medium'),
+      low: t(pageLang, 'check.riskBody.low'),
+      unknown: t(pageLang, 'check.riskBody.unknown'),
+    },
+  },
+  steps: [
+    {
+      id: 'credit',
+      types: ['id-document', 'financial-statement'],
+      title: t(pageLang, 'check.stepCredit.title'),
+      body: t(pageLang, 'check.stepCredit.body'),
+      href: `/${pageLang}/protect/after/`,
+    },
+    {
+      id: 'password',
+      types: ['email'],
+      title: t(pageLang, 'check.stepPassword.title'),
+      body: t(pageLang, 'check.stepPassword.body'),
+      href: `/${pageLang}/protect/before/`,
+    },
+    {
+      id: 'calls',
+      types: ['phone', 'dob', 'name-address'],
+      title: t(pageLang, 'check.stepCalls.title'),
+      body: t(pageLang, 'check.stepCalls.body'),
+      href: `/${pageLang}/protect/during/`,
+    },
+    {
+      id: 'health',
+      types: ['health'],
+      title: t(pageLang, 'check.stepHealth.title'),
+      body: t(pageLang, 'check.stepHealth.body'),
+      href: `/${pageLang}/protect/during/`,
+    },
+    {
+      id: 'unknown',
+      types: ['not-stated'],
+      title: t(pageLang, 'check.stepUnknown.title'),
+      body: t(pageLang, 'check.stepUnknown.body'),
+      href: `/${pageLang}/protect/during/`,
+    },
+  ],
+};
+const data = JSON.stringify(payload).replace(/</g, '\\u003c');
+---
+
+<Base lang={pageLang} title={t(pageLang, 'check.title')} description={t(pageLang, 'check.lede')} section="check">
+  <div class="wrap stack" id="check-app">
+    <div>
+      <p class="kicker">{t(pageLang, 'check.kicker')}</p>
+      <h1>{t(pageLang, 'check.title')}</h1>
+      <p class="lede">{t(pageLang, 'check.lede')}</p>
+      <p class="notice">{t(pageLang, 'check.note')}</p>
+    </div>
+    <div class="check-tools">
+      <label class="visually-hidden" for="check-search">{t(pageLang, 'check.search')}</label>
+      <input id="check-search" class="search-input" type="search" autocomplete="off" enterkeyhint="search" placeholder={t(pageLang, 'check.search')} />
+      <button class="button secondary" type="button" id="check-clear">{t(pageLang, 'check.clear')}</button>
+    </div>
+    <fieldset class="check-picker">
+      <legend>{t(pageLang, 'check.listLabel')}</legend>
+      <div class="check-list" id="check-list"></div>
+      <p class="dim" id="check-no-match" hidden>{t(pageLang, 'check.none')}</p>
+    </fieldset>
+    <div id="check-results" aria-live="polite"></div>
+    <HelpChannels lang={pageLang} mode="reader" regions={readerMenuRegions(pageLang)} heading={t(pageLang, 'help.where')} />
+    <template id="check-data">{data}</template>
+  </div>
+  <script is:inline src="/check.js"></script>
+</Base>

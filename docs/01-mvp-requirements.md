@@ -94,6 +94,7 @@ The site publishes one page per incident using a fixed template.
 ### FR-04 Tailored action checklists (Must)
 - **AC-04.1** Given an incident with a declared set of leaked data types, when the page renders, then it shows exactly three prioritised action steps for each declared type, de-duplicated across types.
 - **AC-04.2** Given a data type with no defined checklist, when the build runs, then the build fails with a message naming the missing type.
+- **AC-04.4** Given an incident whose only data type is `not-stated`, when the page renders, then it shows the plain label “Not stated / none confirmed” (「未有確認外洩資料」). That value is not offered in the Information mentioned filter and is not counted in data-type totals. On the self-check page the risk is “Unknown / not confirmed”, with general precautions, not Low.
 - **AC-04.3** Given any checklist, when it names an external service, then it links only to an official source (e.g. Australian: ReportCyber, Scamwatch, IDCARE; Hong Kong: Police Anti-Deception Coordination Centre, HKCERT).
 
 ### FR-05 Verification tags (Must)
