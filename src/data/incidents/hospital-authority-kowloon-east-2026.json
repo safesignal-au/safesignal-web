@@ -1,0 +1,177 @@
+{
+  "slug": "hospital-authority-kowloon-east-2026",
+  "published": "2026-04-08",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Hospital Authority",
+  "category": "data-breach",
+  "line": {
+    "en": "patient data from a Kowloon East operating room system",
+    "zh-hant": "九龍東手術室系統的病人資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "id-document",
+    "health"
+  ],
+  "keep": [
+    "Hospital Authority",
+    "RTHK",
+    "PCPD"
+  ],
+  "title": {
+    "en": "Hospital Authority — patient data from a Kowloon East operating room system",
+    "zh-hant": "Hospital Authority — 九龍東手術室系統的病人資料"
+  },
+  "summary": {
+    "en": "On 8 April 2026, RTHK reported that police had arrested a man working for a contractor commissioned by the Hospital Authority, on suspicion of stealing the personal data of tens of thousands of patients. Police said details of more than 56,000 patients from the Kowloon East Cluster were taken without authorisation and leaked on a third-party platform.",
+    "zh-hant": "2026年4月8日，RTHK報道，警方拘捕一名為Hospital Authority承辦商工作的男子，懷疑他盜取數以萬計病人的個人資料。警方說，九龍東醫院聯網超過 56,000 名病人的資料被未經授權取走，並在第三方平台披露。"
+  },
+  "known": [
+    {
+      "en": "The Hospital Authority said the system was related to operating rooms and contained personal data of patients requiring surgery and details of surgical procedures. It said the system is not connected with the clinical management system.",
+      "zh-hant": "Hospital Authority說，涉事系統與手術室有關，載有需要接受手術的病人的個人資料及手術程序詳情。它說該系統與臨床管理系統沒有連接。"
+    },
+    {
+      "en": "On 30 October 2026, the Hospital Authority said it accepted the findings and recommendations of the investigation report published that day by the Office of the Privacy Commissioner for Personal Data.",
+      "zh-hant": "2026年10月30日，Hospital Authority表示接納PCPD當日發表的調查報告的結果及建議。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Patient details for surgery",
+        "zh-hant": "接受手術病人的資料"
+      },
+      "detail": {
+        "en": "Police said details of more than 56,000 patients were taken.",
+        "zh-hant": "警方說超過 56,000 名病人的資料被取走。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Complete medical records",
+        "zh-hant": "完整病歷"
+      },
+      "detail": {
+        "en": "The Hospital Authority said neither the system nor the contractor was authorised to access complete medical records.",
+        "zh-hant": "Hospital Authority說，該系統及承辦商都沒有權限存取病人的完整病歷。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Watch for calls that already know you",
+        "zh-hant": "留意已經知道你資料的來電"
+      },
+      "body": {
+        "en": "Identity document numbers cannot be changed. Treat any unexpected call or message that uses your name or ID details as something to check.",
+        "zh-hant": "身份證明文件號碼不能更改。任何突然收到、用了你姓名或證件資料的來電或訊息，都應先查證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Never confirm extra identity details",
+        "zh-hant": "不要確認額外的身份資料"
+      },
+      "body": {
+        "en": "Do not confirm your identity card number, passport number or bank details to an unexpected caller, even if they already know some of them.",
+        "zh-hant": "即使對方已經知道部分資料，也不要向突然聯絡你的人確認身份證號碼、護照號碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check accounts and report",
+        "zh-hant": "檢查帳戶並舉報"
+      },
+      "body": {
+        "en": "Watch bank and card statements for payments you do not recognise. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "留意銀行及信用卡月結單上有沒有不認識的交易。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": {
+        "en": "Type of incident",
+        "zh-hant": "事故類型"
+      },
+      "value": {
+        "en": "This was reported as alleged theft by a contractor's staff member, not a ransomware attack.",
+        "zh-hant": "報道指這是承辦商職員涉嫌盜取資料，不是勒索軟件攻擊。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-04-08",
+      "text": {
+        "en": "RTHK reported the arrest.",
+        "zh-hant": "RTHK報道拘捕行動。"
+      }
+    },
+    {
+      "date": "2026-10-30",
+      "text": {
+        "en": "The Hospital Authority responded to the PCPD investigation report.",
+        "zh-hant": "Hospital Authority回應PCPD的調查報告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "Man arrested over stolen patient personal data",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1850354-20260408.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Hospital Authority (info.gov.hk)",
+      "publisherZh": "醫院管理局（香港政府新聞公報）",
+      "title": "Hospital Authority responds to Office of Privacy Commissioner for Personal Data investigation report",
+      "url": "https://www.info.gov.hk/gia/general/202610/30/P2026103000353.htm",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "slug": "colonial-pipeline-2021",
+  "published": "2021-05-07",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "US",
+  "country": "US",
+  "city": "Alpharetta",
+  "organisation": "Colonial Pipeline",
+  "category": "ransomware",
+  "line": {
+    "en": "ransomware halted fuel pipeline operations",
+    "zh-hant": "勒索軟件令燃油管道運作停頓"
+  },
+  "dataTypes": [
+    "name-address"
+  ],
+  "keep": [
+    "Colonial Pipeline"
+  ],
+  "title": {
+    "en": "Colonial Pipeline — ransomware halted fuel pipeline operations",
+    "zh-hant": "Colonial Pipeline — 勒索軟件令燃油管道運作停頓"
+  },
+  "summary": {
+    "en": "Colonial Pipeline said that on 7 May 2021 it learned it was the victim of a cybersecurity attack, and later determined that the incident involved ransomware. It said it proactively took certain systems offline to contain the threat, which temporarily halted all pipeline operations.",
+    "zh-hant": "Colonial Pipeline 表示，在 2021年5月7日得悉自己成為網絡安全攻擊的受害者，其後確定事件涉及勒索軟件。它表示主動把部分系統離線以控制威脅，令所有管道運作暫時停頓。"
+  },
+  "known": [
+    {
+      "en": "On 13 May 2021, Colonial said it had restarted its entire pipeline system and that product delivery had commenced to all markets it serves. On 17 May 2021, it said it was transporting refined products at normal levels.",
+      "zh-hant": "2021年5月13日，Colonial 表示已重啟整個管道系統，並開始向其服務的所有市場輸送產品。2021年5月17日，它表示正以正常水平運送煉油產品。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Customer personal data",
+        "zh-hant": "客戶個人資料"
+      },
+      "detail": {
+        "en": "The company statements read for this page focus on operations.",
+        "zh-hant": "本頁所讀的公司聲明集中於營運。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use official updates only",
+        "zh-hant": "只看官方更新"
+      },
+      "body": {
+        "en": "Follow updates from the organisation's own website or official channels, not from forwarded messages.",
+        "zh-hant": "跟進機構自己網站或官方渠道的更新，不要相信轉發的訊息。"
+      }
+    },
+    {
+      "title": {
+        "en": "Beware of fake support offers",
+        "zh-hant": "提防假冒支援"
+      },
+      "body": {
+        "en": "After an outage, scammers may offer \"support\" or refunds. Do not install software or give access because of an unexpected message.",
+        "zh-hant": "服務中斷後，騙徒可能提供「支援」或退款。不要因為突然收到的訊息而安裝軟件或讓人遙距存取。"
+      }
+    },
+    {
+      "title": {
+        "en": "Keep a backup way to reach services",
+        "zh-hant": "準備後備方法聯絡服務"
+      },
+      "body": {
+        "en": "Keep phone numbers and key documents you may need if an online service is unavailable.",
+        "zh-hant": "保留電話號碼及重要文件，以備網上服務無法使用時需要。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2021-05-07",
+      "text": {
+        "en": "Colonial learned of the attack.",
+        "zh-hant": "Colonial 得悉攻擊。"
+      }
+    },
+    {
+      "date": "2021-05-13",
+      "text": {
+        "en": "Colonial restarted its entire pipeline system.",
+        "zh-hant": "Colonial 重啟整個管道系統。"
+      }
+    },
+    {
+      "date": "2021-05-17",
+      "text": {
+        "en": "Colonial reported normal transport levels.",
+        "zh-hant": "Colonial 報告運送回復正常水平。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Colonial Pipeline",
+      "publisherZh": "Colonial Pipeline",
+      "title": "Media Statement Update: Colonial Pipeline System Disruption",
+      "url": "https://www.colpipe.com/news-insights/media-resources/post/media-statement-update-colonial-pipeline-system-disruption/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

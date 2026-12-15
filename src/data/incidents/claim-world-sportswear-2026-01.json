@@ -1,0 +1,138 @@
+{
+  "slug": "claim-world-sportswear-2026-01",
+  "published": "2026-01-22",
+  "updated": "2026-12-15",
+  "tag": "hacker-claim-unverified",
+  "risk": "medium",
+  "region": "World",
+  "organisation": "A sportswear brand",
+  "organisationZh": "一個運動服裝品牌",
+  "category": "data-breach",
+  "line": {
+    "en": "customer records posted online, unverified",
+    "zh-hant": "客戶紀錄被張貼到網上，未經核實"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "dob"
+  ],
+  "keep": [],
+  "title": {
+    "en": "A sportswear brand — customer records posted online, unverified",
+    "zh-hant": "一個運動服裝品牌 — 客戶紀錄被張貼到網上，未經核實"
+  },
+  "summary": {
+    "en": "Technology media reported in January 2026 that a sportswear brand said it was investigating claims that an unauthorised third party had obtained certain data, after customer records were posted on a hacker forum. The brand has not confirmed the claim.",
+    "zh-hant": "科技媒體在 2026年1月報道，在客戶紀錄被張貼到黑客論壇後，一個運動服裝品牌表示正調查有關未經授權第三方取得某些資料的聲稱。該品牌尚未確認該聲稱。"
+  },
+  "known": [
+    {
+      "en": "The media reported that the posted records included customer names, email addresses, dates of birth and purchase information.",
+      "zh-hant": "媒體報道，被張貼的紀錄包括客戶姓名、電郵地址、出生日期及購買資料。"
+    },
+    {
+      "en": "Media reported that the brand said there was no evidence that its online store, payment systems or customer passwords were affected, and disputed the scale of sensitive records involved.",
+      "zh-hant": "媒體報道，該品牌表示沒有證據顯示其網店、付款系統或客戶密碼受影響，並對涉及敏感紀錄的規模提出異議。"
+    }
+  ],
+  "claim": {
+    "en": "This is a hacker claim reported by the media. The brand has not confirmed the claim.",
+    "zh-hant": "這是媒體報道的黑客聲稱。該品牌尚未確認該聲稱。"
+  },
+  "unknown": [
+    {
+      "en": "It is not known whether the claim is true, which data was involved, or how many people were affected.",
+      "zh-hant": "目前不知道該聲稱是否屬實、涉及哪些資料，或有多少人受影響。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Customer data",
+        "zh-hant": "客戶資料"
+      },
+      "detail": {
+        "en": "The data types are as described in media reports about the posted records, not confirmed by the brand.",
+        "zh-hant": "資料類別是媒體就張貼紀錄的描述，品牌沒有確認。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Until the organisation confirms what happened, treat unexpected messages as something to check.",
+    "zh-hant": "在有關機構確認發生了甚麼之前，對突然收到的訊息都應先查證。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund or account message",
+        "zh-hant": "退款或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message says there is a problem with an order or account and asks you to log in or give details.",
+        "zh-hant": "訊息說訂單或帳戶有問題，並要你登入或提供資料。"
+      },
+      "detail": {
+        "en": "Open the business yourself through its app or website. Do not use the link.",
+        "zh-hant": "請自己透過商家的應用程式或網站打開。不要使用該連結。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A message that uses your name, booking or order has not proved who sent it.",
+        "zh-hant": "用了你姓名、訂位或訂單的訊息，並未證明發送者是誰。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，用卡上的號碼致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-01-22",
+      "text": {
+        "en": "Technology media reported the brand's response to the claims.",
+        "zh-hant": "科技媒體報道該品牌對聲稱的回應。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared as a hacker claim reported by media. The organisation is not named, under the maintainer's rule for claim-only entries.",
+        "zh-hant": "草稿按媒體報道的黑客聲稱擬備。根據維護者對只基於聲稱的條目的規則，不寫出機構名稱。"
+      }
+    }
+  ],
+  "attribution": {
+    "en": "Reported by technology media, January 2026.",
+    "zh-hant": "科技媒體於 2026年1月報道。"
+  },
+  "sources": []
+}

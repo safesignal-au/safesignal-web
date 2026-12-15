@@ -1,0 +1,149 @@
+{
+  "slug": "asahi-2025",
+  "published": "2025-09-29",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "JP",
+  "country": "JP",
+  "city": "Tokyo",
+  "organisation": "Asahi Group",
+  "category": "ransomware",
+  "line": {
+    "en": "ransomware halted production and leaked personal data",
+    "zh-hant": "勒索軟件令生產停頓並導致個人資料外洩"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "employment"
+  ],
+  "keep": [
+    "Asahi Group",
+    "The Japan Times"
+  ],
+  "title": {
+    "en": "Asahi Group — ransomware halted production and leaked personal data",
+    "zh-hant": "Asahi Group — 勒索軟件令生產停頓並導致個人資料外洩"
+  },
+  "summary": {
+    "en": "The Japan Times reported on 19 February 2026 that Asahi Group Holdings said a ransomware attack in September 2025 led to the leak of 115,513 sets of personal data. It said the attack caused a system problem that forced Asahi to suspend production and shipments at most of its domestic plants.",
+    "zh-hant": "The Japan Times在 2026年2月19日報道，Asahi Group Holdings表示，2025年9月的勒索軟件攻擊導致 115,513 組個人資料外洩。報道說，攻擊造成系統問題，令Asahi被迫暫停其大部分國內工廠的生產及付運。"
+  },
+  "known": [
+    {
+      "en": "The report said 110,396 sets included names and phone numbers of client companies' executives and employees, and 5,117 included names and addresses of Asahi Group workers.",
+      "zh-hant": "報道說，110,396 組包括客戶公司行政人員及員工的姓名及電話號碼，5,117 組包括Asahi Group員工的姓名及地址。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Business contact details and worker details",
+        "zh-hant": "商業聯絡資料及員工資料"
+      },
+      "detail": {
+        "en": "Reported from the group's announcement.",
+        "zh-hant": "根據集團公告報道。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A message that uses your name, booking or order has not proved who sent it.",
+        "zh-hant": "用了你姓名、訂位或訂單的訊息，並未證明發送者是誰。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，用卡上的號碼致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2025-09-29",
+      "text": {
+        "en": "The attack disrupted Asahi systems in late September 2025.",
+        "zh-hant": "攻擊在 2025年9月下旬擾亂Asahi的系統。"
+      }
+    },
+    {
+      "date": "2026-02-19",
+      "text": {
+        "en": "The Japan Times reported the confirmed leak figure.",
+        "zh-hant": "The Japan Times報道確認的外洩數字。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "The Japan Times",
+      "publisherZh": "日本時報",
+      "title": "Asahi confirms 2025 cyberattack led to leak of 115,513 sets of personal data",
+      "url": "https://www.japantimes.co.jp/business/2026/02/19/companies/asahi-cyberattack-personal-info-leak/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Examiner (AAP/Reuters)",
+      "publisherZh": "The Examiner（轉載 AAP／路透）",
+      "title": "Details of 1.5m customers leaked in Asahi cyberattack",
+      "url": "https://www.examiner.com.au/story/9121748/details-of-15m-customers-leaked-in-asahi-cyberattack/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

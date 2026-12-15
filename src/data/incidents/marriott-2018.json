@@ -1,0 +1,169 @@
+{
+  "slug": "marriott-2018",
+  "published": "2018-11-30",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "US",
+  "country": "US",
+  "city": "Bethesda",
+  "organisation": "Marriott",
+  "category": "data-breach",
+  "line": {
+    "en": "Starwood guest reservation database",
+    "zh-hant": "Starwood 賓客訂房數據庫"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "id-document",
+    "financial-statement"
+  ],
+  "keep": [
+    "Marriott",
+    "Starwood",
+    "Starwood Preferred Guest",
+    "SHA-1",
+    "AES-128"
+  ],
+  "title": {
+    "en": "Marriott — Starwood guest reservation database",
+    "zh-hant": "Marriott — Starwood 賓客訂房數據庫"
+  },
+  "summary": {
+    "en": "On 30 November 2018, Marriott announced a data security incident involving the Starwood guest reservation database. It said the database contained guest information relating to reservations at Starwood properties on or before 10 September 2018, and that it believed the database contained information on up to approximately 500 million guests.",
+    "zh-hant": "2018年11月30日，Marriott 公布一宗涉及 Starwood 賓客訂房數據庫的資料保安事故。它表示，該數據庫載有 2018年9月10日或之前在 Starwood 旗下物業訂房的賓客資料，並相信數據庫載有最多約 500百萬名賓客的資料。"
+  },
+  "known": [
+    {
+      "en": "For approximately 327 million guests, the information included some combination of name, mailing address, phone number, email address, passport number, Starwood Preferred Guest account information, date of birth, gender and arrival and departure information. For some, it also included payment card numbers and expiry dates.",
+      "zh-hant": "就約 327百萬名賓客而言，資料包括姓名、郵寄地址、電話號碼、電郵地址、護照號碼、Starwood Preferred Guest 帳戶資料、出生日期、性別及入住和退房資料的部分組合。部分賓客的資料亦包括付款卡號碼及到期日。"
+    },
+    {
+      "en": "Marriott learned during the investigation that there had been unauthorised access to the Starwood network since 2014. In an update dated 17 April 2024, Marriott said it had determined that the payment card numbers and some passport numbers were protected with SHA-1 rather than AES-128 as initially determined.",
+      "zh-hant": "Marriott 在調查期間得知，Starwood 網絡自 2014年起已遭未經授權存取。在 2024年4月17日的更新中，Marriott 表示，付款卡號碼及部分護照號碼其實是以 SHA-1 保護，而不是最初判斷的 AES-128。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Guest contact and stay details",
+        "zh-hant": "賓客聯絡及入住資料"
+      },
+      "detail": {
+        "en": "Marriott listed names, contact details, passport numbers and stay information.",
+        "zh-hant": "Marriott 列出姓名、聯絡資料、護照號碼及入住資料。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Payment card numbers",
+        "zh-hant": "付款卡號碼"
+      },
+      "detail": {
+        "en": "Included for some guests, in protected form.",
+        "zh-hant": "部分賓客的資料包括付款卡號碼，以受保護形式儲存。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat identity numbers as long-term risk",
+        "zh-hant": "身份號碼屬長期風險"
+      },
+      "body": {
+        "en": "Identity numbers such as passport, licence or national ID numbers cannot easily be changed. Watch for approaches that use them.",
+        "zh-hant": "護照、駕駛執照或身份證明號碼不容易更改。留意利用這些號碼的接觸。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch financial accounts",
+        "zh-hant": "留意財務帳戶"
+      },
+      "body": {
+        "en": "Check bank and card statements for accounts or payments you do not recognise.",
+        "zh-hant": "檢查銀行及信用卡月結單，看看有沒有不認識的帳戶或交易。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2018-09-08",
+      "text": {
+        "en": "Marriott received an alert about an attempt to access the database.",
+        "zh-hant": "Marriott 收到有關嘗試存取數據庫的警示。"
+      }
+    },
+    {
+      "date": "2018-11-19",
+      "text": {
+        "en": "The investigation determined there was unauthorised access.",
+        "zh-hant": "調查確定有未經授權存取。"
+      }
+    },
+    {
+      "date": "2018-11-30",
+      "text": {
+        "en": "Marriott announced the incident.",
+        "zh-hant": "Marriott 公布事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Marriott International",
+      "publisherZh": "Marriott International",
+      "title": "Marriott Announces Starwood Guest Reservation Database Security Incident",
+      "url": "https://news.marriott.com/news/2018/11/30/marriott-announces-starwood-guest-reservation-database-security-incident",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

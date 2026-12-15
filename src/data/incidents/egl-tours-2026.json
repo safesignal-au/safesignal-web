@@ -1,0 +1,167 @@
+{
+  "slug": "egl-tours-2026",
+  "published": "2026-11-16",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "EGL Tours",
+  "category": "data-breach",
+  "line": {
+    "en": "customer data exposed through a service provider",
+    "zh-hant": "客戶資料經服務供應商外洩"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "email",
+    "dob",
+    "id-document"
+  ],
+  "keep": [
+    "EGL Tours",
+    "The Standard"
+  ],
+  "title": {
+    "en": "EGL Tours — customer data exposed through a service provider",
+    "zh-hant": "EGL Tours — 客戶資料經服務供應商外洩"
+  },
+  "summary": {
+    "en": "On 16 November 2026, EGL Tours said its third-party technology service provider's system was accessed by unauthorised parties, exposing some customers' personal data including names, Hong Kong identity card numbers and travel document numbers. It said credit card data was not involved.",
+    "zh-hant": "2026年11月16日，EGL Tours表示其第三方技術服務供應商的系統遭未經授權人士存取，部分客戶的個人資料外洩，包括姓名、香港身份證號碼及旅遊證件號碼。它說不涉及信用卡資料。"
+  },
+  "known": [
+    {
+      "en": "The Standard reported that the provider detected suspicious activity between 10 and 12 November and notified EGL on the evening of 13 November. Preliminary findings indicated the data may also include phone numbers, email addresses, dates of birth and some travel information.",
+      "zh-hant": "The Standard報道，供應商在 11月10日至12日期間發現可疑活動，並於 11月13日晚上通知EGL Tours。初步調查顯示，資料亦可能包括電話號碼、電郵地址、出生日期及部分旅遊資料。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The number of customers affected was still being confirmed.",
+      "zh-hant": "受影響客戶人數仍在確認中。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, identity card and travel document numbers",
+        "zh-hant": "姓名、身份證及旅遊證件號碼"
+      },
+      "detail": {
+        "en": "EGL said these were among the data exposed.",
+        "zh-hant": "EGL Tours說這些是外洩資料之一。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Credit card data",
+        "zh-hant": "信用卡資料"
+      },
+      "detail": {
+        "en": "EGL said no credit card data was involved.",
+        "zh-hant": "EGL Tours說不涉及信用卡資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Watch for calls that already know you",
+        "zh-hant": "留意已經知道你資料的來電"
+      },
+      "body": {
+        "en": "Identity document numbers cannot be changed. Treat any unexpected call or message that uses your name or ID details as something to check.",
+        "zh-hant": "身份證明文件號碼不能更改。任何突然收到、用了你姓名或證件資料的來電或訊息，都應先查證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Never confirm extra identity details",
+        "zh-hant": "不要確認額外的身份資料"
+      },
+      "body": {
+        "en": "Do not confirm your identity card number, passport number or bank details to an unexpected caller, even if they already know some of them.",
+        "zh-hant": "即使對方已經知道部分資料，也不要向突然聯絡你的人確認身份證號碼、護照號碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check accounts and report",
+        "zh-hant": "檢查帳戶並舉報"
+      },
+      "body": {
+        "en": "Watch bank and card statements for payments you do not recognise. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "留意銀行及信用卡月結單上有沒有不認識的交易。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-13",
+      "text": {
+        "en": "The provider notified EGL Tours.",
+        "zh-hant": "供應商通知EGL Tours。"
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "text": {
+        "en": "EGL Tours disclosed the incident.",
+        "zh-hant": "EGL Tours披露事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "The Standard",
+      "publisherZh": "英文虎報",
+      "title": "EGL Tours reports data breach at third-party provider, customer names and ID numbers leaked",
+      "url": "https://www.thestandard.com.hk/news/article/348684/EGL-Tours-reports-data-breach-at-third-party-provider-customer-names-and-ID-numbers-leaked",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "東瀛遊接供應商通知系統遭未經授權網絡存取 涉部分客戶證件資料",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1878034-20261116.htm",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

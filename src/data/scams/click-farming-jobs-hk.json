@@ -1,0 +1,128 @@
+{
+  "order": 12,
+  "slug": "click-farming-jobs-hk",
+  "whereCommon": [
+    "HK",
+    "SG"
+  ],
+  "scamCategory": "jobs-task-scams",
+  "keep": [
+    "4,095",
+    "96.5%",
+    "18222"
+  ],
+  "title": {
+    "en": "Online job and \"click farming\" task scams",
+    "zh-hant": "網上求職及「刷單」任務騙案"
+  },
+  "summary": {
+    "en": "The Hong Kong Police said there were 4,095 cases of online employment fraud in 2025. Most of these, 96.5%, were \"click farming\" scams, in which fraudsters falsely claimed that commissions could be earned by making advance payments to boost sales figures.",
+    "zh-hant": "香港警方表示，2025年有 4,095 宗網上求職騙案。其中大部分（96.5%）是「刷單」騙案，騙徒訛稱只要預先付款提升銷售數字，就可以賺取佣金。"
+  },
+  "tactics": [
+    "reward",
+    "familiarity"
+  ],
+  "exampleFrom": {
+    "en": "Job offer message",
+    "zh-hant": "招聘訊息"
+  },
+  "exampleBody": {
+    "en": "Part-time online task. Complete orders to boost shop ratings and earn commission. Pay a small amount first to start. Example only.",
+    "zh-hant": "兼職網上任務。完成訂單以提升商店評分，賺取佣金。先付小額款項開始。"
+  },
+  "flags": [
+    {
+      "title": {
+        "en": "A job that asks you to pay first",
+        "zh-hant": "要你先付款的工作"
+      },
+      "body": {
+        "en": "The task requires an advance payment before commission is paid.",
+        "zh-hant": "任務要求先預付款項，才支付佣金。"
+      }
+    },
+    {
+      "title": {
+        "en": "Easy money for simple tasks",
+        "zh-hant": "簡單任務賺輕鬆錢"
+      },
+      "body": {
+        "en": "The offer promises commission for clicking or placing orders.",
+        "zh-hant": "對方承諾點擊或下單即可賺取佣金。"
+      }
+    },
+    {
+      "title": {
+        "en": "A small first reward",
+        "zh-hant": "先給小額回報"
+      },
+      "body": {
+        "en": "An early small payment can be used to build trust before larger payments are requested.",
+        "zh-hant": "早期的小額付款可能用來建立信任，之後再要求更大額的付款。"
+      }
+    }
+  ],
+  "how": [
+    {
+      "title": {
+        "en": "Advance payments",
+        "zh-hant": "預付款項"
+      },
+      "body": {
+        "en": "Police described advance payments as part of the click farming pattern.",
+        "zh-hant": "警方描述預付款項是刷單手法的一部分。"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "title": {
+        "en": "Do not pay to start a job",
+        "zh-hant": "不要為開始工作而付款"
+      },
+      "body": {
+        "en": "A genuine job does not require you to pay to receive commission.",
+        "zh-hant": "真正的工作不會要你付款才能收取佣金。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check the employer",
+        "zh-hant": "查核僱主"
+      },
+      "body": {
+        "en": "Look up the company independently before sharing details.",
+        "zh-hant": "在提供資料前，自行查核該公司。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report it",
+        "zh-hant": "舉報"
+      },
+      "body": {
+        "en": "If money moved, call your bank. Call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Hong Kong Police ADCC",
+      "publisherZh": "香港警務處「防騙視伏器」及反詐騙協調中心",
+      "title": "Scam Situation in Hong Kong",
+      "url": "https://www.adcc.gov.hk/en-hk/statistic.html",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Singapore Police Force",
+      "publisherZh": "新加坡警察部隊",
+      "title": "Annual Scam and Cybercrime Brief 2025",
+      "url": "https://www.police.gov.sg/docs/spf/SPF/Advisories/Scams/Annual-Scam-and-Cybercrime-Brief-2025.pdf",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

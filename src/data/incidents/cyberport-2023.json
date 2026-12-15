@@ -1,0 +1,187 @@
+{
+  "slug": "cyberport-2023",
+  "published": "2023-09-06",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Cyberport",
+  "category": "ransomware",
+  "line": {
+    "en": "ransomware attack on its systems",
+    "zh-hant": "系統遭勒索軟件攻擊"
+  },
+  "dataTypes": [
+    "name-address",
+    "id-document",
+    "employment"
+  ],
+  "keep": [
+    "Cyberport",
+    "PCPD"
+  ],
+  "title": {
+    "en": "Cyberport — ransomware attack on its systems",
+    "zh-hant": "Cyberport — 系統遭勒索軟件攻擊"
+  },
+  "summary": {
+    "en": "On 6 September 2023, Cyberport announced a cyber security incident involving unauthorised third-party access to part of its computer system. In an update on 12 September 2023, it said the intrusion was discovered in mid August. It said the information involved included names and contact details, human-resources data of employees, ex-employees and job applicants, and a small number of credit card records.",
+    "zh-hant": "2023年9月6日，Cyberport公布一宗網絡安全事故，涉及未經授權的第三方存取其部分電腦系統。在 2023年9月12日的更新中，Cyberport說在 8月中發現入侵。它說涉及的資料包括姓名及聯絡資料、僱員、前僱員及求職者的人力資源資料，以及少量信用卡紀錄。"
+  },
+  "known": [
+    {
+      "en": "The Hong Kong Government said in a Legislative Council reply that the incident in August 2023 was caused by ransomware. The South China Morning Post reported in April 2024 that the privacy watchdog said personal data of more than 13,000 staff and jobseekers, such as ID card and passport numbers, was stolen.",
+      "zh-hant": "香港政府在立法會答覆中表示，2023年8月的事故由勒索軟件造成。South China Morning Post在 2024年4月報道，私隱監管機構說超過 13,000 名員工及求職者的個人資料被盜，例如身份證及護照號碼。"
+    },
+    {
+      "en": "Cyberport said it decided not to disclose the incident externally at first because the extent of affected data was not yet known, and made a public announcement on 6 September after learning that information on the dark web could be related.",
+      "zh-hant": "Cyberport說，由於當時未知受影響資料的範圍，起初決定不對外披露事件；其後得悉暗網上有資料可能與事件有關，遂於 9月6日公開宣布。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Staff, former staff and applicant records",
+        "zh-hant": "員工、前員工及求職者紀錄"
+      },
+      "detail": {
+        "en": "Cyberport listed names, contact details and human-resources data.",
+        "zh-hant": "Cyberport列出姓名、聯絡資料及人力資源資料。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Credit card records",
+        "zh-hant": "信用卡紀錄"
+      },
+      "detail": {
+        "en": "Cyberport said a small number of credit card records were included.",
+        "zh-hant": "Cyberport說包括少量信用卡紀錄。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Watch for calls that already know you",
+        "zh-hant": "留意已經知道你資料的來電"
+      },
+      "body": {
+        "en": "Identity document numbers cannot be changed. Treat any unexpected call or message that uses your name or ID details as something to check.",
+        "zh-hant": "身份證明文件號碼不能更改。任何突然收到、用了你姓名或證件資料的來電或訊息，都應先查證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Never confirm extra identity details",
+        "zh-hant": "不要確認額外的身份資料"
+      },
+      "body": {
+        "en": "Do not confirm your identity card number, passport number or bank details to an unexpected caller, even if they already know some of them.",
+        "zh-hant": "即使對方已經知道部分資料，也不要向突然聯絡你的人確認身份證號碼、護照號碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check accounts and report",
+        "zh-hant": "檢查帳戶並舉報"
+      },
+      "body": {
+        "en": "Watch bank and card statements for payments you do not recognise. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "留意銀行及信用卡月結單上有沒有不認識的交易。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2023-08-18",
+      "text": {
+        "en": "Cyberport notified the PCPD, according to its 12 September update.",
+        "zh-hant": "根據Cyberport 9月12日的更新，Cyberport於當日通知PCPD。"
+      }
+    },
+    {
+      "date": "2023-09-06",
+      "text": {
+        "en": "Cyberport announced the incident.",
+        "zh-hant": "Cyberport公布事故。"
+      }
+    },
+    {
+      "date": "2023-09-12",
+      "text": {
+        "en": "Cyberport published an update.",
+        "zh-hant": "Cyberport發表更新。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Cyberport",
+      "publisherZh": "數碼港",
+      "title": "Cyber Security Incident Detected at Cyberport",
+      "url": "https://www.cyberport.hk/wp-content/uploads/20230906_Cyber-Security-Incident_Press-Release_EN.pdf",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Cyberport",
+      "publisherZh": "數碼港",
+      "title": "Update on Cyberport cybersecurity incident",
+      "url": "https://www.cyberport.hk/wp-content/uploads/20230912_Press-Release-Eng-Update-on-Cyberport-cybersecurity-incident_FinalFinal.pdf",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Hong Kong Government (info.gov.hk)",
+      "publisherZh": "香港政府新聞公報",
+      "title": "LCQ11: Cybersecurity of government departments and other public organisations",
+      "url": "https://www.info.gov.hk/gia/general/202311/22/P2023112200303.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "South China Morning Post",
+      "publisherZh": "南華早報",
+      "title": "Hong Kong Cyberport data breach last year affected 13,632 staff and jobseekers, privacy watchdog says",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3257558/hong-kong-cyberport-data-breach-last-year-affected-13632-staff-and-jobseekers-privacy-watchdog-says",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

@@ -1076,10 +1076,6 @@ h4.month-head { margin: 0; font-size: 1.15rem; }
 .where-line { color: var(--muted); }
 
 @media (min-width: 900px) {
-  .map-canvas {
-    height: 16rem;
-    aspect-ratio: auto;
-  }
   .feed-row {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 18rem;

@@ -5,10 +5,8 @@ import {
   badgeClass,
   categories,
   categoryCount,
-  cityName,
   citySlug,
   countSpans,
-  countryName,
   formatDate,
   formatDayHeading,
   formatMonthName,
@@ -17,6 +15,8 @@ import {
   incidents,
   noCityCount,
   continentOf,
+  organisationName,
+  placeName,
   regionGroups,
   t,
   tx,
@@ -63,12 +63,6 @@ const bubbles = map.bubbles as {
   country: { code: string; count: number; x: number; y: number; r: number; hit: number }[];
   hk: { slug?: string; code?: string; country?: string; count: number; x: number; y: number; r: number; hit: number }[];
 };
-
-function locationLabel(country: string, city?: string): string {
-  const countryLabel = countryName(country, lang);
-  if (!city) return countryLabel;
-  return `${cityName(city, lang)} · ${countryLabel}`;
-}
 ---
 
 <div class="browser" id="incident-browser">
@@ -282,11 +276,11 @@ function locationLabel(country: string, city?: string): string {
                                       <label class="chip" for={`cat-${item.category as Category}`}>
                                         {t(lang, `category.${item.category}`)}
                                       </label>
-                                      <span class="chip">{locationLabel(item.country, item.city)}</span>
+                                      <span class="chip">{placeName(item, lang)}</span>
                                     </div>
                                     <a class="feed-link" href={`/${lang}/alerts/${item.slug}/`}>
                                       <time datetime={item.published}>{formatShortDate(item.published, lang)}</time>
-                                      <span class="feed-org">{item.organisation}</span>
+                                      <span class="feed-org">{organisationName(item, lang)}</span>
                                       <span class="feed-line">{tx(item.line, lang)}</span>
                                       <svg class="chevron" viewBox="0 0 12 20" aria-hidden="true">
                                         <path d="M2 2 L10 10 L2 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>

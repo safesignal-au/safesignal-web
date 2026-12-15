@@ -1,0 +1,162 @@
+{
+  "slug": "onedegree-2026",
+  "published": "2026-11-19",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "OneDegree",
+  "category": "network-intrusion",
+  "line": {
+    "en": "customer data taken, about 110,000 people",
+    "zh-hant": "客戶資料被盜取，約 110,000人"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "id-document",
+    "financial-statement"
+  ],
+  "keep": [
+    "OneDegree",
+    "RTHK",
+    "PCPD"
+  ],
+  "title": {
+    "en": "OneDegree — customer data taken, about 110,000 people",
+    "zh-hant": "OneDegree — 客戶資料被盜取，約 110,000人"
+  },
+  "summary": {
+    "en": "RTHK reported that the virtual insurer OneDegree detected suspicious activity in its systems on 16 November 2026 and confirmed that its systems had been maliciously hacked. The Office of the Privacy Commissioner for Personal Data said it received a notification on 19 November, and that preliminary information showed the personal data of about 110,000 people may be affected.",
+    "zh-hant": "RTHK報道，虛擬保險公司 OneDegree 在 2026年11月16日偵測到系統出現可疑活動，並確認系統曾遭受黑客惡意入侵。PCPD表示在 11月19日接獲通報，初步資料顯示約 110,000人的個人資料可能受影響。"
+  },
+  "known": [
+    {
+      "en": "OneDegree said some customer data was taken without authorisation, including identity cards of some customers and bank account numbers of a small number of customers, but not credit card data.",
+      "zh-hant": "OneDegree 表示，部分客戶資料被未經授權人士非法盜取，涉及部分客戶的身份證及少數客戶的銀行戶口號碼，但不涉及信用卡資料。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Identity cards and some bank account numbers",
+        "zh-hant": "身份證及部分銀行戶口號碼"
+      },
+      "detail": {
+        "en": "The PCPD listed names, identity card numbers and photos, dates of birth, photos and financial data as possibly involved.",
+        "zh-hant": "PCPD列出可能涉及姓名、身份證號碼及照片、出生日期、相片及財務資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Credit card data",
+        "zh-hant": "信用卡資料"
+      },
+      "detail": {
+        "en": "OneDegree said credit card data was not involved.",
+        "zh-hant": "OneDegree 表示不涉及信用卡資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Watch for calls that already know you",
+        "zh-hant": "留意已經知道你資料的來電"
+      },
+      "body": {
+        "en": "Identity document numbers cannot be changed. Treat any unexpected call or message that uses your name or ID details as something to check.",
+        "zh-hant": "身份證明文件號碼不能更改。任何突然收到、用了你姓名或證件資料的來電或訊息，都應先查證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Never confirm extra identity details",
+        "zh-hant": "不要確認額外的身份資料"
+      },
+      "body": {
+        "en": "Do not confirm your identity card number, passport number or bank details to an unexpected caller, even if they already know some of them.",
+        "zh-hant": "即使對方已經知道部分資料，也不要向突然聯絡你的人確認身份證號碼、護照號碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check accounts and report",
+        "zh-hant": "檢查帳戶並舉報"
+      },
+      "body": {
+        "en": "Watch bank and card statements for payments you do not recognise. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "留意銀行及信用卡月結單上有沒有不認識的交易。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-16",
+      "text": {
+        "en": "OneDegree detected suspicious activity.",
+        "zh-hant": "OneDegree 偵測到可疑活動。"
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "text": {
+        "en": "The PCPD received a notification.",
+        "zh-hant": "PCPD接獲通報。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "私隱專員公署接OneDegree資料外洩通報 或影響11萬人",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879113-20261124.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "OneDegree",
+      "publisherZh": "OneDegree",
+      "title": "OneDegree Data Security Incident Notification",
+      "url": "https://www.onedegree.hk/en-us/news/data_security_alert",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "slug": "flight-centre-2026",
+  "published": "2026-11-26",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Brisbane",
+  "organisation": "Flight Centre",
+  "category": "data-breach",
+  "line": {
+    "en": "customer records in a third-party booking system",
+    "zh-hant": "第三方訂房系統內的客戶紀錄"
+  },
+  "pin": {
+    "lat": -27.47,
+    "lon": 153.02
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "id-document"
+  ],
+  "keep": [
+    "Flight Centre",
+    "Flight Centre Travel Group",
+    "Travel Associates",
+    "Cruiseabout",
+    "IDCARE",
+    "131 232",
+    "Scamwatch",
+    "noreply@travel.flightcentre.com.au"
+  ],
+  "title": {
+    "en": "Flight Centre — customer records in a third-party booking system",
+    "zh-hant": "Flight Centre — 第三方訂房系統內的客戶紀錄"
+  },
+  "summary": {
+    "en": "On 26 November 2026, Flight Centre Travel Group said it was investigating unusual activity in a third-party booking system used by some of its leisure brands. On 11 December 2026 the Australian Passport Office said Flight Centre's investigation had found that a large number of Australian passport details were compromised. Flight Centre says affected customers are being contacted by email.",
+    "zh-hant": "2026年11月26日，Flight Centre Travel Group 說，它正在調查部分休閒旅遊品牌使用的第三方訂房系統內的異常活動。2026年12月11日，澳洲護照事務處說，Flight Centre 的調查發現大量澳洲護照資料受損。Flight Centre 說正以電郵聯絡受影響的客戶。"
+  },
+  "known": [
+    {
+      "en": "Flight Centre says the system is used by the Flight Centre brand, Travel Associates, Cruiseabout and some independent members to book accommodation. It says corporate travel brands and flight bookings do not use that system.",
+      "zh-hant": "Flight Centre 說，這個系統由 Flight Centre 品牌、Travel Associates、Cruiseabout 及部分獨立成員用來預訂住宿。它說企業旅遊品牌及機票預訂不使用該系統。"
+    },
+    {
+      "en": "Flight Centre says most accessed records were customer names, some with basic travel information. It says a very small percentage was believed to include limited passport details, email addresses, phone numbers, birth dates, or in rare cases health or mobility information. It says no access to credit card, payment or bank account details has been identified.",
+      "zh-hant": "Flight Centre 說，大部分被存取的紀錄是客戶姓名，部分附有基本旅遊資料。它說相信只有極小部分包括有限的護照資料、電郵地址、電話號碼、出生日期，或在罕有情況下的健康或行動不便資料。它說未發現信用卡、付款或銀行戶口資料被存取。"
+    },
+    {
+      "en": "The Australian Passport Office says a passport remains valid for travel if its details were compromised, and that a passport number alone cannot be used to obtain a new passport. It says Flight Centre will reimburse affected customers who choose to replace their passports, if they apply within 4 months of being notified.",
+      "zh-hant": "澳洲護照事務處說，即使護照資料受損，護照仍然可以用作出入境。它說單憑護照號碼不能用來申請新護照。它說，如果受影響客戶選擇更換護照，並在獲通知後 4 個月內申請，Flight Centre 會退還費用。"
+    },
+    {
+      "en": "Flight Centre says its notification emails come from noreply@travel.flightcentre.com.au, and asks people to be alert to unexpected emails, calls or messages about their bookings.",
+      "zh-hant": "Flight Centre 說，其通知電郵由 noreply@travel.flightcentre.com.au 發出，並請大家小心突如其來、關於訂位的電郵、電話或訊息。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Flight Centre has not published a total number of affected customers or of affected passport holders. The investigation is ongoing.",
+      "zh-hant": "Flight Centre 沒有公布受影響客戶或受影響護照持有人的總數。調查仍在進行。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names and some travel details",
+        "zh-hant": "姓名及部分旅遊資料"
+      },
+      "detail": {
+        "en": "Flight Centre says most accessed records were names, some with basic travel information.",
+        "zh-hant": "Flight Centre 說，大部分被存取的紀錄是姓名，部分附有基本旅遊資料。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Passport details",
+        "zh-hant": "護照資料"
+      },
+      "detail": {
+        "en": "Flight Centre says only a small percentage of bookings included passport details. The Australian Passport Office says a large number of Australian passport details were compromised.",
+        "zh-hant": "Flight Centre 說只有小部分訂位包括護照資料。澳洲護照事務處說大量澳洲護照資料受損。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Cards and bank accounts",
+        "zh-hant": "信用卡及銀行戶口"
+      },
+      "detail": {
+        "en": "Flight Centre says access to bank account, credit card or payment details has not been detected.",
+        "zh-hant": "Flight Centre 說，未發現銀行戶口、信用卡或付款資料被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Travel details can be used to make a message about a booking or a passport look real.",
+    "zh-hant": "旅遊資料可以被用來令關於訂位或護照的訊息看來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message about a booking or passport replacement",
+        "zh-hant": "關於訂位或更換護照的訊息"
+      },
+      "sign": {
+        "en": "A message mentions your trip and asks for payment, a password or passport details.",
+        "zh-hant": "訊息提到你的行程，並索取付款、密碼或護照資料。"
+      },
+      "detail": {
+        "en": "Check with Flight Centre or the passport office using contact details you look up yourself.",
+        "zh-hant": "請用你自己查到的聯絡方法，向 Flight Centre 或護照事務處核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Check for the notification email",
+        "zh-hant": "查看通知電郵"
+      },
+      "body": {
+        "en": "Flight Centre says affected customers are emailed from noreply@travel.flightcentre.com.au. Check your spam folder too. Be careful with emails from other addresses.",
+        "zh-hant": "Flight Centre 說會由 noreply@travel.flightcentre.com.au 發電郵給受影響客戶。也請查看垃圾郵件匣。小心其他地址發出的電郵。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask the passport office before replacing a passport",
+        "zh-hant": "更換護照前先問護照事務處"
+      },
+      "body": {
+        "en": "The Australian Passport Office says the passport stays valid for travel. It says to allow at least 6 weeks for a replacement. Call 131 232 for questions.",
+        "zh-hant": "澳洲護照事務處說護照仍然可以用作出入境。它說更換護照需時最少 6 星期。如有疑問可致電 131 232。"
+      }
+    },
+    {
+      "title": {
+        "en": "Get support if identity documents were exposed",
+        "zh-hant": "如果身份證件資料外洩，尋求支援"
+      },
+      "body": {
+        "en": "The Australian Passport Office points people to IDCARE for advice on identity theft. Report a scam approach to Scamwatch.",
+        "zh-hant": "澳洲護照事務處指引人向 IDCARE 尋求身份盜用的建議。把詐騙接觸報告給 Scamwatch。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": {
+        "en": "Organisation",
+        "zh-hant": "機構"
+      },
+      "value": {
+        "en": "Flight Centre Travel Group. Head office in Brisbane.",
+        "zh-hant": "Flight Centre Travel Group。總部在布里斯班。"
+      }
+    },
+    {
+      "label": {
+        "en": "Where the records were held",
+        "zh-hant": "紀錄存放的地方"
+      },
+      "value": {
+        "en": "Flight Centre says the unusual activity was in a third-party accommodation booking system.",
+        "zh-hant": "Flight Centre 說，異常活動發生在第三方住宿預訂系統。"
+      }
+    },
+    {
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. Flight Centre has not published one for this incident.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。Flight Centre 沒有就這宗事件公布這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-26",
+      "text": {
+        "en": "Flight Centre announced unusual activity in a third-party booking system.",
+        "zh-hant": "Flight Centre 公布第三方訂房系統出現異常活動。"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "Flight Centre published an update and said it was emailing affected customers. The Australian Passport Office published its advice.",
+        "zh-hant": "Flight Centre 公布更新，並說正以電郵聯絡受影響客戶。澳洲護照事務處公布建議。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared from the Flight Centre update (last updated 15 December 2026) and the Australian Passport Office notice of 11 December 2026.",
+        "zh-hant": "草稿根據 Flight Centre 的更新（最後更新 2026年12月15日）及澳洲護照事務處 2026年12月11日 的通告擬備。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Editor review: sources checked. No content changes.",
+        "zh-hant": "編輯審閱：已核對來源。內容沒有更改。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published from the Flight Centre Travel Group update (last updated 15 December 2026) and the Australian Passport Office notice of 11 December 2026.",
+        "zh-hant": "本頁根據 Flight Centre Travel Group 的更新（最後更新 2026年12月15日）及澳洲護照事務處 2026年12月11日 的通告刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Flight Centre Travel Group",
+      "publisherZh": "Flight Centre Travel Group",
+      "title": "Update on unusual activity in a third-party booking system",
+      "url": "https://www.fctgl.com/news/unusual-activity-in-a-third-party-booking-system",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Australian Passport Office (DFAT)",
+      "publisherZh": "澳洲護照事務處（外交貿易部）",
+      "title": "Flight Centre Travel Group data breach",
+      "url": "https://www.passports.gov.au/news/flight-centre-travel-group-data-breach",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

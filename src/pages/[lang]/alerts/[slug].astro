@@ -2,7 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import LinkedText from '../../../components/LinkedText.astro';
 import Sources from '../../../components/Sources.astro';
-import { badgeClass, cityName, citySlug, countryName, formatDate, incidents, isLang, languages, t, tx, type Lang } from '../../../lib/site';
+import { badgeClass, citySlug, formatDate, placeName, incidents, isLang, languages, t, tx, type Lang } from '../../../lib/site';
 
 export function getStaticPaths() {
   return languages.flatMap((lang) => incidents.map((item) => ({ params: { lang, slug: item.slug } })));
@@ -14,10 +14,8 @@ const item = incidents.find((entry) => entry.slug === slug);
 if (!item) throw new Error(`Missing incident ${slug}`);
 const pageLang = lang as Lang;
 
-const placeSlug = item.city ? citySlug(item.city) : item.country.toLowerCase();
-const placeLabel = item.city
-  ? `${cityName(item.city, pageLang)} · ${countryName(item.country, pageLang)}`
-  : countryName(item.country, pageLang);
+const placeSlug = item.city ? citySlug(item.city) : item.country ? item.country.toLowerCase() : 'all';
+const placeLabel = placeName(item, pageLang);
 const levelClass: Record<string, string> = {
   exposed: 'exposed',
   partial: 'partial',
@@ -150,7 +148,18 @@ const levelClass: Record<string, string> = {
       {' '}
       <a href={`/${pageLang}/ai/`}>{t(pageLang, 'footer.ai')}</a>
     </p>
-    <Sources lang={pageLang} sources={item.sources} />
+    {
+      item.sources.length > 0 ? (
+        <Sources lang={pageLang} sources={item.sources} />
+      ) : (
+        item.attribution && (
+          <>
+            <h2>{t(pageLang, 'common.sources')}</h2>
+            <p>{tx(item.attribution, pageLang)}</p>
+          </>
+        )
+      )
+    }
     <p class="spaced"><a href={`/${pageLang}/corrections/`}>{t(pageLang, 'common.correction')}</a></p>
   </div>
 </Base>

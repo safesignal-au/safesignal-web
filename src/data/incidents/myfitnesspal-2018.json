@@ -1,0 +1,155 @@
+{
+  "slug": "myfitnesspal-2018",
+  "published": "2018-03-29",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "US",
+  "country": "US",
+  "city": "Baltimore",
+  "organisation": "MyFitnessPal",
+  "category": "data-breach",
+  "line": {
+    "en": "usernames, email addresses and hashed passwords",
+    "zh-hant": "用戶名稱、電郵地址及雜湊密碼"
+  },
+  "dataTypes": [
+    "email"
+  ],
+  "keep": [
+    "MyFitnessPal",
+    "bcrypt"
+  ],
+  "title": {
+    "en": "MyFitnessPal — usernames, email addresses and hashed passwords",
+    "zh-hant": "MyFitnessPal — 用戶名稱、電郵地址及雜湊密碼"
+  },
+  "summary": {
+    "en": "On 29 March 2018, MyFitnessPal notified users that it became aware on 25 March 2018 that an unauthorised party had acquired data associated with MyFitnessPal user accounts during February 2018. The affected information included usernames, email addresses and hashed passwords.",
+    "zh-hant": "2018年3月29日，MyFitnessPal 通知用戶，它在 2018年3月25日得悉，有未經授權人士在 2018年2月取得與 MyFitnessPal 用戶帳戶相關的資料。受影響資料包括用戶名稱、電郵地址及雜湊密碼。"
+  },
+  "known": [
+    {
+      "en": "MyFitnessPal said it would require users to change their passwords. It advised users to change the password on any other account where they used the same or similar password.",
+      "zh-hant": "MyFitnessPal 表示會要求用戶更改密碼。它建議用戶，如在其他帳戶使用相同或相似的密碼，也要更改。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The notice does not give the number of accounts affected.",
+      "zh-hant": "通知沒有提供受影響帳戶數目。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Usernames and email addresses",
+        "zh-hant": "用戶名稱及電郵地址"
+      },
+      "detail": {
+        "en": "MyFitnessPal listed these as affected.",
+        "zh-hant": "MyFitnessPal 列出這些受影響資料。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Passwords",
+        "zh-hant": "密碼"
+      },
+      "detail": {
+        "en": "Passwords were hashed, most with bcrypt.",
+        "zh-hant": "密碼已經雜湊處理，大部分使用 bcrypt。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Change the password from the real site",
+        "zh-hant": "在真正的網站更改密碼"
+      },
+      "body": {
+        "en": "If a password was involved, change it by typing the service's address yourself. Change it anywhere else you reused it.",
+        "zh-hant": "如果涉及密碼，請自行輸入服務的網址更改密碼。其他用了相同密碼的地方也要更改。"
+      }
+    },
+    {
+      "title": {
+        "en": "Turn on two-step verification",
+        "zh-hant": "開啟兩步驗證"
+      },
+      "body": {
+        "en": "Turn on two-step verification, also called multi-factor authentication, where the service offers it.",
+        "zh-hant": "如服務提供兩步驗證（又稱多重認證），請開啟。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ignore unexpected login messages",
+        "zh-hant": "不理會突然收到的登入訊息"
+      },
+      "body": {
+        "en": "Do not use links in unexpected emails or texts about your account. Open the service yourself.",
+        "zh-hant": "不要使用突然收到、關於你帳戶的電郵或短訊裡的連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2018-03-25",
+      "text": {
+        "en": "MyFitnessPal became aware of the issue.",
+        "zh-hant": "MyFitnessPal 得悉事件。"
+      }
+    },
+    {
+      "date": "2018-03-29",
+      "text": {
+        "en": "MyFitnessPal published its notice.",
+        "zh-hant": "MyFitnessPal 發表通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "MyFitnessPal",
+      "publisherZh": "MyFitnessPal",
+      "title": "Notice of Data Breach",
+      "url": "https://content.myfitnesspal.com/security-information/notice.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

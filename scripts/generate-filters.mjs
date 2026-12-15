@@ -80,6 +80,7 @@ const continentOf = Object.fromEntries(
 const countryCounts = new Map();
 const continentCounts = new Map();
 for (const item of incidents) {
+  if (!item.country) continue;
   countryCounts.set(item.country, (countryCounts.get(item.country) ?? 0) + 1);
   const continent = continentOf[item.country];
   if (continent) continentCounts.set(continent, (continentCounts.get(continent) ?? 0) + 1);
@@ -97,7 +98,7 @@ for (const code of ['AU', 'HK', 'NZ']) {
   });
 }
 for (const code of countryCounts.keys()) {
-  if (['AU', 'HK', 'NZ'].includes(code)) continue;
+  if (!code || ['AU', 'HK', 'NZ'].includes(code)) continue;
   const slug = code.toLowerCase();
   regionFilters.push({
     id: `region-${slug}`,

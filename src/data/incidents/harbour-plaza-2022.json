@@ -1,0 +1,148 @@
+{
+  "slug": "harbour-plaza-2022",
+  "published": "2022-02-11",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Harbour Plaza hotels",
+  "organisationZh": "Harbour Plaza 酒店集團",
+  "category": "data-breach",
+  "line": {
+    "en": "booking details of more than 1.2 million guests",
+    "zh-hant": "超過 1.2百萬名住客的訂房資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "email"
+  ],
+  "keep": [
+    "Harbour Plaza",
+    "PCPD"
+  ],
+  "title": {
+    "en": "Harbour Plaza hotels — booking details of more than 1.2 million guests",
+    "zh-hant": "Harbour Plaza 酒店集團 — 超過 1.2百萬名住客的訂房資料"
+  },
+  "summary": {
+    "en": "On 11 February 2022, the South China Morning Post reported that Hong Kong's privacy watchdog was investigating a cyberattack on the Harbour Plaza hotel group. The report said the Office of the Privacy Commissioner for Personal Data had received reports from Harbour Plaza Hotel Management about a cybersecurity incident involving several room reservation databases, and that the booking details of more than 1.2 million guests were exposed.",
+    "zh-hant": "2022年2月11日，South China Morning Post報道，香港的私隱監管機構正調查針對Harbour Plaza 酒店集團的網絡攻擊。報道說，PCPD接獲Harbour Plaza Hotel Management就涉及多個訂房數據庫的網絡安全事故作出的通報，超過 1.2百萬名住客的訂房資料外洩。"
+  },
+  "known": [
+    {
+      "en": "The report said the privacy office had approached the company for more information, including what type of personal data was leaked.",
+      "zh-hant": "報道說，PCPD已聯絡該公司索取更多資料，包括外洩了哪類個人資料。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The report read for this page does not list which data fields were exposed.",
+      "zh-hant": "本頁所讀的報道沒有列出外洩了哪些資料欄位。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Room booking details",
+        "zh-hant": "訂房資料"
+      },
+      "detail": {
+        "en": "The report describes booking details of guests. It does not list the fields.",
+        "zh-hant": "報道描述住客的訂房資料，但沒有列出欄位。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, order or booking has not proved who they are. Hong Kong Police warn that scammers use leaked purchase details to sound convincing.",
+        "zh-hant": "知道你姓名、訂單或預訂的來電者，並未證明自己是誰。香港警方提醒，騙徒會利用外洩的購物資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2022-02-11",
+      "text": {
+        "en": "The privacy office said it had launched an investigation, as reported by the South China Morning Post.",
+        "zh-hant": "據South China Morning Post報道，PCPD表示已展開調查。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "South China Morning Post",
+      "publisherZh": "南華早報",
+      "title": "Cyberattack on Harbour Plaza hotels in Hong Kong exposes personal data of more than 1.2 million guests",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3166739/cyberattack-harbour-plaza-hotels-hong-kong-exposes",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "個人資料私隱專員公署",
+      "title": "Media statement — investigation into a data breach involving a local hotel group",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20220211.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

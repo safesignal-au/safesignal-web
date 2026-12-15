@@ -1,0 +1,143 @@
+{
+  "slug": "moveit-2023",
+  "published": "2023-05-27",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "US",
+  "country": "US",
+  "city": "Burlington",
+  "organisation": "MOVEit Transfer",
+  "category": "data-breach",
+  "line": {
+    "en": "mass data theft through file transfer software",
+    "zh-hant": "透過檔案傳輸軟件大規模盜取資料"
+  },
+  "dataTypes": [
+    "name-address"
+  ],
+  "keep": [
+    "MOVEit Transfer",
+    "MOVEit",
+    "Progress Software",
+    "CVE-2023-34362",
+    "CISA",
+    "FBI"
+  ],
+  "title": {
+    "en": "MOVEit Transfer — mass data theft through file transfer software",
+    "zh-hant": "MOVEit Transfer — 透過檔案傳輸軟件大規模盜取資料"
+  },
+  "summary": {
+    "en": "CISA and the FBI said that, according to open source information, beginning on 27 May 2023 the CL0P ransomware gang began exploiting a previously unknown vulnerability, CVE-2023-34362, in Progress Software's MOVEit Transfer file transfer product. They said internet-facing MOVEit Transfer web applications were infected with a web shell used to steal data from underlying databases.",
+    "zh-hant": "CISA 及 FBI 表示，根據公開資料，CL0P 勒索軟件集團由 2023年5月27日開始利用 Progress Software 的 MOVEit Transfer 檔案傳輸產品中一個先前未知的漏洞 CVE-2023-34362。它們表示，面向互聯網的 MOVEit Transfer 網頁應用程式被植入網絡殼，用來從底層數據庫盜取資料。"
+  },
+  "known": [
+    {
+      "en": "Many organisations used MOVEit to transfer files, so data held by one organisation could be exposed through the software. The advisory does not give a total number of affected organisations or people.",
+      "zh-hant": "很多機構使用 MOVEit 傳輸檔案，因此某機構持有的資料可能透過該軟件外洩。通報沒有提供受影響機構或人數的總數。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Data stored in MOVEit Transfer databases",
+        "zh-hant": "儲存在 MOVEit Transfer 數據庫的資料"
+      },
+      "detail": {
+        "en": "The type of data depended on each organisation using the software.",
+        "zh-hant": "資料類別視乎每個使用該軟件的機構。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A message that uses your name, booking or order has not proved who sent it.",
+        "zh-hant": "用了你姓名、訂位或訂單的訊息，並未證明發送者是誰。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，用卡上的號碼致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2023-05-27",
+      "text": {
+        "en": "Exploitation began, according to the advisory.",
+        "zh-hant": "根據通報，利用漏洞的活動由此開始。"
+      }
+    },
+    {
+      "date": "2023-06-07",
+      "text": {
+        "en": "CISA and the FBI released the advisory.",
+        "zh-hant": "CISA 及 FBI 發布通報。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "CISA",
+      "publisherZh": "美國網絡安全及基礎設施安全局",
+      "title": "#StopRansomware: CL0P Ransomware Gang Exploits CVE-2023-34362 MOVEit Vulnerability",
+      "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

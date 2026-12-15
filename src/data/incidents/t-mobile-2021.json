@@ -1,0 +1,163 @@
+{
+  "slug": "t-mobile-2021",
+  "published": "2021-08-17",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "US",
+  "country": "US",
+  "city": "Bellevue",
+  "organisation": "T-Mobile",
+  "category": "data-breach",
+  "line": {
+    "en": "personal data of 54.6 million people",
+    "zh-hant": "54.6百萬人的個人資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "id-document",
+    "phone"
+  ],
+  "keep": [
+    "T-Mobile",
+    "IMSI",
+    "IMEI",
+    "BleepingComputer"
+  ],
+  "title": {
+    "en": "T-Mobile — personal data of 54.6 million people",
+    "zh-hant": "T-Mobile — 54.6百萬人的個人資料"
+  },
+  "summary": {
+    "en": "BleepingComputer reported on 20 August 2021 that T-Mobile's investigation update showed a cyberattack exposed the data of over 54 million individuals. It said T-Mobile first disclosed on 17 August 2021 that personal information of 48.6 million individuals was exposed, and then added more customers.",
+    "zh-hant": "BleepingComputer 在 2021年8月20日報道，T-Mobile 的調查更新顯示，一宗網絡攻擊令超過 54百萬人的資料外洩。報道說，T-Mobile 在 2021年8月17日首次披露 48.6百萬人的個人資料外洩，其後再加入更多客戶。"
+  },
+  "known": [
+    {
+      "en": "The report said the total reached 54.6 million individuals, and that for many current, former or prospective customers the data included names, dates of birth, Social Security numbers and driver's licence or ID information. It said T-Mobile confirmed attackers also stole IMSI and IMEI numbers.",
+      "zh-hant": "報道說，總數達 54.6百萬人，而對很多現有、前度或潛在客戶而言，資料包括姓名、出生日期、社會安全號碼及駕駛執照或身份證明資料。報道說，T-Mobile 確認攻擊者亦盜取了 IMSI 及 IMEI 號碼。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, dates of birth and ID numbers",
+        "zh-hant": "姓名、出生日期及身份證明號碼"
+      },
+      "detail": {
+        "en": "Reported for large groups of current, former and prospective customers.",
+        "zh-hant": "就大量現有、前度及潛在客戶報道。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Account PINs",
+        "zh-hant": "帳戶 PIN"
+      },
+      "detail": {
+        "en": "Reported for 850,000 active prepaid accounts.",
+        "zh-hant": "報道指 850,000 個有效預付帳戶涉及 PIN。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat identity numbers as long-term risk",
+        "zh-hant": "身份號碼屬長期風險"
+      },
+      "body": {
+        "en": "Identity numbers such as passport, licence or national ID numbers cannot easily be changed. Watch for approaches that use them.",
+        "zh-hant": "護照、駕駛執照或身份證明號碼不容易更改。留意利用這些號碼的接觸。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch financial accounts",
+        "zh-hant": "留意財務帳戶"
+      },
+      "body": {
+        "en": "Check bank and card statements for accounts or payments you do not recognise.",
+        "zh-hant": "檢查銀行及信用卡月結單，看看有沒有不認識的帳戶或交易。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2021-08-17",
+      "text": {
+        "en": "T-Mobile first disclosed its investigation summary.",
+        "zh-hant": "T-Mobile 首次披露調查摘要。"
+      }
+    },
+    {
+      "date": "2021-08-20",
+      "text": {
+        "en": "The reported total rose to 54.6 million individuals.",
+        "zh-hant": "報道的總數上升至 54.6百萬人。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "BleepingComputer",
+      "publisherZh": "BleepingComputer",
+      "title": "T-Mobile data breach just got worse — now at 54 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/t-mobile-data-breach-just-got-worse-now-at-54-million-customers/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "T-Mobile (US SEC filing, Exhibit 99.1)",
+      "publisherZh": "T-Mobile（美國證券交易委員會文件，附件 99.1）",
+      "title": "T-Mobile Shares Additional Information Regarding Ongoing Cyberattack Investigation (17 August 2021)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312521249635/d202902dex991.htm",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

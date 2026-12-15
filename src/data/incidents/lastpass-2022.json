@@ -1,0 +1,155 @@
+{
+  "slug": "lastpass-2022",
+  "published": "2022-12-22",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "US",
+  "country": "US",
+  "city": "Boston",
+  "organisation": "LastPass",
+  "category": "data-breach",
+  "line": {
+    "en": "customer account information and encrypted vault backups copied",
+    "zh-hant": "客戶帳戶資料及加密保險庫備份被複製"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "LastPass"
+  ],
+  "title": {
+    "en": "LastPass — customer account information and encrypted vault backups copied",
+    "zh-hant": "LastPass — 客戶帳戶資料及加密保險庫備份被複製"
+  },
+  "summary": {
+    "en": "On 22 December 2022, LastPass said an unauthorised party gained access to a third-party cloud storage service that LastPass uses for archived backups. It said the threat actor copied basic customer account information, including end-user names, billing addresses, email addresses, telephone numbers and IP addresses.",
+    "zh-hant": "2022年12月22日，LastPass 表示，未經授權人士取得 LastPass 用作存檔備份的第三方雲端儲存服務的存取權。它表示，威脅行為者複製了基本客戶帳戶資料，包括用戶姓名、帳單地址、電郵地址、電話號碼及 IP 地址。"
+  },
+  "known": [
+    {
+      "en": "LastPass said the threat actor also copied a backup of customer vault data. It said sensitive fields such as website usernames and passwords and secure notes remained fully encrypted.",
+      "zh-hant": "LastPass 表示，威脅行為者亦複製了客戶保險庫資料的備份。它表示，網站用戶名稱及密碼、安全記事等敏感欄位仍然完全加密。"
+    },
+    {
+      "en": "LastPass said the threat actor used information stolen in an earlier incident in August 2022 to target another employee and obtain credentials and keys.",
+      "zh-hant": "LastPass 表示，威脅行為者利用 2022年8月較早事故中被盜的資料，針對另一名員工並取得憑證及密鑰。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, billing addresses, email addresses and phone numbers",
+        "zh-hant": "姓名、帳單地址、電郵地址及電話號碼"
+      },
+      "detail": {
+        "en": "LastPass listed these as copied.",
+        "zh-hant": "LastPass 列出這些被複製的資料。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Vault data",
+        "zh-hant": "保險庫資料"
+      },
+      "detail": {
+        "en": "Copied, with sensitive fields encrypted by the user's master password.",
+        "zh-hant": "被複製，但敏感欄位以用戶的主密碼加密。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Change the password from the real site",
+        "zh-hant": "在真正的網站更改密碼"
+      },
+      "body": {
+        "en": "If a password was involved, change it by typing the service's address yourself. Change it anywhere else you reused it.",
+        "zh-hant": "如果涉及密碼，請自行輸入服務的網址更改密碼。其他用了相同密碼的地方也要更改。"
+      }
+    },
+    {
+      "title": {
+        "en": "Turn on two-step verification",
+        "zh-hant": "開啟兩步驗證"
+      },
+      "body": {
+        "en": "Turn on two-step verification, also called multi-factor authentication, where the service offers it.",
+        "zh-hant": "如服務提供兩步驗證（又稱多重認證），請開啟。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ignore unexpected login messages",
+        "zh-hant": "不理會突然收到的登入訊息"
+      },
+      "body": {
+        "en": "Do not use links in unexpected emails or texts about your account. Open the service yourself.",
+        "zh-hant": "不要使用突然收到、關於你帳戶的電郵或短訊裡的連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2022-08-01",
+      "text": {
+        "en": "Month of the earlier incident LastPass linked to this one.",
+        "zh-hant": "LastPass 指與此事故相關的較早事故所在月份。"
+      }
+    },
+    {
+      "date": "2022-12-22",
+      "text": {
+        "en": "LastPass published its notice.",
+        "zh-hant": "LastPass 發表通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "LastPass",
+      "publisherZh": "LastPass",
+      "title": "12-22-2022: Notice of Security Incident",
+      "url": "https://blog.lastpass.com/posts/notice-of-security-incident",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

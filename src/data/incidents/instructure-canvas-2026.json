@@ -1,0 +1,152 @@
+{
+  "slug": "instructure-canvas-2026",
+  "published": "2026-04-29",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "US",
+  "country": "US",
+  "city": "Salt Lake City",
+  "organisation": "Canvas by Instructure",
+  "organisationZh": "Instructure 的 Canvas",
+  "category": "data-breach",
+  "line": {
+    "en": "usernames, email addresses and messages",
+    "zh-hant": "用戶名稱、電郵地址及訊息"
+  },
+  "dataTypes": [
+    "email",
+    "name-address"
+  ],
+  "keep": [
+    "Instructure",
+    "Canvas"
+  ],
+  "title": {
+    "en": "Canvas by Instructure — usernames, email addresses and messages",
+    "zh-hant": "Instructure 的 Canvas — 用戶名稱、電郵地址及訊息"
+  },
+  "summary": {
+    "en": "Instructure said it detected unauthorised activity in Canvas on 29 April 2026. It said the data fields involved include usernames, email addresses, course names, enrollment information and messages, and that course content, submissions and credentials were not compromised.",
+    "zh-hant": "Instructure 表示在 2026年4月29日偵測到 Canvas 出現未經授權活動。它表示涉及的資料欄位包括用戶名稱、電郵地址、課程名稱、選課資料及訊息，而課程內容、作業提交及登入憑證沒有被盜用。"
+  },
+  "known": [
+    {
+      "en": "Instructure said that on 7 May 2026 the same threat actor gained additional access, and that it temporarily took Canvas offline. It said no additional data was accessed in the second attack.",
+      "zh-hant": "Instructure 表示，在 2026年5月7日同一威脅行為者取得進一步存取，並一度把 Canvas 離線。它表示第二次攻擊沒有存取額外資料。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Usernames, email addresses and messages",
+        "zh-hant": "用戶名稱、電郵地址及訊息"
+      },
+      "detail": {
+        "en": "Instructure listed these.",
+        "zh-hant": "Instructure 列出這些資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Course content, submissions and credentials",
+        "zh-hant": "課程內容、作業提交及登入憑證"
+      },
+      "detail": {
+        "en": "Instructure said these were not compromised.",
+        "zh-hant": "Instructure 表示這些沒有被盜用。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A message that uses your name, booking or order has not proved who sent it.",
+        "zh-hant": "用了你姓名、訂位或訂單的訊息，並未證明發送者是誰。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，用卡上的號碼致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-04-29",
+      "text": {
+        "en": "Instructure detected unauthorised activity.",
+        "zh-hant": "Instructure 偵測到未經授權活動。"
+      }
+    },
+    {
+      "date": "2026-05-07",
+      "text": {
+        "en": "A second attack led Instructure to take Canvas offline.",
+        "zh-hant": "第二次攻擊令 Instructure 把 Canvas 離線。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Instructure",
+      "publisherZh": "Instructure",
+      "title": "Security Incident Update & FAQs",
+      "url": "https://www.instructure.com/incident_update",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "slug": "manulife-hong-kong-2026",
+  "published": "2026-12-06",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Manulife Hong Kong",
+  "organisationZh": "Manulife香港",
+  "category": "data-breach",
+  "line": {
+    "en": "client and agent data, more than 75,000 people",
+    "zh-hant": "客戶及經紀資料，超過 75,000 人"
+  },
+  "dataTypes": [
+    "name-address",
+    "health"
+  ],
+  "keep": [
+    "Manulife",
+    "RTHK",
+    "PCPD"
+  ],
+  "title": {
+    "en": "Manulife Hong Kong — client and agent data, more than 75,000 people",
+    "zh-hant": "Manulife香港 — 客戶及經紀資料，超過 75,000 人"
+  },
+  "summary": {
+    "en": "On 6 December 2026, RTHK reported that Manulife had reported a data breach that might involve the personal data of more than 75,000 customers and agents. Manulife said it had identified unauthorised access to a non-customer facing application containing information on some clients and agents, and that no passwords were compromised.",
+    "zh-hant": "2026年12月6日，RTHK報道，Manulife報告資料外洩，可能涉及超過 75,000 名客戶及經紀的個人資料。Manulife表示，發現一個非供客戶直接使用的應用程式遭未經授權存取，該程式載有部分客戶及經紀的資料，並表示沒有密碼被盜用。"
+  },
+  "known": [
+    {
+      "en": "The PCPD said the application was mostly used by doctors to submit forms and medical data, and that the incident might have affected more than 68,000 clients and over 6,500 agents. It said the company was checking the types of data affected.",
+      "zh-hant": "PCPD表示，該應用程式主要供醫生提交表格及醫療資料，事故可能影響超過 68,000 名客戶及超過 6,500 名經紀。公署表示公司正核實受影響的資料類別。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Types of data",
+        "zh-hant": "資料類別"
+      },
+      "detail": {
+        "en": "The types of data were still being checked.",
+        "zh-hant": "資料類別仍在核實中。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Passwords",
+        "zh-hant": "密碼"
+      },
+      "detail": {
+        "en": "Manulife said no passwords were compromised.",
+        "zh-hant": "Manulife表示沒有密碼被盜用。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, order or booking has not proved who they are. Hong Kong Police warn that scammers use leaked purchase details to sound convincing.",
+        "zh-hant": "知道你姓名、訂單或預訂的來電者，並未證明自己是誰。香港警方提醒，騙徒會利用外洩的購物資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-06",
+      "text": {
+        "en": "RTHK reported the breach.",
+        "zh-hant": "RTHK報道有關外洩。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "Manulife data breach may hit 75,000 individuals",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1880494-20261206.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Standard",
+      "publisherZh": "英文虎報",
+      "title": "Manulife reports unauthorized app access exposing customer and agent data",
+      "url": "https://www.thestandard.com.hk/news/article/350564/Manulife-reports-unauthorized-app-access-exposing-customer-and-agent-data",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "slug": "hkicpa-2026",
+  "published": "2026-12-05",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Hong Kong Institute of CPAs",
+  "organisationZh": "Hong Kong Institute of Certified Public Accountants",
+  "category": "network-intrusion",
+  "line": {
+    "en": "data of around 110,000 members",
+    "zh-hant": "約 110,000名會員的資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "id-document",
+    "phone",
+    "email"
+  ],
+  "keep": [
+    "Hong Kong Institute of Certified Public Accountants",
+    "RTHK",
+    "PCPD"
+  ],
+  "title": {
+    "en": "Hong Kong Institute of CPAs — data of around 110,000 members",
+    "zh-hant": "Hong Kong Institute of Certified Public Accountants — 約 110,000名會員的資料"
+  },
+  "summary": {
+    "en": "On 5 December 2026, RTHK reported that the Hong Kong Institute of Certified Public Accountants had reported a data breach, with the personal information of around 110,000 current, former and student members exposed. The compromised information includes names, identity document numbers, correspondence addresses, phone numbers and email addresses.",
+    "zh-hant": "2026年12月5日，RTHK報道，Hong Kong Institute of Certified Public Accountants報告資料外洩，約 110,000名現任、前任及學生會員的個人資料外洩。外洩資料包括姓名、身份證明文件號碼、通訊地址、電話號碼及電郵地址。"
+  },
+  "known": [
+    {
+      "en": "The institute said it had reported the incident to the PCPD, the Accounting and Financial Reporting Council and the police, and that affected people would be notified. It urged members to watch for suspicious calls, emails, text messages or links.",
+      "zh-hant": "公會表示已向PCPD、會計及財務匯報局及警方報告事故，並會通知受影響人士。它呼籲會員留意可疑來電、電郵、短訊或連結。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, identity document numbers and contact details",
+        "zh-hant": "姓名、身份證明文件號碼及聯絡資料"
+      },
+      "detail": {
+        "en": "The institute listed these, as reported by RTHK.",
+        "zh-hant": "據RTHK報道，公會列出這些資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Watch for calls that already know you",
+        "zh-hant": "留意已經知道你資料的來電"
+      },
+      "body": {
+        "en": "Identity document numbers cannot be changed. Treat any unexpected call or message that uses your name or ID details as something to check.",
+        "zh-hant": "身份證明文件號碼不能更改。任何突然收到、用了你姓名或證件資料的來電或訊息，都應先查證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Never confirm extra identity details",
+        "zh-hant": "不要確認額外的身份資料"
+      },
+      "body": {
+        "en": "Do not confirm your identity card number, passport number or bank details to an unexpected caller, even if they already know some of them.",
+        "zh-hant": "即使對方已經知道部分資料，也不要向突然聯絡你的人確認身份證號碼、護照號碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check accounts and report",
+        "zh-hant": "檢查帳戶並舉報"
+      },
+      "body": {
+        "en": "Watch bank and card statements for payments you do not recognise. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "留意銀行及信用卡月結單上有沒有不認識的交易。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-05",
+      "text": {
+        "en": "RTHK reported the breach.",
+        "zh-hant": "RTHK報道有關外洩。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "110,000 put on alert after hacking of accounting body",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1880421-20261205.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Hong Kong Institute of Certified Public Accountants",
+      "publisherZh": "HKICPA",
+      "title": "HKICPA issues notification on data security incident",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20261204_Data-Security-Incident",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

@@ -96,6 +96,15 @@ function assertLangPair(doc, label) {
   }
 }
 
+function coordinatePin(pin) {
+  if (!pin || typeof pin !== 'object' || Array.isArray(pin)) return false;
+  const keys = Object.keys(pin);
+  if (keys.length !== 2 || !keys.includes('lat') || !keys.includes('lon')) return false;
+  const latOk = typeof pin.lat === 'number' && Number.isFinite(pin.lat) && pin.lat >= -90 && pin.lat <= 90;
+  const lonOk = typeof pin.lon === 'number' && Number.isFinite(pin.lon) && pin.lon >= -180 && pin.lon <= 180;
+  return latOk && lonOk;
+}
+
 function assertSources(sources, label) {
   if (!Array.isArray(sources) || sources.length === 0) {
     fail(`${label}: needs sources`);
@@ -148,15 +157,36 @@ for (const { path, data } of incidents) {
   }
   if (!TAGS.has(data.tag)) fail(`${label}: invalid tag`);
   if (!['high', 'medium'].includes(data.risk)) fail(`${label}: invalid risk`);
-  if (!/^[A-Z]{2}$/.test(data.country ?? '') || !places.countries[data.country]) {
-    fail(`${label}: country must be an ISO code listed in src/data/places.json`);
+  // A claim-only entry may leave the country out. It is then counted under its region (for example "World").
+  const claimOnly = data.tag === 'hacker-claim-unverified';
+  const noCountry = data.country === undefined || data.country === null;
+  if (noCountry && claimOnly) {
+    if (typeof data.region !== 'string' || !data.region.trim()) {
+      fail(`${label}: a claim-only entry without a country needs a region`);
+    }
+  } else {
+    if (!/^[A-Z]{2}$/.test(data.country ?? '') || !places.countries[data.country]) {
+      fail(`${label}: country must be an ISO code listed in src/data/places.json`);
+    }
+    if (data.country === 'AU' && data.region !== 'AU') fail(`${label}: Australian incidents use region AU`);
+    else if (data.country === 'HK' && data.region !== 'HK') fail(`${label}: Hong Kong incidents use region HK`);
+    else if (data.country !== 'AU' && data.country !== 'HK' && data.region !== data.country) {
+      fail(`${label}: region must be AU, HK, or the same ISO code as country`);
+    }
   }
-  if (data.country === 'AU' && data.region !== 'AU') fail(`${label}: Australian incidents use region AU`);
-  else if (data.country === 'HK' && data.region !== 'HK') fail(`${label}: Hong Kong incidents use region HK`);
-  else if (data.country !== 'AU' && data.country !== 'HK' && data.region !== data.country) {
-    fail(`${label}: region must be AU, HK, or the same ISO code as country`);
+  if (claimOnly) {
+    // Claim-only entries have no map pin. Null is allowed; coordinates are not.
+    if (data.pin !== undefined && data.pin !== null) {
+      fail(`${label}: pin is only allowed (as null) on Hacker Claim – Unverified entries`);
+    }
+  } else if (data.pin !== undefined && !coordinatePin(data.pin)) {
+    // Confirmed incidents may carry the coordinates published with the entry. City bubbles still come from places.json.
+    fail(`${label}: pin must be { lat, lon } when present`);
   }
-  if (data.city !== undefined) {
+  if (claimOnly && data.city !== undefined && data.city !== null && data.city !== '') {
+    fail(`${label}: Hacker Claim – Unverified entries have no map pin, so city must be omitted or null`);
+  }
+  if (data.city !== undefined && data.city !== null && data.city !== '') {
     const city = places.cities[data.city];
     if (!city) fail(`${label}: city ${data.city} is not in src/data/places.json`);
     else if (city.country !== data.country) {
@@ -168,7 +198,11 @@ for (const { path, data } of incidents) {
   if (data.title?.en && data.organisation && !data.title.en.startsWith(`${data.organisation} — `)) {
     fail(`${label}: English title must start with the organisation name`);
   }
-  if (data.title?.['zh-hant'] && data.organisation && !data.title['zh-hant'].startsWith(`${data.organisation} — `)) {
+  if (data.organisationZh !== undefined && (typeof data.organisationZh !== 'string' || !data.organisationZh.trim())) {
+    fail(`${label}: organisationZh must be a non-empty string`);
+  }
+  const organisationZh = data.organisationZh ?? data.organisation;
+  if (data.title?.['zh-hant'] && organisationZh && !data.title['zh-hant'].startsWith(`${organisationZh} — `)) {
     fail(`${label}: Chinese title must start with the organisation name`);
   }
   bilingual(data.line, `${label} line`);
@@ -198,7 +232,16 @@ for (const { path, data } of incidents) {
     bilingual(step.title, `${label} step`);
     bilingual(step.body, `${label} step body`);
   }
-  assertSources(data.sources, label);
+  if (data.attribution !== undefined) {
+    if (!claimOnly) fail(`${label}: attribution is only for Hacker Claim – Unverified entries`);
+    bilingual(data.attribution, `${label} attribution`);
+    const attributionText = `${data.attribution?.en ?? ''} ${data.attribution?.['zh-hant'] ?? ''}`;
+    if (/https?:|www\.|\.(com|hk|au|org|net)\b/i.test(attributionText)) {
+      fail(`${label}: attribution must be generic text without links`);
+    }
+  }
+  const attributionOnly = claimOnly && data.attribution !== undefined && Array.isArray(data.sources) && data.sources.length === 0;
+  if (!attributionOnly) assertSources(data.sources, label);
   if (data.claim !== undefined) bilingual(data.claim, `${label} claim`);
   assertLangPair(data, label);
   if (data.claim) {

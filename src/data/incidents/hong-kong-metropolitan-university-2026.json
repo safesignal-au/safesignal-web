@@ -1,0 +1,166 @@
+{
+  "slug": "hong-kong-metropolitan-university-2026",
+  "published": "2026-11-16",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Hong Kong Metropolitan University",
+  "category": "network-intrusion",
+  "line": {
+    "en": "data of about 670,000 people",
+    "zh-hant": "約 670,000人的資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "id-document"
+  ],
+  "keep": [
+    "Hong Kong Metropolitan University",
+    "RTHK",
+    "PCPD"
+  ],
+  "title": {
+    "en": "Hong Kong Metropolitan University — data of about 670,000 people",
+    "zh-hant": "Hong Kong Metropolitan University — 約 670,000人的資料"
+  },
+  "summary": {
+    "en": "On 4 December 2026, RTHK reported that Hong Kong Metropolitan University had confirmed a data breach after hackers broke into its IT systems. The Office of the Privacy Commissioner for Personal Data said it received notification on 9 November, and that the university confirmed 670,000 people could potentially be affected.",
+    "zh-hant": "2026年12月4日，RTHK報道，Hong Kong Metropolitan University確認遭黑客入侵其資訊科技系統，導致資料外洩。PCPD表示在 11月9日接獲通報，而校方確認約 670,000人可能受影響。"
+  },
+  "known": [
+    {
+      "en": "RTHK reported that the compromised personal data may include student numbers, Chinese and English names, dates of birth, and Hong Kong identity card and passport numbers.",
+      "zh-hant": "RTHK報道，受影響的個人資料可能包括學生編號、中英文姓名、出生日期，以及香港身份證及護照號碼。"
+    },
+    {
+      "en": "The university said it had disabled the functions of the affected systems, isolated them, required affected users to reset their passwords and engaged digital forensics experts.",
+      "zh-hant": "校方表示已停用受影響系統的功能並將其隔離，要求受影響用戶重設密碼，並委聘數碼鑑證專家。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "This page uses the figure of 670,000 people potentially affected reported by RTHK.",
+      "zh-hant": "本頁採用RTHK報道的 670,000 名潛在受影響人士。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Student and identity details",
+        "zh-hant": "學生及身份資料"
+      },
+      "detail": {
+        "en": "The PCPD, as reported by RTHK, listed student numbers, names, dates of birth, identity card and passport numbers.",
+        "zh-hant": "據RTHK報道，PCPD列出學生編號、姓名、出生日期、身份證及護照號碼。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Watch for calls that already know you",
+        "zh-hant": "留意已經知道你資料的來電"
+      },
+      "body": {
+        "en": "Identity document numbers cannot be changed. Treat any unexpected call or message that uses your name or ID details as something to check.",
+        "zh-hant": "身份證明文件號碼不能更改。任何突然收到、用了你姓名或證件資料的來電或訊息，都應先查證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Never confirm extra identity details",
+        "zh-hant": "不要確認額外的身份資料"
+      },
+      "body": {
+        "en": "Do not confirm your identity card number, passport number or bank details to an unexpected caller, even if they already know some of them.",
+        "zh-hant": "即使對方已經知道部分資料，也不要向突然聯絡你的人確認身份證號碼、護照號碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check accounts and report",
+        "zh-hant": "檢查帳戶並舉報"
+      },
+      "body": {
+        "en": "Watch bank and card statements for payments you do not recognise. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "留意銀行及信用卡月結單上有沒有不認識的交易。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-09",
+      "text": {
+        "en": "The PCPD received notification.",
+        "zh-hant": "PCPD接獲通報。"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "text": {
+        "en": "RTHK reported the university's confirmation.",
+        "zh-hant": "RTHK報道校方的確認。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Removed the sentence that earlier reports said about 5,000 people were confirmed affected. Neither cited source supports it.",
+        "zh-hant": "已刪除「較早的報道說約 5,000 人確認受影響」這句。所引來源都不支持這句。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "HKMU says cyberattack affected 670,000",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1880357-20261204.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Standard",
+      "publisherZh": "英文虎報",
+      "title": "Suspected cyberattack at HKMU compromises personal data of over 670,000 people",
+      "url": "https://www.thestandard.com.hk/news/article/350490/Suspected-cyberattack-at-HKMU-compromises-personal-data-of-over-670000-people",
+      "accessed": "2026-12-15"
+    }
+  ]
+}
