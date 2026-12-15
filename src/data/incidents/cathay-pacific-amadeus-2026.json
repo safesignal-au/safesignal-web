@@ -1,0 +1,175 @@
+{
+  "slug": "cathay-pacific-amadeus-2026",
+  "published": "2026-10-30",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Cathay Pacific",
+  "organisationZh": "國泰航空",
+  "category": "data-breach",
+  "line": {
+    "en": "about 53,000 bookings accessed in a supplier's system",
+    "zh-hant": "約 53,000 宗訂位紀錄在供應商系統中被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "id-document"
+  ],
+  "keep": [
+    "Cathay Pacific",
+    "Amadeus",
+    "53,000"
+  ],
+  "title": {
+    "en": "Cathay Pacific — about 53,000 bookings accessed in a supplier's system",
+    "zh-hant": "國泰航空 — 約 53,000 宗訂位紀錄在供應商系統中被存取"
+  },
+  "summary": {
+    "en": "On 30 October 2026 Cathay Pacific said it had been told by Amadeus, a travel technology company and one of its service providers, about unauthorised access to travel reservation data in Amadeus's systems. It said around 53,000 bookings relating to Cathay Pacific were affected, and that the access occurred between August 2023 and September 2026.",
+    "zh-hant": "2026年10月30日，國泰航空（Cathay Pacific）表示，獲旅遊科技公司兼其服務供應商 Amadeus 通知，Amadeus 系統內的旅遊訂位資料遭未經授權存取。它表示約 53,000 宗與國泰航空有關的訂位受影響，而有關存取發生於 2023年8月 至 2026年9月 期間。"
+  },
+  "known": [
+    {
+      "en": "Cathay Pacific said Amadeus notified it on 28 October 2026 and gave further details on 29 October 2026. It said that in most cases the information accessed included the booking reference, passenger name and flight details. In a smaller number of cases, email and phone contacts, travel document numbers and frequent flyer numbers were potentially accessed.",
+      "zh-hant": "國泰航空表示，Amadeus 在 2026年10月28日 通知它，並在 10月29日 提供進一步詳情。它表示，大部分個案中被存取的資料包括訂位編號、乘客姓名及航班資料。在較少個案中，電郵及電話聯絡資料、旅遊證件號碼及飛行常客編號可能被存取。"
+    },
+    {
+      "en": "Cathay Pacific said there was no evidence that financial or payment information was accessed, and that the incident had not affected its own systems or operations. It said Amadeus had contained the incident, and that Amadeus had not identified evidence that the affected data had been misused. It said it had informed the relevant authorities and would notify affected customers individually.",
+      "zh-hant": "國泰航空表示沒有證據顯示財務或付款資料被存取，事件亦沒有影響其自身系統或運作。它表示 Amadeus 已控制事件，而 Amadeus 未有發現受影響資料被不當使用的證據。它表示已通知相關當局，並會逐一通知受影響客戶。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Booking references, passenger names and flight details",
+        "zh-hant": "訂位編號、乘客姓名及航班資料"
+      },
+      "detail": {
+        "en": "Cathay Pacific said these were accessed in most cases.",
+        "zh-hant": "國泰航空表示大部分個案中這些資料被存取。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Contact details, travel document and frequent flyer numbers",
+        "zh-hant": "聯絡資料、旅遊證件及飛行常客編號"
+      },
+      "detail": {
+        "en": "Cathay Pacific said these were potentially accessed in a smaller subset of cases.",
+        "zh-hant": "國泰航空表示在較少個案中這些資料可能被存取。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Financial or payment information",
+        "zh-hant": "財務或付款資料"
+      },
+      "detail": {
+        "en": "Cathay Pacific said there was no evidence these were accessed.",
+        "zh-hant": "國泰航空表示沒有證據顯示這些資料被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking, policy or personal details and offers a refund, or asks you to verify or pay.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂、保單或個人資料，並提出退款，或要求你核實或付款。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, policy, booking or other details has not proved who it is from. Hong Kong Police warn that scammers use leaked details to sound convincing.",
+        "zh-hant": "知道你姓名、保單、預訂或其他資料的來電或訊息，並未證明來自誰。香港警方提醒，騙徒會利用外洩的資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-10-28",
+      "text": {
+        "en": "Amadeus notified Cathay Pacific.",
+        "zh-hant": "Amadeus 通知國泰航空。"
+      }
+    },
+    {
+      "date": "2026-10-30",
+      "text": {
+        "en": "Cathay Pacific published its statement.",
+        "zh-hant": "國泰航空公布聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Cathay Pacific",
+      "publisherZh": "國泰航空",
+      "title": "Personal data security incident involving a third-party service provider (30 October 2026)",
+      "url": "https://www.cathaypacific.com/cx/en_US/latest-news/security-and-operational-changes/personal-data-security.html",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "aliases": [
+    "Cathay",
+    "國泰"
+  ]
+}

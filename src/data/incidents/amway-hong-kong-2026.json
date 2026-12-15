@@ -1,0 +1,178 @@
+{
+  "slug": "amway-hong-kong-2026",
+  "published": "2026-11-25",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Amway Hong Kong",
+  "organisationZh": "安利香港",
+  "category": "data-breach",
+  "line": {
+    "en": "delivery order information suspected to have been accessed; the PCPD says about 7,000 distributors and customers were affected",
+    "zh-hant": "送貨單資料疑被未經授權存取；私隱專員公署指約 7,000 名直銷商及顧客受影響"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone"
+  ],
+  "keep": [
+    "Amway",
+    "HK01",
+    "PCPD",
+    "7,000"
+  ],
+  "title": {
+    "en": "Amway Hong Kong — delivery order information suspected to have been accessed; the PCPD says about 7,000 distributors and customers were affected",
+    "zh-hant": "安利香港 — 送貨單資料疑被未經授權存取；私隱專員公署指約 7,000 名直銷商及顧客受影響"
+  },
+  "summary": {
+    "en": "In a statement dated 25 November 2026, Amway Hong Kong said it had identified an information security incident involving suspected unauthorised access to certain delivery order information. HK01 later reported that the Privacy Commissioner for Personal Data (PCPD) said the incident affected the personal data of about 7,000 distributors and customers.",
+    "zh-hant": "安利香港（Amway）在日期為 2026年11月25日 的聲明中表示，發現一宗資訊保安事故，懷疑部分送貨單資料被未經授權存取。香港01（HK01）其後報道，個人資料私隱專員公署（PCPD）表示，事故影響約 7,000 名直銷商及顧客的個人資料。"
+  },
+  "known": [
+    {
+      "en": "Amway said it took steps to stop the unauthorised access and strengthen security, and started an investigation with its IT team. It said it had notified the PCPD and the Hong Kong Police Force, and had notified potentially affected people and given them security advice.",
+      "zh-hant": "安利表示已採取措施阻止未經授權的存取並加強保安，並聯同資訊科技團隊展開調查。它表示已通知私隱專員公署及香港警方，並已通知可能受影響人士及提供保安建議。"
+    },
+    {
+      "en": "HK01 reports that the PCPD received the notification on 23 November, and that the company found the incident on 21 November. The PCPD said the affected data may include names, addresses, phone numbers and order details, and that the company had notified all affected people.",
+      "zh-hant": "香港01報道，私隱專員公署在 11月23日 接獲通報，公司在 11月21日 發現事件。私隱專員公署表示，受影響的資料可能包括姓名、地址、電話號碼及訂單詳情，而公司已通知所有受影響人士。"
+    },
+    {
+      "en": "Amway advised customers to be careful with suspicious messages, not to click unknown links or give personal information to unverified sources, and to update their account passwords. For enquiries it gave (852) 2969 6300.",
+      "zh-hant": "安利建議顧客慎防可疑通訊，不要點擊不明連結或向未經核實的來源提供個人資料，並更新帳戶密碼。查詢可致電 (852) 2969 6300。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, addresses, phone numbers and order details",
+        "zh-hant": "姓名、地址、電話號碼及訂單詳情"
+      },
+      "detail": {
+        "en": "HK01 reports that the PCPD listed these as the data that may be affected.",
+        "zh-hant": "香港01報道，私隱專員公署列出這些可能受影響的資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking, policy or personal details and offers a refund, or asks you to verify or pay.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂、保單或個人資料，並提出退款，或要求你核實或付款。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, policy, booking or other details has not proved who it is from. Hong Kong Police warn that scammers use leaked details to sound convincing.",
+        "zh-hant": "知道你姓名、保單、預訂或其他資料的來電或訊息，並未證明來自誰。香港警方提醒，騙徒會利用外洩的資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-21",
+      "text": {
+        "en": "Amway found the incident, according to the PCPD as reported by HK01.",
+        "zh-hant": "據香港01引述私隱專員公署，安利發現事件。"
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "text": {
+        "en": "The PCPD received Amway's notification, according to HK01.",
+        "zh-hant": "據香港01報道，私隱專員公署接獲安利的通報。"
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "text": {
+        "en": "Amway published its statement.",
+        "zh-hant": "安利公布聲明。"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "text": {
+        "en": "HK01 reported the PCPD's figure of about 7,000 people.",
+        "zh-hant": "香港01報道私隱專員公署所指約 7,000 人的數字。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Amway Hong Kong",
+      "publisherZh": "安利香港",
+      "title": "Amway Hong Kong's Statement on an Information Security Incident (25 November 2026)",
+      "url": "https://express.amway.com.hk/en/business/-%E5%AE%89%E5%88%A9%E9%A6%99%E6%B8%AF%E5%B0%B1%E8%B3%87%E8%A8%8A%E4%BF%9D%E5%AE%89%E4%BA%8B%E4%BB%B6%E7%9A%84%E8%81%B2%E6%98%8E",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "HK01",
+      "publisherZh": "香港01",
+      "title": "Amway安利香港資料外泄　疑送貨單資料未經授權存取　涉7000客戶",
+      "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419265/",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "aliases": [
+    "Amway",
+    "安利"
+  ]
+}

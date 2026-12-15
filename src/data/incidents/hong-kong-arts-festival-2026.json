@@ -1,0 +1,172 @@
+{
+  "slug": "hong-kong-arts-festival-2026",
+  "published": "2026-11-25",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Hong Kong Arts Festival",
+  "organisationZh": "香港藝術節",
+  "category": "network-intrusion",
+  "line": {
+    "en": "main website accessed, data of several thousand advance ticket buyers may have been viewed",
+    "zh-hant": "主網站被未經授權入侵，數千名預訂門票觀眾的資料可能被閱覽"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "email",
+    "financial-statement"
+  ],
+  "keep": [
+    "Hong Kong Arts Festival",
+    "HKAF",
+    "PCPD"
+  ],
+  "title": {
+    "en": "Hong Kong Arts Festival — main website accessed, data of several thousand advance ticket buyers may have been viewed",
+    "zh-hant": "香港藝術節 — 主網站被未經授權入侵，數千名預訂門票觀眾的資料可能被閱覽"
+  },
+  "summary": {
+    "en": "The Hong Kong Arts Festival Society said it detected unauthorised access to its main website on 23 November 2026. In an announcement dated 25 November 2026, it said initial investigation results suggested that the customer data of several thousand ticket buyers who made advance bookings for the 55th Hong Kong Arts Festival may have been unlawfully accessed.",
+    "zh-hant": "香港藝術節協會（Hong Kong Arts Festival，HKAF）表示，於 2026年11月23日 發現主網站遭未經授權入侵。協會在日期為 2026年11月25日 的公告中表示，初步調查結果懷疑第 55 屆香港藝術節部分預訂門票觀眾的客戶資料可能曾被非法存取。"
+  },
+  "known": [
+    {
+      "en": "now.com reports that the data that may have been viewed included names, phone numbers, email addresses, postal addresses and credit card numbers, but not credit card security codes (CVV).",
+      "zh-hant": "now.com 新聞報道，可能被閱覽的資料包括姓名、電話號碼、電郵地址、郵寄地址及信用卡號碼，但不包括信用卡安全碼（CVV）。"
+    },
+    {
+      "en": "The society said it reported the incident to the police and the Privacy Commissioner for Personal Data (PCPD), investigated with its outsourced website and cloud hosting contractor, and notified potentially affected ticket buyers by email.",
+      "zh-hant": "協會表示已向警方報案並通報個人資料私隱專員公署（PCPD），與外判網站及雲端託管承辦商進行調查，並以電郵通知可能受影響的購票觀眾。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Names, contact details and postal addresses",
+        "zh-hant": "姓名、聯絡資料及郵寄地址"
+      },
+      "detail": {
+        "en": "now.com reports these may have been viewed.",
+        "zh-hant": "now.com 新聞報道這些資料可能被閱覽。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Credit card numbers",
+        "zh-hant": "信用卡號碼"
+      },
+      "detail": {
+        "en": "now.com reports these may have been viewed, but not the CVV security codes.",
+        "zh-hant": "now.com 新聞報道這些資料可能被閱覽，但不包括CVV安全碼。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking, policy or personal details and offers a refund, or asks you to verify or pay.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂、保單或個人資料，並提出退款，或要求你核實或付款。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, policy, booking or other details has not proved who it is from. Hong Kong Police warn that scammers use leaked details to sound convincing.",
+        "zh-hant": "知道你姓名、保單、預訂或其他資料的來電或訊息，並未證明來自誰。香港警方提醒，騙徒會利用外洩的資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact your card issuer if you are worried",
+        "zh-hant": "如有擔心，聯絡發卡銀行"
+      },
+      "body": {
+        "en": "The organiser advised affected customers to contact their credit card issuer promptly if they had questions. Watch your card statements for payments you do not recognise.",
+        "zh-hant": "主辦方建議受影響客戶如有問題，盡快聯絡信用卡發卡銀行。留意信用卡月結單有沒有你不認得的交易。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-23",
+      "text": {
+        "en": "The society detected unauthorised access to its main website.",
+        "zh-hant": "協會發現主網站遭未經授權入侵。"
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "text": {
+        "en": "The society issued its announcement and notified affected ticket buyers.",
+        "zh-hant": "協會發出公告並通知受影響的購票觀眾。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Hong Kong Arts Festival Society",
+      "publisherZh": "香港藝術節協會",
+      "title": "Announcement: About Unauthorised Access of the HKAF Main Website (25 November 2026)",
+      "url": "https://www.hk.artsfestival.org/en/announcement/announcement-2026.html",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "now.com",
+      "publisherZh": "now.com 新聞",
+      "title": "香港藝術節網站遭入侵 數千購票者個人資料或外洩",
+      "url": "https://hk.news.yahoo.com/%E9%A6%99%E6%B8%AF%E8%97%9D%E8%A1%93%E7%AF%80%E7%B6%B2%E7%AB%99%E9%81%AD%E5%85%A5%E4%BE%B5-%E6%95%B8%E5%8D%83%E8%B3%BC%E7%A5%A8%E8%80%85%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E6%88%96%E5%A4%96%E6%B4%A9-001225327.html",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "aliases": [
+    "HKAF",
+    "香港藝術節協會"
+  ]
+}

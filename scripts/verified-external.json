@@ -70,5 +70,15 @@
   { "url": "https://www.twcert.org.tw/tw/mp-1.html", "note": "help directory, approved 2026-12-15" },
   { "url": "https://www.dataprotection.ie/en/individuals", "note": "help directory, approved 2026-12-15" },
   { "url": "https://www.politiet.no/en/services/report-a-crime/", "note": "help directory, approved 2026-12-15" },
-  { "url": "https://www.datatilsynet.no/om-datatilsynet/kontakt-oss/", "note": "help directory, approved 2026-12-15" }
+  { "url": "https://www.datatilsynet.no/om-datatilsynet/kontakt-oss/", "note": "help directory, approved 2026-12-15" },
+  { "url": "https://www.cabcharge.com.au/cabcharge-data-breach", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 15 Dec 2026" },
+  { "url": "https://www.cathaypacific.com/cx/en_US/latest-news/security-and-operational-changes/personal-data-security.html", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 15 Dec 2026" },
+  { "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-health-cyber-incident", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 15 Dec 2026" },
+  { "url": "https://www.detsi.qld.gov.au/our-department/news-media/mediareleases/booking-site-data-breach", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 15 Dec 2026" },
+  { "url": "https://www.famplan.org.hk/zh/media-centre/press-releases/detail/hacking-incident-whatsapp", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 15 Dec 2026" },
+  { "url": "https://www.thestandard.com.hk/news/article/349768/247-Fitness-hit-by-data-breach-affecting-current-and-former-members", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 15 Dec 2026" },
+  { "url": "https://www.thestandard.com.hk/news/article/349945/Prudential-reports-customer-data-breach-on-service-portal", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 15 Dec 2026" },
+  { "url": "https://www.thestandard.com.hk/news/article/346878/Privacy-watchdog-hit-with-85-complaints-over-HK-Airlines-YOHO-and-Broadway-data-breaches", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 15 Dec 2026" },
+  { "url": "https://www.thestandard.com.hk/news/article/346598/At-least-1600-affected-in-Hong-Kong-airline-and-retail-data-breaches", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 15 Dec 2026" },
+  { "url": "https://www.thestandard.com.hk/news/article/351052/Over-38600-volunteers-data-at-risk-after-Jockey-Club-platform-breach", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 15 Dec 2026" }
 ]

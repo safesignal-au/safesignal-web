@@ -1,0 +1,175 @@
+{
+  "slug": "prudential-hong-kong-2026",
+  "published": "2026-11-29",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Prudential Hong Kong",
+  "organisationZh": "保誠香港",
+  "category": "data-breach",
+  "line": {
+    "en": "some customers' details accessed on its servicing portal",
+    "zh-hant": "客戶服務平台上部分客戶資料被未經授權查閱"
+  },
+  "dataTypes": [
+    "id-document",
+    "phone",
+    "email"
+  ],
+  "keep": [
+    "Prudential",
+    "RTHK",
+    "The Standard",
+    "PCPD",
+    "myPrudential"
+  ],
+  "title": {
+    "en": "Prudential Hong Kong — some customers' details accessed on its servicing portal",
+    "zh-hant": "保誠香港 — 客戶服務平台上部分客戶資料被未經授權查閱"
+  },
+  "summary": {
+    "en": "On 29 November 2026, RTHK and The Standard reported that Prudential said in a notice on its website that it had found an information security incident on its customer servicing portal on 26 November, which led to unauthorised access to some customers' personal information. The Standard reported that the information included identity document numbers, policy numbers and contact details.",
+    "zh-hant": "2026年11月29日，RTHK及The Standard報道，保誠在網站發出通知，表示 11月26日 發現客戶服務平台出現資訊安全事故，導致部分客戶的個人資料遭未經授權查閱。The Standard 報道，涉及的資料包括身份證明文件號碼、保單號碼及聯絡資料。"
+  },
+  "known": [
+    {
+      "en": "RTHK and The Standard reported that Prudential said its services were not affected and customers could continue to use the myPrudential customer portal as usual. They reported that Prudential was notifying affected customers and would offer assistance where needed.",
+      "zh-hant": "RTHK及The Standard報道，保誠表示服務沒有受影響，客戶可繼續如常使用 myPrudential 客戶服務平台。報道引述保誠正通知受影響客戶，並會按需要提供協助。"
+    },
+    {
+      "en": "RTHK reports that the Privacy Commissioner for Personal Data (PCPD) said it had been informed of the incident and had launched a compliance check, and that the insurer was still checking the number of affected customers and the types of personal data involved.",
+      "zh-hant": "RTHK報道，個人資料私隱專員公署（PCPD）表示已接獲事件通報並展開循規審查，而該保險公司仍在核實受影響客戶人數及涉及的個人資料種類。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The number of affected customers had not been published.",
+      "zh-hant": "受影響客戶人數尚未公布。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Identity document numbers, policy numbers and contact details",
+        "zh-hant": "身份證明文件號碼、保單號碼及聯絡資料"
+      },
+      "detail": {
+        "en": "The Standard reports that these were among the customer information accessed without authorisation.",
+        "zh-hant": "The Standard 報道，這些屬於遭未經授權查閱的客戶資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking, policy or personal details and offers a refund, or asks you to verify or pay.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂、保單或個人資料，並提出退款，或要求你核實或付款。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, policy, booking or other details has not proved who it is from. Hong Kong Police warn that scammers use leaked details to sound convincing.",
+        "zh-hant": "知道你姓名、保單、預訂或其他資料的來電或訊息，並未證明來自誰。香港警方提醒，騙徒會利用外洩的資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Protect your identity and bank details",
+        "zh-hant": "保護你的身份及銀行資料"
+      },
+      "body": {
+        "en": "Do not send a copy of your identity document, a one-time code or bank details to anyone who contacts you unexpectedly. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要把身份證明文件副本、一次性驗證碼或銀行資料交給突然聯絡你的人。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-26",
+      "text": {
+        "en": "The reports said Prudential detected the incident.",
+        "zh-hant": "報道指保誠發現事故。"
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "text": {
+        "en": "RTHK and The Standard reported Prudential's notice.",
+        "zh-hant": "RTHK及The Standard報道保誠的通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "Insurers Prudential, FWD report data breaches",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1879662-20261129.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Standard",
+      "publisherZh": "《英文虎報》",
+      "title": "Prudential reports customer data breach on service portal",
+      "url": "https://www.thestandard.com.hk/news/article/349945/Prudential-reports-customer-data-breach-on-service-portal",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "aliases": [
+    "Prudential",
+    "保誠",
+    "myPrudential"
+  ]
+}

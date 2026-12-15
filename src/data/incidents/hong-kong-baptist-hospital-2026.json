@@ -1,0 +1,191 @@
+{
+  "slug": "hong-kong-baptist-hospital-2026",
+  "published": "2026-12-06",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Hong Kong Baptist Hospital",
+  "organisationZh": "香港浸信會醫院",
+  "category": "data-breach",
+  "line": {
+    "en": "website personal data accessed; HK01 reports the PCPD put two notifications at about 57 and about 45 people",
+    "zh-hant": "網站個人資料被未經授權存取；香港01報道私隱專員公署指兩宗通報分別涉及約 57 人及約 45 人"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "phone",
+    "email",
+    "financial-statement"
+  ],
+  "keep": [
+    "Hong Kong Baptist Hospital",
+    "HK01",
+    "PCPD"
+  ],
+  "title": {
+    "en": "Hong Kong Baptist Hospital — website personal data accessed; HK01 reports the PCPD put two notifications at about 57 and about 45 people",
+    "zh-hant": "香港浸信會醫院 — 網站個人資料被未經授權存取；香港01報道私隱專員公署指兩宗通報分別涉及約 57 人及約 45 人"
+  },
+  "summary": {
+    "en": "On 6 December 2026 the Department of Health said Hong Kong Baptist Hospital had notified it on 4 December that certain personal data on the hospital's website had been accessed without authorisation in November. HK01 reported that the Privacy Commissioner for Personal Data (PCPD) had received two data breach notifications from the hospital, on 13 and 18 November, which may affect about 57 and about 45 people.",
+    "zh-hant": "2026年12月6日，衞生署表示，香港浸信會醫院（Hong Kong Baptist Hospital）於 12月4日 通報，指醫院網站內部分個人資料在 11月 遭未經授權存取。香港01（HK01）報道，個人資料私隱專員公署（PCPD）分別在 11月13日 及 18日 接獲醫院就兩宗資料外洩事故的通報，可能影響約 57 人及約 45 人。"
+  },
+  "known": [
+    {
+      "en": "The Department of Health said the affected data included name, sex, date of birth, telephone number, correspondence address and email address, and that the hospital said it had notified law enforcement, regulators and the people affected. The department asked the hospital for a detailed investigation report within four weeks.",
+      "zh-hant": "衞生署表示，受影響資料包括姓名、性別、出生日期、電話號碼、通訊地址及電郵地址，並指院方稱已通知執法部門、監管機構及受影響人士。署方要求醫院在四星期內提交詳細調查報告。"
+    },
+    {
+      "en": "HK01 reports that the PCPD said the hospital found unauthorised access to its server, with suspected hacking. The incident reported on 13 November may affect about 57 patients and staff, involving names, addresses, email addresses, telephone numbers and the bank account number of one affected person. The incident reported on 18 November may affect about 45 patients, involving names, dates of birth, email addresses and telephone numbers.",
+      "zh-hant": "香港01報道，私隱專員公署表示醫院發現其伺服器遭未經授權存取，懷疑遭黑客入侵。11月13日 通報的事故可能影響約 57 名病人及員工，涉及姓名、地址、電郵地址、電話號碼及其中一位受影響人士的銀行戶口號碼。11月18日 通報的事故可能影響約 45 名病人，涉及姓名、出生日期、電郵地址及電話號碼。"
+    },
+    {
+      "en": "HK01 reports that the PCPD said the hospital blocked the IP subnet used by the attacker, isolated the affected server and carried out a security scan, and that it had notified all affected people.",
+      "zh-hant": "香港01報道，私隱專員公署表示，醫院已封鎖攻擊者使用的IP子網、隔離受影響的伺服器並進行安全掃描，並已通知所有受影響人士。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, contact details and dates of birth",
+        "zh-hant": "姓名、聯絡資料及出生日期"
+      },
+      "detail": {
+        "en": "The Department of Health listed name, sex, date of birth, telephone number, correspondence address and email address.",
+        "zh-hant": "衞生署列出姓名、性別、出生日期、電話號碼、通訊地址及電郵地址。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Bank account number",
+        "zh-hant": "銀行戶口號碼"
+      },
+      "detail": {
+        "en": "HK01 reports that the PCPD said the bank account number of one affected person was involved.",
+        "zh-hant": "據香港01報道，私隱專員公署表示涉及其中一位受影響人士的銀行戶口號碼。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking, policy or personal details and offers a refund, or asks you to verify or pay.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂、保單或個人資料，並提出退款，或要求你核實或付款。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, policy, booking or other details has not proved who it is from. Hong Kong Police warn that scammers use leaked details to sound convincing.",
+        "zh-hant": "知道你姓名、保單、預訂或其他資料的來電或訊息，並未證明來自誰。香港警方提醒，騙徒會利用外洩的資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-13",
+      "text": {
+        "en": "The PCPD received the first notification from the hospital, according to HK01.",
+        "zh-hant": "據香港01報道，私隱專員公署接獲醫院的第一宗通報。"
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "text": {
+        "en": "The PCPD received the second notification, according to HK01.",
+        "zh-hant": "據香港01報道，私隱專員公署接獲第二宗通報。"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "text": {
+        "en": "The hospital notified the Department of Health.",
+        "zh-hant": "醫院通報衞生署。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "text": {
+        "en": "The Department of Health issued its statement.",
+        "zh-hant": "衞生署發出聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Department of Health (HKSAR Government)",
+      "publisherZh": "衞生署（香港特別行政區政府）",
+      "title": "DH follows up on internet security incident of Hong Kong Baptist Hospital",
+      "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600642.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "HK01",
+      "publisherZh": "香港01",
+      "title": "浸會醫院兩度通報網站資料外泄　私隱署：或涉102名病人及員工",
+      "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60418831/",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "aliases": [
+    "浸會醫院",
+    "浸信會醫院"
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "slug": "family-planning-association-whatsapp-2026",
+  "published": "2026-10-01",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Family Planning Association of Hong Kong",
+  "organisationZh": "香港家庭計劃指導會",
+  "category": "network-intrusion",
+  "line": {
+    "en": "Sheung Shui Women's Club WhatsApp account hacked, over 200 people may be affected",
+    "zh-hant": "上水婦女會 WhatsApp 帳戶被黑客入侵，逾 200 人可能受影響"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "id-document",
+    "financial-statement"
+  ],
+  "keep": [
+    "Family Planning Association of Hong Kong",
+    "WhatsApp",
+    "HK01",
+    "PCPD",
+    "200"
+  ],
+  "title": {
+    "en": "Family Planning Association of Hong Kong — Sheung Shui Women's Club WhatsApp account hacked, over 200 people may be affected",
+    "zh-hant": "香港家庭計劃指導會 — 上水婦女會 WhatsApp 帳戶被黑客入侵，逾 200 人可能受影響"
+  },
+  "summary": {
+    "en": "On 1 October 2026 the Family Planning Association of Hong Kong said the WhatsApp account of its Sheung Shui Women's Club had been found hacked on 30 September. HK01 reported that the Privacy Commissioner for Personal Data (PCPD) said the incident may affect the personal data of over 200 people.",
+    "zh-hant": "2026年10月1日，香港家庭計劃指導會（Family Planning Association of Hong Kong）表示，轄下上水婦女會的 WhatsApp 帳戶於 9月30日 被發現遭黑客入侵。香港01（HK01）報道，個人資料私隱專員公署（PCPD）表示，事故可能影響逾 200 人的個人資料。"
+  },
+  "known": [
+    {
+      "en": "The association said it had reported the incident to the police and notified the PCPD, and that it had notified the people affected. It said it would investigate the cause and review the security of its messaging apps and network systems.",
+      "zh-hant": "該會表示已向警方報案並通報私隱專員公署，亦已通知受影響人士。它表示會調查事件成因，並檢討其通訊軟件及網絡系統的保安。"
+    },
+    {
+      "en": "HK01 reports that the PCPD said the data involved may include names, email addresses, phone numbers, financial information and some Hong Kong identity card numbers.",
+      "zh-hant": "香港01報道，私隱專員公署表示，涉及的資料可能包括姓名、電郵地址、電話號碼、財務資料及部分香港身份證號碼。"
+    },
+    {
+      "en": "The association reminded members and the public that it would not send WhatsApp messages about money, transfers, requests for personal data or other unusual requests, and asked people not to click links or scan QR codes in suspicious messages.",
+      "zh-hant": "該會提醒會員及公眾，不會透過 WhatsApp 發送涉及金錢、轉帳、索取個人資料或其他異常請求的訊息，並請市民不要點擊可疑訊息中的連結或掃描二維碼。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Names, contact details, financial information and some identity card numbers",
+        "zh-hant": "姓名、聯絡資料、財務資料及部分身份證號碼"
+      },
+      "detail": {
+        "en": "HK01 reports that the PCPD listed these as data that may be involved.",
+        "zh-hant": "香港01報道，私隱專員公署列出這些可能涉及的資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking, policy or personal details and offers a refund, or asks you to verify or pay.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂、保單或個人資料，並提出退款，或要求你核實或付款。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, policy, booking or other details has not proved who it is from. Hong Kong Police warn that scammers use leaked details to sound convincing.",
+        "zh-hant": "知道你姓名、保單、預訂或其他資料的來電或訊息，並未證明來自誰。香港警方提醒，騙徒會利用外洩的資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Protect your identity and bank details",
+        "zh-hant": "保護你的身份及銀行資料"
+      },
+      "body": {
+        "en": "Do not send a copy of your identity document, a one-time code or bank details to anyone who contacts you unexpectedly. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要把身份證明文件副本、一次性驗證碼或銀行資料交給突然聯絡你的人。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-09-30",
+      "text": {
+        "en": "The WhatsApp account was found to have been hacked.",
+        "zh-hant": "該 WhatsApp 帳戶被發現遭入侵。"
+      }
+    },
+    {
+      "date": "2026-10-01",
+      "text": {
+        "en": "The association issued its statement.",
+        "zh-hant": "該會發出聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Family Planning Association of Hong Kong",
+      "publisherZh": "香港家庭計劃指導會",
+      "title": "家計會就上水婦女會WhatsApp帳戶被黑客入侵的傳媒聲明 (1 October 2026)",
+      "url": "https://www.famplan.org.hk/zh/media-centre/press-releases/detail/hacking-incident-whatsapp",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "HK01",
+      "publisherZh": "香港01",
+      "title": "家計會上水婦女會WhatsApp帳戶遭黑客入侵　會方報警及通報私隱署",
+      "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60395498/",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "aliases": [
+    "家計會",
+    "上水婦女會"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "slug": "fwd-hong-kong-2026",
+  "published": "2026-11-29",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "FWD Hong Kong",
+  "organisationZh": "富衛香港",
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised activity on online platforms; the PCPD's preliminary figure is about 4,300 customers and agents",
+    "zh-hant": "網上平台出現未經授權活動；私隱專員公署初步估計約 4,300 名客戶及代理可能受影響"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "id-document",
+    "financial-statement"
+  ],
+  "keep": [
+    "FWD",
+    "RTHK",
+    "unwire",
+    "PCPD",
+    "1,600",
+    "2,700",
+    "4,300"
+  ],
+  "title": {
+    "en": "FWD Hong Kong — unauthorised activity on online platforms; the PCPD's preliminary figure is about 4,300 customers and agents",
+    "zh-hant": "富衛香港 — 網上平台出現未經授權活動；私隱專員公署初步估計約 4,300 名客戶及代理可能受影響"
+  },
+  "summary": {
+    "en": "RTHK reported on 29 November 2026 that FWD Hong Kong said on its website it had detected unauthorised activity in some of its online platforms on 24 November 2026. unwire reported that the Privacy Commissioner for Personal Data (PCPD) estimated that about 4,300 people may be affected, including about 1,600 customers and about 2,700 insurance agents.",
+    "zh-hant": "RTHK在 2026年11月29日 報道，富衛香港（FWD）在網站表示於 2026年11月24日 偵測到部分網上平台出現未經授權活動。unwire 報道，個人資料私隱專員公署（PCPD）初步估計約 4,300 人可能受影響，包括約 1,600 名客戶及約 2,700 名保險代理。"
+  },
+  "known": [
+    {
+      "en": "RTHK reported that FWD said it had shut down or isolated the affected functions to stop the unauthorised access, stepped up monitoring and started a digital forensic investigation. It said FWD would notify affected customers and sales agents, and that business operations remained normal.",
+      "zh-hant": "RTHK報道，富衛表示已關閉或隔離受影響的功能，以終止有關未經授權的存取，並加強監察及展開數碼鑑證調查。它表示會通知受影響的客戶及銷售人員，業務運作維持正常。"
+    },
+    {
+      "en": "unwire reports that the PCPD said some customers' data may include names and dates of birth, while some other customers' data may include names and bank account numbers. It said agents' data may include names, Hong Kong identity card numbers and addresses. It said the figures and data types were preliminary.",
+      "zh-hant": "unwire 報道，私隱專員公署表示，部分客戶涉及的資料可能包括姓名及出生日期，另一些客戶則可能涉及姓名及銀行戶口號碼。公署表示，代理涉及的資料可能包括姓名、香港身份證號碼及地址，而有關人數及資料種類屬初步估算。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Customers' names, dates of birth and bank account numbers",
+        "zh-hant": "客戶的姓名、出生日期及銀行戶口號碼"
+      },
+      "detail": {
+        "en": "unwire reports that the PCPD said the data involved differs between customers.",
+        "zh-hant": "unwire 報道，私隱專員公署表示，不同客戶涉及的資料有所不同。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Agents' names, identity card numbers and addresses",
+        "zh-hant": "代理的姓名、身份證號碼及地址"
+      },
+      "detail": {
+        "en": "unwire reports that the PCPD said about 2,700 insurance agents may be affected.",
+        "zh-hant": "unwire 報道，私隱專員公署表示，約 2,700 名保險代理可能受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking, policy or personal details and offers a refund, or asks you to verify or pay.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂、保單或個人資料，並提出退款，或要求你核實或付款。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, policy, booking or other details has not proved who it is from. Hong Kong Police warn that scammers use leaked details to sound convincing.",
+        "zh-hant": "知道你姓名、保單、預訂或其他資料的來電或訊息，並未證明來自誰。香港警方提醒，騙徒會利用外洩的資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Protect your identity and bank details",
+        "zh-hant": "保護你的身份及銀行資料"
+      },
+      "body": {
+        "en": "Do not send a copy of your identity document, a one-time code or bank details to anyone who contacts you unexpectedly. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要把身份證明文件副本、一次性驗證碼或銀行資料交給突然聯絡你的人。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-24",
+      "text": {
+        "en": "RTHK reported that FWD detected the unauthorised activity.",
+        "zh-hant": "RTHK報道，富衛偵測到未經授權活動。"
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "text": {
+        "en": "RTHK reported FWD's announcement.",
+        "zh-hant": "RTHK報道富衛的公布。"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "text": {
+        "en": "unwire reported the PCPD's preliminary estimate of about 4,300 people.",
+        "zh-hant": "unwire 報道私隱專員公署初步估計約 4,300 人。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "Insurers Prudential, FWD report data breaches",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1879662-20261129.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "unwire",
+      "publisherZh": "unwire.hk",
+      "title": "富衛香港資料外洩後續　私隱公署初估約 4,300 人或受影響",
+      "url": "https://unwire.hk/2026/11/30/fwd-hong-kong-online-platform-data-breach/tech-secure/",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "aliases": [
+    "FWD",
+    "富衛"
+  ]
+}

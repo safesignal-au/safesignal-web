@@ -1,0 +1,192 @@
+{
+  "slug": "nsw-health-oral-health-scheme-2026",
+  "published": "2026-11-04",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "NSW Health",
+  "organisationZh": "NSW Health",
+  "category": "data-breach",
+  "line": {
+    "en": "records of dental providers, not patients, in a voucher scheme system unlawfully obtained",
+    "zh-hant": "牙科保健券計劃系統內的牙科服務提供者（並非病人）紀錄被非法取得"
+  },
+  "dataTypes": [
+    "name-address",
+    "id-document",
+    "financial-statement"
+  ],
+  "keep": [
+    "NSW Health",
+    "ABC News",
+    "OHFFSS"
+  ],
+  "title": {
+    "en": "NSW Health — records of dental providers, not patients, in a voucher scheme system unlawfully obtained",
+    "zh-hant": "NSW Health — 牙科保健券計劃系統內的牙科服務提供者（並非病人）紀錄被非法取得"
+  },
+  "summary": {
+    "en": "NSW Health said it is managing a cyber security incident involving unauthorised access to the online administration system of the Oral Health Fee For Service Scheme (OHFFSS), which lets private dental providers register to provide care to public dental patients. It said records uploaded to the website were unlawfully obtained by a third party on 29 October 2026.",
+    "zh-hant": "NSW Health 表示，正處理一宗網絡安全事故，涉及口腔保健按服務收費計劃（OHFFSS）網上管理系統被未經授權存取，該系統讓私營牙科服務提供者登記，為公立牙科病人提供護理。它表示，上載到該網站的紀錄在 2026年10月29日 被第三方非法取得。"
+  },
+  "known": [
+    {
+      "en": "ABC News reported on 4 November 2026 that police were investigating the breach, which Cyber Security NSW declared a major incident. It reported that the chief executive of eHealth NSW said a small number of details of third-party health providers were affected, and that police said the breach involved a significant amount of personal identification information about those providers, mainly dentists.",
+      "zh-hant": "ABC News 在 2026年11月4日 報道，警方正調查這宗被 Cyber Security NSW 列為重大事故的入侵事件。報道指 eHealth NSW 行政總裁表示，少數第三方醫療服務提供者的資料受影響，而警方表示事件涉及大量有關這些服務提供者（主要是牙醫）的個人身份資料。"
+    },
+    {
+      "en": "NSW Health and Cyber Security NSW said no patient data had been identified as compromised, and that there was no disruption to patients' dental care under the scheme. NSW Health said the affected environment had been secured.",
+      "zh-hant": "NSW Health 及 Cyber Security NSW 表示，沒有發現病人資料受損，計劃下病人的牙科護理亦沒有受阻。NSW Health 表示受影響的環境已獲保護。"
+    },
+    {
+      "en": "On 6 November 2026 the NSW Privacy Commissioner said NSW Health had notified an eligible data breach, which is also the subject of a criminal investigation by NSW Police.",
+      "zh-hant": "2026年11月6日，新南威爾士州私隱專員表示，NSW Health 已通報一宗合資格的資料外洩事故，該事故亦是新州警方刑事調查的對象。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Dental providers' personal identification information",
+        "zh-hant": "牙科服務提供者的個人身份資料"
+      },
+      "detail": {
+        "en": "NSW Health said records uploaded to the system were unlawfully obtained.",
+        "zh-hant": "NSW Health 表示上載到系統的紀錄被非法取得。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Patient data",
+        "zh-hant": "病人資料"
+      },
+      "detail": {
+        "en": "NSW Health said no patient data had been identified as compromised.",
+        "zh-hant": "NSW Health 表示沒有發現病人資料受損。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking, policy or personal details and offers a refund, or asks you to verify or pay.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂、保單或個人資料，並提出退款，或要求你核實或付款。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app or website, or a number you look up yourself. Check with the organisation before you act on a message about a booking or account.",
+        "zh-hant": "使用機構自己的應用程式或網站，或你自行查到的號碼。在按有關預訂或帳戶的訊息行事之前，先向機構查證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-10-29",
+      "text": {
+        "en": "Records were unlawfully obtained, and NSW Health identified the incident.",
+        "zh-hant": "紀錄被非法取得，NSW Health 發現事故。"
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "text": {
+        "en": "ABC News reported the police investigation.",
+        "zh-hant": "ABC News 報道警方的調查。"
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "text": {
+        "en": "The NSW Privacy Commissioner confirmed NSW Health had notified the breach.",
+        "zh-hant": "新州私隱專員確認 NSW Health 已通報事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "NSW Health",
+      "publisherZh": "NSW Health（新南威爾士州衞生部）",
+      "title": "Frequently asked questions - Oral Health Fee For Service Scheme cyber incident",
+      "url": "https://www.health.nsw.gov.au/oralhealth/Pages/cyber-security-incident-faqs.aspx",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Information and Privacy Commission NSW",
+      "publisherZh": "新南威爾士州資訊及私隱委員會",
+      "title": "Statement relating to NSW Health cyber incident (6 November 2026)",
+      "url": "https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-nsw-health-cyber-incident",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "ABC News（澳洲廣播公司）",
+      "title": "Police investigate cybersecurity breach of NSW Health's Oral Health Fee For Service Scheme website",
+      "url": "https://www.abc.net.au/news/2026-11-04/cyber-security-nsw-police-investigate-cyber-breach-at-nsw-health/107344174",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "aliases": [
+    "OHFFSS",
+    "Oral Health Fee For Service Scheme",
+    "新南威爾士州衞生部",
+    "口腔保健按服務收費計劃"
+  ]
+}
