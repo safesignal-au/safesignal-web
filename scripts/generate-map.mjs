@@ -597,6 +597,14 @@ const countries10 = feature(atlas10, atlas10.objects.countries);
 // Natural Earth 1:10m draws Singapore as one coarse island. This extract is the
 // same view with the islands and the Johor Strait, from geoBoundaries (CC BY 4.0).
 const sgCoast = JSON.parse(gunzipSync(readFileSync(join(root, 'src/data/sg-view-coast.json.gz'))));
+const hkCoast = JSON.parse(gunzipSync(readFileSync(join(root, 'src/data/hk-view-coast.json.gz'))));
+const fineCoast = {
+  jp: JSON.parse(gunzipSync(readFileSync(join(root, 'src/data/zoom-jpn.json.gz')))),
+  kr: JSON.parse(gunzipSync(readFileSync(join(root, 'src/data/zoom-kor.json.gz')))),
+  ie: JSON.parse(gunzipSync(readFileSync(join(root, 'src/data/zoom-irl.json.gz')))),
+  no: JSON.parse(gunzipSync(readFileSync(join(root, 'src/data/zoom-nor.json.gz')))),
+  nz: JSON.parse(gunzipSync(readFileSync(join(root, 'src/data/zoom-nzl.json.gz')))),
+};
 const isoByNumeric = new Map();
 for (const [iso, numeric] of Object.entries(ISO_NUMERIC)) {
   isoByNumeric.set(String(numeric), iso);
@@ -631,9 +639,27 @@ function coastForView(name, view) {
   let shapes = [];
   for (let attempt = 0; attempt < 5; attempt += 1) {
     shapes = [];
+    const fine = fineCoast[name];
     const source = name === 'sg'
       ? sgCoast.features.map((item) => ({ iso: '', geometry: item.geometry, bounds: geometryBounds(item.geometry) }))
-      : countriesDetailed;
+      : name === 'hk'
+        ? hkCoast.features.map((item) => ({ iso: 'HK-COAST', geometry: item.geometry, bounds: geometryBounds(item.geometry) }))
+        : countriesDetailed
+            .filter((item) => !fine || item.iso !== name.toUpperCase())
+            .concat(
+              fine
+                ? fine.features.map((item) => ({
+                    iso: name.toUpperCase(),
+                    geometry: item.geometry,
+                    bounds: geometryBounds(item.geometry),
+                  }))
+                : [],
+            );
+    const epsilonFloor = name === 'hk' || name === 'sg' ? view.w / 2800 : view.w / 1400;
+    if (attempt === 0) {
+      epsilon = name === 'hk' ? epsilonFloor : Math.max(epsilonFloor, view.w / 1600);
+      if (name === 'hk') minSpan = view.w / 1200;
+    }
     for (const item of source) {
       const crossesDateLine = item.bounds.maxLon - item.bounds.minLon > 180;
       if (!crossesDateLine && !boxes.some((box) => boundsHit(item.bounds, box))) continue;
@@ -643,36 +669,53 @@ function coastForView(name, view) {
       if (!drawn) continue;
       const d = simplifyPath(drawn, epsilon, digits, minSpan);
       if (!d) continue;
-      const code = item.iso === 'AU' || item.iso === 'HK' ? item.iso : '';
+      let code = item.iso === 'AU' || item.iso === 'HK' ? item.iso : '';
+      if (item.iso === 'HK-COAST') {
+        const ring = item.geometry.type === 'Polygon' ? item.geometry.coordinates[0] : item.geometry.coordinates[0][0];
+        let sx = 0;
+        let sy = 0;
+        const samples = Math.min(ring.length, 24);
+        for (let s = 0; s < samples; s += 1) {
+          const point = ring[Math.floor((s * ring.length) / samples)];
+          sx += point[0];
+          sy += point[1];
+        }
+        code = geoContains({ type: 'Feature', geometry: hongKong.geometry }, [sx / samples, sy / samples]) ? 'HK' : '';
+      }
       shapes.push({ code, d });
     }
     const bytes = Buffer.byteLength(JSON.stringify(shapes));
-    if (bytes <= 120 * 1024 || attempt === 4) return { shapes, bytes, epsilon, boxes };
-    epsilon *= 1.7;
-    minSpan *= 1.4;
+    const limit = name === 'hk' || name === 'sg' ? 160 * 1024 : 100 * 1024;
+    if (bytes <= limit || epsilon >= view.w / 500 || attempt === 4) return { shapes, bytes, epsilon, boxes };
+    epsilon *= 1.45;
+    minSpan *= 1.25;
   }
   return { shapes, bytes: 0, epsilon, boxes };
 }
 
 const regionDir = join(root, 'public', 'map-regions');
-rmSync(regionDir, { recursive: true, force: true });
-mkdirSync(regionDir, { recursive: true });
-rmSync(join(root, 'public', 'map-detail.json'), { force: true });
 const regionViews = { au: auView, hk: hkView, ...extraViews };
-const regionReport = {};
-for (const [name, view] of Object.entries(regionViews)) {
-  const coast = coastForView(name, view);
-  writeFileSync(join(regionDir, `${name}.json`), JSON.stringify(coast.shapes));
-  regionReport[name] = {
-    shapes: coast.shapes.length,
-    bytes: coast.bytes,
-    points: coast.shapes.reduce((sum, shape) => sum + parseSubpaths(shape.d).reduce((count, part) => count + part.length, 0), 0),
-    parts: coast.shapes.reduce((sum, shape) => sum + parseSubpaths(shape.d).length, 0),
-  };
-  console.log(`Region ${name}: ${regionReport[name].shapes} shapes, ${regionReport[name].parts} outlines, ${regionReport[name].points} points, ${regionReport[name].bytes} bytes`);
-}
 const menuRegions = ['au', 'hk', 'ca', 'ie', 'jp', 'nz', 'no', 'sg', 'kr', 'tw', 'gb', 'us'];
-for (const name of menuRegions) {
+function publishRegionCoasts() {
+  rmSync(regionDir, { recursive: true, force: true });
+  mkdirSync(regionDir, { recursive: true });
+  rmSync(join(root, 'public', 'map-detail.json'), { force: true });
+  const regionReport = {};
+  let totalBytes = 0;
+  for (const [name, view] of Object.entries(regionViews)) {
+    const coast = coastForView(name, view);
+    writeFileSync(join(regionDir, `${name}.json`), JSON.stringify(coast.shapes));
+    totalBytes += coast.bytes;
+    regionReport[name] = {
+      shapes: coast.shapes.length,
+      bytes: coast.bytes,
+      points: coast.shapes.reduce((sum, shape) => sum + parseSubpaths(shape.d).reduce((count, part) => count + part.length, 0), 0),
+      parts: coast.shapes.reduce((sum, shape) => sum + parseSubpaths(shape.d).length, 0),
+    };
+    console.log(`Region ${name}: ${regionReport[name].shapes} shapes, ${regionReport[name].parts} outlines, ${regionReport[name].points} points, ${regionReport[name].bytes} bytes`);
+  }
+  console.log(`Region files total ${totalBytes} bytes`);
+  for (const name of menuRegions) {
   const report = regionReport[name];
   if (!report) throw new Error(`Missing zoomed coastline for ${name}`);
   if (report.points < 150) throw new Error(`${name} coastline has only ${report.points} points`);
@@ -696,6 +739,7 @@ for (const name of menuRegions) {
   }
   if (maxX < vx || minX > vx + vw || maxY < vy || minY > vy + vh) {
     throw new Error(`${name} coastline does not overlap its zoom.`);
+  }
   }
 }
 function zoomContains(iso, lon, lat) {
@@ -889,6 +933,53 @@ for (const [code, count] of countryCounts) {
   countryBubbles.push({ code, count, x: round(x), y: round(y), ...bubbleMetrics(count, worldFont) });
 }
 separate(countryBubbles);
+
+function expandViewForBubbles(view, bubbles) {
+  if (!bubbles.length) return view;
+  let current = view;
+  for (let pass = 0; pass < 8; pass += 1) {
+    const [x, y, w, h] = current.viewBox.split(' ').map(Number);
+    let left = x;
+    let top = y;
+    let right = x + w;
+    let bottom = y + h;
+    let changed = false;
+    for (const bubble of bubbles) {
+      const t = Math.min(1, Math.log(bubble.count + 1) / Math.log(28));
+      const radiusPx = 9 + t * 7;
+      const rad = (radiusPx * (right - left)) / 280 + (right - left) * 0.025;
+      if (bubble.x - rad < left) { left = bubble.x - rad; changed = true; }
+      if (bubble.x + rad > right) { right = bubble.x + rad; changed = true; }
+      if (bubble.y - rad < top) { top = bubble.y - rad; changed = true; }
+      if (bubble.y + rad > bottom) { bottom = bubble.y + rad; changed = true; }
+    }
+    current = viewFromBounds(left, top, right, bottom, 0);
+    if (!changed) break;
+  }
+  return current;
+}
+
+for (const name of menuRegions) {
+  const bubbles = name === 'au'
+    ? cityBubbles.filter((bubble) => bubble.country === 'AU')
+    : name === 'hk'
+      ? cityBubbles.filter((bubble) => bubble.country === 'HK')
+      : countryBubbles.filter((bubble) => bubble.code === name.toUpperCase());
+  const next = expandViewForBubbles(regionViews[name], bubbles);
+  regionViews[name].viewBox = next.viewBox;
+  regionViews[name].w = next.w;
+  regionViews[name].h = next.h;
+  const [x, y, w, h] = next.viewBox.split(' ').map(Number);
+  for (const bubble of bubbles) {
+    const t = Math.min(1, Math.log(bubble.count + 1) / Math.log(28));
+    const rad = ((9 + t * 7) * w) / 280;
+    if (bubble.x - rad < x || bubble.x + rad > x + w || bubble.y - rad < y || bubble.y + rad > y + h) {
+      throw new Error(`${name} bubble is still outside the zoom.`);
+    }
+  }
+}
+
+publishRegionCoasts();
 
 const outDir = join(root, 'src/generated');
 mkdirSync(outDir, { recursive: true });
