@@ -78,4 +78,4 @@ Country outlines are Natural Earth public-domain vectors. Australia, New Zealand
 
 ## What the site will not do
 
-It does not collect personal information, set its own cookies, or accept uploads. It is not legal, financial, or security advice. In an emergency, call 000.
+It does not collect personal information, set its own cookies, or accept uploads. It is not legal, financial, or security advice. In an emergency, call 000. In Hong Kong, call 999.

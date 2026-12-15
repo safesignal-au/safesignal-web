@@ -23,8 +23,8 @@
       {
         "type": "p",
         "text": {
-          "en": "This is not legal, financial or security advice. In an emergency, call 000. SafeSignal never asks for your password, card number, payment, or copies of identity documents.",
-          "zh-hant": "這不是法律、財務或保安意見。緊急情況請打 000。SafeSignal 不會向你索取密碼、卡號、付款，或身份證件的副本。"
+          "en": "This is not legal, financial or security advice. In an emergency, call 000. In Hong Kong, call 999. SafeSignal never asks for your password, card number, payment, or copies of identity documents.",
+          "zh-hant": "這不是法律、財務或保安意見。香港緊急情況請打 999；身處澳洲請打 000。SafeSignal 不會向你索取密碼、卡號、付款，或身份證件的副本。"
         }
       },
       {
@@ -225,8 +225,8 @@
       {
         "type": "p",
         "text": {
-          "en": "SafeSignal cannot take a scam report, freeze an account, or investigate a crime. Call your bank if money moved. Call 000 if you are in danger. Use ReportCyber and Scamwatch for official reports.",
-          "zh-hant": "SafeSignal 不能接受詐騙報告、凍結帳戶或調查罪案。如果錢已轉出，請打給你的銀行。如果你有危險，在澳洲請打 000，在香港請打 999。香港警方反詐騙熱線是 18222。官方報告請用 ReportCyber 及 Scamwatch。"
+          "en": "SafeSignal cannot take a scam report, freeze an account, or investigate a crime. Call your bank if money moved. If you are in danger, call 000. In Hong Kong, call 999. The Hong Kong Police Anti-Scam Helpline 18222 is for advice, not emergencies. Use ReportCyber and Scamwatch for official reports in Australia.",
+          "zh-hant": "SafeSignal 不能接受詐騙報告、凍結帳戶或調查罪案。如果錢已轉出，請打給你的銀行。如果你有危險，香港緊急情況請打 999；身處澳洲請打 000。香港警方「防騙易」熱線 18222 只提供諮詢，不是緊急電話。在澳洲，官方報告請用 ReportCyber 及 Scamwatch。"
         }
       },
       {
