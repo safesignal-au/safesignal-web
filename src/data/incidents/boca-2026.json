@@ -1,0 +1,140 @@
+{
+  "slug": "boca-2026",
+  "published": "2026-11-09",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "TW",
+  "country": "TW",
+  "organisation": "Bureau of Consular Affairs",
+  "organisationZh": "外交部領事事務局",
+  "category": "data-breach",
+  "line": {
+    "en": "72,702 passport photos and other files",
+    "zh-hant": "72,702 張護照相片及其他檔案"
+  },
+  "dataTypes": [
+    "id-document"
+  ],
+  "keep": [],
+  "title": {
+    "en": "Bureau of Consular Affairs — 72,702 passport photos and other files",
+    "zh-hant": "外交部領事事務局 — 72,702 張護照相片及其他檔案"
+  },
+  "summary": {
+    "en": "On 9 November 2026 Taiwan's Bureau of Consular Affairs said that on the afternoon of 4 November 2026 it found that some websites appeared to have been broken into. It said the taken files included 72,702 passport photos uploaded from 3 September to 2 November 2026, 26,072 scans of powers of attorney verified at the New York office from 26 October 2011 to 6 November 2026, and 774 APEC Business Travel Card applications from 1 September to 10 November 2026.",
+    "zh-hant": "2026年11月9日，外交部領事事務局說，2026年11月4日下午發現部分網站疑似被入侵。它說被取走的檔案包括2026年9月3日至11月2日上傳的 72,702 張護照相片、2011年10月26日至2026年11月6日在紐約辦事處驗證的 26,072 份授權書掃描檔，以及2026年9月1日至11月10日的 774 宗亞太經合組織商務旅行卡申請。"
+  },
+  "known": [
+    {
+      "en": "The bureau said the passport-photo files did not, on the investigation so far, include names, dates of birth, identity-card numbers or passport numbers. It said the travel-card files did not include the applicant's name, passport number or contact details. It said passports already issued remain valid and people do not need to replace them because of this incident. This page does not name any applicant.",
+      "zh-hant": "領事事務局說，就目前調查，護照相片檔不包括姓名、出生日期、身份證號碼或護照號碼。它說旅行卡檔案不包括申請人姓名、護照號碼或聯絡資料。它說已核發的護照仍然有效，民眾不必因這次事件立即換發。本頁不會點名任何申請人。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Photos and document scans",
+        "zh-hant": "相片及文件掃描檔"
+      },
+      "detail": {
+        "en": "The bureau gave the three file counts above.",
+        "zh-hant": "領事事務局給出上述三個檔案數目。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Names and passport numbers with the photos",
+        "zh-hant": "與相片一併的姓名及護照號碼"
+      },
+      "detail": {
+        "en": "The bureau said it had not found that those fields were taken with the passport photos.",
+        "zh-hant": "領事事務局說尚未發現這些欄位與護照相片一同被取走。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. People in Australia and Hong Kong who deal with the organisation can receive the same kind of message.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。與該機構有往來的澳洲及香港人士，也可能收到同類訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Bureau of Consular Affairs and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及外交部領事事務局，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Do not replace a passport only because of this notice",
+        "zh-hant": "不要只因這則通知就換護照"
+      },
+      "body": {
+        "en": "The bureau says passports already issued remain valid. If a message tells you to pay to replace one, use a number you look up.",
+        "zh-hant": "領事事務局說已核發的護照仍然有效。如果訊息叫你付款換領，請用你自己查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not send a passport number to a surprise message",
+        "zh-hant": "不要向突然收到的訊息交出護照號碼"
+      },
+      "body": {
+        "en": "Do not send a passport number, a photo or a one-time code because a message mentions a consular service.",
+        "zh-hant": "不要因為訊息提及領事服務，就交出護照號碼、相片或一次性驗證碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，用卡上的號碼致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-09",
+      "text": {
+        "en": "The bureau published this explanation.",
+        "zh-hant": "領事事務局公布這則說明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the bureau's explanation. No applicant is named.",
+        "zh-hant": "本頁根據領事事務局的說明加入。沒有點名任何申請人。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Bureau of Consular Affairs",
+      "publisherZh": "外交部領事事務局",
+      "title": "Explanation of the hack of some bureau websites",
+      "url": "https://www.boca.gov.tw/fp-56-8323-50e8c-2.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

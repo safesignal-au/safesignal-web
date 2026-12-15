@@ -1,0 +1,128 @@
+{
+  "slug": "manage-my-health-2025",
+  "published": "2026-09-23",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "NZ",
+  "country": "NZ",
+  "organisation": "Manage My Health",
+  "category": "data-breach",
+  "line": {
+    "en": "December 2025 cyber attack on health information",
+    "zh-hant": "2025年12月健康資料網絡攻擊"
+  },
+  "dataTypes": [
+    "health"
+  ],
+  "keep": [],
+  "title": {
+    "en": "Manage My Health — December 2025 cyber attack on health information",
+    "zh-hant": "Manage My Health — 2025年12月健康資料網絡攻擊"
+  },
+  "summary": {
+    "en": "On 23 September 2026 New Zealand's Privacy Commissioner said he had issued compliance notices to Manage My Health and Health New Zealand over a cyber attack in December 2025. He said they had not met the security duties in the Health Information Privacy Code at the time of the attack, and that health information is sensitive. He said 90 percent of the affected patients whose data was stolen live in Northland.",
+    "zh-hant": "2026年9月23日，新西蘭私隱專員說，他就2025年12月的網絡攻擊，向 Manage My Health 及新西蘭衛生部門發出遵從通知。他說攻擊發生時，它們未符合《健康資料私隱守則》的保安責任，而健康資料屬敏感資料。他說被盜資料的受影響病人中，有 90% 居於北地。"
+  },
+  "known": [
+    {
+      "en": "The commissioner said Manage My Health had since improved multi-factor authentication, limits on who can see information, and controls on outside access, and that other protections still had to be completed. Health New Zealand was told to finish its changes by 29 January 2027. Manage My Health was told to finish by 31 August 2027. This page does not describe anyone's health or name any patient.",
+      "zh-hant": "專員說 Manage My Health 其後已改善多重認證、誰可以查看資料的限制，以及對外來存取的控制，其他保護措施仍須完成。新西蘭衛生部門須在2027年1月29日前完成修改。Manage My Health 須在2027年8月31日前完成。本頁不會描述任何人的健康狀況，也不會點名任何病人。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Health information that was stolen",
+        "zh-hant": "被盜的健康資料"
+      },
+      "detail": {
+        "en": "The commissioner said patient data was stolen. This page does not list the fields.",
+        "zh-hant": "專員說病人資料被盜。本頁沒有列出欄位。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. People in Australia and Hong Kong who deal with the organisation can receive the same kind of message.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。與該機構有往來的澳洲及香港人士，也可能收到同類訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Manage My Health and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及Manage My Health，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "If a message claims to be Manage My Health or a clinic, do not open its link. Use the website or phone number you already use for that service.",
+        "zh-hant": "如果訊息聲稱來自 Manage My Health 或診所，不要打開連結。請用你本來使用該服務的網站或電話。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not send health details to a surprise message",
+        "zh-hant": "不要向突然收到的訊息交出健康資料"
+      },
+      "body": {
+        "en": "Do not send medical information, a password or a one-time code to an unexpected message.",
+        "zh-hant": "不要向突然收到的訊息交出醫療資料、密碼或一次性驗證碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，用卡上的號碼致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-09-23",
+      "text": {
+        "en": "The commissioner published these compliance notices.",
+        "zh-hant": "專員公布這些遵從通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the Privacy Commissioner's notice. No patient's health is described.",
+        "zh-hant": "本頁根據私隱專員的通知加入。沒有描述任何病人的健康狀況。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Office of the Privacy Commissioner",
+      "publisherZh": "新西蘭私隱專員公署",
+      "title": "Compliance notices to Manage My Health and Health NZ",
+      "url": "https://www.privacy.org.nz/tuhono-connect/statements-media-releases/privacy-commissioner-issues-compliance-notices-to-manage-my-health-and-health-nz/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

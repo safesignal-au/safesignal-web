@@ -1,0 +1,132 @@
+{
+  "slug": "bristol-schools-2026",
+  "published": "2026-11-03",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "GB",
+  "country": "GB",
+  "organisation": "Bristol City Council",
+  "organisationZh": "布里斯托市議會",
+  "category": "data-breach",
+  "line": {
+    "en": "about 320,000 school files may have been taken",
+    "zh-hant": "約 320,000 個學校檔案可能被取走"
+  },
+  "dataTypes": [
+    "name-address"
+  ],
+  "keep": [
+    "ICO",
+    "NCSC"
+  ],
+  "title": {
+    "en": "Bristol City Council — about 320,000 school files may have been taken",
+    "zh-hant": "布里斯托市議會 — 約 320,000 個學校檔案可能被取走"
+  },
+  "summary": {
+    "en": "Bristol City Council said a cyber-attack on the schools' IT network was identified in September 2026, and that it disconnected all 88 affected schools. On 30 October 2026 it learned that stolen data had been published online. It told 39 schools that same day that they could be affected, and parents and carers were told on 3 November 2026. It said about 320,000 files may have been taken.",
+    "zh-hant": "布里斯托市議會說，2026年9月發現學校資訊網絡遭受網絡攻擊，並中斷了全部 88 所受影響學校的連接。2026年10月30日，它得悉被盜資料被放到網上。同日它通知 39 所學校可能受影響，家長及照顧者在2026年11月3日獲告知。它說約 320,000 個檔案可能被取走。"
+  },
+  "known": [
+    {
+      "en": "The council said being on the list of 39 schools does not mean that school's data was stolen, and that it does not yet know exactly which information or which people are affected. It said it has not paid a ransom and does not intend to. It reported the breach to the ICO and is working with the police and the NCSC. It asked people not to look for the files. Suspicious emails can be reported to report@phishing.gov.uk and suspicious texts to 7726. This page does not name any child, parent or school.",
+      "zh-hant": "市議會說，名列 39 所學校並不表示該校資料已被盜，它仍未知究竟哪些資料或哪些人受影響。它說沒有支付贖金，也不打算支付。它已向 ICO 報告，並正與警方及 NCSC 合作。它請人們不要尋找那些檔案。可疑電郵可報告到 report@phishing.gov.uk，可疑短訊可報告到 7726。本頁不會點名任何兒童、家長或學校。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Files that may have been taken",
+        "zh-hant": "可能被取走的檔案"
+      },
+      "detail": {
+        "en": "The council said about 320,000 files may have been taken and published. It has not confirmed the contents.",
+        "zh-hant": "市議會說約 320,000 個檔案可能被取走並公開。它尚未確認內容。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. People in Australia and Hong Kong who deal with the organisation can receive the same kind of message.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。與該機構有往來的澳洲及香港人士，也可能收到同類訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Bristol City Council and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及布里斯托市議會，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Do not look for the files",
+        "zh-hant": "不要尋找那些檔案"
+      },
+      "body": {
+        "en": "The council says searching for the published files could put you at risk and make the police investigation harder. Contact the school if you are worried.",
+        "zh-hant": "市議會說，尋找已公開的檔案可能令你有風險，也會令警方調查更困難。如果擔心，請聯絡學校。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not open unexpected links",
+        "zh-hant": "不要打開突然收到的連結"
+      },
+      "body": {
+        "en": "Report suspicious emails to report@phishing.gov.uk and suspicious texts to 7726. Do not send a password or bank details.",
+        "zh-hant": "可疑電郵請報告到 report@phishing.gov.uk，可疑短訊請報告到 7726。不要交出密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，用卡上的號碼致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-03",
+      "text": {
+        "en": "The council said parents and carers were informed.",
+        "zh-hant": "市議會說家長及照顧者獲告知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the council's notice. No child, parent or school is named.",
+        "zh-hant": "本頁根據市議會的通知加入。沒有點名任何兒童、家長或學校。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Bristol City Council",
+      "publisherZh": "布里斯托市議會",
+      "title": "School IT cyber incident: what you need to know",
+      "url": "https://www.bristol.gov.uk/residents/schools-learning-and-early-years/school-it-incident",
+      "accessed": "2026-12-15"
+    }
+  ]
+}
