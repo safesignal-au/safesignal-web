@@ -21,7 +21,6 @@
   ],
   "keep": [
     "WEEE·PARK",
-    "RTHK",
     "PCPD"
   ],
   "title": {
@@ -153,20 +152,6 @@
     }
   ],
   "changelog": [
-    {
-      "date": "2026-12-15",
-      "text": {
-        "en": "Draft prepared from the Environmental Protection Department release of 15 December 2026 and RTHK.",
-        "zh-hant": "草稿根據環境保護署 2026年12月15日 的新聞公報及 RTHK 擬備。"
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "text": {
-        "en": "Editor review: sources checked. No content changes.",
-        "zh-hant": "編輯審閱：已核對來源。內容沒有更改。"
-      }
-    },
     {
       "date": "2026-12-15",
       "text": {

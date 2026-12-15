@@ -21,7 +21,6 @@
   ],
   "keep": [
     "EasyHome",
-    "RTHK",
     "PCPD"
   ],
   "title": {
@@ -146,20 +145,6 @@
     }
   ],
   "changelog": [
-    {
-      "date": "2026-12-15",
-      "text": {
-        "en": "Draft prepared from the Senior Citizen Home Safety Association statement of 8 December 2026 and RTHK.",
-        "zh-hant": "草稿根據長者安居協會 2026年12月8日 的聲明及 RTHK 擬備。"
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "text": {
-        "en": "Editor review: sources checked. No content changes.",
-        "zh-hant": "編輯審閱：已核對來源。內容沒有更改。"
-      }
-    },
     {
       "date": "2026-12-15",
       "text": {
