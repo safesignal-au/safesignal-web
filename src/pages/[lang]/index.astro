@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import IncidentBrowser from '../../components/IncidentBrowser.astro';
-import { isLang, languages, scamsByCategory, t } from '../../lib/site';
+import { formatShortDate, incidents, isLang, languages, scamsByCategory, t, tx } from '../../lib/site';
 
 export function getStaticPaths() {
   return languages.map((lang) => ({ params: { lang } }));
@@ -9,6 +9,7 @@ export function getStaticPaths() {
 
 const { lang } = Astro.params;
 if (!isLang(lang)) throw new Error('Unsupported language');
+const latest = incidents.slice(0, 3);
 ---
 
 <Base lang={lang} title={t(lang, 'home.title')} description={t(lang, 'home.lede')} section="home">
@@ -17,6 +18,17 @@ if (!isLang(lang)) throw new Error('Unsupported language');
       <h1>{t(lang, 'home.title')}</h1>
       <p class="lede">{t(lang, 'home.lede')}</p>
       <p class="home-verify"><a href={`/${lang}/methodology/`}>{t(lang, 'home.verify')}</a></p>
+      <p class="latest-strip">
+        <span>{t(lang, 'home.latest')}</span>
+        {
+          latest.map((item) => (
+            <a href={`/${lang}/alerts/${item.slug}/`}>
+              <time datetime={item.published}>{formatShortDate(item.published, lang)}</time>
+              {item.organisation}
+            </a>
+          ))
+        }
+      </p>
     </div>
     <IncidentBrowser lang={lang}>
       <aside slot="aside" class="stack home-aside">

@@ -137,7 +137,6 @@ function locationLabel(country: string, city?: string): string {
           </p>
         )
       }
-      <p class="dim">{t(lang, 'alerts.mapCredit')}</p>
     </section>
   </div>
   <div class="home-layout">
@@ -234,7 +233,11 @@ function locationLabel(country: string, city?: string): string {
           ))
         }
       </nav>
-      <p class="empty-region">{t(lang, 'feed.emptyRegion')}</p>
+      <p class="empty-region" id="empty-filter">
+        {t(lang, 'feed.emptyRegion')}
+        {' '}
+        <a href={`/${lang}/scams/`}>{t(lang, 'scams.homeTitle')}</a>
+      </p>
       {
         categories
           .filter((category) => categoryCount(incidents, category) === 0)
@@ -264,8 +267,6 @@ function locationLabel(country: string, city?: string): string {
                             <h5 class="day-head">{formatDayHeading(day.iso, lang)}</h5>
                             {
                               day.items.map((item) => {
-                                const placeSlug = item.city ? citySlug(item.city) : item.country.toLowerCase();
-                                const placeHref = `?region=${placeSlug}#region-${placeSlug}`;
                                 return (
                                   <article
                                     class:list={['feed-row', 'incident-card', ...item.dataTypes.map((type) => `type-${type}`)]}
@@ -281,9 +282,7 @@ function locationLabel(country: string, city?: string): string {
                                       <label class="chip" for={`cat-${item.category as Category}`}>
                                         {t(lang, `category.${item.category}`)}
                                       </label>
-                                      <a class="chip" href={placeHref} data-region={placeSlug} data-map-view={item.country.toLowerCase()} data-name={locationLabel(item.country, item.city)}>
-                                        {locationLabel(item.country, item.city)}
-                                      </a>
+                                      <span class="chip">{locationLabel(item.country, item.city)}</span>
                                     </div>
                                     <a class="feed-link" href={`/${lang}/alerts/${item.slug}/`}>
                                       <time datetime={item.published}>{formatShortDate(item.published, lang)}</time>

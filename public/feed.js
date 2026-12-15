@@ -88,6 +88,8 @@
       jumps[m].hidden = !month || month.classList.contains('group-empty') || window.getComputedStyle(month).display === 'none';
     }
     var count = visibleRows();
+    var empty = document.getElementById('empty-filter');
+    if (empty) empty.classList.toggle('is-shown', count === 0);
     if (result) {
       var place = chip ? chip.getAttribute('data-name') || 'Australia' : 'Australia';
       var category = categoryValue();

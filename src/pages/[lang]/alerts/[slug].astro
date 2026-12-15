@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import LinkedText from '../../../components/LinkedText.astro';
 import Sources from '../../../components/Sources.astro';
 import { badgeClass, cityName, citySlug, countryName, formatDate, incidents, isLang, languages, t, tx, type Lang } from '../../../lib/site';
 
@@ -38,13 +39,19 @@ const levelClass: Record<string, string> = {
     <h1>{tx(item.title, pageLang)}</h1>
     <p class="tag-note">{t(pageLang, `tagDef.${item.tag}`)}</p>
     <p class="lede">{tx(item.summary, pageLang)}</p>
-    <p class="notice">
-      {pageLang === 'zh-hant' ? (
-        <a href={`/${pageLang}/ai/`}>{t(pageLang, 'common.aiZh')}</a>
-      ) : (
-        <a href={`/${pageLang}/ai/`}>{t(pageLang, 'common.aiEn')}</a>
-      )}
-    </p>
+    <section class="now-box" aria-labelledby="now-heading">
+      <h2 id="now-heading">{t(pageLang, 'common.nowTitle')}</h2>
+      <ol>
+        {
+          item.steps.slice(0, 4).map((step) => (
+            <li>
+              <a href="#checklist">{tx(step.title, pageLang)}</a>
+            </li>
+          ))
+        }
+      </ol>
+      <a href="#checklist">{t(pageLang, 'common.nowMore')}</a>
+    </section>
 
     <h2>{t(pageLang, 'common.exposure')}</h2>
     <div class="exposure">
@@ -91,15 +98,15 @@ const levelClass: Record<string, string> = {
       }
     </section>
 
-    <h2>{t(pageLang, 'common.checklist')}</h2>
+    <h2 id="checklist">{t(pageLang, 'common.checklist')}</h2>
     <ol class="steps">
       {
         item.steps.map((step, index) => (
           <li>
             <span class="num">{index + 1}</span>
             <div>
-              <h3>{tx(step.title, pageLang)}</h3>
-              <p>{tx(step.body, pageLang)}</p>
+              <h3><LinkedText text={tx(step.title, pageLang)} /></h3>
+              <p><LinkedText text={tx(step.body, pageLang)} /></p>
             </div>
           </li>
         ))
@@ -138,6 +145,11 @@ const levelClass: Record<string, string> = {
       ))}
     </ul>
 
+    <p class="notice">
+      {t(pageLang, 'common.aiCalm')}
+      {' '}
+      <a href={`/${pageLang}/ai/`}>{t(pageLang, 'footer.ai')}</a>
+    </p>
     <Sources lang={pageLang} sources={item.sources} />
     <p class="spaced"><a href={`/${pageLang}/corrections/`}>{t(pageLang, 'common.correction')}</a></p>
   </div>

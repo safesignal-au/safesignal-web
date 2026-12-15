@@ -252,9 +252,9 @@ export function regionGroups(items: Incident[], lang: Lang): RegionGroup[] {
     if (continent) continentCounts.set(continent, (continentCounts.get(continent) ?? 0) + 1);
   }
   const total = items.length;
-  const focus = ['AU', 'HK'].map((code) =>
-    regionOption(code.toLowerCase(), countryName(code, lang), countryCounts.get(code) ?? 0, code.toLowerCase(), lang),
-  );
+  const focus = ['AU', 'HK']
+    .map((code) => regionOption(code.toLowerCase(), countryName(code, lang), countryCounts.get(code) ?? 0, code.toLowerCase(), lang))
+    .filter((option) => option.count > 0);
   const regions = [
     regionOption('all', t(lang, 'feed.worldwide'), total, 'world', lang),
     ...Object.entries(placesDoc.continents)

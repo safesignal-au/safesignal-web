@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import LinkedText from '../../../components/LinkedText.astro';
 import Sources from '../../../components/Sources.astro';
 import { countryName, isLang, languages, scams, t, tx } from '../../../lib/site';
 
@@ -71,8 +72,8 @@ if (!item) throw new Error(`Missing scam ${slug}`);
           <li>
             <span class="num">{index + 1}</span>
             <div>
-              <h3>{tx(step.title, lang)}</h3>
-              <p>{tx(step.body, lang)}</p>
+              <h3><LinkedText text={tx(step.title, lang)} /></h3>
+              <p><LinkedText text={tx(step.body, lang)} /></p>
             </div>
           </li>
         ))

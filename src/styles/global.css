@@ -925,6 +925,36 @@ a[data-bubble]:focus-visible {
 .browser:has(.region-anchor:target) .month-block,
 .browser:has(.region-anchor:target) .day-block { display: revert; }
 .empty-region { display: none; }
+.empty-region.is-shown { display: block; }
+.empty-region.is-shown ~ .empty-cat { display: none; }
+.latest-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.8rem;
+  align-items: baseline;
+  margin: 0.2rem 0 0;
+}
+.latest-strip span { color: var(--dim); font-weight: 700; }
+.latest-strip a { font-weight: 700; text-decoration: none; }
+.latest-strip time { color: var(--dim); font-weight: 400; margin-right: 0.3rem; }
+.now-box {
+  border: 1px solid rgba(103, 232, 249, 0.45);
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  background: rgba(14, 116, 144, 0.18);
+}
+.now-box h2 { margin: 0 0 0.35rem; font-size: 1.15rem; }
+.now-box ol { margin: 0.2rem 0 0.5rem; padding-left: 1.2rem; }
+.now-box li { margin: 0.2rem 0; }
+.feed-tags .badge,
+.feed-tags .chip {
+  width: auto;
+  flex: 0 0 auto;
+  max-width: 100%;
+}
+@media (max-width: 799px) {
+  a[data-bubble] { pointer-events: none; }
+}
 .scam-browser:not(:has(.scam-anchor:target)) a[data-scam-cat="all"] {
   background: #0e7490;
   color: #f8fafc;
