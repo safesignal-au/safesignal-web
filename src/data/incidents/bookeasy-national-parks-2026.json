@@ -1,0 +1,199 @@
+{
+  "slug": "bookeasy-national-parks-2026",
+  "published": "2026-11-11",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Bookeasy",
+  "organisationZh": "Bookeasy",
+  "category": "data-breach",
+  "line": {
+    "en": "national parks and tourism booking platform breached, some customer details may have been accessed",
+    "zh-hant": "國家公園及旅遊預訂平台被入侵，部分客戶資料可能被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "Bookeasy",
+    "ABC News",
+    "OAIC",
+    "ACSC"
+  ],
+  "title": {
+    "en": "Bookeasy — national parks and tourism booking platform breached, some customer details may have been accessed",
+    "zh-hant": "Bookeasy — 國家公園及旅遊預訂平台被入侵，部分客戶資料可能被存取"
+  },
+  "summary": {
+    "en": "On 11 November 2026 the Queensland Department of the Environment, Tourism, Science and Innovation said it was investigating a data breach involving Bookeasy, the third-party provider that manages the Queensland National Parks Booking Service. ABC News reported on 12 November 2026 that the national parks booking systems for Queensland, Victoria and South Australia had been hacked.",
+    "zh-hant": "2026年11月11日，昆士蘭州環境、旅遊、科學及創新部表示，正調查涉及 Bookeasy 的資料外洩事故，Bookeasy 是管理昆士蘭國家公園預訂服務的第三方供應商。ABC News 在 2026年11月12日 報道，昆士蘭、維多利亞及南澳洲的國家公園預訂系統被入侵。"
+  },
+  "known": [
+    {
+      "en": "Bookeasy said it detected unauthorised activity in its platform in early November 2026. It said some personal information of customers, such as name, address, email address or phone number, and booking information, has or may have been accessed, and that its investigation did not identify any access to credit card details.",
+      "zh-hant": "Bookeasy 表示在 2026年11月 初偵測到平台內有未經授權的活動。它表示客戶的部分個人資料（例如姓名、地址、電郵地址或電話號碼）及預訂資料已被或可能已被存取，而調查沒有發現信用卡資料被存取。"
+    },
+    {
+      "en": "Bookeasy said it had notified the Office of the Australian Information Commissioner (OAIC) and the Australian Cyber Security Centre (ACSC), and that containment had been completed and checked by independent experts. It said it was aware of some suspicious activity that may relate to the incident.",
+      "zh-hant": "Bookeasy 表示已通知澳洲資訊專員辦公室（OAIC）及澳洲網絡安全中心（ACSC），圍堵工作已完成並經獨立專家核實。它表示知悉一些可能與事故有關的可疑活動。"
+    },
+    {
+      "en": "ABC News reported on 14 November 2026 that the ACT government's campground booking platform, also run on Bookeasy, had been compromised, and that the ACT government had emailed around 6,000 users to warn them about scams.",
+      "zh-hant": "ABC News 在 2026年11月14日 報道，同樣使用 Bookeasy 的澳洲首都領地政府營地預訂平台亦受影響，領地政府已向約 6,000 名用戶發電郵，提醒他們慎防騙案。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Bookeasy has not published how many customers were affected.",
+      "zh-hant": "Bookeasy 沒有公布受影響客戶人數。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Names, contact details and booking information",
+        "zh-hant": "姓名、聯絡資料及預訂資料"
+      },
+      "detail": {
+        "en": "Bookeasy said these have or may have been accessed for some customers.",
+        "zh-hant": "Bookeasy 表示部分客戶的這些資料已被或可能已被存取。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Credit card details",
+        "zh-hant": "信用卡資料"
+      },
+      "detail": {
+        "en": "Bookeasy said its investigation did not identify any access to credit card details.",
+        "zh-hant": "Bookeasy 表示調查沒有發現信用卡資料被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking, policy or personal details and offers a refund, or asks you to verify or pay.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂、保單或個人資料，並提出退款，或要求你核實或付款。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app or website, or a number you look up yourself. Check with the organisation before you act on a message about a booking or account.",
+        "zh-hant": "使用機構自己的應用程式或網站，或你自行查到的號碼。在按有關預訂或帳戶的訊息行事之前，先向機構查證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-11",
+      "text": {
+        "en": "The Queensland department issued its statement.",
+        "zh-hant": "昆士蘭州政府部門發出聲明。"
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "text": {
+        "en": "ABC News reported the breach of the national parks booking systems.",
+        "zh-hant": "ABC News 報道國家公園預訂系統被入侵。"
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "text": {
+        "en": "ABC News reported that the ACT booking platform was also affected.",
+        "zh-hant": "ABC News 報道澳洲首都領地的預訂平台亦受影響。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Queensland Department of the Environment, Tourism, Science and Innovation",
+      "publisherZh": "昆士蘭州環境、旅遊、科學及創新部",
+      "title": "Booking site data breach (11 November 2026)",
+      "url": "https://www.detsi.qld.gov.au/our-department/news-media/mediareleases/booking-site-data-breach",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Bookeasy",
+      "publisherZh": "Bookeasy",
+      "title": "Bookeasy Status Update (last updated 27 November 2026)",
+      "url": "https://www.bookeasy.com/bookeasy-status-update/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "ABC News（澳洲廣播公司）",
+      "title": "Personal user data breached after Qld, Victoria and SA's National Park booking systems hacked",
+      "url": "https://www.abc.net.au/news/2026-11-12/queensland-parks-booking-system-hacked/107376788",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "ABC News（澳洲廣播公司）",
+      "title": "ACT campers', visitors' data breached after hacking of government booking system",
+      "url": "https://www.abc.net.au/news/2026-11-14/campers-personal-data-compromised-via-bookeasy-platform-hack/107386186",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

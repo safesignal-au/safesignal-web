@@ -1,0 +1,178 @@
+{
+  "slug": "cabcharge-2026",
+  "published": "2026-11-18",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Cabcharge",
+  "organisationZh": "Cabcharge",
+  "category": "data-breach",
+  "line": {
+    "en": "older account and cardholder records accessed through a supplier's system",
+    "zh-hant": "舊有帳戶及持卡人紀錄經供應商系統被存取"
+  },
+  "dataTypes": [
+    "id-document"
+  ],
+  "keep": [
+    "Cabcharge",
+    "OAIC",
+    "ASD",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "Cabcharge — older account and cardholder records accessed through a supplier's system",
+    "zh-hant": "Cabcharge — 舊有帳戶及持卡人紀錄經供應商系統被存取"
+  },
+  "summary": {
+    "en": "Cabcharge said that on 3 November 2026 it identified unauthorised access by a third party to a content management system run by a third-party web supplier. In a public notice dated 18 November 2026, it said that party used a vulnerability in the supplier's system, which allowed access to personal information held by Cabcharge.",
+    "zh-hant": "Cabcharge 表示，於 2026年11月3日 發現第三方未經授權存取一個由第三方網站供應商營運的內容管理系統。在日期為 2026年11月18日 的公開通知中，它表示該方利用供應商系統的漏洞，得以存取 Cabcharge 持有的個人資料。"
+  },
+  "known": [
+    {
+      "en": "Cabcharge said not all customers were affected. It said some people who applied for Cabcharge accounts, such as account custodians, and some cardholders whose cards were cancelled by their custodians before November 2022, are potentially affected. It said different types of personal information dating from before November 2022 were potentially accessed, and that it emailed affected people on 12 November 2026.",
+      "zh-hant": "Cabcharge 表示並非所有客戶都受影響。它表示部分申請 Cabcharge 帳戶的人士（例如帳戶管理人），以及部分在 2022年11月 前被帳戶管理人取消卡的持卡人，可能受影響。它表示 2022年11月 前的不同種類個人資料可能被存取，並在 2026年11月12日 以電郵通知受影響人士。"
+    },
+    {
+      "en": "Cabcharge said no payment information, such as credit card details, was accessible. It said it put containment measures in place on 3 November 2026, and notified the Australian Signals Directorate (ASD) and the Office of the Australian Information Commissioner (OAIC).",
+      "zh-hant": "Cabcharge 表示付款資料（例如信用卡資料）無法被存取。它表示在 2026年11月3日 採取了圍堵措施，並通知澳洲信號局（ASD）及澳洲資訊專員辦公室（OAIC）。"
+    },
+    {
+      "en": "Cabcharge advised affected people to monitor their accounts and credit reports, and warned that the information from the incident can be used for targeted scams that quote details such as a full name, date of birth, address, phone number or licence details.",
+      "zh-hant": "Cabcharge 建議受影響人士監察帳戶及信貸報告，並提醒事故中的資料可被用於針對性騙案，騙徒可能說出全名、出生日期、地址、電話號碼或駕駛執照資料。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Cabcharge has not published how many people were affected.",
+      "zh-hant": "Cabcharge 沒有公布受影響人數。"
+    },
+    {
+      "en": "Cabcharge has not published a full list of the data types involved. Its notice tells affected people to ask their bank about extra monitoring because identity documents were compromised, and gives full name, date of birth, address, phone number and licence details only as examples of what scammers may know.",
+      "zh-hant": "Cabcharge 沒有公布涉及資料種類的完整清單。其通知建議受影響人士向銀行查詢加強監察，因為身份證明文件在事故中受影響；至於全名、出生日期、地址、電話號碼及駕駛執照資料，只是作為騙徒可能知道的資料例子。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Personal information from before November 2022",
+        "zh-hant": "2022年11月 前的個人資料"
+      },
+      "detail": {
+        "en": "Cabcharge said different types of this information were potentially accessed, and told each affected person which types applied to them.",
+        "zh-hant": "Cabcharge 表示這些資料中不同種類可能被存取，並已告知每位受影響人士適用於他們的種類。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Payment information",
+        "zh-hant": "付款資料"
+      },
+      "detail": {
+        "en": "Cabcharge said no payment information such as credit card details was accessible.",
+        "zh-hant": "Cabcharge 表示付款資料（例如信用卡資料）無法被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking, policy or personal details and offers a refund, or asks you to verify or pay.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂、保單或個人資料，並提出退款，或要求你核實或付款。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check whether Cabcharge contacted you",
+        "zh-hant": "查看 Cabcharge 有否聯絡你"
+      },
+      "body": {
+        "en": "Cabcharge said only people who received its data breach notification email are affected. Use that email to see which types of information apply to you.",
+        "zh-hant": "Cabcharge 表示只有收到其資料外洩通知電郵的人士才受影響。請參閱該電郵，了解哪些種類的資料適用於你。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-03",
+      "text": {
+        "en": "Cabcharge identified the unauthorised access and contained it.",
+        "zh-hant": "Cabcharge 發現未經授權存取並加以圍堵。"
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "text": {
+        "en": "Cabcharge emailed affected people.",
+        "zh-hant": "Cabcharge 以電郵通知受影響人士。"
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "text": {
+        "en": "Cabcharge published its public notice.",
+        "zh-hant": "Cabcharge 發布公開通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Cabcharge",
+      "publisherZh": "Cabcharge",
+      "title": "Cabcharge Data Breach: public notice to affected customers (18 November 2026)",
+      "url": "https://www.cabcharge.com.au/cabcharge-data-breach",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

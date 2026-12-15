@@ -1,0 +1,176 @@
+{
+  "slug": "bupa-hong-kong-2026",
+  "published": "2026-11-27",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Bupa Hong Kong",
+  "organisationZh": "保柏香港",
+  "category": "data-breach",
+  "line": {
+    "en": "mobile app and a system accessed without authorisation; the PCPD says about 7,252 people may be affected",
+    "zh-hant": "手機應用程式及一個系統被未經授權查閱；私隱專員公署指約 7,252 人可能受影響"
+  },
+  "dataTypes": [
+    "name-address",
+    "id-document",
+    "dob",
+    "health"
+  ],
+  "keep": [
+    "Bupa",
+    "HK01",
+    "PCPD",
+    "7,252"
+  ],
+  "title": {
+    "en": "Bupa Hong Kong — mobile app and a system accessed without authorisation; the PCPD says about 7,252 people may be affected",
+    "zh-hant": "保柏香港 — 手機應用程式及一個系統被未經授權查閱；私隱專員公署指約 7,252 人可能受影響"
+  },
+  "summary": {
+    "en": "On 27 November 2026, HK01 and the Hong Kong Economic Journal reported that Bupa Hong Kong told customers it had found unauthorised access to its mobile app and one of its systems, and that it had suspended the affected functions. They reported that the Privacy Commissioner for Personal Data (PCPD) said the incident may affect about 7,252 people.",
+    "zh-hant": "2026年11月27日，香港01（HK01）及《信報》報道，保柏香港（Bupa）通知客戶，發現手機應用程式及其中一個系統出現未經授權的查閱情況，並已暫停受影響的系統功能。報道引述個人資料私隱專員公署（PCPD）表示，事故可能影響約 7,252 人。"
+  },
+  "known": [
+    {
+      "en": "HK01 and the Hong Kong Economic Journal reported that the PCPD said it received the data breach notification on 20 November. They reported that the personal data involved may include names, Hong Kong identity card numbers, dates of birth, addresses, health information, policy numbers and claims information.",
+      "zh-hant": "香港01及《信報》報道，私隱專員公署表示在 11月20日 接獲資料外洩事故通報。報道引述，涉及的個人資料可能包括姓名、香港身份證號碼、出生日期、地址、健康資料、保單號碼及索償資料。"
+    },
+    {
+      "en": "The Hong Kong Economic Journal reports that Bupa's notice to customers said their identity card numbers, dates of birth and policy or membership numbers had been accessed without authorisation, but that there was no evidence the data had been misused or made public. It reports that Bupa reset customers' app passwords and notified the police, the PCPD and the Insurance Authority.",
+      "zh-hant": "《信報》報道，保柏給客戶的通知表示，客戶的身份證號碼、出生日期及保單號碼／會員號碼曾被未經授權查閱，但沒有證據顯示有關資料曾被不當使用或公開。報道指保柏重設客戶的應用程式密碼，並向警方、私隱專員公署及保險業監管局通報。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Identity card numbers, dates of birth and policy numbers",
+        "zh-hant": "身份證號碼、出生日期及保單號碼"
+      },
+      "detail": {
+        "en": "The Hong Kong Economic Journal reports that Bupa's notice confirmed these had been accessed.",
+        "zh-hant": "據《信報》報道，保柏的通知確認這些資料曾被查閱。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Health and claims information",
+        "zh-hant": "健康及索償資料"
+      },
+      "detail": {
+        "en": "HK01 and the Hong Kong Economic Journal reported that the PCPD listed these among the data that may be involved.",
+        "zh-hant": "香港01及《信報》報道，私隱專員公署把這些列入可能涉及的資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking, policy or personal details and offers a refund, or asks you to verify or pay.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂、保單或個人資料，並提出退款，或要求你核實或付款。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, policy, booking or other details has not proved who it is from. Hong Kong Police warn that scammers use leaked details to sound convincing.",
+        "zh-hant": "知道你姓名、保單、預訂或其他資料的來電或訊息，並未證明來自誰。香港警方提醒，騙徒會利用外洩的資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Protect your identity and bank details",
+        "zh-hant": "保護你的身份及銀行資料"
+      },
+      "body": {
+        "en": "Do not send a copy of your identity document, a one-time code or bank details to anyone who contacts you unexpectedly. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要把身份證明文件副本、一次性驗證碼或銀行資料交給突然聯絡你的人。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-20",
+      "text": {
+        "en": "Reports said the PCPD received Bupa's notification.",
+        "zh-hant": "報道指私隱專員公署接獲保柏的通報。"
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "text": {
+        "en": "HK01 and the Hong Kong Economic Journal reported the PCPD's figures.",
+        "zh-hant": "香港01及《信報》報道私隱專員公署的數字。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "HK01",
+      "publisherZh": "香港01",
+      "title": "保柏香港手機App遭未經授權查閱　逾7200客戶保單號碼等資料外泄",
+      "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60415818/%E4%BF%9D%E6%9F%8F%E9%A6%99%E6%B8%AF%E6%89%8B%E6%A9%9Fapp%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E6%9F%A5%E9%96%B1-%E9%80%BE7200%E5%AE%A2%E6%88%B6%E4%BF%9D%E5%96%AE%E8%99%9F%E7%A2%BC%E7%AD%89%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Hong Kong Economic Journal",
+      "publisherZh": "《信報》",
+      "title": "保柏香港App遭未經授權查閱　逾7200客戶資料外洩",
+      "url": "https://www.hkej.com/instantnews/current/article/4576985/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

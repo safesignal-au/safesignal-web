@@ -1,0 +1,209 @@
+{
+  "slug": "prince-philip-dental-hospital-2026",
+  "published": "2026-12-12",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Prince Philip Dental Hospital",
+  "organisationZh": "菲臘牙科醫院",
+  "category": "data-breach",
+  "line": {
+    "en": "patient online booking system accessed; the PCPD says about 32,157 people may be affected",
+    "zh-hant": "病人網上預約系統被未經授權存取；私隱專員公署指約 32,157 人可能受影響"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "id-document",
+    "phone",
+    "email"
+  ],
+  "keep": [
+    "Prince Philip Dental Hospital",
+    "RTHK",
+    "HK01",
+    "TVB News",
+    "PCPD",
+    "21,813",
+    "10,344",
+    "32,157"
+  ],
+  "title": {
+    "en": "Prince Philip Dental Hospital — patient online booking system accessed; the PCPD says about 32,157 people may be affected",
+    "zh-hant": "菲臘牙科醫院 — 病人網上預約系統被未經授權存取；私隱專員公署指約 32,157 人可能受影響"
+  },
+  "summary": {
+    "en": "RTHK, HK01 and TVB News reported that on 12 December 2026 the Prince Philip Dental Hospital emailed patients to say it had found unauthorised activity in its patient booking system on 8 December. They reported that the hospital said the personal data of about 20,000 patients had been accessed without authorisation. RTHK reported that the Privacy Commissioner for Personal Data (PCPD) said the incident may affect the personal data of about 32,157 people.",
+    "zh-hant": "RTHK、香港01及無綫新聞報道，2026年12月12日，菲臘牙科醫院（Prince Philip Dental Hospital）發電郵通知病人，指 12月8日 發現病人預約系統出現未經授權的活動。報道引述院方表示，約 20,000 名病人的個人資料遭未經授權存取。RTHK報道，個人資料私隱專員公署（PCPD）表示，事故可能影響約 32,157 人的個人資料。"
+  },
+  "known": [
+    {
+      "en": "HK01 reports that the hospital said the affected patient data included names, dates of birth, the first five characters of Hong Kong identity card numbers, phone numbers and email addresses, as well as the names and phone numbers of emergency contacts, and that clinical data, medical records and payment data were not affected.",
+      "zh-hant": "香港01（HK01）報道，院方表示受影響的病人資料包括姓名、出生日期、香港身份證號碼首 5 個字元、電話號碼及電郵地址，以及緊急聯絡人的姓名和電話號碼，而臨床資料、病歷紀錄及付款資料不受影響。"
+    },
+    {
+      "en": "RTHK reports that the PCPD received the hospital's data breach notification on 8 December, and that the people affected include more than 20,000 patients and more than 10,000 emergency contacts. HK01 reports that the PCPD put the figures at 21,813 patients and 10,344 emergency contacts.",
+      "zh-hant": "RTHK報道，私隱專員公署在 12月8日 接獲醫院的資料外洩事故通報，受影響人士包括 20,000 多名病人及 10,000 多名緊急聯絡人。香港01報道，私隱專員公署列出的數字為 21,813 名病人及 10,344 名緊急聯絡人。"
+    },
+    {
+      "en": "The reports said the hospital cut the system's connection to the internet immediately after finding the activity, and asked its contractor to strengthen monitoring and security. HK01 reports that the system was developed and maintained by an outsourced contractor and is mainly used by patients to book a first appointment. TVB News reports that the hospital reported the incident to the police, the Hospital Authority, the Digital Policy Office and the PCPD.",
+      "zh-hant": "報道引述院方表示，發現有關活動後已即時中斷涉事系統與互聯網的連接，並要求承辦商加強系統監察及保安。香港01報道，該系統由外判承辦商開發及維護，主要供病人預約首次診期。無綫新聞（TVB News）報道，院方已向警方報案，並通報醫管局、數字政策辦公室及私隱專員公署。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The reports said the cause of the incident and the full extent of the data involved were still being investigated.",
+      "zh-hant": "報道指事故成因及涉及資料的完整範圍仍在調查中。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Patient details, including partial identity card numbers",
+        "zh-hant": "病人資料，包括部分身份證號碼"
+      },
+      "detail": {
+        "en": "HK01 reports that the hospital said the names, dates of birth, first five characters of identity card numbers, phone numbers and email addresses of about 20,000 patients were accessed.",
+        "zh-hant": "香港01報道，院方表示約 20,000 名病人的姓名、出生日期、身份證號碼首 5 個字元、電話號碼及電郵地址被存取。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Emergency contacts' names and phone numbers",
+        "zh-hant": "緊急聯絡人的姓名及電話號碼"
+      },
+      "detail": {
+        "en": "The PCPD said the names and phone numbers of 10,344 emergency contacts may be affected, according to HK01.",
+        "zh-hant": "據香港01報道，私隱專員公署表示 10,344 名緊急聯絡人的姓名及電話號碼可能受影響。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Clinical data, medical records and payment data",
+        "zh-hant": "臨床資料、病歷紀錄及付款資料"
+      },
+      "detail": {
+        "en": "HK01 reports that the hospital said these were not affected.",
+        "zh-hant": "香港01報道，院方表示這些資料不受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking, policy or personal details and offers a refund, or asks you to verify or pay.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂、保單或個人資料，並提出退款，或要求你核實或付款。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, policy, booking or other details has not proved who it is from. Hong Kong Police warn that scammers use leaked details to sound convincing.",
+        "zh-hant": "知道你姓名、保單、預訂或其他資料的來電或訊息，並未證明來自誰。香港警方提醒，騙徒會利用外洩的資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Protect your identity and bank details",
+        "zh-hant": "保護你的身份及銀行資料"
+      },
+      "body": {
+        "en": "Do not send a copy of your identity document, a one-time code or bank details to anyone who contacts you unexpectedly. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要把身份證明文件副本、一次性驗證碼或銀行資料交給突然聯絡你的人。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "text": {
+        "en": "Reports said the hospital found unauthorised activity in the booking system, and that the PCPD received its notification.",
+        "zh-hant": "報道指醫院發現預約系統出現未經授權的活動，私隱專員公署接獲通報。"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "text": {
+        "en": "RTHK, HK01 and TVB News reported that the hospital emailed patients.",
+        "zh-hant": "RTHK、香港01及無綫新聞報道，醫院發電郵通知病人。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "菲臘牙科網上預約系統資料外洩　或影響約3.2萬人",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881296-20261212.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "HK01",
+      "publisherZh": "香港01",
+      "title": "港大菲臘牙科醫院系統爆資料外洩　涉2萬名預約病人身份證號碼等",
+      "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421183/%E6%B8%AF%E5%A4%A7%E8%8F%B2%E8%87%98%E7%89%99%E7%A7%91%E9%86%AB%E9%99%A2%E7%B3%BB%E7%B5%B1%E7%88%86%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E6%B6%892%E8%90%AC%E5%90%8D%E9%A0%90%E7%B4%84%E7%97%85%E4%BA%BA%E8%BA%AB%E4%BB%BD%E8%AD%89%E8%99%9F%E7%A2%BC%E7%AD%89",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "TVB News",
+      "publisherZh": "無綫新聞",
+      "title": "菲臘牙科醫院逾3萬人資料外洩　私隱署就事故展開循規審查",
+      "url": "https://news.tvb.com/en/1211513-%E8%8F%B2%E8%87%98%E7%89%99%E7%A7%91%E9%86%AB%E9%99%A2%E9%80%BE3%E8%90%AC%E4%BA%BA%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84%E7%A7%81%E9%9A%B1%E7%BD%B2%E5%B0%B1%E4%BA%8B%E6%95%85%E5%B1%95%E9%96%8B%E5%BE%AA%E8%A6%8F%E5%AF%A9%E6%9F%A5",
+      "accessed": "2026-12-15"
+    }
+  ]
+}
