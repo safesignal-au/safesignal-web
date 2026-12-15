@@ -919,6 +919,7 @@ a[data-bubble]:focus-visible {
 .risk-high { border-color: rgba(251, 113, 133, 0.7); color: #fecdd3; }
 .risk-medium { border-color: rgba(252, 211, 77, 0.7); color: #fde68a; }
 .risk-low { border-color: rgba(103, 232, 249, 0.45); }
+.risk-unknown { border-color: rgba(148, 163, 184, 0.55); color: var(--muted); }
 .search-input {
   min-height: 2.5rem;
   min-width: 8rem;

@@ -30,6 +30,7 @@ const levelClass: Record<string, string> = {
     <p class="kicker">{t(pageLang, 'common.summary')}</p>
     <div class="meta">
       <span class={`badge ${badgeClass(item.tag)}`}>{t(pageLang, `tag.${item.tag}`)}</span>
+      {item.dataTypes.includes('not-stated') && <span>{t(pageLang, 'alerts.types.not-stated')}</span>}
       <a href={`/${pageLang}/alerts/#cat-${item.category}`}>{t(pageLang, `category.${item.category}`)}</a>
       <a href={`/${pageLang}/alerts/?region=${placeSlug}#region-${placeSlug}`}>{placeLabel}</a>
       <span>{t(pageLang, 'common.published')} {formatDate(item.published, pageLang)}</span>

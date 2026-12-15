@@ -120,7 +120,8 @@
       "id-document": "Identity document",
       "health": "Health",
       "employment": "Work details",
-      "financial-statement": "Account statement"
+      "financial-statement": "Account statement",
+      "not-stated": "Not stated / none confirmed"
     },
     "mapTitle": "Incident map",
     "mapNote": "Each bubble is a count of listed incidents for that country or city. A city is where the organisation is based, or where the incident happened. It is not where affected people live.",
@@ -200,12 +201,14 @@
     "risk": {
       "high": "Higher concern",
       "medium": "Some personal details",
-      "low": "Name or email"
+      "low": "Name or email",
+      "unknown": "Unknown / not confirmed"
     },
     "riskBody": {
       "high": "A published report mentions an identity document, health information, or account details.",
       "medium": "A published report mentions a date of birth, address, phone number, or work details.",
-      "low": "A published report mentions a name or email address."
+      "low": "A published report mentions a name or email address.",
+      "unknown": "A published report has not confirmed what, if any, information was exposed. That is not a low risk. It is simply not stated."
     },
     "stepCredit": {
       "title": "Ask about a free credit ban",
@@ -222,6 +225,10 @@
     "stepHealth": {
       "title": "Do not discuss health details with an unexpected caller",
       "body": "Hang up and use a number you look up yourself. The during guide covers that call."
+    },
+    "stepUnknown": {
+      "title": "Take general care",
+      "body": "Even when no exposed data is confirmed, check unexpected calls and messages, and reply only on a number you look up yourself. The during guide covers those steps."
     }
   },
   "protect": {

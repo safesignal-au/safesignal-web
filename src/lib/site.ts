@@ -269,12 +269,14 @@ export function organisationName(item: Incident, lang: Lang): string {
 const checkHighTypes = new Set(['id-document', 'health', 'financial-statement']);
 const checkMediumTypes = new Set(['dob', 'phone', 'name-address', 'employment']);
 
-export type CheckRisk = 'high' | 'medium' | 'low';
+export type CheckRisk = 'high' | 'medium' | 'low' | 'unknown';
 
-/** Identity, health, and account details rank above contact details, which rank above an email address. */
+/** Identity, health, and account details rank above contact details, which rank above an email address. Not-stated is unknown, not low. */
 export function checkRisk(types: string[]): CheckRisk {
-  if (types.some((type) => checkHighTypes.has(type))) return 'high';
-  if (types.some((type) => checkMediumTypes.has(type))) return 'medium';
+  const stated = types.filter((type) => type !== 'not-stated');
+  if (stated.length === 0) return 'unknown';
+  if (stated.some((type) => checkHighTypes.has(type))) return 'high';
+  if (stated.some((type) => checkMediumTypes.has(type))) return 'medium';
   return 'low';
 }
 

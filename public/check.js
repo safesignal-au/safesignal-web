@@ -14,7 +14,7 @@
   var noMatch = document.getElementById('check-no-match');
   var key = 'safesignal-check';
   var selected = {};
-  var rank = { high: 3, medium: 2, low: 1 };
+  var rank = { high: 3, medium: 2, low: 1, unknown: 0 };
 
   try {
     var saved = JSON.parse(localStorage.getItem(key) || '[]');
@@ -49,7 +49,7 @@
   }
 
   function orgRisk(org) {
-    var level = 'low';
+    var level = 'unknown';
     for (var i = 0; i < org.incidents.length; i += 1) level = worse(level, org.incidents[i].risk);
     return level;
   }
@@ -127,6 +127,8 @@
     var steps = data.steps.filter(function (step) {
       return step.types.some(function (type) { return types[type]; });
     });
+    var specific = steps.filter(function (step) { return step.id !== 'unknown'; });
+    if (specific.length) steps = specific;
     if (steps.length) {
       var block = el('section', 'card');
       block.appendChild(el('h2', '', data.copy.steps));

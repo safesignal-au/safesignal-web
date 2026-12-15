@@ -218,6 +218,9 @@ for (const { path, data } of incidents) {
   for (const type of data.dataTypes ?? []) {
     if (!dataTypes[type]) fail(`${label}: no checklist template for data type ${type}`);
   }
+  if (data.dataTypes.includes('not-stated') && data.dataTypes.length !== 1) {
+    fail(`${label}: not-stated must be the only data type when no exposed data is confirmed`);
+  }
   if (!Array.isArray(data.steps) || data.steps.length !== 3) {
     fail(`${label}: visible checklist must be exactly 3 steps`);
   }

@@ -32,11 +32,13 @@ const payload = {
       high: t(pageLang, 'check.risk.high'),
       medium: t(pageLang, 'check.risk.medium'),
       low: t(pageLang, 'check.risk.low'),
+      unknown: t(pageLang, 'check.risk.unknown'),
     },
     riskBody: {
       high: t(pageLang, 'check.riskBody.high'),
       medium: t(pageLang, 'check.riskBody.medium'),
       low: t(pageLang, 'check.riskBody.low'),
+      unknown: t(pageLang, 'check.riskBody.unknown'),
     },
   },
   steps: [
@@ -66,6 +68,13 @@ const payload = {
       types: ['health'],
       title: t(pageLang, 'check.stepHealth.title'),
       body: t(pageLang, 'check.stepHealth.body'),
+      href: `/${pageLang}/protect/during/`,
+    },
+    {
+      id: 'unknown',
+      types: ['not-stated'],
+      title: t(pageLang, 'check.stepUnknown.title'),
+      body: t(pageLang, 'check.stepUnknown.body'),
       href: `/${pageLang}/protect/during/`,
     },
   ],
