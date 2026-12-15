@@ -2,7 +2,7 @@ import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
-import { gunzipSync } from 'node:zlib';
+import { gzipSync, gunzipSync } from 'node:zlib';
 import { feature } from 'topojson-client';
 import { geoContains, geoMercator, geoPath } from 'd3-geo';
 
@@ -447,12 +447,14 @@ for (const item of landInput) {
   const [[x0, y0], [x1, y1]] = path.bounds({ type: 'Feature', geometry: item.geometry });
   const span = Math.max(x1 - x0, y1 - y0);
   const detailed = item.iso === 'AU' || item.iso === 'HK' || item.iso === 'MO';
+  // Australia and Hong Kong stay on the 1:10m coast. Every other country keeps
+  // enough of the 1:50m line that the default world view is smooth, not blocky.
   const epsilon = detailed
     ? item.iso === 'AU'
       ? 0.22
       : 0.04
-    : Math.min(8, Math.max(0.4, span * 0.012));
-  const d = simplifyPath(drawn, epsilon, detailed ? 1 : 0, detailed ? 0 : 0.35);
+    : Math.min(1.05, Math.max(0.42, span * 0.0018));
+  const d = simplifyPath(drawn, epsilon, 1, detailed ? 0 : 0.22);
   if (d) land.push({ code: item.code, d });
 }
 
@@ -699,8 +701,13 @@ writeFileSync(
   }),
 );
 const bytes = Buffer.byteLength(payload);
+const gzipBytes = gzipSync(payload).length;
+const landGzip = gzipSync(JSON.stringify(land)).length;
 if (bytes > 600 * 1024) {
   throw new Error(`Map JSON is ${bytes} bytes, above the 600 KB limit.`);
+}
+if (landGzip > 250 * 1024) {
+  throw new Error(`World land is ${landGzip} bytes gzipped, above the 250 KB target.`);
 }
 function assertInside(label, lon, lat, view) {
   const [x, y] = project(lon, lat);
@@ -738,7 +745,7 @@ for (const [lon, lat] of [
   }
 }
 
-console.log(`Wrote Mercator world map (${land.length} shapes, ${bytes} bytes).`);
+console.log(`Wrote Mercator world map (${land.length} shapes, ${bytes} bytes, gzip ${gzipBytes}, land gzip ${landGzip}).`);
 console.log(`Views: world ${worldView.viewBox}; AU ${auView.viewBox}; HK ${hkView.viewBox}`);
 for (const bubble of [...cityBubbles, ...countryBubbles]) {
   console.log(`Bubble ${bubble.slug || bubble.code} ${bubble.x},${bubble.y} r=${bubble.r} font=${bubble.fontSize}`);

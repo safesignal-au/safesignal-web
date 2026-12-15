@@ -15,7 +15,7 @@ const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.ur
 const enHref = new URL(swapLang(path, 'en'), Astro.site).href;
 const zhHref = new URL(swapLang(path, 'zh-hant'), Astro.site).href;
 const canonical = new URL(path, Astro.site).href;
-const fullTitle = `${title} · SafeSignal.au`;
+const fullTitle = section === 'home' ? t(lang, 'home.shareTitle') : `${title} · SafeSignal.au`;
 ---
 
 <!doctype html>

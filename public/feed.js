@@ -227,31 +227,42 @@
     for (var q = 0; q < shown.length; q += 1) {
       var item = shown[q];
       if (item.skip || !item.label) continue;
-      var w = textWidth(item.text, font) + 2 / unit;
-      var h = font * 1.25;
-      var options = [
-        { x: item.x + item.r + gap, y: item.y },
-        { x: item.x - item.r - gap - w, y: item.y },
-        { x: item.x - w / 2, y: item.y - item.r - gap - h * 0.15 },
-        { x: item.x - w / 2, y: item.y + item.r + gap + h * 0.9 },
+      item.label.setAttribute('font-size', String(font));
+      item.label.setAttribute('text-anchor', 'start');
+      item.label.setAttribute('dominant-baseline', 'central');
+      item.label.removeAttribute('hidden');
+      item.label.setAttribute('x', '0');
+      item.label.setAttribute('y', '0');
+      var measured = item.label.getBBox();
+      var w = measured.width || textWidth(item.text, font);
+      var h = measured.height || font * 1.15;
+      var nudge = gap;
+      var candidates = [
+        { x: item.x + item.r + nudge, y: item.y },
+        { x: item.x - item.r - nudge - w, y: item.y },
+        { x: item.x - w / 2, y: item.y - item.r - nudge - h / 2 },
+        { x: item.x - w / 2, y: item.y + item.r + nudge + h / 2 },
+        { x: item.x + item.r + nudge, y: item.y - item.r - h * 0.2 },
+        { x: item.x + item.r + nudge, y: item.y + item.r + h * 0.2 },
+        { x: item.x - item.r - nudge - w, y: item.y - item.r - h * 0.2 },
+        { x: item.x - item.r - nudge - w, y: item.y + item.r + h * 0.2 },
       ];
       var chosen = null;
-      for (var o = 0; o < options.length; o += 1) {
-        var box = { x: options[o].x, y: options[o].y - h * 0.75, w: w, h: h };
+      for (var o = 0; o < candidates.length; o += 1) {
+        var box = { x: candidates[o].x, y: candidates[o].y - h / 2, w: w, h: h };
         if (box.x < vb.x + pad || box.y < vb.y + pad || box.x + box.w > vb.x + vb.width - pad || box.y + box.h > vb.y + vb.height - pad) continue;
+        if (circleHitsBox(item.x, item.y, item.r, box)) continue;
         var busy = false;
         for (var p = 0; p < placed.length; p += 1) if (boxesHit(box, placed[p])) busy = true;
         for (var s = 0; s < shown.length; s += 1) {
           if (shown[s] === item || shown[s].skip) continue;
-          if (circleHitsBox(shown[s].x, shown[s].y, shown[s].r, box)) busy = true;
+          if (circleHitsBox(shown[s].x, shown[s].y, shown[s].r + gap * 0.35, box)) busy = true;
         }
         if (!busy) {
-          chosen = { x: options[o].x, y: options[o].y, box: box };
+          chosen = { x: candidates[o].x, y: candidates[o].y, box: box };
           break;
         }
       }
-      item.label.setAttribute('font-size', String(font));
-      item.label.setAttribute('text-anchor', 'start');
       if (!chosen) item.label.setAttribute('hidden', '');
       else {
         item.label.removeAttribute('hidden');
@@ -268,7 +279,12 @@
       var clash = false;
       for (var u = 0; u < seen.length; u += 1) {
         var other = seen[u];
-        if (rect.left < other.right && other.left < rect.right && rect.top < other.bottom && other.top < rect.bottom) clash = true;
+        if (rect.left < other.right - 1 && other.left < rect.right - 1 && rect.top < other.bottom - 1 && other.top < rect.bottom - 1) clash = true;
+      }
+      for (var c = 0; c < shown.length; c += 1) {
+        if (shown[c].skip || shown[c].label === lab) continue;
+        var dot = shown[c].dot.getBoundingClientRect();
+        if (rect.left < dot.right && dot.left < rect.right && rect.top < dot.bottom && dot.top < rect.bottom) clash = true;
       }
       if (clash) lab.setAttribute('hidden', '');
       else seen.push(rect);

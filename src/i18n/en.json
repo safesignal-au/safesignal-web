@@ -32,6 +32,7 @@
   "home": {
     "kicker": "SafeSignal",
     "title": "Cyber incidents, in plain language",
+    "shareTitle": "SafeSignal.au — Cyber incidents and scam alerts",
     "lede": "SafeSignal tracks cyber incidents and scams worldwide, with a focus on Australia and Hong Kong, in plain language: what happened, what information was exposed, and what you should do now. Every entry links to official or reliable media sources and is clearly labelled as officially confirmed or unverified. Free, independent, no account needed.",
     "verify": "How we check",
     "latest": "Latest",
