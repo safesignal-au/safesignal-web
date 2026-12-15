@@ -70,5 +70,6 @@
   { "url": "https://www.twcert.org.tw/tw/mp-1.html", "note": "help directory, approved 2026-12-15" },
   { "url": "https://www.dataprotection.ie/en/individuals", "note": "help directory, approved 2026-12-15" },
   { "url": "https://www.politiet.no/en/services/report-a-crime/", "note": "help directory, approved 2026-12-15" },
-  { "url": "https://www.datatilsynet.no/om-datatilsynet/kontakt-oss/", "note": "help directory, approved 2026-12-15" }
+  { "url": "https://www.datatilsynet.no/om-datatilsynet/kontakt-oss/", "note": "help directory, approved 2026-12-15" },
+  { "url": "https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement", "note": "Attorney-General's Department FDR Register statement, content confirmed 2026-12-15; Akamai returns 403 to the link checker" }
 ]
