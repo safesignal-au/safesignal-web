@@ -32,12 +32,12 @@
   },
   "summary": {
     "en": "On 26 March 2025 the ABC reported that NSW Police said approximately 9,000 court files, including apprehended violence orders and affidavits, had been downloaded from the NSW Online Registry, which the Department of Communities and Justice oversees. This page does not name any person or describe any file.",
-    "zh-hant": "2025年3月26日，ABC 報道新州警方說，約 9,000 份法庭檔案被從新州網上登記處下載，包括人身保護令及誓章。該登記處由 Department of Communities and Justice 管理。本頁不會點名任何人，也不會描述任何檔案。"
+    "zh-hant": "2025年3月26日，ABC 報道新州警方說，約 9,000 份法庭檔案被從新州網上登記處下載，包括暴力限制令（AVO）及誓章。該登記處由 Department of Communities and Justice 管理。本頁不會點名任何人，也不會描述任何檔案。"
   },
   "known": [
     {
       "en": "The Sydney Morning Herald later reported that police said the access used a registered user's account between 29 January and 20 March 2025, and that a man had been charged. The acting attorney-general said that, at that stage, no information had been detected on the internet or the dark web. Police had said the downloaded files included apprehended violence orders and affidavits.",
-      "zh-hant": "悉尼晨鋒報其後報道，警方說存取使用了一個已登記用戶的帳戶，時間在 2025年1月29日 至 3月20日，並已有一名男子被控。署理律政司說，在該階段沒有發現資料出現在互聯網或暗網。警方曾說被下載的檔案包括人身保護令及誓章。"
+      "zh-hant": "悉尼晨鋒報其後報道，警方說存取使用了一個已登記用戶的帳戶，時間在 2025年1月29日 至 3月20日，並已有一名男子被控。署理律政司說，在該階段沒有發現資料出現在互聯網或暗網。警方曾說被下載的檔案包括暴力限制令（AVO）及誓章。"
     }
   ],
   "exposure": [
@@ -49,7 +49,7 @@
       },
       "detail": {
         "en": "Police told the ABC that approximately 9,000 files, including violence orders and affidavits, were downloaded.",
-        "zh-hant": "警方告訴 ABC，約 9,000 份檔案被下載，包括人身保護令及誓章。"
+        "zh-hant": "警方告訴 ABC，約 9,000 份檔案被下載，包括暴力限制令（AVO）及誓章。"
       }
     },
     {

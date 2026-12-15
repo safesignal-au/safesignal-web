@@ -31,8 +31,8 @@
     "zh-hant": "Hostplus — 被點名受影響，當時仍在調查"
   },
   "summary": {
-    "en": "On 4 April 2025 ABC News reported that Hostplus was among the superannuation funds impacted in a wave of attacks, and that Hostplus was still investigating. Nine reported the same day's attacks on other large funds, using stolen passwords. Nine's article does not name Hostplus.",
-    "zh-hant": "2025年4月4日，ABC News 報道 Hostplus 是一波攻擊中受影響的退休金基金之一，而且 Hostplus 仍在調查。Nine 報道同日有其他大型基金遭攻擊，用的是盜來的密碼。Nine 的文章沒有點名 Hostplus。"
+    "en": "On 4 April 2025 ABC News reported that Hostplus was among the superannuation funds impacted in a wave of attacks, and that Hostplus was still investigating. InvestorDaily reported the Association of Superannuation Funds of Australia saying the same incident also impacted Hostplus.",
+    "zh-hant": "2025年4月4日，ABC News 報道 Hostplus 是一波攻擊中受影響的退休金基金之一，而且 Hostplus 仍在調查。InvestorDaily 報道，澳洲退休金基金協會說同一事件亦影響 Hostplus。"
   },
   "known": [
     {
@@ -118,8 +118,8 @@
     {
       "date": "2026-12-15",
       "text": {
-        "en": "Page added from ABC News, with Nine as a report of the same day's attacks on other funds. Tagged media reported. AustralianSuper is covered on its own page.",
-        "zh-hant": "本頁根據 ABC News 加入，Nine 報道同日其他基金的攻擊。標為媒體報道。AustralianSuper 有自己的頁面。"
+        "en": "Page added from ABC News and InvestorDaily. Tagged media reported. AustralianSuper is covered on its own page.",
+        "zh-hant": "本頁根據 ABC News 及 InvestorDaily 加入。標為媒體報道。AustralianSuper 有自己的頁面。"
       }
     }
   ],
@@ -134,10 +134,10 @@
     },
     {
       "tier": 2,
-      "publisher": "Nine",
-      "publisherZh": "Nine",
-      "title": "At least $500,000 stolen from Australian super fund cyberattack",
-      "url": "https://www.nine.com.au/australia-news/super-funds-hit-in-apparent-cyber-attack-20250404-p5zcm6.html",
+      "publisher": "InvestorDaily",
+      "publisherZh": "InvestorDaily",
+      "title": "Cyber criminals targeted members, not systems, says AustralianSuper",
+      "url": "https://www.investordaily.com.au/superannuation/56994-cyber-criminals-targeted-members-not-systems-says-australiansuper",
       "accessed": "2026-12-15"
     }
   ]
