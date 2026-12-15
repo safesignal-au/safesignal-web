@@ -28,5 +28,9 @@
   { "url": "https://www.reuters.com/technology/cybersecurity/police-investigate-cyber-incident-australia-ports-operator-2023-11-11/", "note": "Reuters DP World report, content confirmed 2026-12-14" },
   { "url": "https://www.thenewdaily.com.au/life/health/2024/07/19/medisecure-hack", "note": "The New Daily MediSecure report, content confirmed 2026-12-14" },
   { "url": "https://www.computerweekly.com/news/366587532/Ticketek-Australia-hit-by-data-breach", "note": "Computer Weekly Ticketek report, content confirmed 2026-12-14" },
-  { "url": "https://www.bloomberg.com/news/articles/2026-12-07/woolworths-says-customer-data-sample-published-online-after-hack", "note": "Bloomberg Woolworths report, content confirmed 2026-12-14" }
+  { "url": "https://www.bloomberg.com/news/articles/2026-12-07/woolworths-says-customer-data-sample-published-online-after-hack", "note": "Bloomberg Woolworths report, content confirmed 2026-12-14" },
+  { "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach", "note": "Bunnings notice 10 Dec 2026, content confirmed 2026-12-15; Cloudflare returns 403 to bots" },
+  { "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/bunnings-update-on-cyber-security-incident", "note": "Bunnings further update 14 Dec 2026, content confirmed 2026-12-15; Cloudflare returns 403 to bots" },
+  { "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident", "note": "Bunnings help centre page updated 14 Dec 2026, content confirmed 2026-12-15; Cloudflare returns 403 to bots" },
+  { "url": "https://www.passports.gov.au/news/flight-centre-travel-group-data-breach", "note": "Australian Passport Office notice 11 Dec 2026, content confirmed 2026-12-15; WAF returns 403 to bots" }
 ]
