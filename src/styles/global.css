@@ -1324,11 +1324,17 @@ html.js-region[data-reader="US"] .help-incident[data-region="US"] { display: non
 html.js-region[data-reader="AU"] .help-fixed[data-region="AU"],
 html.js-region[data-reader="HK"] .help-fixed[data-region="HK"],
 html.js-region[data-reader="SG"] .help-fixed[data-region="SG"] { order: -1; }
+html.js-region[data-reader="all"] .help-reader.help-fallback { display: block !important; }
 
-#scam-place-au:target ~ .scam-list .card:not([data-where~="AU"]),
-#scam-place-hk:target ~ .scam-list .card:not([data-where~="HK"]) { display: none; }
-#scam-place-au:target ~ .scam-list .scam-group:not(:has([data-where~="AU"])),
-#scam-place-hk:target ~ .scam-list .scam-group:not(:has([data-where~="HK"])) { display: none; }
+.scam-browser [data-scam-place][aria-current="true"] {
+  background: #0e7490;
+  color: #f8fafc;
+  border-color: #0e7490;
+}
+.scam-list .card.scam-miss,
+.scam-group.scam-miss { display: none; }
+.scam-gap { margin: 0; }
+.scam-gap a { font-weight: 700; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

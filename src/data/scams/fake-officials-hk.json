@@ -8,15 +8,21 @@
   "scamCategory": "impersonation",
   "keep": [
     "ADCC",
-    "18222"
+    "18222",
+    "Immigration & Checkpoints Authority",
+    "Monetary Authority of Singapore",
+    "Unionpay",
+    "NTUC",
+    "Singapore Police Force",
+    "China Police"
   ],
   "title": {
     "en": "Fake officials and \"guess who\" calls",
     "zh-hant": "假冒官員及「猜猜我是誰」電話"
   },
   "summary": {
-    "en": "The Hong Kong Police Anti-Deception Coordination Centre describes calls from swindlers impersonating law enforcement officers or government staff, such as the Immigration Department. The calls are then forwarded to another swindler claiming to be a Mainland public security officer, who says the victim broke the law on the Mainland.",
-    "zh-hant": "香港警務處ADCC描述，騙徒冒充執法人員或政府部門職員，例如入境事務處，致電受害人。電話其後會轉駁給另一名騙徒，對方聲稱是內地公安人員，並指受害人在內地干犯法律。"
+    "en": "The Hong Kong Police Anti-Deception Coordination Centre describes calls from swindlers impersonating law enforcement officers or government staff, such as the Immigration Department. The calls are then forwarded to another swindler claiming to be a Mainland public security officer, who says the victim broke the law on the Mainland. The Singapore Police Force Annual Scam and Cybercrime Brief 2025 describes calls from people posing as officers of the Singapore Police Force, the Immigration & Checkpoints Authority or the Monetary Authority of Singapore, or as Unionpay or NTUC staff, and a later caller posing as an officer of the China Police.",
+    "zh-hant": "香港警務處ADCC描述，騙徒冒充執法人員或政府部門職員，例如入境事務處，致電受害人。電話其後會轉駁給另一名騙徒，對方聲稱是內地公安人員，並指受害人在內地干犯法律。新加坡警察部隊《2025年詐騙及網絡罪案簡報》描述，有人假冒 Singapore Police Force、Immigration & Checkpoints Authority 或 Monetary Authority of Singapore 的人員，或假冒 Unionpay 或 NTUC 職員來電，其後另一名來電者假冒 China Police。"
   },
   "tactics": [
     "authority",

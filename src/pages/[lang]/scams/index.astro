@@ -1,6 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
-import { countryName, isLang, languages, scams, scamsByCategory, t, tx } from '../../../lib/site';
+import { countryName, isLang, languages, primaryHelp, readerMenuRegions, scamPlaceCodes, scams, scamsByCategory, t, tx } from '../../../lib/site';
 
 export function getStaticPaths() {
   return languages.map((lang) => ({ params: { lang } }));
@@ -9,7 +9,9 @@ export function getStaticPaths() {
 const { lang } = Astro.params;
 if (!isLang(lang)) throw new Error('Unsupported language');
 const groups = scamsByCategory();
-const catIds = ['scam-all', ...groups.map((group) => `scam-${group.category}`), 'scam-place-au', 'scam-place-hk'];
+const places = scamPlaceCodes();
+const gaps = readerMenuRegions(lang).filter((code) => !places.includes(code));
+const catIds = ['scam-all', ...groups.map((group) => `scam-${group.category}`), ...places.map((code) => `scam-place-${code.toLowerCase()}`)];
 ---
 
 <Base lang={lang} title={t(lang, 'scams.title')} description={t(lang, 'scams.lede')} section="scams">
@@ -22,9 +24,30 @@ const catIds = ['scam-all', ...groups.map((group) => `scam-${group.category}`), 
     </div>
     <nav class="scam-chips" aria-label={t(lang, 'help.filter')}>
       <a class="loc-chip" href="#scam-all" data-scam-place="all">{t(lang, 'feed.all')}</a>
-      <a class="loc-chip" href="#scam-place-au" data-scam-place="AU">{countryName('AU', lang)}</a>
-      <a class="loc-chip" href="#scam-place-hk" data-scam-place="HK">{countryName('HK', lang)}</a>
+      {
+        places.map((code) => (
+          <a class="loc-chip" href={`#scam-place-${code.toLowerCase()}`} data-scam-place={code}>
+            {countryName(code, lang)}
+          </a>
+        ))
+      }
     </nav>
+    {
+      gaps.map((code) => {
+        const channel = primaryHelp(code);
+        return (
+          <p class="notice scam-gap" data-gap={code} hidden>
+            {t(lang, 'scams.gap').replace('{place}', countryName(code, lang))}
+            {channel && (
+              <>
+                {' '}
+                <a href={channel.url}>{tx(channel.name, lang)}</a>
+              </>
+            )}
+          </p>
+        );
+      })
+    }
     <nav class="scam-chips" aria-label={t(lang, 'feed.category')}>
       <a class="loc-chip" href="#scam-all" data-scam-cat="all">
         {t(lang, 'feed.all')} {scams.length}

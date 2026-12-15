@@ -3,7 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import LinkedText from '../../../components/LinkedText.astro';
 import Sources from '../../../components/Sources.astro';
 import HelpChannels from '../../../components/HelpChannels.astro';
-import { badgeClass, citySlug, formatDate, hasHelp, helpRegionOrder, placeName, incidents, isLang, languages, t, tx, type Lang } from '../../../lib/site';
+import { badgeClass, citySlug, formatDate, hasHelp, placeName, incidents, isLang, languages, readerMenuRegions, t, tx, type Lang } from '../../../lib/site';
 
 export function getStaticPaths() {
   return languages.flatMap((lang) => incidents.map((item) => ({ params: { lang, slug: item.slug } })));
@@ -97,7 +97,7 @@ const levelClass: Record<string, string> = {
       }
     </section>
 
-    <HelpChannels lang={pageLang} mode="reader" regions={helpRegionOrder} heading={t(pageLang, 'help.where')} />
+    <HelpChannels lang={pageLang} mode="reader" regions={readerMenuRegions(pageLang)} heading={t(pageLang, 'help.where')} />
     {item.country && hasHelp(item.country) && (
       <HelpChannels lang={pageLang} mode="incident" regions={[item.country]} heading={t(pageLang, 'help.there')} />
     )}

@@ -41,8 +41,9 @@ const items = [
     </nav>
     <div class="header-tools">
     <details class="reader-picker">
-      <summary data-reader-label>{countryName(lang === 'zh-hant' ? 'HK' : 'AU', lang)}</summary>
+      <summary data-reader-label>{t(lang, 'feed.worldwide')}</summary>
       <div class="reader-menu">
+        <a href="#main" data-set-region="all">{t(lang, 'feed.worldwide')}</a>
         {
           menuRegions.map((code) => (
             <a href={`#reader-${code}`} data-set-region={code}>

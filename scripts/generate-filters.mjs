@@ -153,6 +153,25 @@ for (const category of scamCategories) {
   );
 }
 
+const scamPlaces = new Set();
+for (const name of readdirSync(join(root, 'src/data/scams'))) {
+  if (!name.endsWith('.json')) continue;
+  const pattern = JSON.parse(readFileSync(join(root, 'src/data/scams', name), 'utf8'));
+  for (const code of pattern.whereCommon || []) scamPlaces.add(code);
+}
+for (const code of [...scamPlaces].sort()) {
+  const id = code.toLowerCase();
+  lines.push(
+    `#scam-place-${id}:target ~ .scam-list .card:not([data-where~="${code}"]) { display: none; }`,
+  );
+  lines.push(
+    `#scam-place-${id}:target ~ .scam-list .scam-group:not(:has([data-where~="${code}"])) { display: none; }`,
+  );
+  lines.push(
+    `.scam-browser:has(#scam-place-${id}:target) a[data-scam-place="${code}"] { background: #0e7490; color: #f8fafc; border-color: #0e7490; }`,
+  );
+}
+
 const outDir = join(root, 'src/generated');
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, 'filters.css'), `${lines.join('\n')}\n`);

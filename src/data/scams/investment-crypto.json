@@ -4,22 +4,24 @@
   "scamCategory": "investment-crypto",
   "whereCommon": [
     "AU",
-    "HK",
     "SG"
   ],
   "scamCategory": "investment-crypto",
   "keep": [
     "Scamwatch",
     "ASIC",
-    "Moneysmart"
+    "Moneysmart",
+    "Telegram",
+    "Facebook",
+    "Monetary Authority of Singapore"
   ],
   "title": {
     "en": "Investment and crypto approaches",
     "zh-hant": "投資及加密貨幣接觸"
   },
   "summary": {
-    "en": "Scamwatch says investment scams promise big returns and are built to take the money. In its Targeting scams report for 2025, investment scams were the largest combined reported loss, at $837.7 million. Crypto is one of the forms Scamwatch describes.",
-    "zh-hant": "Scamwatch 說，投資詐騙承諾高回報，目的是拿走金錢。在其 2025 年詐騙報告中，投資詐騙是合併報告損失最高的一類，為 $837.7百萬。加密貨幣是 Scamwatch 描述的形式之一。"
+    "en": "Scamwatch says investment scams promise big returns and are built to take the money. In its Targeting scams report for 2025, investment scams were the largest combined reported loss, at $837.7 million. Crypto is one of the forms Scamwatch describes. The Singapore Police Force Annual Scam and Cybercrime Brief 2025 says people are offered investments on Telegram or Facebook, then told to install fake cryptocurrency, forex or stock-trading apps, and that they should deal only with firms on the Monetary Authority of Singapore's Financial Institutions Directory.",
+    "zh-hant": "Scamwatch 說，投資詐騙承諾高回報，目的是拿走金錢。在其 2025 年詐騙報告中，投資詐騙是合併報告損失最高的一類，為 $837.7百萬。加密貨幣是 Scamwatch 描述的形式之一。新加坡警察部隊《2025年詐騙及網絡罪案簡報》說，有人在 Telegram 或 Facebook 上招攬投資，再叫對方安裝假的加密貨幣、外匯或股票交易應用程式，並指投資者只應與 Monetary Authority of Singapore 的 Financial Institutions Directory 上的機構往來。"
   },
   "tactics": [
     "reward",
@@ -144,14 +146,6 @@
       "url": "https://moneysmart.gov.au/financial-scams/investment-scams",
       "accessed": "2026-12-14",
       "publisherZh": "澳洲證券及投資委員會的理財網站"
-    },
-    {
-      "tier": 1,
-      "publisher": "Hong Kong Police ADCC",
-      "publisherZh": "香港警務處「防騙視伏器」及反詐騙協調中心",
-      "title": "Scam Situation in Hong Kong",
-      "url": "https://www.adcc.gov.hk/en-hk/statistic.html",
-      "accessed": "2026-12-15"
     },
     {
       "tier": 1,

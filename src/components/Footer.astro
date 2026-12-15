@@ -1,6 +1,6 @@
 ---
 import HelpChannels from './HelpChannels.astro';
-import { helpRegionOrder, t, type Lang } from '../lib/site';
+import { readerMenuRegions, t, type Lang } from '../lib/site';
 
 interface Props {
   lang: Lang;
@@ -35,7 +35,7 @@ const links = [
         }
       </strong>
     </p>
-    <HelpChannels lang={lang} mode="reader" regions={helpRegionOrder} heading={t(lang, 'help.where')} />
+    <HelpChannels lang={lang} mode="reader" regions={readerMenuRegions(lang)} heading={t(lang, 'help.where')} />
     <nav class="footer-links" aria-label={t(lang, 'footer.more')}>
       {links.map(([slug, key]) => (
         <a href={`/${lang}/${slug}/`}>{t(lang, key)}</a>

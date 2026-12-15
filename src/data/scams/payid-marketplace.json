@@ -4,22 +4,25 @@
   "scamCategory": "shopping-delivery-refunds",
   "whereCommon": [
     "AU",
-    "SG",
-    "HK"
+    "SG"
   ],
   "scamCategory": "shopping-delivery-refunds",
   "keep": [
     "Scamwatch",
     "PayID",
-    "58.7%"
+    "58.7%",
+    "Carousell",
+    "PayNow",
+    "Lalamove",
+    "Facebook"
   ],
   "title": {
     "en": "PayID and marketplace payments",
     "zh-hant": "PayID 及買賣平台付款"
   },
   "summary": {
-    "en": "Scamwatch says buying and selling scams were 58.7% of its reports that involved a loss in the first nine months of 2026. Sellers are told a buyer has paid, then sent to a link to “receive” the money. Shoppers are asked to pay in unusual ways, including more than one PayID.",
-    "zh-hant": "Scamwatch 說，在 2026 年首九個月，涉及損失的報告中有 58.7% 是買賣詐騙。賣家被通知買家已付款，然後被帶到一個連結去「收取」款項。購物的人則被要求用異常方式付款，包括多於一個 PayID。"
+    "en": "Scamwatch says buying and selling scams were 58.7% of its reports that involved a loss in the first nine months of 2026. Sellers are told a buyer has paid, then sent to a link to “receive” the money. Shoppers are asked to pay in unusual ways, including more than one PayID. The Singapore Police Force Annual Scam and Cybercrime Brief 2025 describes a local version that does not use PayID: on Carousell or Facebook, a supposed buyer sends a link imitating Carousell or Lalamove, or asks for payment by PayNow.",
+    "zh-hant": "Scamwatch 說，在 2026 年首九個月，涉及損失的報告中有 58.7% 是買賣詐騙。賣家被通知買家已付款，然後被帶到一個連結去「收取」款項。購物的人則被要求用異常方式付款，包括多於一個 PayID。新加坡警察部隊《2025年詐騙及網絡罪案簡報》描述一種不用 PayID 的本地手法：在 Carousell 或 Facebook 上，所謂買家發送仿冒 Carousell 或 Lalamove 的連結，或要求以 PayNow 付款。"
   },
   "tactics": [
     "urgency",
@@ -141,14 +144,6 @@
       "publisherZh": "新加坡警察部隊",
       "title": "Annual Scam and Cybercrime Brief 2025",
       "url": "https://www.police.gov.sg/docs/spf/SPF/Advisories/Scams/Annual-Scam-and-Cybercrime-Brief-2025.pdf",
-      "accessed": "2026-12-15"
-    },
-    {
-      "tier": 1,
-      "publisher": "Hong Kong Police ADCC",
-      "publisherZh": "香港警務處「防騙視伏器」及反詐騙協調中心",
-      "title": "Scam Situation in Hong Kong",
-      "url": "https://www.adcc.gov.hk/en-hk/statistic.html",
       "accessed": "2026-12-15"
     }
   ]
