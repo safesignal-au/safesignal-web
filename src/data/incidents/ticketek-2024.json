@@ -2,7 +2,7 @@
   "slug": "ticketek-2024",
   "published": "2024-05-31",
   "updated": "2026-12-14",
-  "tag": "officially-confirmed",
+  "tag": "media-reported",
   "risk": "medium",
   "region": "AU",
   "country": "AU",
@@ -160,6 +160,13 @@
       "text": {
         "en": "Page published from ABC News and Computer Weekly, which quote Ticketek's statement. A separate claim about another ticketing company is not included.",
         "zh-hant": "本頁根據引述 Ticketek 聲明的 ABC News 及 Computer Weekly 刊登。關於另一家購票公司的說法沒有寫入。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
       }
     }
   ],

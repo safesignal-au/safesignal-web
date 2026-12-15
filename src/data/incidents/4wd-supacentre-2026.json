@@ -1,0 +1,206 @@
+{
+  "slug": "4wd-supacentre-2026",
+  "published": "2026-12-10",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "4WD Supacentre",
+  "category": "data-breach",
+  "line": {
+    "en": "customer contact and payment card details may have been accessed",
+    "zh-hant": "客戶聯絡資料及付款卡資料可能被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "financial-statement"
+  ],
+  "keep": [
+    "4WD Supacentre",
+    "Adventure Kings",
+    "ABC News",
+    "OAIC",
+    "ACSC"
+  ],
+  "title": {
+    "en": "4WD Supacentre — customer contact and payment card details may have been accessed",
+    "zh-hant": "4WD Supacentre — 客戶聯絡資料及付款卡資料可能被存取"
+  },
+  "summary": {
+    "en": "On 9 December 2026, Adventure Kings, the operator of outdoor supplies business 4WD Supacentre, said it was investigating a cyber security incident involving unauthorised access to customer data on its website. It said some or all of the following may have been accessed between 30 November and 9 December 2026: first and last names, postal and email addresses, contact phone numbers, and payment card information entered on the website.",
+    "zh-hant": "2026年12月9日，戶外用品商 4WD Supacentre 的營運商 Adventure Kings 表示，正調查一宗網絡安全事故，涉及網站上的客戶資料被未經授權存取。它說在 2026年11月30日 至 12月9日 期間，以下部分或全部資料可能被存取：名字及姓氏、郵寄及電郵地址、聯絡電話號碼，以及在網站輸入的付款卡資料。"
+  },
+  "known": [
+    {
+      "en": "On 10 December 2026 the company said its current understanding was that cyber criminals may have captured some customers' payment details during checkout. It said it does not store customer credit card information. Read together, the company's statements say card details may have been captured as customers typed them in at checkout, not taken from stored records. It shut down and isolated the old online store system and replaced it with a new site.",
+      "zh-hant": "2026年12月10日，公司表示據目前了解，網絡罪犯可能在結帳過程中截取了部分客戶的付款資料。它說公司不會儲存客戶的信用卡資料。綜合公司的說法，卡資料可能是客戶在結帳時輸入期間被截取，而不是從已儲存的紀錄中取走。它關閉並隔離舊的網店系統，並以新網站取代。"
+    },
+    {
+      "en": "The company said it became aware of the unauthorised activity on 7 December 2026 and engaged a cyber security specialist. It said affected customers who may have had payment card information compromised were contacted by email and SMS, and it asked them to contact their financial institution as soon as possible.",
+      "zh-hant": "公司表示在 2026年12月7日 發現未經授權的活動，並聘請網絡安全專家。它說可能有付款卡資料受損的受影響客戶已收到電郵及短訊通知，並請他們盡快聯絡其金融機構。"
+    },
+    {
+      "en": "The company said it would notify and work with the OAIC and the ACSC. It gave a support email, dataprivacy@4wdsupacentre.com.au, and the phone number 1800 840 291, and pointed customers to IDCARE on 1800 595 160.",
+      "zh-hant": "公司表示會通知 OAIC 及 ACSC 並與它們合作。它列出的支援電郵是 dataprivacy@4wdsupacentre.com.au，電話是 1800 840 291，並請客戶聯絡 IDCARE，電話 1800 595 160。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The company said it needs to complete its investigations to know exactly how many customers are affected.",
+      "zh-hant": "公司表示需要完成調查，才能知道確實有多少客戶受影響。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Names, addresses and phone numbers",
+        "zh-hant": "姓名、地址及電話號碼"
+      },
+      "detail": {
+        "en": "The company said some or all of these may have been accessed.",
+        "zh-hant": "公司表示這些資料部分或全部可能被存取。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Payment card information entered on the website",
+        "zh-hant": "在網站輸入的付款卡資料"
+      },
+      "detail": {
+        "en": "The company said payment card information entered on its website may have been accessed. It also said it does not store customer credit card information. Its 10 December update says some customers' payment details may have been captured during checkout.",
+        "zh-hant": "公司表示在其網站輸入的付款卡資料可能被存取。它亦表示公司不會儲存客戶的信用卡資料。它在 12月10日 的更新中說，部分客戶的付款資料可能在結帳過程中被截取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Contact your bank if your card details were exposed",
+        "zh-hant": "如果卡資料外洩，聯絡銀行"
+      },
+      "body": {
+        "en": "4WD Supacentre asked customers whose payment details were accessed to contact their financial institution as soon as possible. Use the number on your card.",
+        "zh-hant": "4WD Supacentre 請付款資料被存取的客戶盡快聯絡其金融機構。請用卡上的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your card statements",
+        "zh-hant": "留意信用卡月結單"
+      },
+      "body": {
+        "en": "Check your statements for payments you do not recognise, and tell your bank straight away if you see one.",
+        "zh-hant": "檢查月結單有沒有你不認得的交易，如有發現，立即通知銀行。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-30",
+      "text": {
+        "en": "Start of the period in which payment details may have been captured, according to the company.",
+        "zh-hant": "據公司所述，付款資料可能被截取的期間由此開始。"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "text": {
+        "en": "The company became aware of the unauthorised activity.",
+        "zh-hant": "公司發現未經授權的活動。"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "text": {
+        "en": "The website was shut down.",
+        "zh-hant": "網站被關閉。"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "ABC News reported the company's statement.",
+        "zh-hant": "ABC News 報道公司的聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared from the 4WD Supacentre announcements of 9 and 10 December 2026 and ABC News of 10 December 2026.",
+        "zh-hant": "草稿根據 4WD Supacentre 2026年12月9日 及 10日 的公告及 ABC News 2026年12月10日 的報道擬備。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Editor review: sources checked. Clarified how the company's two statements about card details fit together: card details may have been captured during checkout, and the company says it does not store card information.",
+        "zh-hant": "編輯審閱：已核對來源。說明公司兩個關於卡資料的說法如何並存：卡資料可能在結帳過程中被截取，而公司表示不會儲存信用卡資料。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "4WD Supacentre",
+      "publisherZh": "4WD Supacentre",
+      "title": "Announcements (Cyber security incident, 9 December 2026; Update, 10 December 2026)",
+      "url": "https://www.4wdsupacentre.com.au/pages/announcements",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "ABC News（澳洲廣播公司）",
+      "title": "Website of outdoor supplies business 4WD Supacentre hacked exposing customer payment details",
+      "url": "https://www.abc.net.au/news/2026-12-10/4wd-supacentre-website-hacked-exposing-customer-payment-details/107483570",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "slug": "nhn-payco-2026",
+  "published": "2026-12-08",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "KR",
+  "country": "KR",
+  "organisation": "NHN Payco",
+  "category": "data-breach",
+  "line": {
+    "en": "personal information of about 5.7 million users and 360,000 merchants",
+    "zh-hant": "約 5.7百萬名用戶及 360,000名商戶的個人資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "id-document",
+    "financial-statement"
+  ],
+  "keep": [
+    "NHN Payco",
+    "Payco",
+    "NHN"
+  ],
+  "title": {
+    "en": "NHN Payco — personal information of about 5.7 million users and 360,000 merchants",
+    "zh-hant": "NHN Payco — 約 5.7百萬名用戶及 360,000名商戶的個人資料"
+  },
+  "summary": {
+    "en": "On 8 December 2026, NHN Payco, which runs a South Korean digital payments and wallet platform, said unauthorised access to its systems affected personal information of about 5.7 million individual users and 360,000 merchant members. CNA, citing Reuters, reported that the company confirmed the incident.",
+    "zh-hant": "2026年12月8日，營運南韓電子支付及電子錢包平台的 NHN Payco 表示，系統遭未經授權存取，影響約 5.7百萬名個人用戶及 360,000名商戶會員的個人資料。CNA 引述路透社報道，公司已確認事件。"
+  },
+  "known": [
+    {
+      "en": "CNA reported that the exposed information included names, mobile phone numbers and bank account numbers, and that some users’ resident registration numbers and identification document images were also affected.",
+      "zh-hant": "CNA 報道，外洩資料包括姓名、手提電話號碼及銀行帳戶號碼，部分用戶的居民登記號碼及身份證明文件影像亦受影響。"
+    },
+    {
+      "en": "The company said login IDs and passwords, payment passwords and card information were not compromised. SBS reported that the company said major personal information was leaked in an encrypted state, and that the keys needed to decrypt it were not compromised.",
+      "zh-hant": "公司表示登入名稱及密碼、付款密碼及卡資料沒有外洩。SBS 報道，公司表示主要個人資料是以加密狀態外洩，解密所需的金鑰沒有外洩。"
+    },
+    {
+      "en": "CNA reported that NHN Payco said it had reported the incident to regulators, including the Personal Information Protection Commission and the Financial Supervisory Service, and was notifying affected users. SBS reported that the company said the breach occurred on 5 December 2026.",
+      "zh-hant": "CNA 報道，NHN Payco 表示已向個人資料保護委員會及金融監督院等監管機構報告，並正通知受影響用戶。SBS 報道，公司表示事故在2026年12月5日 發生。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The reports did not say how many users had resident registration numbers or identification document images exposed.",
+      "zh-hant": "報道沒有說明有多少用戶的居民登記號碼或身份證明文件影像外洩。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, mobile phone numbers and bank account numbers",
+        "zh-hant": "姓名、手提電話號碼及銀行帳戶號碼"
+      },
+      "detail": {
+        "en": "The company statement, as reported, listed these as exposed.",
+        "zh-hant": "據報道，公司聲明把這些列為外洩資料。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Some resident registration numbers and ID document images",
+        "zh-hant": "部分居民登記號碼及身份證明文件影像"
+      },
+      "detail": {
+        "en": "CNA reported that some users were affected in this way.",
+        "zh-hant": "CNA 報道部分用戶的這些資料受影響。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Login and payment passwords, and card information",
+        "zh-hant": "登入及付款密碼，以及卡資料"
+      },
+      "detail": {
+        "en": "The company said these were not compromised.",
+        "zh-hant": "公司表示這些資料沒有外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your booking, membership or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的預訂、會員或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, phone number or bank details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、電話號碼或銀行資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact Payco yourself",
+        "zh-hant": "自己聯絡 Payco"
+      },
+      "body": {
+        "en": "Open the Payco app or type its website address yourself, or call a number you look up yourself.",
+        "zh-hant": "自己開啟 Payco 應用程式或輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your bank account and do not share ID details",
+        "zh-hant": "留意銀行帳戶，不要提供身份證明資料"
+      },
+      "body": {
+        "en": "Check your bank account for payments you do not recognise. Do not send identity document images because of an unexpected message. If money moved, call your bank on the number on your card.",
+        "zh-hant": "查看銀行帳戶有沒有你不認得的交易。不要因為突然收到的訊息而傳送身份證明文件影像。如果金錢已轉出，請用卡上的號碼致電銀行。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-05",
+      "text": {
+        "en": "SBS reported that the company said the breach occurred on this day.",
+        "zh-hant": "SBS 報道，公司表示事故在這天發生。"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "text": {
+        "en": "NHN Payco announced the breach.",
+        "zh-hant": "NHN Payco 公布事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared from CNA/Reuters and SBS reports of the NHN Payco statement on 8 December 2026.",
+        "zh-hant": "草稿根據 CNA／路透社及 SBS 對 NHN Payco 2026年12月8日 聲明的報道擬備。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Editor review: sources checked. The figures follow the CNA article body: about 5.7 million users and 360,000 merchants, not the headline's 6 million. No content changes.",
+        "zh-hant": "編輯審閱：已核對來源。數字採用 CNA 內文的約 5.7百萬名用戶及 360,000 名商戶，而非標題的 6百萬。內容沒有更改。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "CNA (Reuters)",
+      "publisherZh": "亞洲新聞台（路透社）",
+      "title": "South Korea’s NHN Payco says data breach exposed personal information of about 6 million users",
+      "url": "https://www.channelnewsasia.com/business/south-korea-nhn-payco-data-breach-6627271",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "SBS News (South Korea)",
+      "publisherZh": "SBS News（南韓）",
+      "title": "NHN Payco Suffers Data Breach Affecting 5.7 Million Personal Accounts Including Bank and Resident Registration Numbers",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008882830",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "city": "Seoul",
+  "organisationZh": "NHN Payco"
+}

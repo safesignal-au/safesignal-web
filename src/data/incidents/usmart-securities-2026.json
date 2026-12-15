@@ -1,0 +1,213 @@
+{
+  "slug": "usmart-securities-2026",
+  "published": "2026-12-10",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "uSmart Securities",
+  "category": "data-breach",
+  "line": {
+    "en": "some clients' names and contact details leaked",
+    "zh-hant": "部分客戶的姓名及聯絡資料外洩"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "email"
+  ],
+  "keep": [
+    "uSmart Securities",
+    "uSMART",
+    "etnet",
+    "PCPD"
+  ],
+  "title": {
+    "en": "uSmart Securities — some clients' names and contact details leaked",
+    "zh-hant": "盈立證券 — 部分客戶的姓名及聯絡資料外洩"
+  },
+  "summary": {
+    "en": "On 10 December 2026, the Hong Kong Economic Journal reported that uSmart Securities had emailed clients to say that a personal data security incident on 3 December may have affected some users' personal data. The firm confirmed to the newspaper that some clients' names, contact phone numbers and email addresses had been leaked.",
+    "zh-hant": "2026年12月10日，《信報》報道，盈立證券（uSmart Securities，uSMART）曾向客戶發電郵，表示公司在 12月3日 發生一宗個人資料安全事件，部分用戶的個人資料可能受到影響。該公司向《信報》確認，部分客戶的姓名、聯絡電話及電郵地址被洩漏。"
+  },
+  "known": [
+    {
+      "en": "The firm said that, after investigation, clients' bank details, trading account passwords and transaction records had not been leaked. The Hong Kong Economic Journal said the firm did not disclose how many users were affected.",
+      "zh-hant": "公司表示經調查後，客戶的銀行資料、交易帳戶密碼及交易記錄並未外洩。《信報》說公司沒有透露受影響用戶的規模。"
+    },
+    {
+      "en": "TVB News and etnet report that the Privacy Commissioner for Personal Data received the notification on 4 December 2026, and that preliminary information suggested the personal data of more than 31,000 people may be involved, including names, email addresses and phone numbers. TVB News reports that the firm said clients' funds and investments in their accounts were not affected.",
+      "zh-hant": "無綫新聞及 etnet（經濟通）報道，個人資料私隱專員公署（PCPD）在 2026年12月4日 接獲通報，初步調查顯示可能涉及逾 31,000 人的個人資料，包括姓名、電郵地址及電話號碼。無綫新聞報道，公司表示帳戶內的資金及投資未受影響。"
+    },
+    {
+      "en": "The firm said it had notified affected clients and reminded them to be alert to scams.",
+      "zh-hant": "公司表示已通知受影響客戶，並提醒他們提高警覺，慎防詐騙。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The firm has not published its own figure for the number of people affected.",
+      "zh-hant": "公司沒有公布自己的受影響人數。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, phone numbers and email addresses",
+        "zh-hant": "姓名、電話號碼及電郵地址"
+      },
+      "detail": {
+        "en": "The firm confirmed these details of some clients had been leaked.",
+        "zh-hant": "公司確認部分客戶的這些資料被洩漏。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Bank details, passwords and transaction records",
+        "zh-hant": "銀行資料、密碼及交易記錄"
+      },
+      "detail": {
+        "en": "The firm said these had not been leaked.",
+        "zh-hant": "公司表示這些資料並未外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, order or booking has not proved who they are. Hong Kong Police warn that scammers use leaked purchase details to sound convincing.",
+        "zh-hant": "知道你姓名、訂單或預訂的來電者，並未證明自己是誰。香港警方提醒，騙徒會利用外洩的購物資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "text": {
+        "en": "The personal data security incident occurred, according to the firm's email as reported by the Hong Kong Economic Journal.",
+        "zh-hant": "據《信報》報道的公司電郵，個人資料安全事件在這天發生。"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "text": {
+        "en": "The Privacy Commissioner received the notification, according to TVB News and etnet.",
+        "zh-hant": "據無綫新聞及經濟通報道，私隱專員公署接獲通報。"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "The Hong Kong Economic Journal reported the firm's confirmation.",
+        "zh-hant": "《信報》報道公司的確認。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared from Hong Kong Economic Journal, TVB News and etnet reports, 10 and 11 December 2026.",
+        "zh-hant": "草稿根據《信報》、無綫新聞及經濟通 2026年12月10日 及 11日 的報道擬備。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Editor review: sources checked (HKEJ, TVB News and etnet load and support the entry). Chinese title now uses the Chinese name.",
+        "zh-hant": "編輯審閱：已核對來源（《信報》、無綫新聞及經濟通均可開啟，並支持本頁內容）。中文標題改用「盈立證券」。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Hong Kong Economic Journal",
+      "publisherZh": "《信報》",
+      "title": "盈立證券部分客戶姓名及聯絡資料等遭洩漏",
+      "url": "https://www.hkej.com/instantnews/hongkong/article/4589763/%E7%9B%88%E7%AB%8B%E8%AD%89%E5%88%B8%E9%83%A8%E5%88%86%E5%AE%A2%E6%88%B6%E5%A7",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "TVB News",
+      "publisherZh": "無綫新聞",
+      "title": "盈立證券資料外洩涉姓名電話等　私隱署：或涉及逾3.1萬人個人資料",
+      "url": "https://news.tvb.com/tc/1211205-%E7%9B%88%E7%AB%8B%E8%AD%89%E5%88%B8%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E6%B6%89%E5%A7%93%E5%90%8D%E9%9B%BB%E8%A9%B1%E7%AD%89%E3%80%80%E7%A7%81%E9%9A%B1%E7%BD%B2%EF%BC%9A%E6%88%96%E6%B6%89%E5%8F%8A%E9%80%BE3-1%E8%90%AC%E4%BA%BA%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "etnet",
+      "publisherZh": "經濟通",
+      "title": "盈立證券應用程式資料外洩，涉逾3.1萬人姓名及電話號碼等",
+      "url": "https://www.etnet.com.hk/www/tc/news/news-article.php?category=hongkongaffairs&newsid=420181",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "organisationZh": "盈立證券"
+}

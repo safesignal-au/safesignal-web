@@ -2,7 +2,7 @@
   "slug": "genea-2025",
   "published": "2025-02-01",
   "updated": "2026-12-14",
-  "tag": "officially-confirmed",
+  "tag": "media-reported",
   "risk": "high",
   "region": "AU",
   "country": "AU",
@@ -178,6 +178,13 @@
       "text": {
         "en": "Page published from ABC News and CHOICE. Patient stories and a count of people who contacted a law firm are left out. Genea has not published a total.",
         "zh-hant": "本頁根據 ABC News 及 CHOICE 刊登。病人的個人故事，以及聯絡律師行的人數，都沒有寫入。Genea 沒有公布總數。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
       }
     }
   ],

@@ -1,0 +1,195 @@
+{
+  "slug": "queensland-department-of-justice-2026",
+  "published": "2026-12-10",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Brisbane",
+  "organisation": "Queensland Department of Justice",
+  "category": "data-breach",
+  "line": {
+    "en": "11,300 documents accessed in a phishing incident",
+    "zh-hant": "釣魚事件中有 11,300 份文件被存取"
+  },
+  "dataTypes": [
+    "name-address"
+  ],
+  "keep": [
+    "Queensland Department of Justice",
+    "ABC News",
+    "Steve Minnikin"
+  ],
+  "title": {
+    "en": "Queensland Department of Justice — 11,300 documents accessed in a phishing incident",
+    "zh-hant": "昆士蘭司法部 — 釣魚事件中有 11,300 份文件被存取"
+  },
+  "summary": {
+    "en": "On 10 December 2026, Queensland's Open Data Minister, Steve Minnikin, said a phishing incident had affected the Queensland Department of Justice. ABC News reported on 12 December 2026 that he said 11,300 documents were accessed on 9 December. He said at least 12 of the documents reviewed so far held confidential personal information.",
+    "zh-hant": "2026年12月10日，昆士蘭開放數據部長 Steve Minnikin 表示，一宗釣魚事件影響了昆士蘭司法部（Queensland Department of Justice）。ABC News 在 2026年12月12日 報道，他說 12月9日 有 11,300 份文件被存取。他說到目前為止已審閱的文件中，最少有 12 份載有機密個人資料。"
+  },
+  "known": [
+    {
+      "en": "ABC News reports that the minister said 11,300 documents were accessed, and that at least 12 of those reviewed so far held confidential personal information.",
+      "zh-hant": "ABC News 報道，部長表示有 11,300 份文件被存取，而已審閱的文件中最少有 12 份載有機密個人資料。"
+    },
+    {
+      "en": "The Queensland Government's cyber response page, updated on 14 December 2026, said the department continues to investigate a phishing incident which occurred on 9 December. It said a review found a number of duplicate documents, which are being cross-checked, and that a further update will follow.",
+      "zh-hant": "昆士蘭政府的網絡事故應對頁面在 2026年12月14日 更新，表示部門繼續調查 12月9日 發生的釣魚事件。它說審閱發現若干重複文件，正在交叉核對，其後會再作更新。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The final number of people affected is not yet known, because duplicate documents are still being checked.",
+      "zh-hant": "由於重複文件仍在核對，受影響人數的最終數字尚未知道。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Department documents, some with confidential information",
+        "zh-hant": "部門文件，部分載有機密資料"
+      },
+      "detail": {
+        "en": "The minister said 11,300 documents were accessed. He said at least 12 of the documents reviewed so far held confidential personal information.",
+        "zh-hant": "部長表示有 11,300 份文件被存取。他說已審閱的文件中最少有 12 份載有機密個人資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-09",
+      "text": {
+        "en": "The phishing incident occurred.",
+        "zh-hant": "釣魚事件發生。"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "The minister published a statement saying a phishing incident had affected the department.",
+        "zh-hant": "部長發表聲明，表示部門發生一宗釣魚事件。"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "text": {
+        "en": "ABC News reported the minister's figures.",
+        "zh-hant": "ABC News 報道部長公布的數字。"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "The Queensland Government said duplicate documents were being cross-checked.",
+        "zh-hant": "昆士蘭政府表示正在交叉核對重複文件。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared from ABC News of 12 December 2026 and the Queensland Government cyber response page updated 14 December 2026.",
+        "zh-hant": "草稿根據 ABC News 2026年12月12日 的報道及昆士蘭政府 2026年12月14日 更新的網絡事故應對頁面擬備。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Editor review: sources checked. The published date of 10 December 2026 matches the minister's first statement that day. Added that statement as a source. Chinese title now uses the Chinese name.",
+        "zh-hant": "編輯審閱：已核對來源。刊登日期 2026年12月10日 與部長當日的首份聲明相符。加入該聲明作為來源。中文標題改用「昆士蘭司法部」。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Queensland Government",
+      "publisherZh": "昆士蘭政府",
+      "title": "Cyber response - Department of Customer Services, Open Data and Small and Family Business",
+      "url": "https://www.cdsb.qld.gov.au/news/cyber-response",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Queensland Government ministerial media statement",
+      "publisherZh": "昆士蘭政府部長新聞稿",
+      "title": "Statement from the Minister for Customer Services and Open Data regarding cyber incident (10 December 2026)",
+      "url": "https://statements.qld.gov.au/statements/106626",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "ABC News（澳洲廣播公司）",
+      "title": "Victims, witnesses confidential information accessed in justice department cyber incident",
+      "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "organisationZh": "昆士蘭司法部"
+}

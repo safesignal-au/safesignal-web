@@ -2,7 +2,7 @@
   "slug": "att-2024",
   "published": "2024-07-12",
   "updated": "2026-12-15",
-  "tag": "officially-confirmed",
+  "tag": "media-reported",
   "risk": "high",
   "region": "US",
   "country": "US",
@@ -135,6 +135,13 @@
       "text": {
         "en": "Page published on 15 December 2026.",
         "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
       }
     }
   ],

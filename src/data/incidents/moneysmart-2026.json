@@ -2,7 +2,7 @@
   "slug": "moneysmart-2026",
   "published": "2026-11-03",
   "updated": "2026-12-15",
-  "tag": "officially-confirmed",
+  "tag": "media-reported",
   "risk": "high",
   "region": "HK",
   "country": "HK",
@@ -38,8 +38,8 @@
   ],
   "unknown": [
     {
-      "en": "A figure of about 305,000 Hong Kong records, attributed to the PCPD, appears in secondary reporting. It is not used here because this page did not read the PCPD statement.",
-      "zh-hant": "二手報道中有一個歸於PCPD的數字，約 305,000 項香港紀錄。由於本頁沒有讀到公署聲明，這裡不使用該數字。"
+      "en": "A figure of about 305,000 Hong Kong records, attributed to the PCPD, appears in secondary reporting. MoneySmart has not given a figure.",
+      "zh-hant": "二手報道中有一個歸於PCPD的數字，約 305,000 項香港紀錄。MoneySmart 沒有提供數字。"
     }
   ],
   "exposure": [
@@ -130,6 +130,20 @@
       "text": {
         "en": "Page published on 15 December 2026.",
         "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Removed an internal note.",
+        "zh-hant": "刪除內部備註。"
       }
     }
   ],

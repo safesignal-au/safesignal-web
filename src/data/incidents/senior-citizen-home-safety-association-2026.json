@@ -1,0 +1,190 @@
+{
+  "slug": "senior-citizen-home-safety-association-2026",
+  "published": "2026-12-08",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Senior Citizen Home Safety Association",
+  "category": "data-breach",
+  "line": {
+    "en": "data of about 40,000 EasyHome app users",
+    "zh-hant": "約 40,000 名管家易應用程式用戶的資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "EasyHome",
+    "RTHK",
+    "PCPD"
+  ],
+  "title": {
+    "en": "Senior Citizen Home Safety Association — data of about 40,000 EasyHome app users",
+    "zh-hant": "長者安居協會 — 約 40,000 名管家易應用程式用戶的資料"
+  },
+  "summary": {
+    "en": "On 8 December 2026, the Senior Citizen Home Safety Association said that on the evening of 7 December it found a cyber security incident in which an unauthorised third party used staff accounts to access personal data in its EasyHome system. Its preliminary investigation found that the incident involved the personal data of about 40,000 EasyHome app account holders and service users, including names, genders, addresses, email addresses and phone numbers.",
+    "zh-hant": "2026年12月8日，長者安居協會表示，在 12月7日 晚上發現一宗網絡安全事件，涉及未經授權的第三方使用員工帳戶，以存取「一線通管家易」（EasyHome）系統內的個人資料。初步調查發現，事件涉及約 40,000 名管家易應用程式帳戶持有人及服務使用者的個人資料，包括姓名、性別、地址、電郵及電話號碼。"
+  },
+  "known": [
+    {
+      "en": "The association said the data did not include identity document numbers. It said the personal data of about 1,000 of its contract staff may also be involved.",
+      "zh-hant": "協會表示，資料不涉及身份證明文件號碼。它說事件亦可能涉及約 1,000 名協會合約員工的個人資料。"
+    },
+    {
+      "en": "The association said it restricted access to the EasyHome system, is monitoring access and is carrying out a full security assessment. It notified the Privacy Commissioner for Personal Data and reported to the Police, and said it would notify affected people as soon as possible. It gave 2338 8312 as a number for enquiries.",
+      "zh-hant": "協會表示已限制管家易系統的存取權限，正監控系統的存取狀態，並進行全面安全評估。它已通報私隱專員公署（PCPD）及向警方報案，並說會盡快通知受影響人士。它列出的查詢電話是 2338 8312。"
+    },
+    {
+      "en": "The association asked EasyHome users to watch for suspicious calls, emails, text messages or links, and not to give personal data to a third party if contacted by someone claiming to represent the association.",
+      "zh-hant": "協會呼籲管家易用戶留意可疑來電、電郵、短訊或連結；如接獲聲稱代表協會的通訊，切勿向第三方透露個人資料。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The association has not said how many people were affected in total, or whether the data was copied.",
+      "zh-hant": "協會沒有說明合共有多少人受影響，也沒有說明資料是否被複製。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, addresses, email addresses and phone numbers",
+        "zh-hant": "姓名、地址、電郵及電話號碼"
+      },
+      "detail": {
+        "en": "The association listed these for about 40,000 app account holders and service users.",
+        "zh-hant": "協會就約 40,000 名應用程式帳戶持有人及服務使用者列出這些資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Identity document numbers",
+        "zh-hant": "身份證明文件號碼"
+      },
+      "detail": {
+        "en": "The association said the data did not include identity document numbers.",
+        "zh-hant": "協會表示資料不涉及身份證明文件號碼。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, order or booking has not proved who they are. Hong Kong Police warn that scammers use leaked purchase details to sound convincing.",
+        "zh-hant": "知道你姓名、訂單或預訂的來電者，並未證明自己是誰。香港警方提醒，騙徒會利用外洩的購物資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-07",
+      "text": {
+        "en": "The association found the incident in the evening.",
+        "zh-hant": "協會在晚上發現事件。"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "text": {
+        "en": "The association announced the incident.",
+        "zh-hant": "協會公布事件。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared from the Senior Citizen Home Safety Association statement of 8 December 2026 and RTHK.",
+        "zh-hant": "草稿根據長者安居協會 2026年12月8日 的聲明及 RTHK 擬備。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Editor review: sources checked. No content changes.",
+        "zh-hant": "編輯審閱：已核對來源。內容沒有更改。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Senior Citizen Home Safety Association",
+      "publisherZh": "長者安居協會",
+      "title": "長者安居協會公布一宗網絡安全事件",
+      "url": "https://www.schsa.org.hk/tc/about-us/latest-news/20261208",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "Elderly services group data breach hits 41,000",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1880789-20261208.htm",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "organisationZh": "長者安居協會"
+}

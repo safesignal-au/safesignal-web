@@ -2,7 +2,7 @@
   "slug": "dp-world-2023",
   "published": "2023-11-10",
   "updated": "2026-12-14",
-  "tag": "officially-confirmed",
+  "tag": "media-reported",
   "risk": "medium",
   "region": "AU",
   "country": "AU",
@@ -164,6 +164,13 @@
       "text": {
         "en": "Page published from ABC News and Reuters. Personal information stays not reported because the company said it was still checking.",
         "zh-hant": "本頁根據 ABC News 及 Reuters 刊登。個人資料維持為未見報道，因為該公司說它仍在檢查。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
       }
     }
   ],
