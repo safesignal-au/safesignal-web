@@ -771,7 +771,6 @@ html.js-map .map-primary[data-view="au"] .bubbles-city { display: block; }
 .bubble { fill: #0e7490; stroke: #cffafe; stroke-width: 2; vector-effect: non-scaling-stroke; }
 .bubble-count {
   fill: #f8fafc;
-  font-size: 0.95rem;
   font-weight: 700;
   text-anchor: middle;
   dominant-baseline: central;

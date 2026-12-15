@@ -108,7 +108,7 @@
     },
     "mapTitle": "Incident map",
     "mapNote": "Each bubble is a count of listed incidents for that country or city. A city is where the organisation is based, or where the incident happened. It is not where affected people live.",
-    "mapCredit": "Map outline: Natural Earth 1:50m, public domain."
+    "mapCredit": "Map outline: Natural Earth, public domain. Web Mercator."
   },
   "feed": {
     "all": "All",

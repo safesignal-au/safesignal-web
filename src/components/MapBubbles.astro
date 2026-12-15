@@ -10,6 +10,7 @@ interface Bubble {
   y: number;
   r: number;
   hit: number;
+  fontSize: number;
 }
 interface Props {
   lang: Lang;
@@ -44,7 +45,7 @@ function label(bubble: Bubble): string {
           <title>{name}</title>
           <circle class="bubble-hit" cx={bubble.x} cy={bubble.y} r={bubble.hit}></circle>
           <circle class="bubble" cx={bubble.x} cy={bubble.y} r={bubble.r}></circle>
-          <text class="bubble-count" x={bubble.x} y={bubble.y}>
+          <text class="bubble-count" x={bubble.x} y={bubble.y} font-size={bubble.fontSize}>
             {bubble.count}
           </text>
         </a>
