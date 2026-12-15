@@ -1,0 +1,157 @@
+{
+  "slug": "coles-group-2026",
+  "published": "2026-11-16",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Coles",
+  "organisationZh": "Coles",
+  "aliases": [
+    "Coles Group"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "cyber security incident under investigation, no evidence yet that data was compromised",
+    "zh-hant": "網絡安全事故調查中，暫未發現資料被入侵的證據"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Coles",
+    "Coles Group",
+    "Liquorland",
+    "ABC News",
+    "Flybuys"
+  ],
+  "title": {
+    "en": "Coles — cyber security incident under investigation, no evidence yet that data was compromised",
+    "zh-hant": "Coles — 網絡安全事故調查中，暫未發現資料被入侵的證據"
+  },
+  "summary": {
+    "en": "On 16 November 2026, Coles Group said it was investigating a cyber security incident. It said that, based on its investigation to date, it had not identified any evidence that customer, team or supplier data had been compromised or removed from Coles' systems.",
+    "zh-hant": "2026年11月16日，Coles Group 表示正調查一宗網絡安全事故。公司表示，根據目前的調查，沒有發現任何證據顯示客戶、員工或供應商的資料已被入侵或從 Coles 的系統移走。"
+  },
+  "known": [
+    {
+      "en": "Coles said it was working with the Australian Cyber Security Centre and global cyber security experts to contain and secure its IT environment, and that stores and online shopping continued as normal. It advised people to stay alert to suspicious links and scam activity.",
+      "zh-hant": "Coles 表示正與澳洲網絡安全中心及環球網絡安全專家合作，控制並保護其資訊科技環境，而門市及網上購物照常運作。公司提醒大家提防可疑連結及詐騙活動。"
+    },
+    {
+      "en": "ABC News reports that Coles said it was looking into a small number of customers experiencing issues with Liquorland click-and-collect, and that it saw no indication of an impact on Flybuys accounts.",
+      "zh-hant": "ABC News 報道，Coles 表示正調查少數客戶使用 Liquorland 網上訂購店取貨時遇到的問題，並表示沒有跡象顯示 Flybuys 帳戶受影響。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Coles has not said how the incident happened or what systems were involved. Its statement on the page read was current as at 16 November 2026.",
+      "zh-hant": "Coles 沒有說明事故是怎樣發生的，或涉及哪些系統。所讀頁面上的聲明截至 2026年11月16日。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Customer, team and supplier data",
+        "zh-hant": "客戶、員工及供應商資料"
+      },
+      "detail": {
+        "en": "Coles said it had not identified evidence that this data was compromised or removed. The investigation was continuing.",
+        "zh-hant": "Coles 表示沒有發現證據顯示這些資料被入侵或移走。調查仍在進行。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-16",
+      "text": {
+        "en": "Coles told the ASX and customers it was investigating a cyber security incident.",
+        "zh-hant": "Coles 向 ASX 及客戶表示正調查一宗網絡安全事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Coles Group",
+      "publisherZh": "Coles Group（澳洲連鎖超市集團）",
+      "title": "Updates from Coles Group",
+      "url": "https://www.colesgroup.com.au/updates",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司的新聞",
+      "title": "Supermarket group Coles investigates cybersecurity incident but provides little detail",
+      "url": "https://www.abc.net.au/news/2026-11-16/coles-investigates-cybersecurity-breach-but-little-detail/107390824",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

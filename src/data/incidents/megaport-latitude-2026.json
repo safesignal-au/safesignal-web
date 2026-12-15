@@ -1,0 +1,185 @@
+{
+  "slug": "megaport-latitude-2026",
+  "published": "2026-12-09",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Brisbane",
+  "organisation": "Megaport",
+  "organisationZh": "Megaport",
+  "aliases": [],
+  "category": "network-intrusion",
+  "line": {
+    "en": "Latitude.sh cloud platform accessed, limited customer information in a back-office database",
+    "zh-hant": "Latitude.sh 雲端平台被存取，後台資料庫內有限的客戶資料被存取"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Megaport",
+    "Latitude.sh",
+    "ASX",
+    "ACSC",
+    "BleepingComputer"
+  ],
+  "title": {
+    "en": "Megaport — Latitude.sh cloud platform accessed, limited customer information in a back-office database",
+    "zh-hant": "Megaport — Latitude.sh 雲端平台被存取，後台資料庫內有限的客戶資料被存取"
+  },
+  "summary": {
+    "en": "On 9 December 2026, Megaport told the ASX it was investigating a cyber security incident involving infrastructure in its Latitude.sh compute environment. It said a back-office database containing limited customer information appeared to have been accessed.",
+    "zh-hant": "2026年12月9日，Megaport 向 ASX 表示，正調查一宗涉及其 Latitude.sh 運算環境基礎設施的網絡安全事故。公司表示，一個載有有限客戶資料的後台資料庫似乎曾被存取。"
+  },
+  "known": [
+    {
+      "en": "Megaport said that, from logs for about 13,000 of its more than 16,000 customer servers, 20 physical servers had been accessed, of which five had been compromised. It said customers known to be impacted had been told, and that analysis of the remaining servers was continuing.",
+      "zh-hant": "Megaport 表示，在分析其逾 16,000 部客戶伺服器中約 13,000 部的日誌後，發現 20 部實體伺服器曾被存取，其中 5 部已被入侵。公司表示已通知已知受影響的客戶，其餘伺服器的分析仍在進行。"
+    },
+    {
+      "en": "It said the Megaport network runs on separate systems and was not affected, and that it had notified the Australian Cyber Security Centre (ACSC). As a precaution it reset authentication keys and credentials and temporarily restricted customer access to the Latitude.sh API and control plane.",
+      "zh-hant": "公司表示 Megaport 網絡在獨立系統上運行，沒有受影響，並已通知澳洲網絡安全中心（ACSC）。作為預防措施，它重設了驗證金鑰及憑證，並暫時限制客戶存取 Latitude.sh 的 API 及控制平面。"
+    },
+    {
+      "en": "Reuters, via CNA, and BleepingComputer report the same findings and say Latitude.sh was restoring its systems carefully and systematically.",
+      "zh-hant": "路透社（經 CNA）及 BleepingComputer 報道相同的調查結果，並指 Latitude.sh 正小心、有系統地恢復其系統。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Megaport has not said what customer information was in the database or how the attackers got in.",
+      "zh-hant": "Megaport 沒有說明資料庫內有哪些客戶資料，亦沒有說明攻擊者如何進入。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Limited customer information in a back-office database",
+        "zh-hant": "後台資料庫內有限的客戶資料"
+      },
+      "detail": {
+        "en": "Megaport said this database appeared to have been accessed. It did not list the types of information.",
+        "zh-hant": "Megaport 表示這個資料庫似乎曾被存取，但沒有列出資料類別。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "The Megaport network",
+        "zh-hant": "Megaport 網絡"
+      },
+      "detail": {
+        "en": "Megaport said its core network runs on separate systems and was not impacted.",
+        "zh-hant": "Megaport 表示其核心網絡在獨立系統上運行，沒有受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "text": {
+        "en": "Megaport asked for a trading halt.",
+        "zh-hant": "Megaport 要求停牌。"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "text": {
+        "en": "Megaport announced the incident to the ASX and lifted the halt.",
+        "zh-hant": "Megaport 向 ASX 公布事故並結束停牌。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Megaport (ASX announcement)",
+      "publisherZh": "Megaport（ASX 公告）",
+      "title": "Cyber Security Incident",
+      "url": "https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "CNA (Reuters)",
+      "publisherZh": "CNA（路透社）",
+      "title": "Australia's Megaport says 5 of 20 servers compromised in cybersecurity incident",
+      "url": "https://www.channelnewsasia.com/business/australias-megaport-says-5-20-servers-compromised-in-cybersecurity-incident-6642131",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "BleepingComputer",
+      "publisherZh": "BleepingComputer",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

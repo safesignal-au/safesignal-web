@@ -1,0 +1,208 @@
+{
+  "slug": "doordash-2026",
+  "published": "2026-12-03",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "US",
+  "country": "US",
+  "city": "San Francisco",
+  "organisation": "DoorDash",
+  "organisationZh": "DoorDash",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "contact details of users accessed in an AI-assisted attack",
+    "zh-hant": "用戶的聯絡資料在一次借助人工智能的攻擊中被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "DoorDash",
+    "BleepingComputer",
+    "Information Age",
+    "Have I Been Pwned",
+    "Dashers",
+    "274 million",
+    "273.9 million"
+  ],
+  "title": {
+    "en": "DoorDash — contact details of users accessed in an AI-assisted attack",
+    "zh-hant": "DoorDash — 用戶的聯絡資料在一次借助人工智能的攻擊中被存取"
+  },
+  "summary": {
+    "en": "On 3 December 2026, DoorDash published a notice saying that in November it discovered unauthorised actors had used AI tools to gain access to information about its users. It said the vast majority of the information affected was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations.",
+    "zh-hant": "2026年12月3日，DoorDash 發布公告，表示在 11 月發現有未經授權的人借助人工智能工具，取得其用戶的資料。它表示受影響的資料絕大部分是聯絡資料，例如姓名、電郵地址、電話號碼，以及送貨地址或交付地點。"
+  },
+  "known": [
+    {
+      "en": "DoorDash said it shut down the unauthorised access, launched an investigation and patched the affected systems. It said no full bank account information, payment card information or passwords were accessed, and that it had no evidence the information had been used to harm affected individuals.",
+      "zh-hant": "DoorDash 表示已截停未經授權的存取、展開調查，並修補受影響的系統。它表示沒有完整的銀行帳戶資料、付款卡資料或密碼被存取，亦沒有證據顯示有關資料已被用來損害受影響人士。"
+    },
+    {
+      "en": "BleepingComputer reports that DoorDash's investigation found the attackers probed its systems for vulnerabilities between 22 October and 25 November 2026. It also reports that, for a small subset of delivery drivers known as Dashers, the exposed information may include the number of deliveries completed or assigned, the date of their first delivery and certain referral bonus amounts.",
+      "zh-hant": "BleepingComputer 報道，DoorDash 的調查發現，攻擊者在 2026年10月22日 至 11月25日 期間探測其系統的漏洞。報道又指，對一小部分稱為 Dashers 的送貨員而言，外洩資料可能包括已完成或獲分派的送貨次數、首次送貨日期，以及某些推薦獎金金額。"
+    },
+    {
+      "en": "Information Age reports that Australian users were among those affected and that DoorDash would not say how many Australian users were affected. It reports that affected Australians had been directly notified.",
+      "zh-hant": "Information Age 報道，澳洲用戶亦在受影響者之列，而 DoorDash 不願說明有多少澳洲用戶受影響。報道指受影響的澳洲人已獲直接通知。"
+    },
+    {
+      "en": "Have I Been Pwned, a website that lets people check whether their email address appears in known data breaches, lists the breach as DoorDash (2026). It counts 273.9 million affected email addresses, and it added the breach on 7 December 2026. Its description says a collection of 274 million unique email addresses, allegedly obtained in the breach, was given to it. These are Have I Been Pwned's figures. DoorDash has not published a figure for the number of users affected.",
+      "zh-hant": "Have I Been Pwned 是一個讓人查核自己的電郵地址有否出現在已知資料外洩事件的網站，它把這宗外洩列為 DoorDash (2026)。它統計受影響的電郵地址有 273.9 million 個，並於 2026年12月7日 加入這宗外洩。其說明指，一批據稱從這宗外洩取得的 274 million 個不重複電郵地址已提供給它。這些是 Have I Been Pwned 的數字。DoorDash 沒有公布受影響用戶數目。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "DoorDash has not said how many users were affected, or how the attackers first gained access.",
+      "zh-hant": "DoorDash 沒有說明有多少用戶受影響，亦沒有說明攻擊者最初如何取得存取權限。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, email addresses, phone numbers and delivery addresses",
+        "zh-hant": "姓名、電郵地址、電話號碼及送貨地址"
+      },
+      "detail": {
+        "en": "DoorDash said the vast majority of the affected information was contact information.",
+        "zh-hant": "DoorDash 表示受影響的資料絕大部分是聯絡資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Passwords and payment details",
+        "zh-hant": "密碼及付款資料"
+      },
+      "detail": {
+        "en": "DoorDash said no passwords, full bank account information or payment card information were accessed.",
+        "zh-hant": "DoorDash 表示沒有密碼、完整的銀行帳戶資料或付款卡資料被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-25",
+      "text": {
+        "en": "End of the period in which BleepingComputer reports the attackers probed DoorDash's systems.",
+        "zh-hant": "BleepingComputer 報道攻擊者探測 DoorDash 系統的期間至此結束。"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "text": {
+        "en": "DoorDash published its notice about the incident.",
+        "zh-hant": "DoorDash 發布有關事件的公告。"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "text": {
+        "en": "Have I Been Pwned added the breach.",
+        "zh-hant": "Have I Been Pwned 加入這宗外洩。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "DoorDash Help Center",
+      "publisherZh": "DoorDash 客戶支援中心",
+      "title": "What to know about a recent DoorDash security incident",
+      "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "BleepingComputer",
+      "publisherZh": "BleepingComputer",
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Information Age (ACS)",
+      "publisherZh": "Information Age（澳洲電腦學會）",
+      "title": "Australians caught up in DoorDash data breach",
+      "url": "https://ia.acs.org.au/article/2026/australians-caught-up-in-doordash-data-breach.html",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Have I Been Pwned",
+      "publisherZh": "Have I Been Pwned",
+      "title": "DoorDash (2026) data breach",
+      "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

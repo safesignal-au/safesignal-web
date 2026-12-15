@@ -1,0 +1,160 @@
+{
+  "slug": "convoy-financial-services-2026",
+  "published": "2026-11-26",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Convoy Financial Services",
+  "organisationZh": "康宏理財服務",
+  "aliases": [
+    "Convoy",
+    "康宏",
+    "康宏理財"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "back-office system and customer portal suspended after a cyber security incident",
+    "zh-hant": "網絡安全事故後暫停後勤系統及客戶專頁"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [],
+  "title": {
+    "en": "Convoy Financial Services — back-office system and customer portal suspended after a cyber security incident",
+    "zh-hant": "康宏理財服務 — 網絡安全事故後暫停後勤系統及客戶專頁"
+  },
+  "summary": {
+    "en": "On 26 November 2026, HK01 reported that Convoy Financial Services Limited had identified a cyber security incident. It reported that, as a precaution, the company had temporarily suspended access to its back-office system and Client Zone while it continued its investigation and recovery efforts.",
+    "zh-hant": "2026年11月26日，香港01報道，康宏理財服務有限公司發現一宗網絡安全事故。報道指，作為預防措施，公司暫時暫停後勤系統及「客戶專區」的存取，以便繼續調查及恢復工作。"
+  },
+  "known": [
+    {
+      "en": "HK01 reports that Convoy said it had found no evidence that clients' insurance policies or MPF accounts arranged through the company had been affected, and had identified no unauthorised transactions. It said it had reported the incident to the relevant regulatory and law enforcement authorities.",
+      "zh-hant": "香港01報道，康宏表示沒有證據顯示客戶透過該公司安排的保險保單或強積金帳戶受到影響，亦沒有發現任何未經授權的交易。公司表示已向相關監管及執法機構通報事故。"
+    },
+    {
+      "en": "HK01 reports that the PCPD received a data breach notification from the company on 16 November 2026, that the company was still determining the number of people affected and the categories of personal data, and that the PCPD had begun a compliance check.",
+      "zh-hant": "香港01報道，私隱專員公署在 2026年11月16日 接獲該公司的資料外洩事故通報，公司仍在確定受影響人數及個人資料類別，公署已展開循規審查。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Convoy has not said how many people were affected or what personal data was involved.",
+      "zh-hant": "康宏沒有說明有多少人受影響，或涉及哪些個人資料。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Types of personal data",
+        "zh-hant": "個人資料類別"
+      },
+      "detail": {
+        "en": "The number of people affected and the categories of personal data were still being determined, according to the PCPD as reported by HK01.",
+        "zh-hant": "據香港01報道，私隱專員公署表示受影響人數及個人資料類別仍在確定中。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "報告詐騙接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. If in doubt, call the Hong Kong Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-16",
+      "text": {
+        "en": "The PCPD received the company's data breach notification, according to HK01.",
+        "zh-hant": "據香港01報道，私隱專員公署接獲公司的資料外洩事故通報。"
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "text": {
+        "en": "Media reported the company's notice of the incident.",
+        "zh-hant": "傳媒報道公司就事故發出的通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "HK01",
+      "publisherZh": "香港01",
+      "title": "康宏理財通報網絡安全事故 暫停客戶專頁服務 私隱署展循規審查",
+      "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60415525/%E5%BA%B7%E5%AE%8F%E7%90%86%E8%B2%A1%E9%80%9A%E5%A0%B1%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%E4%BA%8B%E6%95%85-%E6%9A%AB%E5%81%9C%E5%AE%A2%E6%88%B6%E5%B0%88%E9%A0%81%E6%9C%8D%E5%8B%99-%E7%A7%81%E9%9A%B1%E7%BD%B2%E5%B1%95%E5%BE%AA%E8%A6%8F%E5%AF%A9%E6%9F%A5",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Sing Tao Headline",
+      "publisherZh": "《星島頭條》",
+      "title": "康宏理財稱發現網絡安全事故 已暫停客戶專頁服務 私隱公署：按機制展開循規審查",
+      "url": "https://www.stheadline.com/society/3641520/%E5%BA%B7%E5%AE%8F%E7%90%86%E8%B2%A1%E7%A8%B1%E7%99%BC%E7%8F%BE%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%E4%BA%8B%E6%95%85-%E5%B7%B2%E6%9A%AB%E5%81%9C%E5%AE%A2%E6%88%B6%E5%B0%88%E9%A0%81%E6%9C%8D%E5%8B%99-%E7%A7%81%E9%9A%B1%E5%85%AC%E7%BD%B2%E6%8C%89%E6%A9%9F%E5%88%B6%E5%B1%95%E9%96%8B%E5%BE%AA%E8%A6%8F%E5%AF%A9%E6%9F%A5",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

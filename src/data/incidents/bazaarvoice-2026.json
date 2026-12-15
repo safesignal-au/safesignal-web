@@ -1,0 +1,203 @@
+{
+  "slug": "bazaarvoice-2026",
+  "published": "2026-12-12",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "US",
+  "country": "US",
+  "city": "Austin",
+  "organisation": "Bazaarvoice",
+  "organisationZh": "Bazaarvoice",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "consumer order data copied from a cloud environment, with Australian and New Zealand retailers among those affected",
+    "zh-hant": "消費者訂單資料從雲端環境被複製，澳洲及紐西蘭零售商亦受影響"
+  },
+  "dataTypes": [
+    "name-address",
+    "email"
+  ],
+  "keep": [
+    "Bazaarvoice",
+    "Miele",
+    "Designer Appliances",
+    "Appliance Retailer"
+  ],
+  "title": {
+    "en": "Bazaarvoice — consumer order data copied from a cloud environment, with Australian and New Zealand retailers among those affected",
+    "zh-hant": "Bazaarvoice — 消費者訂單資料從雲端環境被複製，澳洲及紐西蘭零售商亦受影響"
+  },
+  "summary": {
+    "en": "Bazaarvoice, a provider of customer ratings and reviews, said an unauthorised party used a third party's compromised integration access to enter a single Bazaarvoice cloud environment and copied data from it. It said the access and copying happened between 15 and 22 October 2026, and that it became aware of the activity on 24 November 2026.",
+    "zh-hant": "提供顧客評分及評論服務的 Bazaarvoice 表示，有未經授權人士利用第三方被入侵的整合存取權限，進入 Bazaarvoice 的一個雲端環境，並從中複製資料。公司表示，存取及複製發生在 2026年10月15日 至 22日 之間，公司在 2026年11月24日 得知有關活動。"
+  },
+  "known": [
+    {
+      "en": "Bazaarvoice said most of its clients were not impacted. For those who were, it said the information copied varied by client and in some cases included consumer names, email addresses, IP addresses, city-level location, online purchase order numbers and order values. It said the data did not include passwords, government ID numbers or payment information.",
+      "zh-hant": "Bazaarvoice 表示，大部分客戶沒有受影響。受影響的客戶方面，公司表示被複製的資料因客戶而異，部分情況包括消費者姓名、電郵地址、IP 地址、城市級別的位置、網上訂單編號及訂單金額。公司表示資料不包括密碼、政府身份證明號碼或付款資料。"
+    },
+    {
+      "en": "Bazaarvoice said that on 9 December 2026 the unauthorised party published data it claims to have taken from the affected environment. It said it had seen no evidence that any additional data had been released.",
+      "zh-hant": "Bazaarvoice 表示，2026年12月9日，該未經授權人士發布其聲稱從受影響環境取得的資料。公司表示沒有發現任何其他資料被發布的證據。"
+    },
+    {
+      "en": "Appliance Retailer reported on 15 December 2026 that Miele customers and retailers in Australia and New Zealand had been affected. It quotes Miele as saying the affected customer information included email addresses, order amounts, state location where provided, and IP addresses, and that Miele was notifying affected customers.",
+      "zh-hant": "Appliance Retailer 在 2026年12月15日 報道，澳洲及紐西蘭的 Miele 顧客及零售商受到影響。報道引述 Miele 表示，受影響的顧客資料包括電郵地址、訂單金額、有提供的州份位置及 IP 地址，而 Miele 正通知受影響的顧客。"
+    },
+    {
+      "en": "Designer Appliances, an Australian retailer, said on its website that Bazaarvoice had notified it of the incident, and listed first name, email address, city and state, IP address and details of products purchased as the information involved.",
+      "zh-hant": "澳洲零售商 Designer Appliances 在其網站表示，Bazaarvoice 已通知它有關事故，並列出涉及的資料為名字、電郵地址、城市及州份、IP 地址及購買產品的資料。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Bazaarvoice has not said how many consumers or clients were affected in total.",
+      "zh-hant": "Bazaarvoice 沒有說明合共有多少消費者或客戶受影響。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Consumer names, email addresses and order details",
+        "zh-hant": "消費者姓名、電郵地址及訂單資料"
+      },
+      "detail": {
+        "en": "Bazaarvoice said copies of data were taken, and that the information varied by client.",
+        "zh-hant": "Bazaarvoice 表示資料副本被取走，而資料因客戶而異。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Passwords, government ID numbers and payment information",
+        "zh-hant": "密碼、政府身份證明號碼及付款資料"
+      },
+      "detail": {
+        "en": "Bazaarvoice said these were not included in the data.",
+        "zh-hant": "Bazaarvoice 表示這些資料不包括在內。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-10-15",
+      "text": {
+        "en": "Bazaarvoice says the unauthorised access began.",
+        "zh-hant": "Bazaarvoice 表示未經授權的存取開始。"
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "text": {
+        "en": "Bazaarvoice became aware of the activity and closed the access path.",
+        "zh-hant": "Bazaarvoice 得知有關活動，並關閉了存取途徑。"
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "text": {
+        "en": "Bazaarvoice notified affected clients.",
+        "zh-hant": "Bazaarvoice 通知受影響的客戶。"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "text": {
+        "en": "The unauthorised party published data it claims to have taken.",
+        "zh-hant": "該未經授權人士發布其聲稱取得的資料。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Bazaarvoice",
+      "publisherZh": "Bazaarvoice（評分及評論服務供應商）",
+      "title": "Notice of Security Incident",
+      "url": "https://www.bazaarvoice.com/press/cybersecurity-incident-nov-2026",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Appliance Retailer",
+      "publisherZh": "Appliance Retailer（澳洲電器零售業新聞網站）",
+      "title": "Miele customer information accessed in cybersecurity incident",
+      "url": "https://www.applianceretailer.com.au/miele-customer-information-accessed-in-cybersecurity-incident/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Designer Appliances",
+      "publisherZh": "Designer Appliances（澳洲電器零售商）",
+      "title": "Data Breach Information",
+      "url": "https://www.designerappliances.com.au/pages/data-breach-information",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

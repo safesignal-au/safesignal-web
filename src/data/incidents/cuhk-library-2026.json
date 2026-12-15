@@ -1,0 +1,166 @@
+{
+  "slug": "cuhk-library-2026",
+  "published": "2026-12-10",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "The Chinese University of Hong Kong Library",
+  "organisationZh": "香港中文大學圖書館",
+  "aliases": [
+    "CUHK Library",
+    "中大圖書館"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "library web server compromised and malicious code implanted, about 107,000 card applicants possibly affected",
+    "zh-hant": "圖書館網頁伺服器被入侵並被植入惡意程式碼，約 107,000 名圖書證申請人可能受影響"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [],
+  "title": {
+    "en": "The Chinese University of Hong Kong Library — library web server compromised and malicious code implanted, about 107,000 card applicants possibly affected",
+    "zh-hant": "香港中文大學圖書館 — 圖書館網頁伺服器被入侵並被植入惡意程式碼，約 107,000 名圖書證申請人可能受影響"
+  },
+  "summary": {
+    "en": "On 10 December 2026, HK01 reported that a web server managed by the library of The Chinese University of Hong Kong (CUHK) had been compromised and malicious code implanted. It reported that the library found the attack on 24 November 2026 and isolated the server.",
+    "zh-hant": "2026年12月10日，香港01報道，香港中文大學圖書館管理的一台網頁伺服器被入侵，並被植入惡意程式碼。報道指圖書館在 2026年11月24日 發現攻擊，並把伺服器隔離。"
+  },
+  "known": [
+    {
+      "en": "HK01 reports that the university said the server stored about 125,000 user photos, which were not accompanied by information capable of identifying individuals, and that it had found no evidence that personal data had leaked because of the incident. It reports that the online library-card application system was suspended.",
+      "zh-hant": "香港01報道，大學表示該伺服器儲存約 125,000 張用戶照片，但照片並不附有任何可識別個人身份的資料，而目前沒有證據顯示有任何個人資料因事故外洩。報道指網上圖書證申請系統暫停服務。"
+    },
+    {
+      "en": "HK01 reports that the PCPD received the university's notification on 1 December 2026, and said preliminary information showed the incident may have affected about 107,000 library-card applicants, with the affected personal data possibly including their photos. The PCPD began a compliance review.",
+      "zh-hant": "香港01報道，私隱專員公署在 2026年12月1日 接獲大學通報，並表示初步資料顯示事故可能影響約 107,000 名圖書證申請人，受影響的個人資料可能包括他們的照片。公署已展開循規審查。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The university and the PCPD gave different figures, and it has not been confirmed whether any personal data was taken.",
+      "zh-hant": "大學與私隱專員公署給出的數字不同，亦未確認有沒有個人資料被取走。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "User photos",
+        "zh-hant": "用戶照片"
+      },
+      "detail": {
+        "en": "The PCPD said the affected personal data may include photos. The university said the photos were not accompanied by information capable of identifying individuals.",
+        "zh-hant": "私隱專員公署表示受影響的個人資料可能包括照片。大學表示照片並不附有可識別個人身份的資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "報告詐騙接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. If in doubt, call the Hong Kong Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-24",
+      "text": {
+        "en": "The library found the attack and isolated the server.",
+        "zh-hant": "圖書館發現攻擊，並把伺服器隔離。"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "text": {
+        "en": "The PCPD received the university's notification.",
+        "zh-hant": "私隱專員公署接獲大學通報。"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "HK01 reported the incident and the figures.",
+        "zh-hant": "香港01報道事故及數字。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "HK01",
+      "publisherZh": "香港01",
+      "title": "中大圖書館網頁伺服器遭攻擊 涉12.5萬張用戶相 校方稱暫未外泄",
+      "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60420172/%E4%B8%AD%E5%A4%A7%E5%9C%96%E6%9B%B8%E9%A4%A8%E7%B6%B2%E9%A0%81%E4%BC%BA%E6%9C%8D%E5%99%A8%E9%81%AD%E6%94%BB%E6%93%8A-%E6%B6%8912-5%E8%90%AC%E5%BC%B5%E7%94%A8%E6%88%B6%E7%9B%B8-%E6%A0%A1%E6%96%B9%E7%A8%B1%E6%9A%AB%E6%9C%AA%E5%A4%96%E6%B3%84",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Oriental Daily",
+      "publisherZh": "《東方日報》",
+      "title": "中大圖書館 遭入侵植程式碼 涉逾10萬人個資",
+      "url": "https://orientaldaily.on.cc/content/%E8%A6%81%E8%81%9E%E6%B8%AF%E8%81%9E/odn-20261211-1211_00176_261/%E4%B8%AD%E5%A4%A7%E5%9C%96%E6%9B%B8%E9%A4%A8--%E9%81%AD%E5%85%A5%E4%BE%B5%E6%A4%8D%E7%A8%8B%E5%BC%8F%E7%A2%BC--%E6%B6%89%E9%80%BE10%E8%90%AC%E4%BA%BA%E5%80%8B%E8%B3%87",
+      "accessed": "2026-12-15"
+    }
+  ]
+}
