@@ -1,0 +1,254 @@
+{
+  "slug": "bunnings-2026",
+  "published": "2026-12-10",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Bunnings",
+  "category": "data-breach",
+  "line": {
+    "en": "customer and supplier contact details",
+    "zh-hant": "客戶及供應商聯絡資料"
+  },
+  "pin": {
+    "lat": -37.83,
+    "lon": 145.02
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "Bunnings",
+    "Bunnings Marketplace",
+    "PowerPass",
+    "OAIC",
+    "Scamwatch",
+    "IDCARE",
+    "bunnings.com.au/data-breach"
+  ],
+  "title": {
+    "en": "Bunnings — customer and supplier contact details",
+    "zh-hant": "Bunnings — 客戶及供應商聯絡資料"
+  },
+  "summary": {
+    "en": "Bunnings says it identified a data breach on 9 December 2026, in which a cyber-criminal accessed personal information relating to approximately 70,000 customers and suppliers. It says that information was names, email addresses and, in some cases, phone numbers. On 14 December 2026 Bunnings said it had found further unauthorised access to customer information on the platforms that process online orders, including addresses and order information.",
+    "zh-hant": "Bunnings 說，它在 2026年12月9日 發現一宗資料外洩，一名網絡罪犯存取了約 70,000 名客戶及供應商的個人資料。它說這些資料是姓名、電郵地址，部分個案還有電話號碼。2026年12月14日，Bunnings 說它發現網上訂單平台的客戶資料再遭未經授權存取，當中包括地址及訂單資料。"
+  },
+  "known": [
+    {
+      "en": "Bunnings says the first incident involved a system vulnerability related to accounts on its websites, the Retail and PowerPass apps, and limited supplier systems. It says it has taken steps to fix the issue. It says no passwords, dates of birth, credit card details or transaction information were accessed.",
+      "zh-hant": "Bunnings 說，第一宗事件涉及與其網站、Retail 及 PowerPass 應用程式，以及少量供應商系統的帳戶有關的系統漏洞。它說已採取措施修補問題。它說沒有密碼、出生日期、信用卡資料或交易資料被存取。"
+    },
+    {
+      "en": "For the further access, Bunnings says the platforms process orders placed through its websites, apps and Bunnings Marketplace in Australia and New Zealand. It says the incidents involve different systems but appear to be linked. It says it is working to confirm the number of customers affected. It says it cannot yet confirm, for all affected customers, whether they are affected.",
+      "zh-hant": "至於其後發現的未經授權存取，Bunnings 說這些平台處理經其網站、應用程式及 Bunnings Marketplace 在澳洲及新西蘭下的訂單。它說這些事件涉及不同系統，但看來有關聯。它說正在確認受影響的客戶數目，而目前未能向所有受影響的客戶確認他們是否受影響。"
+    },
+    {
+      "en": "Bunnings says it notified the OAIC and the Australian Signals Directorate, and the Office of the Privacy Commissioner in New Zealand. It says there has been no disruption to its services.",
+      "zh-hant": "Bunnings 說它已通知 OAIC 及澳洲信號局，以及新西蘭私隱專員公署。它說服務沒有受阻。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Bunnings has not said how many customers were affected by the further access to online order information. The investigation is ongoing.",
+      "zh-hant": "Bunnings 沒有說再次存取網上訂單資料涉及多少客戶。調查仍在進行。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, emails and phone numbers",
+        "zh-hant": "姓名、電郵及電話號碼"
+      },
+      "detail": {
+        "en": "Bunnings says the first incident involved names, email addresses and, in some cases, phone numbers.",
+        "zh-hant": "Bunnings 說，第一宗事件涉及姓名、電郵地址，部分個案還有電話號碼。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Addresses and order information",
+        "zh-hant": "地址及訂單資料"
+      },
+      "detail": {
+        "en": "Bunnings says the further access included names, addresses, email addresses, telephone numbers and order information.",
+        "zh-hant": "Bunnings 說，其後發現的未經授權存取包括姓名、地址、電郵地址、電話號碼及訂單資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Passwords, dates of birth and cards",
+        "zh-hant": "密碼、出生日期及信用卡"
+      },
+      "detail": {
+        "en": "Bunnings says no dates of birth, passwords or credit card details were accessed.",
+        "zh-hant": "Bunnings 說，沒有出生日期、密碼或信用卡資料被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Names, contact details and order information can be used to make a fake order message look real.",
+    "zh-hant": "姓名、聯絡資料及訂單資料，可以被用來令假的訂單訊息看來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message about an order or a refund",
+        "zh-hant": "關於訂單或退款的訊息"
+      },
+      "sign": {
+        "en": "A text or email mentions an order and asks you to click a link, pay, or give account details.",
+        "zh-hant": "短訊或電郵提到訂單，並要你點擊連結、付款或提供帳戶資料。"
+      },
+      "detail": {
+        "en": "Bunnings asks customers to be cautious about unexpected requests for payment or account details. Open the Bunnings app or website yourself.",
+        "zh-hant": "Bunnings 請客戶小心突如其來的付款或帳戶資料要求。請自己打開 Bunnings 應用程式或網站。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Do not use a link in an unexpected message",
+        "zh-hant": "不要使用突然收到的訊息裡的連結"
+      },
+      "body": {
+        "en": "A message that mentions your name or an order has not proved it is from Bunnings.",
+        "zh-hant": "提到你的姓名或訂單的訊息，並未證明它來自 Bunnings。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check updates on the Bunnings page",
+        "zh-hant": "在 Bunnings 網頁查看更新"
+      },
+      "body": {
+        "en": "Bunnings points customers to bunnings.com.au/data-breach for the latest information. Type the address yourself.",
+        "zh-hant": "Bunnings 請客戶到 bunnings.com.au/data-breach 查看最新資訊。請自己輸入網址。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "報告詐騙接觸"
+      },
+      "body": {
+        "en": "If money or a card is involved, call your bank on the number on your card. Report the approach to Scamwatch. Bunnings points people to IDCARE for support.",
+        "zh-hant": "如果牽涉金錢或卡，請用卡上的號碼致電銀行。把這次接觸報告給 Scamwatch。Bunnings 指引人向 IDCARE 尋求支援。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": {
+        "en": "Organisation",
+        "zh-hant": "機構"
+      },
+      "value": {
+        "en": "Bunnings.",
+        "zh-hant": "Bunnings。"
+      }
+    },
+    {
+      "label": {
+        "en": "Regulator told",
+        "zh-hant": "已通知的監管機構"
+      },
+      "value": {
+        "en": "Bunnings says it notified the OAIC, the Australian Signals Directorate, and New Zealand's Office of the Privacy Commissioner.",
+        "zh-hant": "Bunnings 說它已通知 OAIC、澳洲信號局及新西蘭私隱專員公署。"
+      }
+    },
+    {
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. Bunnings has not published one for this incident.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。Bunnings 沒有就這宗事件公布這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-09",
+      "text": {
+        "en": "Bunnings says it identified the first data breach.",
+        "zh-hant": "Bunnings 說它發現了第一宗資料外洩。"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "Bunnings published its notice about approximately 70,000 customers and suppliers.",
+        "zh-hant": "Bunnings 公布涉及約 70,000 名客戶及供應商的通告。"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Bunnings said it had found further unauthorised access to customer information on its online order platforms.",
+        "zh-hant": "Bunnings 說它發現網上訂單平台的客戶資料再遭未經授權存取。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared from Bunnings notices of 10 and 14 December 2026, and its incident page updated 14 December 2026.",
+        "zh-hant": "草稿根據 Bunnings 2026年12月10日 及 14日 的通告，以及其 2026年12月14日 更新的事件網頁擬備。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Editor review: sources checked. Clarified that Bunnings cannot yet tell all affected customers whether they are affected.",
+        "zh-hant": "編輯審閱：已核對來源。澄清 Bunnings 目前未能告知所有受影響客戶他們是否受影響。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published from Bunnings notices of 10 and 14 December 2026 and its incident page updated 14 December 2026.",
+        "zh-hant": "本頁根據 Bunnings 2026年12月10日 及 14日 的通告，以及其 2026年12月14日 更新的事件網頁刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Bunnings",
+      "publisherZh": "Bunnings",
+      "title": "Notice regarding Bunnings data breach",
+      "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Bunnings",
+      "publisherZh": "Bunnings",
+      "title": "Bunnings provides further update on cyber security incident",
+      "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/bunnings-update-on-cyber-security-incident",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Bunnings",
+      "publisherZh": "Bunnings",
+      "title": "Bunnings cyber security incident (help centre page)",
+      "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

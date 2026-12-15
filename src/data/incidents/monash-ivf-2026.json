@@ -1,0 +1,279 @@
+{
+  "slug": "monash-ivf-2026",
+  "published": "2026-12-04",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Monash IVF",
+  "category": "data-breach",
+  "line": {
+    "en": "patient health and identity information",
+    "zh-hant": "病人健康及身份資料"
+  },
+  "pin": {
+    "lat": -37.81,
+    "lon": 144.97
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "dob",
+    "id-document",
+    "health",
+    "financial-statement"
+  ],
+  "keep": [
+    "Monash IVF",
+    "Monash IVF Group",
+    "OAIC",
+    "NSW",
+    "IDCARE",
+    "1800 628 533"
+  ],
+  "title": {
+    "en": "Monash IVF — patient health and identity information",
+    "zh-hant": "Monash IVF — 病人健康及身份資料"
+  },
+  "summary": {
+    "en": "Monash IVF says that between 1 and 2 December 2026 it identified unauthorised access to certain sets of its data. It says some individuals' personal and sensitive information, including health and treatment information, was accessed and copied. On 13 December 2026 it said stolen data from the incident had been published online by cybercriminals.",
+    "zh-hant": "Monash IVF 說，2026年12月1日至2日 期間，它發現其部分資料被未經授權存取。它說部分人士的個人及敏感資料，包括健康及治療資料，被存取及複製。2026年12月13日，它說網絡罪犯已把事件中被盜的資料公開在網上。"
+  },
+  "known": [
+    {
+      "en": "In its 8 December 2026 update, Monash IVF said the affected data included financial information relating to 53 patients, mainly bank account details and a small number of credit card details; government identity information including driver licence, passport, Medicare and Centrelink numbers; names, addresses, dates of birth or phone numbers; health and treatment information; and information from website enquiries.",
+      "zh-hant": "Monash IVF 在 2026年12月8日 的更新中說，受影響資料包括 53 名病人的財務資料，主要是銀行戶口資料及少量信用卡資料；政府身份資料，包括駕駛執照、護照、Medicare 及 Centrelink 號碼；姓名、地址、出生日期或電話號碼；健康及治療資料；以及經網站查詢提供的資料。"
+    },
+    {
+      "en": "Monash IVF says its clinics, laboratories and day hospitals continue to operate, and that stored eggs, sperm, embryos and ovarian tissue remain safe and unaffected. It says its international clinics and patients were not affected.",
+      "zh-hant": "Monash IVF 說，其診所、化驗室及日間醫院繼續運作，儲存的卵子、精子、胚胎及卵巢組織仍然安全，沒有受影響。它說海外診所及病人沒有受影響。"
+    },
+    {
+      "en": "Monash IVF says it obtained an interim injunction from the Supreme Court of NSW. It asks everyone, including media and platforms, not to access, publish or share the stolen information or links to it. It says it notified the OAIC and the Australian Cyber Security Centre.",
+      "zh-hant": "Monash IVF 說它已取得 NSW 最高法院的臨時禁制令。它呼籲所有人，包括傳媒及平台，不要查閱、發布或分享被盜資料或相關連結。它說已通知 OAIC 及澳洲網絡安全中心。"
+    },
+    {
+      "en": "Monash IVF says it will not ask for your password or payment details when contacting you about this incident. Its patient support line is 1800 628 533.",
+      "zh-hant": "Monash IVF 說，就這宗事件聯絡你時，它不會索取你的密碼或付款資料。其病人支援熱線是 1800 628 533。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Monash IVF has not published a total number of people affected. It says it will contact affected people directly, and that this will take time.",
+      "zh-hant": "Monash IVF 沒有公布受影響的總人數。它說會直接聯絡受影響的人，並說這需要時間。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Health and treatment information",
+        "zh-hant": "健康及治療資料"
+      },
+      "detail": {
+        "en": "Monash IVF says health and treatment information for some people involved in fertility treatment was accessed and copied.",
+        "zh-hant": "Monash IVF 說，部分接受生育治療人士的健康及治療資料被存取及複製。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Identity document numbers",
+        "zh-hant": "身份證件號碼"
+      },
+      "detail": {
+        "en": "Monash IVF says government identity information, including driver licence, passport, Medicare and Centrelink numbers, was among the affected data. It does not say how many people this applies to.",
+        "zh-hant": "Monash IVF 說，受影響資料包括政府身份資料，例如駕駛執照、護照、Medicare 及 Centrelink 號碼。它沒有說涉及多少人。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Bank and card details",
+        "zh-hant": "銀行及信用卡資料"
+      },
+      "detail": {
+        "en": "Monash IVF confirmed financial information relating to 53 patients, mainly bank account details and a small number of credit card details.",
+        "zh-hant": "Monash IVF 確認 53 名病人的財務資料受影響，主要是銀行戶口資料及少量信用卡資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Health and identity details can be used in messages that pretend to be the clinic, a bank or a government service.",
+    "zh-hant": "健康及身份資料可以被用來製作假裝是診所、銀行或政府服務的訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message claiming to be Monash IVF",
+        "zh-hant": "聲稱來自 Monash IVF 的訊息"
+      },
+      "sign": {
+        "en": "A message mentions your treatment and asks for a password, payment details or identity documents.",
+        "zh-hant": "訊息提到你的治療，並索取密碼、付款資料或身份證件。"
+      },
+      "detail": {
+        "en": "Monash IVF says it will not ask for passwords or payment details. Call the support line on a number you look up yourself.",
+        "zh-hant": "Monash IVF 說它不會索取密碼或付款資料。請用你自己查到的號碼致電支援熱線。"
+      }
+    },
+    {
+      "title": {
+        "en": "An offer of help or compensation",
+        "zh-hant": "提供協助或賠償的提議"
+      },
+      "sign": {
+        "en": "Someone contacts you about the breach and asks for bank details or a fee.",
+        "zh-hant": "有人就這宗外洩聯絡你，並索取銀行資料或費用。"
+      },
+      "detail": {
+        "en": "Contact the organisation through its published channels. Do not send documents to the person who contacted you.",
+        "zh-hant": "請經機構已公布的渠道聯絡它。不要把文件發給聯絡你的人。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Do not look for or share the stolen files",
+        "zh-hant": "不要搜尋或分享被盜檔案"
+      },
+      "body": {
+        "en": "Monash IVF asks the public not to access, share or link to the stolen information, and says court orders apply.",
+        "zh-hant": "Monash IVF 呼籲公眾不要查閱、分享或連結被盜資料，並說法庭命令適用。"
+      }
+    },
+    {
+      "title": {
+        "en": "Use the Monash IVF support line",
+        "zh-hant": "使用 Monash IVF 支援熱線"
+      },
+      "body": {
+        "en": "Call 1800 628 533, or use the contact details on the Monash IVF statement page, if you have questions.",
+        "zh-hant": "如有疑問，請致電 1800 628 533，或使用 Monash IVF 聲明頁面上的聯絡方法。"
+      }
+    },
+    {
+      "title": {
+        "en": "Consider a free credit ban if identity numbers were affected",
+        "zh-hant": "如果身份號碼受影響，考慮免費信貸凍結"
+      },
+      "body": {
+        "en": "If you are told identity document numbers were involved, ask the credit reporting bodies about a free ban, and contact IDCARE for personal guidance.",
+        "zh-hant": "如果獲告知涉及身份證件號碼，可向信貸報告機構查詢免費凍結，並聯絡 IDCARE 尋求個人指導。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": {
+        "en": "Organisation",
+        "zh-hant": "機構"
+      },
+      "value": {
+        "en": "Monash IVF Group. Head office in Melbourne.",
+        "zh-hant": "Monash IVF Group。總部在墨爾本。"
+      }
+    },
+    {
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. Monash IVF has not published one for this incident.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。Monash IVF 沒有就這宗事件公布這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "text": {
+        "en": "Monash IVF says it identified the unauthorised access between 1 and 2 December 2026.",
+        "zh-hant": "Monash IVF 說，它在 2026年12月1日至2日 期間發現未經授權的存取。"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "text": {
+        "en": "Monash IVF announced the incident to the share market.",
+        "zh-hant": "Monash IVF 向證券市場公布事件。"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "text": {
+        "en": "Monash IVF listed the kinds of data affected, including 53 patients' financial information.",
+        "zh-hant": "Monash IVF 列出受影響的資料類別，包括 53 名病人的財務資料。"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "text": {
+        "en": "Monash IVF said stolen data had been published online, and that it had an interim injunction.",
+        "zh-hant": "Monash IVF 說被盜資料已在網上公開，並說已取得臨時禁制令。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared from Monash IVF statements of 4, 8, 11 and 13 December 2026 and its market announcements.",
+        "zh-hant": "草稿根據 Monash IVF 2026年12月4日、8日、11日 及 13日 的聲明及其市場公告擬備。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Editor review: sources checked. Changed 'could include' to 'included' to match the 8 December 2026 announcement. Removed a note about media reports.",
+        "zh-hant": "編輯審閱：已核對來源。把「可能包括」改為「包括」，以符合 2026年12月8日 的公告。刪去一段關於傳媒報道的註記。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published from Monash IVF statements of 4, 8, 11 and 13 December 2026 and its ASX announcements. Descriptions of the affected data follow the company statements.",
+        "zh-hant": "本頁根據 Monash IVF 2026年12月4日、8日、11日 及 13日 的聲明及其澳洲證券交易所公告刊登。受影響資料的描述依照公司聲明。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Monash IVF Group",
+      "publisherZh": "Monash IVF Group",
+      "title": "Update from Monash IVF Group on Cyber Incident",
+      "url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Monash IVF Group (ASX announcement)",
+      "publisherZh": "Monash IVF Group（澳洲證券交易所公告）",
+      "title": "Material unauthorised data access, 4 December 2026",
+      "url": "https://announcements.asx.com.au/asxpdf/20261204/pdf/077g9l9j6v30cd.pdf",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Monash IVF Group (ASX announcement)",
+      "publisherZh": "Monash IVF Group（澳洲證券交易所公告）",
+      "title": "Update on material unauthorised data access, 8 December 2026",
+      "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077m4zj195vw8f.pdf",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Monash IVF Group (ASX announcement)",
+      "publisherZh": "Monash IVF Group（澳洲證券交易所公告）",
+      "title": "Cyber security incident update, 13 December 2026",
+      "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077sqk0hp66tct.pdf",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

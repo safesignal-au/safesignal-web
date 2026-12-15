@@ -1,0 +1,215 @@
+{
+  "slug": "david-jones-2026",
+  "published": "2026-12-11",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "David Jones",
+  "category": "data-breach",
+  "line": {
+    "en": "customer information system accessed",
+    "zh-hant": "客戶資料系統被存取"
+  },
+  "pin": {
+    "lat": -37.81,
+    "lon": 144.96
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob"
+  ],
+  "keep": [
+    "David Jones",
+    "David Jones Rewards",
+    "Scamwatch"
+  ],
+  "title": {
+    "en": "David Jones — customer information system accessed",
+    "zh-hant": "David Jones — 客戶資料系統被存取"
+  },
+  "summary": {
+    "en": "On 11 December 2026, David Jones said it was managing a cybersecurity incident that affected a customer information system. It said the information accessed was names, email addresses, postal addresses, phone numbers, dates of birth and historical purchase details.",
+    "zh-hant": "2026年12月11日，David Jones 說它正在處理一宗影響客戶資料系統的網絡安全事件。它說被存取的資料是姓名、電郵地址、郵寄地址、電話號碼、出生日期及過往購買資料。"
+  },
+  "known": [
+    {
+      "en": "David Jones says details of David Jones Rewards vouchers are stored in the system, but credit card details are not. It said it would temporarily suspend in-store redemption of email versions of Rewards vouchers, and require customers to reset account passwords.",
+      "zh-hant": "David Jones 說，系統存有 David Jones Rewards 優惠券的資料，但沒有存信用卡資料。它說會暫時停止在店內使用電郵版 Rewards 優惠券，並要求客戶重設帳戶密碼。"
+    },
+    {
+      "en": "David Jones said it would contact affected customers directly.",
+      "zh-hant": "David Jones 說會直接聯絡受影響的客戶。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The press release does not say how many customers were affected. It also does not say whether any other information was accessed. Investigations are ongoing.",
+      "zh-hant": "新聞稿沒有說有多少客戶受影響，也沒有說是否有其他資料被存取。調查仍在進行。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Contact details and date of birth",
+        "zh-hant": "聯絡資料及出生日期"
+      },
+      "detail": {
+        "en": "David Jones says names, email addresses, postal addresses, phone numbers and dates of birth were accessed.",
+        "zh-hant": "David Jones 說，姓名、電郵地址、郵寄地址、電話號碼及出生日期被存取。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Past purchase details",
+        "zh-hant": "過往購買資料"
+      },
+      "detail": {
+        "en": "David Jones says historical purchase details were accessed.",
+        "zh-hant": "David Jones 說，過往購買資料被存取。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Credit card details",
+        "zh-hant": "信用卡資料"
+      },
+      "detail": {
+        "en": "David Jones says credit card details are not stored in this system.",
+        "zh-hant": "David Jones 說，這個系統沒有存信用卡資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details and purchase history can make a fake rewards or refund message look convincing.",
+    "zh-hant": "聯絡資料及購買紀錄，可以令假的積分或退款訊息看來可信。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A rewards voucher or refund message",
+        "zh-hant": "積分優惠券或退款訊息"
+      },
+      "sign": {
+        "en": "A message mentions your purchase and asks you to sign in through a link or give card details.",
+        "zh-hant": "訊息提到你的購買，並要你經連結登入或提供卡資料。"
+      },
+      "detail": {
+        "en": "Open the David Jones website or app yourself. Do not use the link.",
+        "zh-hant": "請自己打開 David Jones 網站或應用程式。不要使用該連結。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Reset your David Jones password if asked",
+        "zh-hant": "如獲要求，重設 David Jones 密碼"
+      },
+      "body": {
+        "en": "David Jones asked customers to reset account passwords. Do this by opening the website or app yourself, not through a link in a message.",
+        "zh-hant": "David Jones 要求客戶重設帳戶密碼。請自己打開網站或應用程式去做，不要經訊息裡的連結。"
+      }
+    },
+    {
+      "title": {
+        "en": "Use a different password for other accounts",
+        "zh-hant": "其他帳戶請用不同的密碼"
+      },
+      "body": {
+        "en": "Use a different password for your email and bank accounts.",
+        "zh-hant": "電郵及銀行帳戶請用不同的密碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "報告詐騙接觸"
+      },
+      "body": {
+        "en": "If money or a card is involved, call your bank on the number on your card. Report the approach to Scamwatch.",
+        "zh-hant": "如果牽涉金錢或卡，請用卡上的號碼致電銀行。把這次接觸報告給 Scamwatch。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": {
+        "en": "Organisation",
+        "zh-hant": "機構"
+      },
+      "value": {
+        "en": "David Jones. The press release is headed Melbourne, VIC.",
+        "zh-hant": "David Jones。新聞稿標示墨爾本，維多利亞州。"
+      }
+    },
+    {
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. David Jones has not published one for this incident.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。David Jones 沒有就這宗事件公布這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "David Jones published its press release on the incident.",
+        "zh-hant": "David Jones 就事件發布新聞稿。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared from the David Jones press release of 11 December 2026.",
+        "zh-hant": "草稿根據 David Jones 2026年12月11日 的新聞稿擬備。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Editor review: sources checked. Removed a line saying the release does not explain how the system was accessed. Reworded a password step and the location note.",
+        "zh-hant": "編輯審閱：已核對來源。刪去一句說新聞稿沒有交代系統如何被存取的文字。改寫一個關於密碼的步驟及地點註記。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published from the David Jones press release of 11 December 2026, also reported by iTnews. Descriptions of the affected data follow the press release.",
+        "zh-hant": "本頁根據 David Jones 2026年12月11日 的新聞稿刊登，iTnews 亦有報道。受影響資料的描述依照新聞稿。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "David Jones",
+      "publisherZh": "David Jones",
+      "title": "Cybersecurity Incident (press release, 11 December 2026)",
+      "url": "https://res.cloudinary.com/david-jones/image/upload/v1796973621/Contentful/SS26/Media/David_Jones_Press_Release_Cyber_Incident.pdf",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "iTnews",
+      "publisherZh": "澳洲科技新聞網站 iTnews",
+      "title": "David Jones customer information system breached",
+      "url": "https://www.itnews.com.au/news/david-jones-customer-information-system-breached-631063",
+      "accessed": "2026-12-15"
+    }
+  ]
+}
