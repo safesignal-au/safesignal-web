@@ -96,6 +96,15 @@ function assertLangPair(doc, label) {
   }
 }
 
+function coordinatePin(pin) {
+  if (!pin || typeof pin !== 'object' || Array.isArray(pin)) return false;
+  const keys = Object.keys(pin);
+  if (keys.length !== 2 || !keys.includes('lat') || !keys.includes('lon')) return false;
+  const latOk = typeof pin.lat === 'number' && Number.isFinite(pin.lat) && pin.lat >= -90 && pin.lat <= 90;
+  const lonOk = typeof pin.lon === 'number' && Number.isFinite(pin.lon) && pin.lon >= -180 && pin.lon <= 180;
+  return latOk && lonOk;
+}
+
 function assertSources(sources, label) {
   if (!Array.isArray(sources) || sources.length === 0) {
     fail(`${label}: needs sources`);
@@ -165,9 +174,14 @@ for (const { path, data } of incidents) {
       fail(`${label}: region must be AU, HK, or the same ISO code as country`);
     }
   }
-  if (data.pin !== undefined && !(claimOnly && data.pin === null)) {
-    // Pins come from src/data/places.json by city. Only a null pin is allowed, on claim-only entries.
-    fail(`${label}: pin is only allowed (as null) on Hacker Claim – Unverified entries`);
+  if (claimOnly) {
+    // Claim-only entries have no map pin. Null is allowed; coordinates are not.
+    if (data.pin !== undefined && data.pin !== null) {
+      fail(`${label}: pin is only allowed (as null) on Hacker Claim – Unverified entries`);
+    }
+  } else if (data.pin !== undefined && !coordinatePin(data.pin)) {
+    // Confirmed incidents may carry the coordinates published with the entry. City bubbles still come from places.json.
+    fail(`${label}: pin must be { lat, lon } when present`);
   }
   if (claimOnly && data.city !== undefined && data.city !== null && data.city !== '') {
     fail(`${label}: Hacker Claim – Unverified entries have no map pin, so city must be omitted or null`);
