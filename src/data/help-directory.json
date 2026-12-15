@@ -254,10 +254,10 @@
   {
     "id": "no-police",
     "region": "NO",
-    "name": { "en": "Norwegian Police tips", "zh-hant": "挪威警方線索" },
+    "name": { "en": "Report a crime to the Norwegian Police", "zh-hant": "向挪威警方報案" },
     "purpose": { "en": "Send a tip to the Norwegian police.", "zh-hant": "向挪威警方提供線索。" },
     "phone": "",
-    "url": "https://www.politiet.no/tjenester/tips",
+    "url": "https://www.politiet.no/en/services/report-a-crime/",
     "verified": "2026-12-15"
   },
   {
