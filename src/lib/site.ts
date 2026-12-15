@@ -217,6 +217,15 @@ export interface HelpChannel {
 export const helpChannels = helpDoc as HelpChannel[];
 export const helpRegionOrder = ['AU', 'HK', 'CA', 'IE', 'JP', 'NZ', 'NO', 'SG', 'KR', 'TW', 'GB', 'US'];
 
+/** Australia and Hong Kong first, then the other directory regions in the page language. */
+export function readerMenuRegions(lang: Lang): string[] {
+  const locale = lang === 'zh-hant' ? 'zh-Hant' : 'en';
+  const rest = helpRegionOrder
+    .filter((code) => code !== 'AU' && code !== 'HK')
+    .sort((a, b) => countryName(a, lang).localeCompare(countryName(b, lang), locale));
+  return ['AU', 'HK', ...rest];
+}
+
 export function helpFor(region: string): HelpChannel[] {
   return helpChannels.filter((channel) => channel.region === region);
 }

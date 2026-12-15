@@ -1,5 +1,5 @@
 ---
-import { countryName, helpRegionOrder, swapLang, t, type Lang } from '../lib/site';
+import { countryName, readerMenuRegions, swapLang, t, type Lang } from '../lib/site';
 
 interface Props {
   lang: Lang;
@@ -8,6 +8,7 @@ interface Props {
 const { lang, section } = Astro.props;
 const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
 const other = lang === 'en' ? 'zh-hant' : 'en';
+const menuRegions = readerMenuRegions(lang);
 const items = [
   { id: 'alerts', href: `/${lang}/alerts/`, label: t(lang, 'nav.alerts') },
   { id: 'scams', href: `/${lang}/scams/`, label: t(lang, 'nav.scams') },
@@ -43,7 +44,7 @@ const items = [
       <summary data-reader-label>{countryName(lang === 'zh-hant' ? 'HK' : 'AU', lang)}</summary>
       <div class="reader-menu">
         {
-          helpRegionOrder.map((code) => (
+          menuRegions.map((code) => (
             <a href={`#reader-${code}`} data-set-region={code}>
               {countryName(code, lang)}
             </a>
