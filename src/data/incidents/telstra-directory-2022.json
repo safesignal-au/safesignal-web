@@ -28,8 +28,8 @@
     "zh-hant": "Telstra — 未列名客戶的姓名及號碼被刊登在名冊"
   },
   "summary": {
-    "en": "In December 2022 Telstra said a database misalignment listed some unlisted customers in Directory Assistance or the White Pages. The Guardian reports the release covered up to 130,000 customers and was not a cyber attack. Information Age reports Telstra said about 16,000 customers were on the White Pages and about 130,000 were available through Directory Assistance.",
-    "zh-hant": "2022年12月，Telstra 說資料庫錯配令部分選擇不列名的客戶出現在查號服務或 White Pages。衛報報道，這次公開涉及最多 130,000 名客戶，而且不是網絡攻擊。Information Age 報道，Telstra 說約 16,000 名客戶出現在 White Pages，約 130,000 名可經查號服務查到。"
+    "en": "In December 2022 Telstra said a database misalignment listed some unlisted customers in Directory Assistance or the White Pages. Yahoo Finance reports the release covered up to 130,000 customers and was not a cyber attack. Information Age reports Telstra said about 16,000 customers were on the White Pages and about 130,000 were available through Directory Assistance.",
+    "zh-hant": "2022年12月，Telstra 說資料庫錯配令部分選擇不列名的客戶出現在查號服務或 White Pages。Yahoo Finance 報道，這次公開涉及最多 130,000 名客戶，而且不是網絡攻擊。Information Age 報道，Telstra 說約 16,000 名客戶出現在 White Pages，約 130,000 名可經查號服務查到。"
   },
   "known": [
     {
@@ -117,8 +117,8 @@
     {
       "date": "2022-12-11",
       "text": {
-        "en": "The Guardian reported Telstra's apology.",
-        "zh-hant": "衛報報道 Telstra 的道歉。"
+        "en": "Yahoo Finance reported Telstra's apology.",
+        "zh-hant": "Yahoo Finance 報道 Telstra 的道歉。"
       }
     }
   ],
@@ -126,18 +126,18 @@
     {
       "date": "2026-12-15",
       "text": {
-        "en": "Page added from The Guardian and Information Age. This is separate from the Telstra staff-records incident reported in October 2022.",
-        "zh-hant": "本頁根據衛報及 Information Age 加入。這與 2022年10月 報道的 Telstra 員工紀錄事件是不同事件。"
+        "en": "Page added from Yahoo Finance and Information Age. This is separate from the Telstra staff-records incident reported in October 2022.",
+        "zh-hant": "本頁根據 Yahoo Finance 及 Information Age 加入。這與 2022年10月 報道的 Telstra 員工紀錄事件是不同事件。"
       }
     }
   ],
   "sources": [
     {
       "tier": 2,
-      "publisher": "The Guardian",
-      "publisherZh": "衛報",
-      "title": "Telstra sorry for publishing up to 130,000 customers' details online",
-      "url": "https://www.theguardian.com/business/2022/dec/11/telstra-sorry-for-publishing-up-to-130000-customers-details-online",
+      "publisher": "Yahoo Finance",
+      "publisherZh": "雅虎財經",
+      "title": "130,000 Telstra customers' details leaked",
+      "url": "https://au.finance.yahoo.com/news/130000-telstra-customers-details-leaked-unacceptable-breach-222319651.html",
       "accessed": "2026-12-15"
     },
     {
