@@ -1,0 +1,152 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "hkstp-etender-2026",
+  "published": "2026-11-07",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Hong Kong Science and Technology Parks Corporation",
+  "organisationZh": "香港科技園公司",
+  "category": "data-breach",
+  "line": {
+    "en": "staff, advisers and tender records",
+    "zh-hant": "員工、顧問及招標紀錄"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "PCPD"
+  ],
+  "title": {
+    "en": "Hong Kong Science and Technology Parks Corporation — staff, advisers and tender records",
+    "zh-hant": "香港科技園公司 — 員工、顧問及招標紀錄"
+  },
+  "summary": {
+    "en": "On 7 November 2026 Hong Kong Science and Technology Parks Corporation said it learned on 1 November that the supplier running its e-tender system had suffered unauthorised access. It said the data included personal details of more than 200 staff, about 80 tender advisers and 8 suppliers, plus about 2,600 tender records.",
+    "zh-hant": "2026年11月7日，香港科技園公司說，它在11月1日得悉，營運其電子招標系統的供應商發生未經授權進入。它說資料包括 200 多名員工、約 80 名招標顧問及 8 個供應商的個人資料，以及約 2,600 份招標紀錄。"
+  },
+  "known": [
+    {
+      "en": "The corporation said the personal details were name, phone and email, and that tender records included tender numbers and subjects. It said the e-tender system is separate from its own systems. It notified its board, the Innovation, Technology and Industry Bureau, the Innovation and Technology Commission, the PCPD, and the police. Its enquiry number is +852 6530 5221.",
+      "zh-hant": "科技園公司說個人資料是姓名、電話及電郵，招標紀錄包括招標編號及主題。它說電子招標系統與其本身的系統分開。它已向董事局、創新科技及工業局、創新科技署、PCPD 及警方通報。查詢電話是 +852 6530 5221。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names and contact details",
+        "zh-hant": "姓名及聯絡資料"
+      },
+      "detail": {
+        "en": "The corporation listed name, phone and email for the people and suppliers above.",
+        "zh-hant": "科技園公司列出上述人士及供應商的姓名、電話及電郵。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Tender records",
+        "zh-hant": "招標紀錄"
+      },
+      "detail": {
+        "en": "It said about 2,600 tender records, including numbers and subjects, were involved.",
+        "zh-hant": "它說涉及約 2,600 份招標紀錄，包括編號及主題。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Hong Kong Science and Technology Parks Corporation and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及香港科技園公司，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "If a message claims to be about a tender, do not open the link. Call +852 6530 5221 or use the corporation's own website.",
+        "zh-hant": "如果訊息聲稱與招標有關，不要打開連結。致電 +852 6530 5221，或用科技園公司自己的網站。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not send a login, a code, or payment details.",
+        "zh-hant": "不要傳送登入資料、驗證碼或付款資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "If money moved, call your bank. If a message worries you, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。如果訊息令你擔心，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-01",
+      "text": {
+        "en": "The corporation said it learned of the supplier incident.",
+        "zh-hant": "科技園公司說得悉供應商的事故。"
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "text": {
+        "en": "The corporation published this statement.",
+        "zh-hant": "科技園公司公布這則聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the corporation's statement.",
+        "zh-hant": "本頁根據科技園公司的聲明加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Hong Kong Science and Technology Parks Corporation",
+      "publisherZh": "香港科技園公司",
+      "title": "Statement on the e-tender system information security incident",
+      "url": "https://www.hkstp.org/zh-hk/park-life/news-and-events/news/e-tender-system-information-security-incident-statement",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

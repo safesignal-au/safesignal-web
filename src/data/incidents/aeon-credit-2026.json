@@ -1,0 +1,140 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "aeon-credit-2026",
+  "published": "2026-11-26",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "AEON Credit Service (Asia)",
+  "organisationZh": "AEON信貸財務（亞洲）",
+  "category": "network-intrusion",
+  "line": {
+    "en": "customer-facing systems, cards replaced where needed",
+    "zh-hant": "面向客戶的系統，需要時已換卡"
+  },
+  "dataTypes": [
+    "financial-statement"
+  ],
+  "keep": [
+    "PCPD",
+    "AEON"
+  ],
+  "title": {
+    "en": "AEON Credit Service (Asia) — customer-facing systems, cards replaced where needed",
+    "zh-hant": "AEON信貸財務（亞洲） — 面向客戶的系統，需要時已換卡"
+  },
+  "summary": {
+    "en": "On 26 November 2026 AEON Credit Service (Asia) said that on 18 November 2026 it found unusual delays on some customer-facing systems and then identified unauthorised access to a back-end system. It said it had limited further access, notified customers who might be affected, adjusted card limits, and replaced cards that might be affected.",
+    "zh-hant": "2026年11月26日，AEON信貸財務（亞洲）說，它在2026年11月18日發現部分面向客戶的系統出現異常延遲，其後識別到後端系統遭未經授權存取。它說已限制進一步存取，通知了可能受影響的客戶，調整了信用卡交易限額，並更換了可能受影響的信用卡。"
+  },
+  "known": [
+    {
+      "en": "AEON said that, as of the announcement, the systems were operating normally and it had not detected further unusual access. It said it had no evidence that the personal data involved had been misused, and it had not received a report of loss or damage from the incident. It notified the PCPD and the police. The announcement does not give a headcount. This page does not name any customer.",
+      "zh-hant": "AEON 說，截至公告時系統已恢復並維持正常，未再偵測到異常存取。它說沒有證據顯示所涉個人資料被不當使用，亦未接獲因事件蒙受損失的報告。它已通知 PCPD 及警方。公告沒有人數。本頁不會點名任何顧客。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Which personal details",
+        "zh-hant": "哪些個人資料"
+      },
+      "detail": {
+        "en": "AEON said personal data was involved in the access. It did not publish a field list.",
+        "zh-hant": "AEON 說存取涉及個人資料。它沒有公布欄位清單。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names AEON Credit Service (Asia) and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及AEON信貸財務（亞洲），並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "If AEON has not contacted you through your usual statement or app, do not call a number in a surprise text. Open the AEON app or type its website yourself.",
+        "zh-hant": "如果 AEON 沒有透過你慣用的月結單或應用程式聯絡你，不要打突然短訊裡的號碼。請自己打開 AEON 應用程式，或輸入其網址。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not read out a card number or a one-time code. If your card was replaced, activate only the card that arrived from AEON.",
+        "zh-hant": "不要讀出卡號或一次性驗證碼。如果卡片已被更換，只啟用由 AEON 寄來的卡。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "If money moved, call your bank. If a message worries you, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。如果訊息令你擔心，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-18",
+      "text": {
+        "en": "AEON said it found the unusual delays and then the unauthorised access.",
+        "zh-hant": "AEON 說發現異常延遲，其後識別到未經授權存取。"
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "text": {
+        "en": "AEON published this announcement.",
+        "zh-hant": "AEON 公布這則公告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from AEON's exchange announcement.",
+        "zh-hant": "本頁根據 AEON 的交易所公告加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "AEON Credit Service (Asia)",
+      "publisherZh": "AEON信貸財務（亞洲）",
+      "title": "Voluntary announcement: data security incident",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1126/2026112601052_c.pdf",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

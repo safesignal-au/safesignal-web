@@ -1,0 +1,152 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "hong-kong-adventist-hospital-2026",
+  "published": "2026-12-01",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Hong Kong Adventist Hospital – Stubbs Road",
+  "organisationZh": "香港港安醫院—司徒拔道",
+  "category": "data-breach",
+  "line": {
+    "en": "1,244 people on a public web portal",
+    "zh-hant": "公眾網站上的 1,244 人"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "id-document"
+  ],
+  "keep": [
+    "PCPD"
+  ],
+  "title": {
+    "en": "Hong Kong Adventist Hospital – Stubbs Road — 1,244 people on a public web portal",
+    "zh-hant": "香港港安醫院—司徒拔道 — 公眾網站上的 1,244 人"
+  },
+  "summary": {
+    "en": "On 1 December 2026 Hong Kong Adventist Hospital – Stubbs Road said that on 18 November 2026 it detected unusual activity on its external web portal. It said an unauthorised program tried to bypass access controls and exposed personal data of 1,244 patients and other people. It said there was no evidence the data was downloaded, used further, or published.",
+    "zh-hant": "2026年12月1日，香港港安醫院—司徒拔道說，它在2026年11月18日偵測到對外網站出現異常活動。它說有未經授權程式試圖繞過存取控制，以致 1,244 名病人及其他人士的個人資料可能被披露。它說沒有證據顯示資料被下載、進一步使用或公開。"
+  },
+  "known": [
+    {
+      "en": "The hospital said the data may include ward and bed, name, patient number, sex, the attending doctor's name, payment method, Hong Kong identity-card number, passport number, date of birth and remarks. It said clinical records, diagnostic reports, treatment notes, credit cards and payment details were not involved. It reported the incident to the PCPD and the police, and was notifying the Department of Health. The hotline is (852) 3651 8738. This page does not name any patient or doctor.",
+      "zh-hant": "醫院說資料可能包括病房及床位、姓名、病人編號、性別、主診醫生姓名、付款方式、香港身份證號碼、護照號碼、出生日期及備註。它說不涉及臨床病歷、診斷報告、治療紀錄、信用卡或付款資料。它已向 PCPD 及警方報案，並正通知衞生署。熱線是 (852) 3651 8738。本頁不會點名任何病人或醫生。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Registration details and identity numbers",
+        "zh-hant": "登記資料及身份號碼"
+      },
+      "detail": {
+        "en": "The hospital listed those fields for 1,244 people and said there was no evidence of download or publication.",
+        "zh-hant": "醫院列出 1,244 人的這些欄位，並說沒有證據顯示被下載或公開。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Clinical records and card details",
+        "zh-hant": "臨床紀錄及卡資料"
+      },
+      "detail": {
+        "en": "The hospital said those were not involved.",
+        "zh-hant": "醫院說這些沒有涉及。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Hong Kong Adventist Hospital – Stubbs Road and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及香港港安醫院—司徒拔道，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "If a message claims to be the hospital, do not send an identity number. Call (852) 3651 8738.",
+        "zh-hant": "如果訊息聲稱來自醫院，不要傳送身份號碼。請致電 (852) 3651 8738。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not send a bank account, a password, or a one-time code to an unexpected message.",
+        "zh-hant": "不要向突然收到的訊息交出銀行帳戶、密碼或一次性驗證碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "If money moved, call your bank. If a message worries you, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。如果訊息令你擔心，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-18",
+      "text": {
+        "en": "The hospital said it detected the unusual activity.",
+        "zh-hant": "醫院說偵測到異常活動。"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "text": {
+        "en": "The hospital published this notice.",
+        "zh-hant": "醫院公布這則通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the hospital's notice. No patient is named.",
+        "zh-hant": "本頁根據醫院的通知加入。沒有點名任何病人。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Hong Kong Adventist Hospital – Stubbs Road",
+      "publisherZh": "香港港安醫院—司徒拔道",
+      "title": "Important notice, 1 December 2026",
+      "url": "https://www.hkah.org.hk/storage/media/News%20%26%20Seminar/SR_announ_261202.pdf",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

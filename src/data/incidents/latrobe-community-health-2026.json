@@ -1,0 +1,143 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "latrobe-community-health-2026",
+  "published": "2026-12-10",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Latrobe Community Health Service",
+  "category": "data-breach",
+  "line": {
+    "en": "some client and staff data published",
+    "zh-hant": "部分客戶及員工資料被公開"
+  },
+  "dataTypes": [
+    "name-address",
+    "health"
+  ],
+  "keep": [
+    "ACSC",
+    "OAIC"
+  ],
+  "title": {
+    "en": "Latrobe Community Health Service — some client and staff data published",
+    "zh-hant": "Latrobe Community Health Service — 部分客戶及員工資料被公開"
+  },
+  "summary": {
+    "en": "Latrobe Community Health Service said an external party gained unauthorised access to internal information, and that the incident is contained. A later update on the same page said monitoring had identified that data relating to some people who use or work in its services had been published online. It said its review of the published data had not identified bank or other financial-institution details.",
+    "zh-hant": "Latrobe Community Health Service 說，有外部人士未經授權存取內部資料，事件已受控制。同一頁上的較後更新說，監察發現部分使用或在其服務工作的人的資料被放到網上。它說檢視已公開的資料時，沒有發現銀行或其他金融機構資料。"
+  },
+  "known": [
+    {
+      "en": "The service said care was continuing and people should keep their appointments. It had notified the ACSC, the OAIC, the Health Complaints Commissioner and the Office of the Victorian Information Commissioner. It said it will contact people directly if it confirms their information was involved. The enquiry number is (03) 5171 1420. A previous statement on the page is dated 10 December 2026. This page does not name any client.",
+      "zh-hant": "該服務說照顧繼續，人們應如常赴約。它已通知 ACSC、OAIC、健康投訴專員及維多利亞資訊專員公署。它說如果確認某人的資料涉及在內，會直接聯絡。查詢電話是 (03) 5171 1420。頁上較早的聲明日期是2026年12月10日。本頁不會點名任何客戶。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Some client and staff information",
+        "zh-hant": "部分客戶及員工資料"
+      },
+      "detail": {
+        "en": "The service said some of that data was published. It is still investigating the extent.",
+        "zh-hant": "該服務說部分這類資料被公開。它仍在調查範圍。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Bank details in the published data",
+        "zh-hant": "已公開資料中的銀行資料"
+      },
+      "detail": {
+        "en": "The service said its review had not identified bank or other financial-institution details.",
+        "zh-hant": "該服務說檢視時沒有發現銀行或其他金融機構資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Latrobe Community Health Service and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及Latrobe Community Health Service，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "Keep your appointment unless the service contacts you on a channel you already use. Call (03) 5171 1420 if you need to ask.",
+        "zh-hant": "除非該服務用你已使用的渠道聯絡你，否則請如常赴約。如需查詢，致電 (03) 5171 1420。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not send health or bank details to an unexpected caller.",
+        "zh-hant": "不要向突然打來的人交出健康或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber. IDCARE can give free guidance on identity misuse.",
+        "zh-hant": "把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。IDCARE 可就身份被濫用提供免費指導。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "The service dated a previous public statement.",
+        "zh-hant": "該服務為較早的公開聲明標了日期。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the service's update. No client is named.",
+        "zh-hant": "本頁根據該服務的更新加入。沒有點名任何客戶。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Latrobe Community Health Service",
+      "publisherZh": "Latrobe Community Health Service",
+      "title": "Cyber security incident update",
+      "url": "https://www.lchs.com.au/updates/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

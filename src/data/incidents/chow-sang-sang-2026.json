@@ -1,0 +1,139 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "chow-sang-sang-2026",
+  "published": "2026-11-12",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Chow Sang Sang Holdings International Limited",
+  "organisationZh": "周生生集團國際有限公司",
+  "category": "data-breach",
+  "line": {
+    "en": "member and online-store systems accessed",
+    "zh-hant": "會員及網上商店系統被存取"
+  },
+  "dataTypes": [
+    "name-address"
+  ],
+  "keep": [
+    "PCPD"
+  ],
+  "title": {
+    "en": "Chow Sang Sang Holdings International Limited — member and online-store systems accessed",
+    "zh-hant": "周生生集團國際有限公司 — 會員及網上商店系統被存取"
+  },
+  "summary": {
+    "en": "On 12 November 2026 Chow Sang Sang said it first identified unauthorised access to its systems on 9 November 2026. It said customer and staff data might have been taken. A preliminary check found that the member system and the official online store were affected.",
+    "zh-hant": "2026年11月12日，周生生集團國際有限公司說，它在2026年11月9日首次識別系統遭未經授權存取。它說客戶及員工資料可能被提取。初步調查發現會員系統及官方網上商店受影響。"
+  },
+  "known": [
+    {
+      "en": "The company said some customer and staff personal data was accessed and might have been extracted, and that this still needed further checking. It had notified the PCPD and the police, and was notifying people who might be affected. The announcement does not give a headcount. This page does not name any customer or employee.",
+      "zh-hant": "公司說部分客戶及員工的個人資料曾被未經授權存取，並可能已被提取，仍有待進一步核實。它已通知 PCPD 及香港警務處，並正在通知可能受影響的人。公告沒有人數。本頁不會點名任何顧客或員工。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Customer and staff personal data",
+        "zh-hant": "客戶及員工個人資料"
+      },
+      "detail": {
+        "en": "The company said some of that data was accessed and might have been taken. It did not list the fields.",
+        "zh-hant": "公司說部分這類資料被存取，並可能被提取。它沒有列出欄位。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Chow Sang Sang Holdings International Limited and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及周生生集團國際有限公司，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "If a message mentions a membership or an order, do not open the link. Contact Chow Sang Sang through its own shop, app, or a number you look up.",
+        "zh-hant": "如果訊息提及會員或訂單，不要打開連結。透過周生生自己的店鋪、應用程式，或你查到的號碼聯絡。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not send a membership number, a code, or card details.",
+        "zh-hant": "不要傳送會員編號、驗證碼或卡資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "If money moved, call your bank. If a message worries you, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。如果訊息令你擔心，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-09",
+      "text": {
+        "en": "The company said it first identified the access.",
+        "zh-hant": "公司說首次識別有關存取。"
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "text": {
+        "en": "The company published this announcement.",
+        "zh-hant": "公司公布這則公告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the company's exchange announcement.",
+        "zh-hant": "本頁根據公司的交易所公告加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Chow Sang Sang Holdings International Limited",
+      "publisherZh": "周生生集團國際有限公司",
+      "title": "Inside information: data security incident",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1112/2026111201493_c.pdf",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

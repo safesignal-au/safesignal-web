@@ -1,0 +1,133 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "crown-resorts-2026",
+  "published": "2026-12-03",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Crown Resorts",
+  "category": "data-breach",
+  "line": {
+    "en": "rewards registration details at a supplier",
+    "zh-hant": "供應商持有的會員登記資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "id-document"
+  ],
+  "keep": [
+    "ACSC",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "Crown Resorts — rewards registration details at a supplier",
+    "zh-hant": "Crown Resorts — 供應商持有的會員登記資料"
+  },
+  "summary": {
+    "en": "On 3 December 2026 Crown Resorts said a cyber incident at a third-party provider had affected Crown Rewards customers, including information collected when people registered or had a card reprinted. Crown said it had established the extent of the information and was contacting people directly.",
+    "zh-hant": "2026年12月3日，Crown Resorts 說，第三方供應商的網絡事件影響了 Crown Rewards 顧客，包括登記或重印會員卡時收集的資料。Crown 說已確定資料範圍，並正在直接聯絡有關人士。"
+  },
+  "known": [
+    {
+      "en": "Crown said the information differs between customers. It referred the matter to the Australian Federal Police and the ACSC. It said it will cover the cost of replacing identity documents confirmed as affected, offer 12 months of identity-theft protection, and has partnered with IDCARE. The notice lists Crown Melbourne 1800 818 088, Crown Perth 1800 556 688 and Crown Sydney 1800 793 888.",
+      "zh-hant": "Crown 說每人涉及的資料不同。它已把事件轉介澳洲聯邦警察及 ACSC。它說會支付被確認受影響的身份證件補領費用，提供 12 個月身份盜用保障，並與 IDCARE 合作。公告列出 Crown Melbourne 1800 818 088、Crown Perth 1800 556 688 及 Crown Sydney 1800 793 888。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Rewards registration details",
+        "zh-hant": "會員登記資料"
+      },
+      "detail": {
+        "en": "Crown said customer information held by the provider was accessed. It tells each person which fields apply in a direct message.",
+        "zh-hant": "Crown 說供應商持有的顧客資料被存取。它在直接訊息中告訴每人涉及哪些欄位。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Crown Resorts and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及Crown Resorts，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "If you received Crown's email or text, use the details in that message and the numbers above. Do not call a number that arrived in a different message.",
+        "zh-hant": "如果你收到 Crown 的電郵或短訊，請用該訊息及上面的號碼。不要打另一則訊息裡的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not send an identity document or a code to an unexpected caller.",
+        "zh-hant": "不要向突然打來的人傳送身份證件或驗證碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "IDCARE is named in Crown's notice. If money moved, call your bank first, then ReportCyber.",
+        "zh-hant": "Crown 的通知提及 IDCARE。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "text": {
+        "en": "Crown published this update.",
+        "zh-hant": "Crown 公布這次更新。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from Crown Resorts' update.",
+        "zh-hant": "本頁根據 Crown Resorts 的更新加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Crown Resorts",
+      "publisherZh": "Crown Resorts",
+      "title": "Security incident update",
+      "url": "https://www.crownresorts.com.au/media-centre/announcements/security-incident-update",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

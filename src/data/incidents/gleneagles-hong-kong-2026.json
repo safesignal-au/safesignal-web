@@ -1,0 +1,156 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "gleneagles-hong-kong-2026",
+  "published": "2026-11-24",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Gleneagles Hospital Hong Kong",
+  "organisationZh": "港怡醫院",
+  "category": "data-breach",
+  "line": {
+    "en": "patient app security feature accessed",
+    "zh-hant": "病人應用程式的保安設施被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "health"
+  ],
+  "keep": [],
+  "title": {
+    "en": "Gleneagles Hospital Hong Kong — patient app security feature accessed",
+    "zh-hant": "港怡醫院 — 病人應用程式的保安設施被存取"
+  },
+  "summary": {
+    "en": "On 24 November 2026 the Department of Health said Gleneagles Hospital Hong Kong reported unauthorised activity in the security feature that supports its patient app. The hospital told the department it found the activity on 18 November. The department said some patient and other personal data was accessed.",
+    "zh-hant": "2026年11月24日，衞生署說港怡醫院通報，支援其病人應用程式的保安設施出現未經授權活動。院方告訴署方，它在11月18日發現有關活動。署方說部分病人及其他個人資料被存取。"
+  },
+  "known": [
+    {
+      "en": "The department said the hospital had asked independent cybersecurity specialists to investigate, had notified law-enforcement and regulators, and would notify affected patients. The department asked for a detailed report within four weeks. The notice does not give a headcount or a field list. This page does not describe any patient's care.",
+      "zh-hant": "署方說院方已委託獨立網絡安全專家調查，已通知執法及監管機構，並會通知受影響病人。署方要求四星期內提交詳細報告。公告沒有人數，也沒有欄位清單。本頁不會描述任何病人的治療。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Patient and other personal data",
+        "zh-hant": "病人及其他個人資料"
+      },
+      "detail": {
+        "en": "The department said some of that data was accessed. It did not list the fields.",
+        "zh-hant": "署方說部分這類資料被存取。它沒有列出欄位。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Clinical services",
+        "zh-hant": "臨床服務"
+      },
+      "detail": {
+        "en": "The department told the hospital to make sure the incident did not affect operations or clinical services. It did not say services had stopped.",
+        "zh-hant": "署方要求院方確保事件不影響運作或臨床服務。它沒有說服務已停止。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Gleneagles Hospital Hong Kong and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及港怡醫院，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "If a message mentions a hospital visit, hang up. Contact Gleneagles through a number on its own website. Do not describe a diagnosis to the caller.",
+        "zh-hant": "如果訊息提及醫院求診，請掛線。用港怡醫院自己網站上的號碼聯絡。不要向來電者描述診斷。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not send a medical record, an identity number, or a one-time code.",
+        "zh-hant": "不要傳送病歷、身份號碼或一次性驗證碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "If money moved, call your bank. If a message worries you, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。如果訊息令你擔心，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-18",
+      "text": {
+        "en": "The hospital told the department it found the unauthorised activity.",
+        "zh-hant": "院方告訴署方，它發現未經授權活動。"
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "text": {
+        "en": "The department said it received the hospital's report.",
+        "zh-hant": "署方說接獲院方通報。"
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "text": {
+        "en": "The department published this notice.",
+        "zh-hant": "署方公布這則通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the Department of Health notice. No patient is named.",
+        "zh-hant": "本頁根據衞生署通知加入。沒有點名任何病人。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Department of Health",
+      "publisherZh": "衞生署",
+      "title": "Department of Health follows up the Gleneagles patient-app data incident",
+      "url": "https://www.info.gov.hk/gia/general/202611/24/P2026112400679.htm",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "chung-wah-community-care-2026",
+  "published": "2026-12-02",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Perth",
+  "organisation": "Chung Wah Community Care",
+  "category": "data-breach",
+  "line": {
+    "en": "about 4,000 records, not identity or bank numbers",
+    "zh-hant": "約 4,000 項紀錄，不是身份或銀行號碼"
+  },
+  "dataTypes": [
+    "name-address"
+  ],
+  "keep": [
+    "OAIC"
+  ],
+  "title": {
+    "en": "Chung Wah Community Care — about 4,000 records, not identity or bank numbers",
+    "zh-hant": "Chung Wah Community Care — 約 4,000 項紀錄，不是身份或銀行號碼"
+  },
+  "summary": {
+    "en": "On 2 December 2026 Chung Wah Community Care said its external provider notified it on 2 November 2026 of unauthorised access to an internal platform. It said about 4,000 personal records were involved. It said My Aged Care, Medicare and NDIS numbers, passport and driver-licence details, banking information, signatures and photographs were not involved.",
+    "zh-hant": "2026年12月2日，Chung Wah Community Care 說，外部供應商在2026年11月2日通知它，一個內部平台遭未經授權存取。它說涉及約 4,000 項個人紀錄。它說沒有涉及 My Aged Care、Medicare 及 NDIS 號碼、護照及駕駛執照資料、銀行資料、簽名及照片。"
+  },
+  "known": [
+    {
+      "en": "The organisation said the access was by automated programs operated by an external artificial-intelligence company, and that client and staff records may be included. It reported the incident to the OAIC. Services continued. The enquiry number is 08 9328 3988. This page does not name any client.",
+      "zh-hant": "該機構說存取是由一間外部人工智能公司運作的自動程式作出，可能包括客戶及員工紀錄。它已向 OAIC 通報。服務繼續。查詢電話是 08 9328 3988。本頁不會點名任何客戶。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "About 4,000 personal records",
+        "zh-hant": "約 4,000 項個人紀錄"
+      },
+      "detail": {
+        "en": "The organisation said that many records were involved. It did not list every field that was included.",
+        "zh-hant": "該機構說涉及這個數目的紀錄。它沒有列出每一個被包含的欄位。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Government numbers, identity documents and bank details",
+        "zh-hant": "政府號碼、身份證件及銀行資料"
+      },
+      "detail": {
+        "en": "The organisation said those categories were not involved.",
+        "zh-hant": "該機構說這些類別沒有涉及。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Chung Wah Community Care and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及Chung Wah Community Care，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "If a message asks for a Medicare or aged-care number, do not send it. Call 08 9328 3988 if you need to check with the organisation.",
+        "zh-hant": "如果訊息索取 Medicare 或安老服務號碼，不要傳送。如需向該機構核實，致電 08 9328 3988。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not send a photograph of an identity document to an unexpected message.",
+        "zh-hant": "不要把身份證件的照片傳給突然收到的訊息。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber. IDCARE can give free guidance on identity misuse.",
+        "zh-hant": "把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。IDCARE 可就身份被濫用提供免費指導。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-02",
+      "text": {
+        "en": "The organisation said its provider notified it.",
+        "zh-hant": "該機構說供應商通知了它。"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "text": {
+        "en": "The organisation published this notice.",
+        "zh-hant": "該機構公布這則通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from Chung Wah Community Care's notice.",
+        "zh-hant": "本頁根據 Chung Wah Community Care 的通知加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Chung Wah Community Care",
+      "publisherZh": "Chung Wah Community Care",
+      "title": "Information security incident notice",
+      "url": "https://chungwahcc.org.au/en/our-community/latest-news/information-security-incident-notice",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "forhealth-2026",
+  "published": "2026-12-08",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "ForHealth",
+  "category": "data-breach",
+  "line": {
+    "en": "some personal information accessed",
+    "zh-hant": "部分個人資料被存取"
+  },
+  "dataTypes": [
+    "name-address"
+  ],
+  "keep": [],
+  "title": {
+    "en": "ForHealth — some personal information accessed",
+    "zh-hant": "ForHealth — 部分個人資料被存取"
+  },
+  "summary": {
+    "en": "On 8 December 2026 ForHealth said it became aware of a cyber security incident. It said an initial investigation indicated that some personal information had been accessed, that the incident was contained, and that clinics were still operating.",
+    "zh-hant": "2026年12月8日，ForHealth 說得悉一宗網絡保安事件。它說初步調查顯示部分個人資料被存取，事件已受控制，診所仍在運作。"
+  },
+  "known": [
+    {
+      "en": "ForHealth said it engaged external cybersecurity experts and was working with partners and government authorities. The notice does not list the data fields or a headcount. This page does not name any patient.",
+      "zh-hant": "ForHealth 說已聘請外部網絡安全專家，並正與合作伙伴及政府部門合作。公告沒有列出資料欄位或人數。本頁不會點名任何病人。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Some personal information",
+        "zh-hant": "部分個人資料"
+      },
+      "detail": {
+        "en": "ForHealth said some personal information was accessed. It did not say which fields.",
+        "zh-hant": "ForHealth 說部分個人資料被存取。它沒有說是哪些欄位。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names ForHealth and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及ForHealth，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "Do not open an unexpected text about a clinic appointment. Contact the clinic on a number you look up.",
+        "zh-hant": "不要打開關於診所預約的突然短訊。用你查到的號碼聯絡診所。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not describe a health condition or send a document to the caller.",
+        "zh-hant": "不要向來電者描述健康狀況，也不要傳送文件。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber. IDCARE can give free guidance on identity misuse.",
+        "zh-hant": "把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。IDCARE 可就身份被濫用提供免費指導。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "text": {
+        "en": "ForHealth published this notice.",
+        "zh-hant": "ForHealth 公布這則通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from ForHealth's notice.",
+        "zh-hant": "本頁根據 ForHealth 的通知加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "ForHealth",
+      "publisherZh": "ForHealth",
+      "title": "Notification of cyber incident",
+      "url": "https://www.forhealth.com.au/notification-of-cyber-incident/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

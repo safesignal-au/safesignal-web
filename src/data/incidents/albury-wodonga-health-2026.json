@@ -1,0 +1,128 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "albury-wodonga-health-2026",
+  "published": "2026-12-01",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Albury Wodonga Health",
+  "category": "network-intrusion",
+  "line": {
+    "en": "unauthorised access, care continuing",
+    "zh-hant": "未經授權存取，照顧繼續"
+  },
+  "dataTypes": [
+    "health"
+  ],
+  "keep": [],
+  "title": {
+    "en": "Albury Wodonga Health — unauthorised access, care continuing",
+    "zh-hant": "Albury Wodonga Health — 未經授權存取，照顧繼續"
+  },
+  "summary": {
+    "en": "Albury Wodonga Health said it became aware on 1 December 2026 of a cyber security incident involving unauthorised access to internal information. It said there was no impact on patient care, and that people should keep their appointments.",
+    "zh-hant": "Albury Wodonga Health 說，它在2026年12月1日得悉一宗網絡保安事件，涉及未經授權存取內部資料。它說病人照顧沒有受影響，人們應如常赴約。"
+  },
+  "known": [
+    {
+      "en": "The service said it was working with specialist cyber experts and authorities to find out what information was involved and who may be affected. The notice does not list data fields or a headcount. This page does not describe any patient's care.",
+      "zh-hant": "該服務說正與網絡專家及有關部門調查涉及甚麼資料、誰可能受影響。公告沒有列出資料欄位或人數。本頁不會描述任何病人的治療。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Which internal information",
+        "zh-hant": "哪些內部資料"
+      },
+      "detail": {
+        "en": "The service said that question was still under investigation.",
+        "zh-hant": "該服務說這個問題仍在調查。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Albury Wodonga Health and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及Albury Wodonga Health，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "Keep any appointment unless the service tells you otherwise through a channel you already use. Do not open a surprise link.",
+        "zh-hant": "除非該服務用你已使用的渠道另行通知，否則請如常赴約。不要打開突然出現的連結。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not describe a health condition or send a record to an unexpected caller.",
+        "zh-hant": "不要向突然打來的人描述健康狀況或傳送紀錄。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber. IDCARE can give free guidance on identity misuse.",
+        "zh-hant": "把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。IDCARE 可就身份被濫用提供免費指導。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "text": {
+        "en": "The service said it became aware of the incident.",
+        "zh-hant": "該服務說得悉事件。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from Albury Wodonga Health's notice.",
+        "zh-hant": "本頁根據 Albury Wodonga Health 的通知加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Albury Wodonga Health",
+      "publisherZh": "Albury Wodonga Health",
+      "title": "Cyber security incident at Albury Wodonga Health",
+      "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

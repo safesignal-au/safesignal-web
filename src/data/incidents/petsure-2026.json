@@ -1,0 +1,141 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "petsure-2026",
+  "published": "2026-12-02",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "PetSure",
+  "category": "data-breach",
+  "line": {
+    "en": "a small set of veterinary claim documents",
+    "zh-hant": "少量獸醫索償文件"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [],
+  "title": {
+    "en": "PetSure — a small set of veterinary claim documents",
+    "zh-hant": "PetSure — 少量獸醫索償文件"
+  },
+  "summary": {
+    "en": "PetSure said that on 2 December 2026 it identified unauthorised access to cloud storage for its customer service portal, which customers use to send veterinary documents when starting a claim. It said the access was limited to a very small proportion of those documents, and that only a limited number of customers were affected.",
+    "zh-hant": "PetSure 說，它在2026年12月2日識別到客戶服務入口的雲端儲存遭未經授權存取。顧客用該入口提交獸醫文件以開始索償。它說存取只限於這些文件中很小的一部分，只有有限數目的顧客受影響。"
+  },
+  "known": [
+    {
+      "en": "PetSure said that in most of those cases the documents included names and contact details, meaning postal address, email and phone. A very small number had extra details that were already in the claim documents. It said there was no evidence of access to insurance platforms, policy records or portal account information. The support line is 02 9296 9844. This page does not describe any animal's treatment.",
+      "zh-hant": "PetSure 說，在大多數情況下，文件包括姓名及聯絡資料，即郵寄地址、電郵及電話。極少數還有索償文件裡已有的其他細節。它說沒有證據顯示保險平台、保單紀錄或入口帳戶資料被存取。支援電話是 02 9296 9844。本頁不會描述任何動物的治療。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Names and contact details in claim documents",
+        "zh-hant": "索償文件中的姓名及聯絡資料"
+      },
+      "detail": {
+        "en": "PetSure said those fields were in the vast majority of the affected documents.",
+        "zh-hant": "PetSure 說受影響文件中的絕大多數有這些欄位。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Insurance policy records",
+        "zh-hant": "保單紀錄"
+      },
+      "detail": {
+        "en": "PetSure said it had no evidence of access to policy records or portal accounts.",
+        "zh-hant": "PetSure 說沒有證據顯示保單紀錄或入口帳戶被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names PetSure and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及PetSure，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "Do not pay a message about a veterinary invoice. Call 02 9296 9844 or use a number you already have for your insurer.",
+        "zh-hant": "不要付款給關於獸醫發票的訊息。致電 02 9296 9844，或用你已有的保險公司號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not send a policy number or a code because the caller knows your pet's name.",
+        "zh-hant": "不要因為對方知道寵物的名字，就交出保單號碼或驗證碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber. IDCARE can give free guidance on identity misuse.",
+        "zh-hant": "把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。IDCARE 可就身份被濫用提供免費指導。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "text": {
+        "en": "PetSure said it identified the incident.",
+        "zh-hant": "PetSure 說識別到事件。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from PetSure's notice, which was updated on 5 December 2026.",
+        "zh-hant": "本頁根據 PetSure 的通知加入。該通知在2026年12月5日更新。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PetSure",
+      "publisherZh": "PetSure",
+      "title": "PetSure cyber incident",
+      "url": "https://petsure.com.au/knowledge-hub/petsure-cyber-incident",
+      "accessed": "2026-12-15"
+    }
+  ]
+}
