@@ -1,0 +1,154 @@
+{
+  "slug": "wilson-hong-kong-2026",
+  "published": "2026-12-10",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Wilson",
+  "organisationZh": "衛訊",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "data breach notification made to the privacy watchdog, online store vendor asked to investigate",
+    "zh-hant": "向私隱專員公署通報資料外洩事故，並聯絡網上商店供應商調查"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Wilson"
+  ],
+  "title": {
+    "en": "Wilson — data breach notification made to the privacy watchdog, online store vendor asked to investigate",
+    "zh-hant": "衛訊 — 向私隱專員公署通報資料外洩事故，並聯絡網上商店供應商調查"
+  },
+  "summary": {
+    "en": "Sing Tao reported on 13 December 2026 that the electronics retailer Wilson notified the Privacy Commissioner for Personal Data (PCPD) of a data breach on 10 December 2026, and had contacted its online store vendor to investigate.",
+    "zh-hant": "《星島日報》在 2026年12月13日 報道，電器零售商衛訊（Wilson）在 2026年12月10日 向個人資料私隱專員公署通報資料外洩事故，並已聯絡其網上商店供應商調查。"
+  },
+  "known": [
+    {
+      "en": "Sing Tao and The Standard report that the PCPD opened a compliance check, and that it had received no complaints or enquiries about scams linked to Wilson. The Standard reports that a social media user said they received a call from a scammer posing as a courier about an hour after ordering from Wilson's online store, and that the caller stated their surname, phone number and the product purchased.",
+      "zh-hant": "《星島日報》及《英文虎報》報道，私隱專員公署已展開循規審查，而公署沒有接獲涉及衛訊的騙案投訴或查詢。《英文虎報》報道，一名社交媒體用戶表示，在衛訊網店下單約一小時後，收到自稱快遞員的騙徒來電，對方說出其姓氏、電話號碼及購買的產品。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Wilson has not said what data was involved or how many people were affected.",
+      "zh-hant": "衛訊沒有說明涉及哪些資料，或有多少人受影響。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Types of personal data",
+        "zh-hant": "個人資料類別"
+      },
+      "detail": {
+        "en": "The reports do not say what data was involved in the notified breach.",
+        "zh-hant": "報道沒有說明通報的事故涉及哪些資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "報告詐騙接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. If in doubt, call the Hong Kong Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "Wilson notified the PCPD of a data breach, according to Sing Tao.",
+        "zh-hant": "據《星島日報》報道，衛訊向私隱專員公署通報資料外洩事故。"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "text": {
+        "en": "Sing Tao reported the notification and the compliance check.",
+        "zh-hant": "《星島日報》報道有關通報及循規審查。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Sing Tao Daily",
+      "publisherZh": "《星島日報》",
+      "title": "豐澤及衛訊客戶資料疑外洩 騙徒掌握訂單資料行騙",
+      "url": "https://www.singtaousa.com/2026/12/13/news/china/fortress-wilson-data-leak-suspected/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Standard",
+      "publisherZh": "《英文虎報》",
+      "title": "Privacy watchdog probes Fortress, Wilson over suspected data leaks after targeted scams",
+      "url": "https://www.thestandard.com.hk/news/article/351298/Privacy-watchdog-probes-Fortress-Wilson-over-suspected-data-leaks-after-targeted-scams",
+      "accessed": "2026-12-15"
+    }
+  ]
+}
