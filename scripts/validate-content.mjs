@@ -177,14 +177,14 @@ for (const { path, data } of incidents) {
   if (claimOnly) {
     // Claim-only entries have no map pin. Null is allowed; coordinates are not.
     if (data.pin !== undefined && data.pin !== null) {
-      fail(`${label}: pin is only allowed (as null) on Hacker Claim – Unverified entries`);
+      fail(`${label}: pin is only allowed (as null) on Hacker claim, unverified entries`);
     }
   } else if (data.pin !== undefined && !coordinatePin(data.pin)) {
     // Confirmed incidents may carry the coordinates published with the entry. City bubbles still come from places.json.
     fail(`${label}: pin must be { lat, lon } when present`);
   }
   if (claimOnly && data.city !== undefined && data.city !== null && data.city !== '') {
-    fail(`${label}: Hacker Claim – Unverified entries have no map pin, so city must be omitted or null`);
+    fail(`${label}: Hacker claim, unverified entries have no map pin, so city must be omitted or null`);
   }
   if (data.city !== undefined && data.city !== null && data.city !== '') {
     const city = places.cities[data.city];
@@ -233,7 +233,7 @@ for (const { path, data } of incidents) {
     bilingual(step.body, `${label} step body`);
   }
   if (data.attribution !== undefined) {
-    if (!claimOnly) fail(`${label}: attribution is only for Hacker Claim – Unverified entries`);
+    if (!claimOnly) fail(`${label}: attribution is only for Hacker claim, unverified entries`);
     bilingual(data.attribution, `${label} attribution`);
     const attributionText = `${data.attribution?.en ?? ''} ${data.attribution?.['zh-hant'] ?? ''}`;
     if (/https?:|www\.|\.(com|hk|au|org|net)\b/i.test(attributionText)) {
