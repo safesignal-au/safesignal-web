@@ -1,0 +1,170 @@
+{
+  "slug": "citybus-sightseeing-ticketing-2026",
+  "published": "2026-11-09",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Citybus",
+  "organisationZh": "城巴",
+  "aliases": [
+    "觀光城巴"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "supplier's sightseeing ticket system suspected of unauthorised login, no data leak found",
+    "zh-hant": "供應商的觀光城巴票務系統懷疑遭未獲授權登入，沒有發現資料外洩"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Citybus",
+    "RTHK",
+    "HK01",
+    "PCPD",
+    "53,000"
+  ],
+  "title": {
+    "en": "Citybus — supplier's sightseeing ticket system suspected of unauthorised login, no data leak found",
+    "zh-hant": "城巴 — 供應商的觀光城巴票務系統懷疑遭未獲授權登入，沒有發現資料外洩"
+  },
+  "summary": {
+    "en": "On 9 November 2026, RTHK and HK01 reported that Citybus said a third-party service provider had told it that a ticket redemption system for its Citybus sightseeing tours was suspected of having been logged in to without authorisation. The reports said Citybus said the system held basic details, names and email addresses, of about 53,000 users, and that no record of any data leak had been found so far.",
+    "zh-hant": "2026年11月9日，RTHK及香港01（HK01）報道，城巴（Citybus）表示接獲第三方服務供應商通知，一個「觀光城巴」票務兌換系統懷疑遭到未獲授權登入。報道引述城巴表示，系統內載有約 53,000 名用戶的基本資料，即姓名及電郵地址，目前並無發現任何資料外洩紀錄。"
+  },
+  "known": [
+    {
+      "en": "RTHK and HK01 reported that Citybus said the system does not handle ticket purchases or payments, so no credit card, bank account or electronic payment details were involved. They reported that Citybus said its core bus operations systems are separate from the supplier's system, and that daily operations were not affected.",
+      "zh-hant": "RTHK及香港01報道，城巴表示該系統不涉及購票及付款程序，因此不涉及信用卡、銀行帳戶或電子支付工具資料。報道引述城巴表示，核心車務系統與供應商的系統完全獨立運作，日常營運未受影響。"
+    },
+    {
+      "en": "RTHK and HK01 reported that Citybus said it had reported the incident to the Privacy Commissioner for Personal Data (PCPD), asked the supplier for a detailed investigation report, and was emailing potentially affected users. HK01 reports that the PCPD said the organisation found the incident on 6 November and notified the PCPD on 9 November.",
+      "zh-hant": "RTHK及香港01報道，城巴表示已通報個人資料私隱專員公署（PCPD），要求供應商提交詳細調查報告，並陸續以電郵通知可能受影響的用戶。香港01（HK01）報道，私隱專員公署表示有關機構在 11月6日 發現事故，並在 11月9日 向公署通報。"
+    },
+    {
+      "en": "RTHK and HK01 reported that Citybus said it would not ask customers by email for passwords, credit card numbers or other sensitive details, or ask them to click unknown links to verify their identity.",
+      "zh-hant": "RTHK及香港01報道，城巴表示不會透過電郵要求顧客提供密碼、信用卡號碼或其他敏感資料，也不會要求乘客點擊不明超連結進行身份認證。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Names and email addresses held in the system",
+        "zh-hant": "系統內的姓名及電郵地址"
+      },
+      "detail": {
+        "en": "RTHK and HK01 reported that Citybus said the system held these details for about 53,000 users, and that no record of a data leak had been found.",
+        "zh-hant": "RTHK及香港01報道，城巴表示系統載有約 53,000 名用戶的這些資料，目前沒有發現資料外洩紀錄。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "The reports said Citybus found no record of a data leak, so no scam wave is expected from leaked details in this incident.",
+    "zh-hant": "報道引述城巴表示沒有發現資料外洩紀錄，因此不預期這宗事件會因外洩資料而帶來一波騙案。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An email that asks you to verify or pay",
+        "zh-hant": "要求你核實或付款的電郵"
+      },
+      "sign": {
+        "en": "An email asks for a password, a card number, or a click to verify who you are.",
+        "zh-hant": "電郵索取密碼、卡號，或要你點擊以核實身份。"
+      },
+      "detail": {
+        "en": "The reports said Citybus said it would not do this. Use a contact you look up yourself.",
+        "zh-hant": "報道引述城巴表示不會這樣做。請用你自行查到的聯絡方法。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name or a booking has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名或預訂的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-06",
+      "text": {
+        "en": "The incident was found, according to the PCPD as reported by HK01.",
+        "zh-hant": "據香港01引述私隱專員公署，事故於當日被發現。"
+      }
+    },
+    {
+      "date": "2026-11-09",
+      "text": {
+        "en": "RTHK and HK01 reported Citybus's statement, and that Citybus had notified the PCPD.",
+        "zh-hant": "RTHK及香港01報道城巴的聲明，以及城巴已通報私隱專員公署。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "觀光城巴票務兌換系統疑遭未獲授權登入　無發現資料外洩",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1877162-20261109.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "HK01",
+      "publisherZh": "香港01",
+      "title": "觀光城巴票務兌換系統疑遭入侵　城巴：5.3萬用戶資料暫無外洩",
+      "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60408853/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

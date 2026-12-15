@@ -1,0 +1,162 @@
+{
+  "slug": "bell-financial-group-2026",
+  "published": "2026-11-20",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Bell Financial Group",
+  "organisationZh": "Bell Financial Group",
+  "aliases": [
+    "Bell Direct"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "some clients' data accessed in an unauthorised intrusion",
+    "zh-hant": "部分客戶資料在未經授權入侵中被存取"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Bell Financial Group",
+    "Bell Direct",
+    "OAIC",
+    "ACSC"
+  ],
+  "title": {
+    "en": "Bell Financial Group — some clients' data accessed in an unauthorised intrusion",
+    "zh-hant": "Bell Financial Group — 部分客戶資料在未經授權入侵中被存取"
+  },
+  "summary": {
+    "en": "On 20 November 2026 Bell Financial Group, the parent of the online broker Bell Direct, told the ASX it had become aware of a data security incident involving unauthorised access to a limited number of its IT systems. It said the incident had been contained but that it believed some of its clients' data had been accessed.",
+    "zh-hant": "2026年11月20日，網上經紀商 Bell Direct 的母公司 Bell Financial Group 向澳洲證券交易所表示，得悉一宗涉及少數資訊科技系統被未經授權存取的資料保安事故。它表示事故已受控，但相信部分客戶的資料已被存取。"
+  },
+  "known": [
+    {
+      "en": "The company said client assets remained safe and it was operating as usual. It said it would contact and support affected clients, and that it had notified the Australian Cyber Security Centre and the Australian Federal Police and engaged with the Office of the Australian Information Commissioner (OAIC).",
+      "zh-hant": "公司表示客戶資產安全，業務如常運作。它表示會聯絡及支援受影響客戶，並已通知澳洲網絡安全中心（ACSC）及澳洲聯邦警察，亦已與澳洲資訊專員辦公室（OAIC）聯絡。"
+    },
+    {
+      "en": "In a notice last updated on 30 November 2026, Bell Direct said it had shut down the affected servers and contacted affected clients. It said clients who had not been contacted could assume their information was not affected.",
+      "zh-hant": "Bell Direct 在最後更新於 2026年11月30日 的通知中表示，已關閉受影響的伺服器，並已聯絡受影響客戶。它表示，未獲聯絡的客戶可以假定其資料不受影響。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The company has not published how many clients were affected or a list of the data types involved.",
+      "zh-hant": "公司沒有公布受影響客戶人數或涉及的資料種類清單。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Some clients' data",
+        "zh-hant": "部分客戶的資料"
+      },
+      "detail": {
+        "en": "The company said it believed some clients' data had been accessed, without listing the data types.",
+        "zh-hant": "公司表示相信部分客戶的資料已被存取，但沒有列出資料種類。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "The company said some clients' data was accessed, and it has not listed the types. No particular scam wave is confirmed from this notice.",
+    "zh-hant": "公司表示部分客戶的資料已被存取，並沒有列出資料種類。這則通知沒有確認某一類騙案。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking, policy or personal details and offers a refund, or asks you to verify or pay.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂、保單或個人資料，並提出退款，或要求你核實或付款。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app or website, or a number you look up yourself. Check with the organisation before you act on a message about a booking or account.",
+        "zh-hant": "使用機構自己的應用程式或網站，或你自行查到的號碼。在按有關預訂或帳戶的訊息行事之前，先向機構查證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-20",
+      "text": {
+        "en": "Bell Financial Group announced the incident to the ASX.",
+        "zh-hant": "Bell Financial Group 向澳洲證券交易所公布事故。"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "text": {
+        "en": "Bell Direct's notice said affected clients had been contacted.",
+        "zh-hant": "Bell Direct 的通知表示已聯絡受影響客戶。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Bell Financial Group (ASX announcement)",
+      "publisherZh": "Bell Financial Group（澳洲證券交易所公告）",
+      "title": "Data security incident (20 November 2026)",
+      "url": "https://announcements.asx.com.au/asxpdf/20261120/pdf/076tz17bd60wwg.pdf",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Bell Direct",
+      "publisherZh": "Bell Direct",
+      "title": "Important: data security incident (last updated 30 November 2026)",
+      "url": "https://belldirect.com.au/data-security-incident",
+      "accessed": "2026-12-15"
+    }
+  ]
+}
