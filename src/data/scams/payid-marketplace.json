@@ -1,6 +1,7 @@
 {
   "order": 5,
   "slug": "payid-marketplace",
+  "scamCategory": "shopping-delivery-refunds",
   "whereCommon": [
     "AU"
   ],

@@ -1,6 +1,7 @@
 {
   "order": 7,
   "slug": "bank-impersonation",
+  "scamCategory": "impersonation",
   "whereCommon": [
     "AU"
   ],

@@ -66,9 +66,26 @@ export interface Incident {
   sources: Source[];
 }
 
+export const scamCategories = [
+  'impersonation',
+  'shopping-delivery-refunds',
+  'investment-crypto',
+  'jobs-task-scams',
+  'romance',
+  'remote-access-tech-support',
+  'other',
+] as const;
+export type ScamCategory = (typeof scamCategories)[number];
+
+export function scamCategoryOf(value: string | undefined): ScamCategory {
+  return (scamCategories as readonly string[]).includes(value ?? '') ? (value as ScamCategory) : 'other';
+}
+
 export interface Scam {
   order: number;
   slug: string;
+  /** Omitted values are treated as "other" so a content backfill can land before or after this change. */
+  scamCategory?: string;
   /** ISO country codes where this pattern is commonly reported. */
   whereCommon: string[];
   title: Bilingual;
@@ -102,7 +119,17 @@ export const incidents: Incident[] = loadedIncidents.filter((item) => item.statu
 
 export const scams: Scam[] = Object.values(scamModules)
   .map((mod) => unwrap<Scam>(mod))
+  .map((item) => ({ ...item, scamCategory: scamCategoryOf(item.scamCategory) }))
   .sort((a, b) => a.order - b.order);
+
+export function scamsByCategory(): { category: ScamCategory; items: Scam[] }[] {
+  return scamCategories
+    .map((category) => ({
+      category,
+      items: scams.filter((item) => item.scamCategory === category),
+    }))
+    .filter((group) => group.items.length > 0);
+}
 
 export const protect = protectDoc;
 export const staticPages = staticDoc;
@@ -178,105 +205,120 @@ export function cityName(name: string, lang: Lang): string {
   return city['zh-hant'];
 }
 
-export interface PlaceChip {
+export interface RegionOption {
   id: string;
+  slug: string;
   count: number;
-  mapView: 'au' | 'hk' | 'world';
+  mapView: string;
+  name: string;
   label: string;
   spoken: string;
 }
 
-export interface CountryGroup {
-  code: string;
-  chip: PlaceChip;
-  cities: PlaceChip[];
+export interface RegionGroup {
+  id: string;
+  label: string;
+  options: RegionOption[];
+}
+
+const pinnedCountries = ['AU', 'HK', 'NZ'];
+
+export function continentOf(code: string): string {
+  return placesDoc.countries[code as keyof typeof placesDoc.countries]?.continent ?? '';
 }
 
 function chipCount(count: number, lang: Lang): string {
   return count === 1 ? t(lang, 'feed.countOne') : t(lang, 'feed.countMany').replace('{n}', String(count));
 }
 
-export function placeChips(items: Incident[], lang: Lang): { all: PlaceChip; world: PlaceChip; groups: CountryGroup[] } {
-  const countryCounts = new Map<string, number>();
-  const cityCounts = new Map<string, number>();
-  for (const item of items) {
-    countryCounts.set(item.country, (countryCounts.get(item.country) ?? 0) + 1);
-    if (item.city) cityCounts.set(`${item.country}:${item.city}`, (cityCounts.get(`${item.country}:${item.city}`) ?? 0) + 1);
-  }
-  const codes = new Set<string>(['AU', 'HK']);
-  for (const code of countryCounts.keys()) codes.add(code);
-  const ordered = [...codes].sort((a, b) => {
-    if (a === 'AU') return -1;
-    if (b === 'AU') return 1;
-    if (a === 'HK') return -1;
-    if (b === 'HK') return 1;
-    return countryName(a, 'en').localeCompare(countryName(b, 'en'));
-  });
-  const viewFor = (code: string): 'au' | 'hk' | 'world' => (code === 'HK' ? 'hk' : code === 'AU' ? 'au' : 'world');
-  const groups = ordered.map((code) => {
-    const count = countryCounts.get(code) ?? 0;
-    const name = countryName(code, lang);
-    const cities = [...cityCounts.entries()]
-      .filter(([key]) => key.startsWith(`${code}:`))
-      .map(([key, cityCount]) => {
-        const city = key.slice(code.length + 1);
-        const slug = citySlug(city);
-        const label = cityName(city, lang);
-        return {
-          id: `filter-city-${slug}`,
-          count: cityCount,
-          mapView: viewFor(code),
-          label: `${label} ${cityCount}`,
-          spoken: `${label}, ${chipCount(cityCount, lang)}`,
-        };
-      })
-      .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
-    return {
-      code,
-      chip: {
-        id: `filter-country-${code.toLowerCase()}`,
-        count,
-        mapView: viewFor(code),
-        label: `${name} ${count}`,
-        spoken: `${name}, ${chipCount(count, lang)}`,
-      },
-      cities,
-    };
-  });
-  const total = items.length;
+function regionOption(slug: string, name: string, count: number, mapView: string, lang: Lang): RegionOption {
   return {
-    all: {
-      id: 'filter-all',
-      count: total,
-      mapView: 'au',
-      label: `${t(lang, 'feed.all')} ${total}`,
-      spoken: `${t(lang, 'feed.all')}, ${chipCount(total, lang)}`,
-    },
-    world: {
-      id: 'filter-world',
-      count: total,
-      mapView: 'world',
-      label: `${t(lang, 'feed.world')} ${total}`,
-      spoken: `${t(lang, 'feed.world')}, ${chipCount(total, lang)}`,
-    },
-    groups,
+    id: `region-${slug}`,
+    slug,
+    count,
+    mapView,
+    name,
+    label: `${name} ${count}`,
+    spoken: `${name}, ${chipCount(count, lang)}`,
   };
 }
 
+export function regionGroups(items: Incident[], lang: Lang): RegionGroup[] {
+  const countryCounts = new Map<string, number>();
+  const continentCounts = new Map<string, number>();
+  for (const item of items) {
+    countryCounts.set(item.country, (countryCounts.get(item.country) ?? 0) + 1);
+    const continent = continentOf(item.country);
+    if (continent) continentCounts.set(continent, (continentCounts.get(continent) ?? 0) + 1);
+  }
+  const total = items.length;
+  const focus = ['AU', 'HK'].map((code) =>
+    regionOption(code.toLowerCase(), countryName(code, lang), countryCounts.get(code) ?? 0, code.toLowerCase(), lang),
+  );
+  const regions = [
+    regionOption('all', t(lang, 'feed.worldwide'), total, 'world', lang),
+    ...Object.entries(placesDoc.continents)
+      .map(([slug, names]) => {
+        const count = continentCounts.get(slug) ?? 0;
+        const name = lang === 'zh-hant' ? names['zh-hant'] : names.en;
+        return regionOption(slug, name, count, slug, lang);
+      })
+      .filter((option) => option.count > 0),
+  ];
+  const extraCountries = [...countryCounts.entries()]
+    .filter(([code, count]) => count > 0 && code !== 'AU' && code !== 'HK')
+    .map(([code, count]) => regionOption(code.toLowerCase(), countryName(code, lang), count, code.toLowerCase(), lang))
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+  return [
+    { id: 'focus', label: t(lang, 'feed.focus'), options: focus },
+    { id: 'regions', label: t(lang, 'feed.regionGroup'), options: regions },
+    { id: 'places', label: t(lang, 'feed.places'), options: [...cityOptions(items, lang), ...extraCountries] },
+  ].filter((group) => group.options.length > 0);
+}
+
+export function regionOptions(items: Incident[], lang: Lang): RegionOption[] {
+  return regionGroups(items, lang).flatMap((group) => group.options);
+}
+
+export function cityOptions(items: Incident[], lang: Lang): RegionOption[] {
+  const counts = new Map<string, number>();
+  for (const item of items) {
+    if (!item.city) continue;
+    counts.set(item.city, (counts.get(item.city) ?? 0) + 1);
+  }
+  return [...counts.entries()]
+    .map(([city, count]) => {
+      const slug = citySlug(city);
+      const country = placesDoc.cities[city as keyof typeof placesDoc.cities]?.country ?? 'AU';
+      const name = cityName(city, lang);
+      return {
+        id: `region-${slug}`,
+        slug,
+        count,
+        mapView: country.toLowerCase(),
+        name,
+        label: `${name} ${count}`,
+        spoken: `${name}, ${chipCount(count, lang)}`,
+      };
+    })
+    .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
+}
+
 export function countClass(placeId: string, category: string): string {
-  const open = placeId === 'filter-all' || placeId === 'filter-world';
+  const open = placeId === 'region-all';
   if (category === 'all' && open) return 'mc-all';
-  if (category === 'all') return `mc-p-${placeId.replace(/^filter-/, '')}`;
+  if (category === 'all') return `mc-p-${placeId}`;
   if (open) return `mc-c-${category}`;
-  return `mc-p-${placeId.replace(/^filter-/, '')}-c-${category}`;
+  return `mc-p-${placeId}-c-${category}`;
 }
 
 export function incidentMatches(item: Incident, placeId: string, category: string): boolean {
   if (category !== 'all' && item.category !== category) return false;
-  if (placeId === 'filter-all' || placeId === 'filter-world') return true;
-  if (placeId.startsWith('filter-country-')) return item.country === placeId.slice('filter-country-'.length).toUpperCase();
-  if (placeId.startsWith('filter-city-')) return Boolean(item.city) && citySlug(item.city) === placeId.slice('filter-city-'.length);
-  return true;
+  if (placeId === 'region-all') return true;
+  const slug = placeId.replace(/^region-/, '');
+  if (slug in placesDoc.continents) return continentOf(item.country) === slug;
+  if (slug.length === 2) return item.country === slug.toUpperCase();
+  return Boolean(item.city) && citySlug(item.city) === slug;
 }
 
 export interface CountSpan {
@@ -286,8 +328,7 @@ export interface CountSpan {
 }
 
 export function countSpans(items: Incident[], universe: Incident[], lang: Lang): CountSpan[] {
-  const chips = placeChips(universe, lang);
-  const placeIds = [chips.all.id, chips.world.id, ...chips.groups.flatMap((group) => [group.chip.id, ...group.cities.map((city) => city.id)])];
+  const placeIds = [...regionOptions(universe, lang), ...cityOptions(universe, lang)].map((option) => option.id);
   const cats = ['all', ...categories];
   const seen = new Set<string>();
   const spans: CountSpan[] = [];

@@ -23,7 +23,8 @@
   "home": {
     "kicker": "SafeSignal",
     "title": "Cyber incidents, in plain language",
-    "lede": "Worldwide coverage, with a focus on Australia and Hong Kong. Free to read. No account. Nothing to install.",
+    "lede": "SafeSignal tracks cyber incidents and scams worldwide, with a focus on Australia and Hong Kong, in plain language: what happened, what information was exposed, and what you should do now. Every entry links to official or reliable media sources and is clearly labelled as officially confirmed or unverified. Free, independent, no account needed.",
+    "verify": "How we check",
     "latest": "Latest high-risk alert",
     "read": "Read this alert",
     "scammedTitle": "Think you've been scammed?",
@@ -113,6 +114,16 @@
   "feed": {
     "all": "All",
     "world": "World",
+    "worldwide": "Worldwide",
+    "region": "Region",
+    "focus": "Focus",
+    "regionGroup": "Regions",
+    "search": "Search incidents",
+    "result": "{place} · {category} · {n} of {total}",
+    "resultPlain": "{place} · {n} of {total}",
+    "reset": "Reset",
+    "months": "Months",
+    "emptyRegion": "No incidents listed for this region yet.",
     "places": "Places",
     "category": "Category",
     "list": "Incident list",
@@ -137,7 +148,16 @@
   "scams": {
     "kicker": "Scams",
     "title": "Common scam patterns",
-    "lede": "Eight patterns Scamwatch and other official sources describe. Each example is labelled. It is not a real message from that organisation.",
+    "lede": "Patterns Scamwatch and other official sources describe. Each example is labelled. It is not a real message from that organisation.",
+    "categories": {
+      "impersonation": "Impersonation (government, bank, brand)",
+      "shopping-delivery-refunds": "Shopping, delivery and refunds",
+      "investment-crypto": "Investment and crypto",
+      "jobs-task-scams": "Jobs and task scams",
+      "romance": "Romance",
+      "remote-access-tech-support": "Remote access and tech support",
+      "other": "Other"
+    },
     "where": "Often reported in",
     "homeTitle": "Common scam patterns",
     "homeAll": "All scam patterns"

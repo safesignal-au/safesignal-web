@@ -16,7 +16,8 @@ import {
   groupIncidents,
   incidents,
   noCityCount,
-  placeChips,
+  continentOf,
+  regionGroups,
   t,
   tx,
   type Category,
@@ -28,14 +29,12 @@ interface Props {
   archive?: boolean;
 }
 const { lang, archive = false } = Astro.props;
-const chips = placeChips(incidents, lang);
-const placeIds = [
-  chips.all.id,
-  chips.world.id,
-  ...chips.groups.flatMap((group) => [group.chip.id, ...group.cities.map((city) => city.id)]),
-];
+const groups = regionGroups(incidents, lang);
+const regions = groups.flatMap((group) => group.options);
+const placeIds = regions.map((option) => option.id);
 const years = [...new Set(incidents.map((item) => item.published.slice(0, 4)))];
 const grouped = groupIncidents(incidents);
+const monthLinks = grouped.flatMap((year) => year.months);
 const showing = countSpans(incidents, incidents, lang);
 const dates = incidents.map((item) => item.published).sort();
 const summaryParts = [
@@ -57,7 +56,7 @@ const typeFilters = [
   'employment',
   'financial-statement',
 ] as const;
-const views = map.views as { world: string; au: string; hk: string };
+const views = map.views as Record<string, string>;
 const land = map.land as { code: string; d: string }[];
 const bubbles = map.bubbles as {
   city: { slug: string; country: string; count: number; x: number; y: number; r: number; hit: number }[];
@@ -73,7 +72,7 @@ function locationLabel(country: string, city?: string): string {
 ---
 
 <div class="browser" id="incident-browser">
-  {placeIds.map((id) => <div id={id} class="anchor-target"></div>)}
+  {placeIds.map((id) => <div id={id} class="anchor-target region-anchor"></div>)}
   <div class="browser-top stack">
     <p class="summary-line">{summaryParts.join(t(lang, 'feed.summaryJoin'))}</p>
     <section class="map-panel" aria-labelledby="map-heading">
@@ -98,27 +97,35 @@ function locationLabel(country: string, city?: string): string {
         <svg
           id="incident-map"
           class="incident-map map-primary"
-          viewBox={views.au}
-          data-view="au"
-          data-view-au={views.au}
-          data-view-hk={views.hk}
-          data-view-world={views.world}
+          viewBox={views.world}
+          data-view="world"
+          preserveAspectRatio="xMidYMid meet"
           role="group"
           aria-labelledby="map-heading"
+          {...Object.fromEntries(Object.entries(views).map(([key, box]) => [`data-view-${key}`, box]))}
         >
           <use href="#land-paths"></use>
           <MapBubbles lang={lang} className="bubbles-city" bubbles={bubbles.city} />
           <MapBubbles lang={lang} className="bubbles-country" bubbles={bubbles.country} />
           <MapBubbles lang={lang} className="bubbles-hk" bubbles={bubbles.hk} />
         </svg>
-        <svg class="incident-map map-fallback map-hk" viewBox={views.hk} role="group" aria-labelledby="map-heading">
-          <use href="#land-paths"></use>
-          <MapBubbles lang={lang} className="bubbles-hk" bubbles={bubbles.hk} />
-        </svg>
-        <svg class="incident-map map-fallback map-world" viewBox={views.world} role="group" aria-labelledby="map-heading">
-          <use href="#land-paths"></use>
-          <MapBubbles lang={lang} className="bubbles-country" bubbles={bubbles.country} />
-        </svg>
+        {
+          [...new Set(regions.map((option) => option.mapView))]
+            .filter((view) => view !== 'world' && views[view])
+            .map((view) => (
+              <svg
+                class={`incident-map map-fallback map-view-${view}`}
+                viewBox={views[view]}
+                preserveAspectRatio="xMidYMid meet"
+                role="group"
+                aria-labelledby="map-heading"
+              >
+                <use href="#land-paths"></use>
+                {view === 'au' && <MapBubbles lang={lang} className="bubbles-city" bubbles={bubbles.city} />}
+                {view === 'hk' && <MapBubbles lang={lang} className="bubbles-hk" bubbles={bubbles.hk} />}
+              </svg>
+            ))
+        }
       </div>
       <p class="map-note">{t(lang, 'alerts.mapNote')}</p>
       {
@@ -132,67 +139,57 @@ function locationLabel(country: string, city?: string): string {
       }
       <p class="dim">{t(lang, 'alerts.mapCredit')}</p>
     </section>
-    <nav class="loc-nav" aria-label={t(lang, 'feed.places')}>
-      <div class="chip-row">
-        <a class="loc-chip" href={`#${chips.all.id}`} data-place-id={chips.all.id} data-map-view={chips.all.mapView} aria-label={chips.all.spoken}>
-          {chips.all.label}
-        </a>
-        <a class="loc-chip" href={`#${chips.world.id}`} data-place-id={chips.world.id} data-map-view={chips.world.mapView} aria-label={chips.world.spoken}>
-          {chips.world.label}
-        </a>
-      </div>
-      {
-        chips.groups.map((group) => (
-          <div class="place-group">
-            <a
-              class="loc-chip"
-              href={`#${group.chip.id}`}
-              data-place-id={group.chip.id}
-              data-map-view={group.chip.mapView}
-              aria-label={group.chip.spoken}
-            >
-              {group.chip.label}
-            </a>
+  </div>
+  <div class="home-layout">
+    <div class="feed-column">
+      <div class="filter-bar">
+        <details class="region-picker">
+          <summary id="region-summary">{regions.find((option) => option.slug === 'au')?.label}</summary>
+          <div class="region-menu">
             {
-              group.cities.length > 0 && (
-                <div class="chip-row city-row">
-                  {group.cities.map((city) => (
-                    <a
-                      class="loc-chip"
-                      href={`#${city.id}`}
-                      data-place-id={city.id}
-                      data-map-view={city.mapView}
-                      aria-label={city.spoken}
-                    >
-                      {city.label}
-                    </a>
-                  ))}
+              groups.map((group) => (
+                <div class="region-group">
+                  <p class="region-group-label">{group.label}</p>
+                  {
+                    group.options.map((option) => (
+                      <a
+                        href={`?region=${option.slug}${option.slug === 'au' ? '#region-au' : `#region-${option.slug}`}`}
+                        data-region={option.slug}
+                        data-map-view={option.mapView}
+                        data-name={option.name}
+                        aria-label={option.spoken}
+                      >
+                        <span>{option.name}</span>
+                        <span>{option.count}</span>
+                      </a>
+                    ))
+                  }
                 </div>
-              )
+              ))
             }
           </div>
-        ))
-      }
-    </nav>
-    <div class="filters">
-      <fieldset>
-        <legend>{t(lang, 'feed.category')}</legend>
-        <input class="visually-hidden" type="radio" name="category" id="cat-all" checked />
-        <label for="cat-all">{t(lang, 'feed.all')}</label>
-        {
-          categories.map((category) => (
-            <>
-              <input class="visually-hidden" type="radio" name="category" id={`cat-${category}`} />
-              <label for={`cat-${category}`}>
-                {t(lang, `category.${category}`)} {categoryCount(incidents, category)}
-              </label>
-            </>
-          ))
-        }
-      </fieldset>
+        </details>
+        <label class="visually-hidden" for="incident-search">{t(lang, 'feed.search')}</label>
+        <input id="incident-search" class="search-input" type="search" name="q" autocomplete="off" enterkeyhint="search" placeholder={t(lang, 'feed.search')} />
+        <fieldset class="cat-row">
+          <legend class="visually-hidden">{t(lang, 'feed.category')}</legend>
+          <input class="visually-hidden" type="radio" name="category" id="cat-all" checked />
+          <label for="cat-all">{t(lang, 'feed.all')}</label>
+          {
+            categories.map((category) => (
+              <>
+                <input class="visually-hidden" type="radio" name="category" id={`cat-${category}`} />
+                <label for={`cat-${category}`}>
+                  {t(lang, `category.${category}`)} {categoryCount(incidents, category)}
+                </label>
+              </>
+            ))
+          }
+        </fieldset>
+      </div>
       {
         archive && (
-          <>
+          <div class="filters archive-filters">
             <fieldset>
               <legend>{t(lang, 'alerts.filterYear')}</legend>
               <input class="visually-hidden" type="radio" name="year" id="year-all" checked />
@@ -215,19 +212,29 @@ function locationLabel(country: string, city?: string): string {
                 </>
               ))}
             </fieldset>
-          </>
+          </div>
         )
       }
-      <p class="dim">{t(lang, 'alerts.filterNote')}</p>
-    </div>
-  </div>
-  <div class="home-layout">
-    <div class="feed-column">
-      <h2>{t(lang, 'feed.list')}</h2>
-      <p class="showing">
-        {showing.map((span) => <span class:list={['mc', span.className]}>{span.showing}</span>)}
+      <p
+        id="result-line"
+        class="result-line"
+        data-with={t(lang, 'feed.result')}
+        data-plain={t(lang, 'feed.resultPlain')}
+        data-total={String(incidents.length)}
+      >
+        <span class="showing">
+          {showing.map((span) => <span class:list={['mc', span.className]}>{span.showing}</span>)}
+        </span>
+        <a class="reset-link" href={Astro.url.pathname}>{t(lang, 'feed.reset')}</a>
       </p>
-      <p class="empty-hk">{t(lang, 'feed.emptyHk')}</p>
+      <nav class="month-jumps" aria-label={t(lang, 'feed.months')}>
+        {
+          monthLinks.map((month) => (
+            <a href={`#month-${month.key}`} data-month-jump={month.key}>{formatMonthName(`${month.key}-01`, lang)}</a>
+          ))
+        }
+      </nav>
+      <p class="empty-region">{t(lang, 'feed.emptyRegion')}</p>
       {
         categories
           .filter((category) => categoryCount(incidents, category) === 0)
@@ -242,7 +249,7 @@ function locationLabel(country: string, city?: string): string {
                 year.months.map((month) => {
                   const monthSpans = countSpans(month.items, incidents, lang);
                   return (
-                    <section class="month-block" data-month={month.key}>
+                    <section class="month-block" id={`month-${month.key}`} data-month={month.key}>
                       <h4 class="month-head">
                         <span>{formatMonthName(`${month.key}-01`, lang)}</span>
                         <span class="month-counts">
@@ -257,17 +264,27 @@ function locationLabel(country: string, city?: string): string {
                             <h5 class="day-head">{formatDayHeading(day.iso, lang)}</h5>
                             {
                               day.items.map((item) => {
-                                const placeHref = item.city
-                                  ? `#filter-city-${citySlug(item.city)}`
-                                  : `#filter-country-${item.country.toLowerCase()}`;
+                                const placeSlug = item.city ? citySlug(item.city) : item.country.toLowerCase();
+                                const placeHref = `?region=${placeSlug}#region-${placeSlug}`;
                                 return (
                                   <article
                                     class:list={['feed-row', 'incident-card', ...item.dataTypes.map((type) => `type-${type}`)]}
                                     data-country={item.country}
                                     data-region={item.region}
+                                    data-continent={continentOf(item.country)}
                                     data-city={item.city ? citySlug(item.city) : undefined}
                                     data-category={item.category}
+                                    data-search={`${item.organisation} ${item.line.en} ${item.line['zh-hant']} ${item.summary.en} ${item.summary['zh-hant']}`.toLowerCase()}
                                   >
+                                    <div class="feed-tags">
+                                      <span class={`badge ${badgeClass(item.tag)}`}>{t(lang, `tag.${item.tag}`)}</span>
+                                      <label class="chip" for={`cat-${item.category as Category}`}>
+                                        {t(lang, `category.${item.category}`)}
+                                      </label>
+                                      <a class="chip" href={placeHref} data-region={placeSlug} data-map-view={item.country.toLowerCase()} data-name={locationLabel(item.country, item.city)}>
+                                        {locationLabel(item.country, item.city)}
+                                      </a>
+                                    </div>
                                     <a class="feed-link" href={`/${lang}/alerts/${item.slug}/`}>
                                       <time datetime={item.published}>{formatShortDate(item.published, lang)}</time>
                                       <span class="feed-org">{item.organisation}</span>
@@ -277,11 +294,6 @@ function locationLabel(country: string, city?: string): string {
                                       </svg>
                                       <span class="visually-hidden">{t(lang, 'feed.read')}</span>
                                     </a>
-                                    <span class={`badge ${badgeClass(item.tag)}`}>{t(lang, `tag.${item.tag}`)}</span>
-                                    <label class="chip" for={`cat-${item.category as Category}`}>
-                                      {t(lang, `category.${item.category}`)}
-                                    </label>
-                                    <a class="chip" href={placeHref}>{locationLabel(item.country, item.city)}</a>
                                   </article>
                                 );
                               })

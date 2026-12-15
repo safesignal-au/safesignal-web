@@ -1,6 +1,7 @@
 {
   "order": 2,
   "slug": "fake-parcel-sms",
+  "scamCategory": "shopping-delivery-refunds",
   "whereCommon": [
     "AU"
   ],

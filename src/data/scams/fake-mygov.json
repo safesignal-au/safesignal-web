@@ -1,6 +1,7 @@
 {
   "order": 3,
   "slug": "fake-mygov-sms",
+  "scamCategory": "impersonation",
   "whereCommon": [
     "AU"
   ],

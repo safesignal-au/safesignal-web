@@ -6,15 +6,16 @@ import { gunzipSync } from 'node:zlib';
 import { feature } from 'topojson-client';
 import { geoContains, geoMercator, geoPath } from 'd3-geo';
 
-// One Web Mercator world, clipped to 60°S–80°N. Australia, New Zealand, Hong Kong
-// and their neighbours use Natural Earth 1:10m. The rest of the world uses 1:50m.
+// One Web Mercator world, clipped to 58°S–84°N so Greenland and northern Canada
+// stay in frame and Antarctica does not. Australia, New Zealand, Hong Kong and
+// their neighbours use Natural Earth 1:10m. The rest of the world uses 1:50m.
 // Views only change the SVG viewBox. Natural Earth data is public domain.
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const require = createRequire(import.meta.url);
 const width = 960;
 const height = 560;
-const SOUTH = -60;
-const NORTH = 80;
+const SOUTH = -58;
+const NORTH = 84;
 
 const FOCUS_ID = {
   '036': 'AU',
@@ -244,14 +245,9 @@ function project(lon, lat) {
   return [round(point[0]), round(point[1])];
 }
 
-function viewContaining(coords) {
-  const points = coords.map(([lon, lat]) => projection([lon, lat]));
-  let left = Math.min(...points.map((point) => point[0]));
-  let top = Math.min(...points.map((point) => point[1]));
-  let right = Math.max(...points.map((point) => point[0]));
-  let bottom = Math.max(...points.map((point) => point[1]));
-  const padX = (right - left) * 0.05;
-  const padY = (bottom - top) * 0.05;
+function viewFromBounds(left, top, right, bottom, pad) {
+  const padX = (right - left) * pad;
+  const padY = (bottom - top) * pad;
   left -= padX;
   right += padX;
   top -= padY;
@@ -260,14 +256,47 @@ function viewContaining(coords) {
   const cy = (top + bottom) / 2;
   let boxWidth = right - left;
   let boxHeight = bottom - top;
-  const aspect = width / height;
-  if (boxWidth / boxHeight < aspect) boxWidth = boxHeight * aspect;
-  else boxHeight = boxWidth / aspect;
+  if (boxWidth / boxHeight < frameAspect) boxWidth = boxHeight * frameAspect;
+  else boxHeight = boxWidth / frameAspect;
   return {
     w: round(boxWidth),
     h: round(boxHeight),
     viewBox: `${round(cx - boxWidth / 2)} ${round(cy - boxHeight / 2)} ${round(boxWidth)} ${round(boxHeight)}`,
   };
+}
+
+function viewContaining(coords) {
+  const points = coords.map(([lon, lat]) => projection([lon, lat]));
+  return viewFromBounds(
+    Math.min(...points.map((point) => point[0])),
+    Math.min(...points.map((point) => point[1])),
+    Math.max(...points.map((point) => point[0])),
+    Math.max(...points.map((point) => point[1])),
+    0.05,
+  );
+}
+
+const landCollection = {
+  type: 'FeatureCollection',
+  features: landInput.map((item) => ({ type: 'Feature', properties: {}, geometry: item.geometry })),
+};
+const [[landLeft, landTop], [landRight, landBottom]] = path.bounds(landCollection);
+const frameAspect = (landRight - landLeft) / (landBottom - landTop);
+const worldView = viewFromBounds(landLeft, landTop, landRight, landBottom, 0.015);
+
+for (const [name, lon, lat] of [
+  ['northern Greenland', -40, 83.2],
+  ['northern Canada', -80, 82.5],
+  ['Scandinavia', 25, 71],
+  ['Alaska', -156, 71],
+  ['Cape Horn', -67.2, -55.9],
+  ['New Zealand', 174.7, -41.3],
+]) {
+  const [x, y] = project(lon, lat);
+  const [vx, vy, vw, vh] = worldView.viewBox.split(' ').map(Number);
+  if (x < vx || x > vx + vw || y < vy || y > vy + vh) {
+    throw new Error(`${name} is outside the world view.`);
+  }
 }
 
 const [[auLeft, auTop], [auRight, auBottom]] = path.bounds({ type: 'Feature', geometry: australia.geometry });
@@ -289,7 +318,42 @@ const hkView = viewContaining([
   [113.82, 22.62],
   [114.48, 22.62],
 ]);
-const worldView = { w: width, h: height, viewBox: `0 0 ${width} ${height}` };
+const nzShape = landInput.find((item) => item.iso === 'NZ');
+if (!nzShape) throw new Error('Natural Earth 1:10m New Zealand was not found.');
+const [[nzLeft, nzTop], [nzRight, nzBottom]] = path.bounds({ type: 'Feature', geometry: nzShape.geometry });
+const nzView = viewFromBounds(nzLeft, nzTop, nzRight, nzBottom, 0.08);
+
+const ISO_NUM = {
+  AU: '036', HK: '344', NZ: '554', GB: '826', US: '840', CA: '124', SG: '702', JP: '392', KR: '410',
+  TW: '158', CN: '156', MO: '446', IN: '356', ID: '360', MY: '458', PH: '608', TH: '764', VN: '704',
+  DE: '276', FR: '250', NL: '528', IE: '372', IT: '380', ES: '724', SE: '752', NO: '578', DK: '208',
+  FI: '246', CH: '756', BE: '056', AT: '040', PL: '616', PT: '620', GR: '300', CZ: '203', ZA: '710',
+  AE: '784', BR: '076', MX: '484', AR: '032',
+};
+function geometryFor(code) {
+  const detailed = landInput.find((item) => item.iso === code);
+  if (detailed) return detailed.geometry;
+  const id = ISO_NUM[code];
+  const coarse = countries50.features.find((item) => String(item.id) === id);
+  return coarse ? clipGeometry(coarse.geometry) : null;
+}
+const extraViews = { nz: nzView };
+for (const [continent, meta] of Object.entries(places.continents)) {
+  const codes = Object.entries(places.countries)
+    .filter(([, country]) => country.continent === continent)
+    .map(([code]) => code);
+  const features = codes.map(geometryFor).filter(Boolean).map((geometry) => ({ type: 'Feature', properties: {}, geometry }));
+  if (!features.length) continue;
+  const [[left, top], [right, bottom]] = path.bounds({ type: 'FeatureCollection', features });
+  extraViews[continent] = viewFromBounds(left, top, right, bottom, 0.04);
+}
+for (const code of Object.keys(places.countries)) {
+  if (code === 'AU' || code === 'HK' || code === 'NZ') continue;
+  const geometry = geometryFor(code);
+  if (!geometry) continue;
+  const [[left, top], [right, bottom]] = path.bounds({ type: 'Feature', properties: {}, geometry });
+  extraViews[code.toLowerCase()] = viewFromBounds(left, top, right, bottom, 0.12);
+}
 
 const referenceD = path({ type: 'Feature', geometry: australia.geometry });
 const land = [];
@@ -410,7 +474,12 @@ mkdirSync(outDir, { recursive: true });
 const map = {
   attribution: 'Natural Earth',
   projection: 'mercator',
-  views: { world: worldView.viewBox, au: auView.viewBox, hk: hkView.viewBox },
+  views: {
+    world: worldView.viewBox,
+    au: auView.viewBox,
+    hk: hkView.viewBox,
+    ...Object.fromEntries(Object.entries(extraViews).map(([key, view]) => [key, view.viewBox])),
+  },
   land,
   bubbles: {
     city: cityBubbles.filter((item) => item.country !== 'HK'),
@@ -420,6 +489,7 @@ const map = {
 };
 const payload = JSON.stringify(map);
 writeFileSync(join(outDir, 'map.json'), payload);
+writeFileSync(join(outDir, 'map-frame.css'), `.map-canvas { aspect-ratio: ${worldView.w} / ${worldView.h}; }\n`);
 const markers = [
   ['Cairns', 145.7781, -16.9186],
   ['Townsville', 146.8169, -19.259],

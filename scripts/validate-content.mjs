@@ -217,12 +217,24 @@ for (const { path, data } of incidents) {
   }
 }
 
+const SCAM_CATEGORIES = new Set([
+  'impersonation',
+  'shopping-delivery-refunds',
+  'investment-crypto',
+  'jobs-task-scams',
+  'romance',
+  'remote-access-tech-support',
+  'other',
+]);
 const scams = files(join(root, 'src/data/scams')).map((path) => readJson(path));
-if (scams.length < 6 || scams.length > 8) {
-  fail(`Expected 6 to 8 scam patterns, found ${scams.length}`);
+if (scams.length < 6 || scams.length > 24) {
+  fail(`Expected 6 to 24 scam patterns, found ${scams.length}`);
 }
 for (const scam of scams) {
   const label = `scam ${scam.slug}`;
+  if (scam.scamCategory != null && scam.scamCategory !== '' && !SCAM_CATEGORIES.has(scam.scamCategory)) {
+    fail(`${label}: scamCategory must be one of ${[...SCAM_CATEGORIES].join(', ')}`);
+  }
   bilingual(scam.title, `${label} title`);
   bilingual(scam.summary, `${label} summary`);
   if (!Array.isArray(scam.whereCommon) || scam.whereCommon.length < 1) {

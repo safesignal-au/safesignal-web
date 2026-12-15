@@ -1,6 +1,7 @@
 {
   "order": 1,
   "slug": "fake-toll-sms",
+  "scamCategory": "impersonation",
   "whereCommon": [
     "AU"
   ],

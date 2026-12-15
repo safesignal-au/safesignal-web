@@ -23,7 +23,8 @@
   "home": {
     "kicker": "SafeSignal",
     "title": "用淺白的話講網絡事件",
-    "lede": "收錄世界各地的事件，以澳洲和香港為重點。免費閱讀。不用開戶。不用安裝任何東西。",
+    "lede": "SafeSignal 以淺白易明的文字，追蹤全球網絡安全事故及騙案，重點關注澳洲及香港：發生了甚麼事、哪些資料外洩、你現在應該怎樣做。每則紀錄均附官方或可靠媒體出處，並清楚標明官方確認或未經證實。免費、獨立運作，無需開設帳戶。",
+    "verify": "我們怎樣核對",
     "latest": "最新的高風險警示",
     "read": "閱讀這則警示",
     "scammedTitle": "你覺得自己可能被騙了？",
@@ -113,6 +114,16 @@
   "feed": {
     "all": "全部",
     "world": "全球",
+    "worldwide": "全球",
+    "region": "地區",
+    "focus": "重點",
+    "regionGroup": "範圍",
+    "search": "搜尋事件",
+    "result": "{place} · {category} · {n}／{total}",
+    "resultPlain": "{place} · {n}／{total}",
+    "reset": "重設",
+    "months": "月份",
+    "emptyRegion": "這個地區暫時未有列出的事件。",
     "places": "地方",
     "category": "類別",
     "list": "事件名單",
@@ -137,7 +148,16 @@
   "scams": {
     "kicker": "詐騙",
     "title": "常見詐騙手法",
-    "lede": "八種 Scamwatch 及其他官方來源描述過的手法。每個例子都有標示。它不是該機構發出的真訊息。",
+    "lede": "Scamwatch 及其他官方來源描述過的手法。每個例子都有標示。它不是該機構發出的真訊息。",
+    "categories": {
+      "impersonation": "冒充政府／銀行／公司",
+      "shopping-delivery-refunds": "購物、送貨及退款",
+      "investment-crypto": "投資及加密貨幣",
+      "jobs-task-scams": "求職及刷單",
+      "romance": "感情騙案",
+      "remote-access-tech-support": "遙距控制及假技術支援",
+      "other": "其他"
+    },
     "where": "常見於",
     "homeTitle": "常見詐騙手法",
     "homeAll": "全部詐騙手法"

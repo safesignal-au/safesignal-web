@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import IncidentBrowser from '../../components/IncidentBrowser.astro';
-import { isLang, languages, scams, t, tx } from '../../lib/site';
+import { isLang, languages, scamsByCategory, t } from '../../lib/site';
 
 export function getStaticPaths() {
   return languages.map((lang) => ({ params: { lang } }));
@@ -16,20 +16,21 @@ if (!isLang(lang)) throw new Error('Unsupported language');
     <div>
       <h1>{t(lang, 'home.title')}</h1>
       <p class="lede">{t(lang, 'home.lede')}</p>
+      <p class="home-verify"><a href={`/${lang}/methodology/`}>{t(lang, 'home.verify')}</a></p>
     </div>
     <IncidentBrowser lang={lang}>
       <aside slot="aside" class="stack home-aside">
         <section class="card" aria-labelledby="scam-row-heading">
           <h2 id="scam-row-heading">{t(lang, 'scams.homeTitle')}</h2>
-          <ul class="scam-row">
+          <div class="scam-home-cats">
             {
-              scams.map((item) => (
-                <li>
-                  <a href={`/${lang}/scams/${item.slug}/`}>{tx(item.title, lang)}</a>
-                </li>
+              scamsByCategory().map((group) => (
+                <a class="loc-chip" href={`/${lang}/scams/#scam-${group.category}`}>
+                  {t(lang, `scams.categories.${group.category}`)} {group.items.length}
+                </a>
               ))
             }
-          </ul>
+          </div>
           <a class="button secondary" href={`/${lang}/scams/`}>{t(lang, 'scams.homeAll')}</a>
         </section>
         <section class="card cta">

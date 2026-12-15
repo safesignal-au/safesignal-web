@@ -1,6 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
-import { countryName, isLang, languages, scams, t, tx } from '../../../lib/site';
+import { countryName, isLang, languages, scams, scamsByCategory, t, tx } from '../../../lib/site';
 
 export function getStaticPaths() {
   return languages.map((lang) => ({ params: { lang } }));
@@ -8,27 +8,51 @@ export function getStaticPaths() {
 
 const { lang } = Astro.params;
 if (!isLang(lang)) throw new Error('Unsupported language');
+const groups = scamsByCategory();
+const catIds = ['scam-all', ...groups.map((group) => `scam-${group.category}`)];
 ---
 
 <Base lang={lang} title={t(lang, 'scams.title')} description={t(lang, 'scams.lede')} section="scams">
-  <div class="wrap stack">
+  <div class="wrap stack scam-browser">
+    {catIds.map((id) => <div id={id} class="anchor-target scam-anchor"></div>)}
     <div>
       <p class="kicker">{t(lang, 'scams.kicker')}</p>
       <h1>{t(lang, 'scams.title')}</h1>
       <p class="lede">{t(lang, 'scams.lede')}</p>
     </div>
-    {
-      scams.map((item) => (
-        <article class="card">
-          <h2>
-            <a href={`/${lang}/scams/${item.slug}/`}>{tx(item.title, lang)}</a>
-          </h2>
-          <p>{tx(item.summary, lang)}</p>
-          <p class="where-line">
-            {t(lang, 'scams.where')}: {item.whereCommon.map((code) => countryName(code, lang)).join(lang === 'zh-hant' ? '、' : ', ')}
-          </p>
-        </article>
-      ))
-    }
+    <nav class="scam-chips" aria-label={t(lang, 'feed.category')}>
+      <a class="loc-chip" href="#scam-all" data-scam-cat="all">
+        {t(lang, 'feed.all')} {scams.length}
+      </a>
+      {
+        groups.map((group) => (
+          <a class="loc-chip" href={`#scam-${group.category}`} data-scam-cat={group.category}>
+            {t(lang, `scams.categories.${group.category}`)} {group.items.length}
+          </a>
+        ))
+      }
+    </nav>
+    <div class="scam-list stack">
+      {
+        groups.map((group) => (
+          <section class="scam-group" data-scam-category={group.category}>
+            <h2>{t(lang, `scams.categories.${group.category}`)}</h2>
+            {
+              group.items.map((item) => (
+                <article class="card">
+                  <h3>
+                    <a href={`/${lang}/scams/${item.slug}/`}>{tx(item.title, lang)}</a>
+                  </h3>
+                  <p>{tx(item.summary, lang)}</p>
+                  <p class="where-line">
+                    {t(lang, 'scams.where')}: {item.whereCommon.map((code) => countryName(code, lang)).join(lang === 'zh-hant' ? '、' : ', ')}
+                  </p>
+                </article>
+              ))
+            }
+          </section>
+        ))
+      }
+    </div>
   </div>
 </Base>
