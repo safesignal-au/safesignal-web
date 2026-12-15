@@ -26,8 +26,8 @@
   "help": {
     "where": "你身處地區的求助渠道",
     "there": "這宗事件所在地的求助渠道",
-    "scam": "這種騙案可以到哪裡報告",
-    "filter": "這種騙案較常見的地方"
+    "scam": "這種詐騙可以到哪裡報告",
+    "filter": "這種詐騙較常見的地方"
   },
   "home": {
     "kicker": "SafeSignal",
@@ -35,19 +35,18 @@
     "shareTitle": "SafeSignal.au — 網絡安全事件及詐騙警示",
     "lede": "SafeSignal 報道全球資料外洩、網絡攻擊及詐騙事件，重點關注澳洲及香港。每篇報道講解事件經過、受影響的資料，以及你現在可以採取的步驟。所有內容均引用官方或可靠媒體來源，並註明事件是否已獲官方確認。免費、獨立營運，無需登記。",
     "verify": "我們怎樣核對",
-    "latest": "最新",
     "latest": "最新的高風險警示",
     "read": "閱讀這則警示",
     "scammedTitle": "你覺得自己可能被騙了？",
-    "scammedBody": "先看要記下什麼、可以打給誰，以及不要把什麼交出去。本站不會儲存你輸入的內容。",
-    "scammedCta": "現在可以做的步驟",
-    "afterLink": "事後處理同信貸凍結"
+    "scammedBody": "先看要記下什麼、可以聯絡誰，以及不應交出什麼。本站不會儲存你輸入的內容。",
+    "scammedCta": "現在可以做的事",
+    "afterLink": "事後處理及信貸凍結"
   },
   "tag": {
     "officially-confirmed": "官方已確認",
     "media-reported": "傳媒報道",
     "hacker-claim-unverified": "黑客聲稱，未經核實",
-    "clarified-false": "已澄清／不成立"
+    "clarified-false": "已澄清或不成立"
   },
   "tagDef": {
     "officially-confirmed": "涉事機構或政府部門已確認這宗事件。",
@@ -65,11 +64,11 @@
     "summary": "30 秒摘要",
     "published": "刊登",
     "updated": "更新",
-    "aiEn": "這是 AI 協助起草的版本。倚賴本頁之前，請先看下方來源。",
+    "aiEn": "以人工智能協助撰寫，並已對照下方來源核對。",
     "aiCalm": "以人工智能協助撰寫，並已對照下方來源核對。",
     "nowTitle": "現在可以做的事",
     "nowMore": "完整清單",
-    "aiZh": "以人工智能協助撰寫，並已對照下方來源核對。",
+    "aiZh": "由人工智能翻譯。名稱、數字及網址與英文頁相同。",
     "seeMethod": "請看我們怎樣核對。",
     "exposure": "外洩了什麼",
     "known": "已知的事",
@@ -87,10 +86,10 @@
     "tier1": "官方來源",
     "tier2": "新聞報道",
     "accessed": "查閱日期",
-    "correction": "報告一則更正",
+    "correction": "提出更正",
     "example": "訊息例子",
-    "exampleBadge": "只是例子",
-    "notReal": "這不是真的訊息。我們寫出來，是為了顯示手法。",
+    "exampleBadge": "僅作例子",
+    "notReal": "這不是真實訊息，只用來說明手法。",
     "tactics": "用到的手法",
     "how": "它怎樣運作",
     "actions": "你可以做什麼",
@@ -132,7 +131,7 @@
     "worldwide": "全球",
     "region": "地區",
     "focus": "重點",
-    "regionGroup": "範圍",
+    "regionGroup": "地區",
     "search": "搜尋事件",
     "result": "{place} · {category} · {n}／{total}",
     "resultPlain": "{place} · {n}／{total}",
@@ -163,7 +162,7 @@
     "network-intrusion": "網絡入侵",
     "ransomware": "勒索軟件",
     "service-outage": "服務中斷",
-    "scam-impersonation": "網絡詐騙"
+    "scam-impersonation": "詐騙或假冒"
   },
   "scams": {
     "kicker": "詐騙",
@@ -192,11 +191,11 @@
     "before": {
       "kicker": "事前",
       "title": "事情發生之前",
-      "summary": "登入的第二步、家人約定的一句話，以及怎樣核對來電而不用對方給你的號碼。"
+      "summary": "登入的第二步、家人約定的暗語，以及怎樣核對來電而不用對方給你的號碼。"
     },
     "during": {
       "kicker": "事發時",
-      "title": "剛剛遇上",
+      "title": "剛剛發生",
       "summary": "趁記得清楚，記下什麼、告訴誰。資料留在你自己的電話。"
     },
     "after": {
