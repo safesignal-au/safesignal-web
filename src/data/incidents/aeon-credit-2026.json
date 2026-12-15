@@ -13,8 +13,8 @@
   "organisationZh": "AEON信貸財務（亞洲）",
   "category": "network-intrusion",
   "line": {
-    "en": "customer-facing systems, cards replaced where needed",
-    "zh-hant": "面向客戶的系統，需要時已換卡"
+    "en": "back-end system accessed without authorisation, cards replaced where needed",
+    "zh-hant": "後端系統遭未經授權存取，需要時已換卡"
   },
   "dataTypes": [
     "financial-statement"
@@ -24,8 +24,8 @@
     "AEON"
   ],
   "title": {
-    "en": "AEON Credit Service (Asia) — customer-facing systems, cards replaced where needed",
-    "zh-hant": "AEON信貸財務（亞洲） — 面向客戶的系統，需要時已換卡"
+    "en": "AEON Credit Service (Asia) — back-end system accessed without authorisation, cards replaced where needed",
+    "zh-hant": "AEON信貸財務（亞洲） — 後端系統遭未經授權存取，需要時已換卡"
   },
   "summary": {
     "en": "On 26 November 2026 AEON Credit Service (Asia) said that on 18 November 2026 it found unusual delays on some customer-facing systems and then identified unauthorised access to a back-end system. It said it had limited further access, notified customers who might be affected, adjusted card limits, and replaced cards that might be affected.",

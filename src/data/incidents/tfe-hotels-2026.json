@@ -32,6 +32,10 @@
     {
       "en": "TFE said the breach was contained, its own systems were not affected, and hotels and core reservation systems kept working. It was notifying government agencies and contacting affected guests. A page note said the update was current as at 5pm on 9 December.",
       "zh-hant": "TFE 說事件已受控制，其內部系統沒有受影響，酒店及核心預訂系統繼續運作。它正在通知政府部門並聯絡受影響客人。頁面註明更新截至12月9日下午5時。"
+    },
+    {
+      "en": "On 15 December 2026 TFE said all impacted guests had been notified directly at the email address used for their booking, and that access to the guest app had been temporarily restricted.",
+      "zh-hant": "2026年12月15日，TFE 說所有受影響的客人都已透過預訂所用電郵直接獲通知，客人應用程式的存取亦已暫時限制。"
     }
   ],
   "exposure": [
@@ -124,6 +128,13 @@
         "en": "TFE said this update was current that afternoon.",
         "zh-hant": "TFE 說這次更新截至該日下午。"
       }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "TFE said all impacted guests had been notified, and that guest app access was temporarily restricted.",
+        "zh-hant": "TFE 說所有受影響客人已獲通知，客人應用程式的存取已暫時限制。"
+      }
     }
   ],
   "changelog": [
@@ -133,6 +144,13 @@
         "en": "Page added from TFE Hotels' notice.",
         "zh-hant": "本頁根據 TFE Hotels 的通知加入。"
       }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Added TFE's 15 December 2026 update: all impacted guests have been notified, and guest app access is temporarily restricted.",
+        "zh-hant": "加入 TFE 2026年12月15日的更新：所有受影響客人已獲通知，客人應用程式的存取已暫時限制。"
+      }
     }
   ],
   "sources": [
@@ -140,7 +158,7 @@
       "tier": 1,
       "publisher": "TFE Hotels",
       "publisherZh": "TFE Hotels",
-      "title": "Important security update",
+      "title": "Important security update, 15 December 2026",
       "url": "https://www.tfehotels.com/en/important-notice/",
       "accessed": "2026-12-15"
     }
