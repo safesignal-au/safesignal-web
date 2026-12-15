@@ -1,0 +1,137 @@
+{
+  "order": 9,
+  "slug": "fake-officials-hk",
+  "whereCommon": [
+    "HK",
+    "SG"
+  ],
+  "scamCategory": "impersonation",
+  "keep": [
+    "ADCC",
+    "18222"
+  ],
+  "title": {
+    "en": "Fake officials and \"guess who\" calls",
+    "zh-hant": "假冒官員及「猜猜我是誰」電話"
+  },
+  "summary": {
+    "en": "The Hong Kong Police Anti-Deception Coordination Centre describes calls from swindlers impersonating law enforcement officers or government staff, such as the Immigration Department. The calls are then forwarded to another swindler claiming to be a Mainland public security officer, who says the victim broke the law on the Mainland.",
+    "zh-hant": "香港警務處ADCC描述，騙徒冒充執法人員或政府部門職員，例如入境事務處，致電受害人。電話其後會轉駁給另一名騙徒，對方聲稱是內地公安人員，並指受害人在內地干犯法律。"
+  },
+  "tactics": [
+    "authority",
+    "fear"
+  ],
+  "exampleFrom": {
+    "en": "Recorded voice call",
+    "zh-hant": "錄音電話"
+  },
+  "exampleBody": {
+    "en": "This is an automated message from an example government office. Your parcel is linked to a crime. Press 1 to speak to an officer. Example only.",
+    "zh-hant": "這是來自示例政府部門的自動訊息。你的包裹涉及一宗罪案。按 1 與職員通話。"
+  },
+  "flags": [
+    {
+      "title": {
+        "en": "A recorded voice from a \"government office\"",
+        "zh-hant": "來自「政府部門」的錄音"
+      },
+      "body": {
+        "en": "The call may start as a recorded message and ask you to press a key.",
+        "zh-hant": "電話可能以錄音訊息開始，並要你按鍵。"
+      }
+    },
+    {
+      "title": {
+        "en": "An accusation of a crime",
+        "zh-hant": "指控你犯罪"
+      },
+      "body": {
+        "en": "The caller says you are linked to a crime and may mention a forged arrest warrant.",
+        "zh-hant": "來電者說你涉及罪案，並可能提及偽造的逮捕令。"
+      }
+    },
+    {
+      "title": {
+        "en": "A request for bank details or a transfer",
+        "zh-hant": "要求提供銀行資料或轉帳"
+      },
+      "body": {
+        "en": "The swindlers ask for online banking accounts and passwords, or ask for money to be transferred to prove innocence.",
+        "zh-hant": "騙徒索取網上銀行帳戶及密碼，或要你轉帳以證明清白。"
+      }
+    }
+  ],
+  "how": [
+    {
+      "title": {
+        "en": "Fear and authority together",
+        "zh-hant": "恐懼與權威並用"
+      },
+      "body": {
+        "en": "The Police say the swindlers may forge an arrest warrant so victims believe they are involved.",
+        "zh-hant": "警方表示，騙徒可能偽造逮捕令，令受害人相信自己涉案。"
+      }
+    },
+    {
+      "title": {
+        "en": "Officials do not ask for this",
+        "zh-hant": "官員不會這樣要求"
+      },
+      "body": {
+        "en": "Police say law enforcement officers or government staff will not make pre-recorded calls, or ask for online banking passwords or transfers to prove innocence.",
+        "zh-hant": "警方表示，執法人員或政府職員不會打預錄電話，也不會要求提供網上銀行密碼或轉帳以證明清白。"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "title": {
+        "en": "Hang up",
+        "zh-hant": "掛線"
+      },
+      "body": {
+        "en": "Police advise the \"Three Dos\": hang up, verify, and get help.",
+        "zh-hant": "警方建議「三部曲」：掛線、查證、求助。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check with the real office",
+        "zh-hant": "向真正的部門查證"
+      },
+      "body": {
+        "en": "Contact the organisation the caller named, using a number you look up.",
+        "zh-hant": "用你自行查到的號碼，聯絡來電者所說的機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Get help on 18222",
+        "zh-hant": "致電 18222 求助"
+      },
+      "body": {
+        "en": "If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Hong Kong Police ADCC",
+      "publisherZh": "香港警務處反詐騙協調中心",
+      "title": "Telephone Deception by \"Pretending Officials\"",
+      "url": "https://www.adcc.gov.hk/en-hk/alerts-detail/alerts-1444920523816501249.html",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Singapore Police Force",
+      "publisherZh": "新加坡警察部隊",
+      "title": "Annual Scam and Cybercrime Brief 2025",
+      "url": "https://www.police.gov.sg/docs/spf/SPF/Advisories/Scams/Annual-Scam-and-Cybercrime-Brief-2025.pdf",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

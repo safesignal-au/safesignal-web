@@ -1,7 +1,8 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import LinkedText from '../../../components/LinkedText.astro';
 import Sources from '../../../components/Sources.astro';
-import { badgeClass, cityName, citySlug, countryName, formatDate, incidents, isLang, languages, t, tx, type Lang } from '../../../lib/site';
+import { badgeClass, citySlug, formatDate, placeName, incidents, isLang, languages, t, tx, type Lang } from '../../../lib/site';
 
 export function getStaticPaths() {
   return languages.flatMap((lang) => incidents.map((item) => ({ params: { lang, slug: item.slug } })));
@@ -13,10 +14,8 @@ const item = incidents.find((entry) => entry.slug === slug);
 if (!item) throw new Error(`Missing incident ${slug}`);
 const pageLang = lang as Lang;
 
-const placeHash = item.city ? `filter-city-${citySlug(item.city)}` : `filter-country-${item.country.toLowerCase()}`;
-const placeLabel = item.city
-  ? `${cityName(item.city, pageLang)} · ${countryName(item.country, pageLang)}`
-  : countryName(item.country, pageLang);
+const placeSlug = item.city ? citySlug(item.city) : item.country ? item.country.toLowerCase() : 'all';
+const placeLabel = placeName(item, pageLang);
 const levelClass: Record<string, string> = {
   exposed: 'exposed',
   partial: 'partial',
@@ -31,20 +30,26 @@ const levelClass: Record<string, string> = {
     <div class="meta">
       <span class={`badge ${badgeClass(item.tag)}`}>{t(pageLang, `tag.${item.tag}`)}</span>
       <a href={`/${pageLang}/alerts/#cat-${item.category}`}>{t(pageLang, `category.${item.category}`)}</a>
-      <a href={`/${pageLang}/alerts/#${placeHash}`}>{placeLabel}</a>
+      <a href={`/${pageLang}/alerts/?region=${placeSlug}#region-${placeSlug}`}>{placeLabel}</a>
       <span>{t(pageLang, 'common.published')} {formatDate(item.published, pageLang)}</span>
       <span>{t(pageLang, 'common.updated')} {formatDate(item.updated, pageLang)}</span>
     </div>
     <h1>{tx(item.title, pageLang)}</h1>
     <p class="tag-note">{t(pageLang, `tagDef.${item.tag}`)}</p>
     <p class="lede">{tx(item.summary, pageLang)}</p>
-    <p class="notice">
-      {pageLang === 'zh-hant' ? (
-        <a href={`/${pageLang}/ai/`}>{t(pageLang, 'common.aiZh')}</a>
-      ) : (
-        <a href={`/${pageLang}/ai/`}>{t(pageLang, 'common.aiEn')}</a>
-      )}
-    </p>
+    <section class="now-box" aria-labelledby="now-heading">
+      <h2 id="now-heading">{t(pageLang, 'common.nowTitle')}</h2>
+      <ol>
+        {
+          item.steps.slice(0, 4).map((step) => (
+            <li>
+              <a href="#checklist">{tx(step.title, pageLang)}</a>
+            </li>
+          ))
+        }
+      </ol>
+      <a href="#checklist">{t(pageLang, 'common.nowMore')}</a>
+    </section>
 
     <h2>{t(pageLang, 'common.exposure')}</h2>
     <div class="exposure">
@@ -91,15 +96,15 @@ const levelClass: Record<string, string> = {
       }
     </section>
 
-    <h2>{t(pageLang, 'common.checklist')}</h2>
+    <h2 id="checklist">{t(pageLang, 'common.checklist')}</h2>
     <ol class="steps">
       {
         item.steps.map((step, index) => (
           <li>
             <span class="num">{index + 1}</span>
             <div>
-              <h3>{tx(step.title, pageLang)}</h3>
-              <p>{tx(step.body, pageLang)}</p>
+              <h3><LinkedText text={tx(step.title, pageLang)} /></h3>
+              <p><LinkedText text={tx(step.body, pageLang)} /></p>
             </div>
           </li>
         ))
@@ -138,7 +143,23 @@ const levelClass: Record<string, string> = {
       ))}
     </ul>
 
-    <Sources lang={pageLang} sources={item.sources} />
+    <p class="notice">
+      {t(pageLang, 'common.aiCalm')}
+      {' '}
+      <a href={`/${pageLang}/ai/`}>{t(pageLang, 'footer.ai')}</a>
+    </p>
+    {
+      item.sources.length > 0 ? (
+        <Sources lang={pageLang} sources={item.sources} />
+      ) : (
+        item.attribution && (
+          <>
+            <h2>{t(pageLang, 'common.sources')}</h2>
+            <p>{tx(item.attribution, pageLang)}</p>
+          </>
+        )
+      )
+    }
     <p class="spaced"><a href={`/${pageLang}/corrections/`}>{t(pageLang, 'common.correction')}</a></p>
   </div>
 </Base>

@@ -1,0 +1,159 @@
+{
+  "slug": "att-2024",
+  "published": "2024-07-12",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "US",
+  "country": "US",
+  "city": "Dallas",
+  "organisation": "AT&T",
+  "category": "data-breach",
+  "line": {
+    "en": "call and text records of about 109 million customers",
+    "zh-hant": "約 109百萬名客戶的通話及短訊紀錄"
+  },
+  "dataTypes": [
+    "phone"
+  ],
+  "keep": [
+    "AT&T",
+    "Snowflake",
+    "BleepingComputer"
+  ],
+  "title": {
+    "en": "AT&T — call and text records of about 109 million customers",
+    "zh-hant": "AT&T — 約 109百萬名客戶的通話及短訊紀錄"
+  },
+  "summary": {
+    "en": "On 12 July 2024, BleepingComputer reported that AT&T was warning of a data breach in which threat actors stole call logs for approximately 109 million customers from an online database on the company's Snowflake account. AT&T confirmed to BleepingComputer that the data was stolen between 14 and 25 April 2024.",
+    "zh-hant": "2024年7月12日，BleepingComputer 報道，AT&T 警告發生資料外洩，威脅行為者從該公司 Snowflake 帳戶的網上數據庫盜取了約 109百萬名客戶的通話紀錄。AT&T 向 BleepingComputer 確認，資料在 2024年4月14日至25日期間被盜。"
+  },
+  "known": [
+    {
+      "en": "The report said the stolen data contained call and text records of nearly all AT&T mobile customers, including phone numbers, counts of interactions and aggregate call duration. It said the records did not contain call or text content, customer names, Social Security numbers or dates of birth.",
+      "zh-hant": "報道說，被盜資料包括差不多所有 AT&T 流動客戶的通話及短訊紀錄，包括電話號碼、互動次數及總通話時間。報道說，紀錄不包括通話或短訊內容、客戶姓名、社會安全號碼或出生日期。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Call and text records",
+        "zh-hant": "通話及短訊紀錄"
+      },
+      "detail": {
+        "en": "Phone numbers and interaction counts, not content.",
+        "zh-hant": "電話號碼及互動次數，不包括內容。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Names, call content and dates of birth",
+        "zh-hant": "姓名、通話內容及出生日期"
+      },
+      "detail": {
+        "en": "Reported as not contained in the records.",
+        "zh-hant": "報道指紀錄不包含這些資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A message that uses your name, booking or order has not proved who sent it.",
+        "zh-hant": "用了你姓名、訂位或訂單的訊息，並未證明發送者是誰。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，用卡上的號碼致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2024-04-14",
+      "text": {
+        "en": "Start of the period in which AT&T said the data was stolen.",
+        "zh-hant": "AT&T 所指資料被盜期間的開始。"
+      }
+    },
+    {
+      "date": "2024-07-12",
+      "text": {
+        "en": "AT&T disclosed the breach.",
+        "zh-hant": "AT&T 披露外洩。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "BleepingComputer",
+      "publisherZh": "BleepingComputer",
+      "title": "Massive AT&T data breach exposes call logs of 109 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/massive-atandt-data-breach-exposes-call-logs-of-109-million-customers/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "TechTarget",
+      "publisherZh": "TechTarget",
+      "title": "AT&T breach affects 'nearly all' customers' call, text records",
+      "url": "https://www.techtarget.com/news/ATT-breach-affects-nearly-all-customers-call-text-records/837096/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

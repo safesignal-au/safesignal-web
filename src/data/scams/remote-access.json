@@ -1,9 +1,11 @@
 {
   "order": 8,
   "slug": "remote-access",
+  "scamCategory": "remote-access-tech-support",
   "whereCommon": [
     "AU"
   ],
+  "scamCategory": "remote-access-tech-support",
   "keep": [
     "Scamwatch",
     "IDCARE"

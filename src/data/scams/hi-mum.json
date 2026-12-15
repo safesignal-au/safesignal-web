@@ -1,9 +1,12 @@
 {
   "order": 4,
   "slug": "hi-mum",
+  "scamCategory": "other",
   "whereCommon": [
-    "AU"
+    "AU",
+    "SG"
   ],
+  "scamCategory": "impersonation",
   "keep": [
     "Scamwatch",
     "ACCC",
@@ -132,6 +135,14 @@
       "url": "https://www.scamwatch.gov.au/about-us/news-and-alerts/accc-warning-of-suspicious-messages-as-%E2%80%9Chi-mum%E2%80%9D-scams-spike",
       "accessed": "2026-12-14",
       "publisherZh": "澳洲競爭及消費者委員會的詐騙資訊網站"
+    },
+    {
+      "tier": 1,
+      "publisher": "Singapore Police Force",
+      "publisherZh": "新加坡警察部隊",
+      "title": "Annual Scam and Cybercrime Brief 2025",
+      "url": "https://www.police.gov.sg/docs/spf/SPF/Advisories/Scams/Annual-Scam-and-Cybercrime-Brief-2025.pdf",
+      "accessed": "2026-12-15"
     }
   ]
 }

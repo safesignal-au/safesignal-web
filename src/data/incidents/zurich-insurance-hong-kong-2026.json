@@ -1,0 +1,137 @@
+{
+  "slug": "zurich-insurance-hong-kong-2026",
+  "published": "2026-11-19",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Zurich Insurance (Hong Kong)",
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised access to a customer portal",
+    "zh-hant": "客戶網上平台遭未經授權存取"
+  },
+  "dataTypes": [
+    "name-address"
+  ],
+  "keep": [
+    "Zurich Insurance (Hong Kong)",
+    "Zurich"
+  ],
+  "title": {
+    "en": "Zurich Insurance (Hong Kong) — unauthorised access to a customer portal",
+    "zh-hant": "Zurich Insurance (Hong Kong) — 客戶網上平台遭未經授權存取"
+  },
+  "summary": {
+    "en": "In a notice dated 19 November 2026, Zurich Insurance (Hong Kong) said it had identified data security activity involving unauthorised access to its customer portal. It said the activity affected a limited number of customers, and that it had temporarily taken the customer portal offline.",
+    "zh-hant": "在 2026年11月19日的通告中，Zurich Insurance (Hong Kong)表示發現涉及其客戶網上平台遭未經授權存取的資料保安活動。它說有關活動影響少數客戶，並已暫時把客戶網上平台離線。"
+  },
+  "known": [
+    {
+      "en": "Zurich said customers' existing insurance coverage remained active, and urged customers to stay vigilant against suspicious emails, messages or calls.",
+      "zh-hant": "Zurich表示，客戶現有的保險保障維持有效，並呼籲客戶提防可疑電郵、訊息或來電。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "A figure of 38,453 people, attributed to the PCPD, appears in secondary reporting and is not used here because this page did not read the PCPD statement.",
+      "zh-hant": "二手報道中有一個歸於PCPD的 38,453 人數字。由於本頁沒有讀到公署聲明，這裡不使用。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Types of data",
+        "zh-hant": "資料類別"
+      },
+      "detail": {
+        "en": "The notice read for this page does not list the types of data involved.",
+        "zh-hant": "本頁所讀的通告沒有列出涉及的資料類別。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, order or booking has not proved who they are. Hong Kong Police warn that scammers use leaked purchase details to sound convincing.",
+        "zh-hant": "知道你姓名、訂單或預訂的來電者，並未證明自己是誰。香港警方提醒，騙徒會利用外洩的購物資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-19",
+      "text": {
+        "en": "Zurich published its notice.",
+        "zh-hant": "Zurich發表通告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Zurich Insurance (Hong Kong)",
+      "publisherZh": "蘇黎世保險（香港）",
+      "title": "Data security activity",
+      "url": "https://www.zurich.com.hk/en/important-notice/data-security-activity",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

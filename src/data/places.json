@@ -1,57 +1,442 @@
 {
   "countries": {
-    "AU": { "en": "Australia", "zh-hant": "澳洲" },
-    "HK": { "en": "Hong Kong", "zh-hant": "香港" },
-    "NZ": { "en": "New Zealand", "zh-hant": "紐西蘭" },
-    "GB": { "en": "United Kingdom", "zh-hant": "英國" },
-    "US": { "en": "United States", "zh-hant": "美國" },
-    "CA": { "en": "Canada", "zh-hant": "加拿大" },
-    "SG": { "en": "Singapore", "zh-hant": "新加坡" },
-    "JP": { "en": "Japan", "zh-hant": "日本" },
-    "KR": { "en": "South Korea", "zh-hant": "南韓" },
-    "TW": { "en": "Taiwan", "zh-hant": "台灣" },
-    "CN": { "en": "China", "zh-hant": "中國" },
-    "MO": { "en": "Macao", "zh-hant": "澳門" },
-    "IN": { "en": "India", "zh-hant": "印度" },
-    "ID": { "en": "Indonesia", "zh-hant": "印尼" },
-    "MY": { "en": "Malaysia", "zh-hant": "馬來西亞" },
-    "PH": { "en": "Philippines", "zh-hant": "菲律賓" },
-    "TH": { "en": "Thailand", "zh-hant": "泰國" },
-    "VN": { "en": "Vietnam", "zh-hant": "越南" },
-    "DE": { "en": "Germany", "zh-hant": "德國" },
-    "FR": { "en": "France", "zh-hant": "法國" },
-    "NL": { "en": "Netherlands", "zh-hant": "荷蘭" },
-    "IE": { "en": "Ireland", "zh-hant": "愛爾蘭" },
-    "IT": { "en": "Italy", "zh-hant": "意大利" },
-    "ES": { "en": "Spain", "zh-hant": "西班牙" },
-    "SE": { "en": "Sweden", "zh-hant": "瑞典" },
-    "NO": { "en": "Norway", "zh-hant": "挪威" },
-    "DK": { "en": "Denmark", "zh-hant": "丹麥" },
-    "FI": { "en": "Finland", "zh-hant": "芬蘭" },
-    "CH": { "en": "Switzerland", "zh-hant": "瑞士" },
-    "BE": { "en": "Belgium", "zh-hant": "比利時" },
-    "AT": { "en": "Austria", "zh-hant": "奧地利" },
-    "PL": { "en": "Poland", "zh-hant": "波蘭" },
-    "PT": { "en": "Portugal", "zh-hant": "葡萄牙" },
-    "GR": { "en": "Greece", "zh-hant": "希臘" },
-    "CZ": { "en": "Czechia", "zh-hant": "捷克" },
-    "ZA": { "en": "South Africa", "zh-hant": "南非" },
-    "AE": { "en": "United Arab Emirates", "zh-hant": "阿聯酋" },
-    "BR": { "en": "Brazil", "zh-hant": "巴西" },
-    "MX": { "en": "Mexico", "zh-hant": "墨西哥" },
-    "AR": { "en": "Argentina", "zh-hant": "阿根廷" }
+    "AU": {
+      "en": "Australia",
+      "zh-hant": "澳洲",
+      "continent": "oceania"
+    },
+    "HK": {
+      "en": "Hong Kong",
+      "zh-hant": "香港",
+      "continent": "asia"
+    },
+    "NZ": {
+      "en": "New Zealand",
+      "zh-hant": "紐西蘭",
+      "continent": "oceania"
+    },
+    "GB": {
+      "en": "United Kingdom",
+      "zh-hant": "英國",
+      "continent": "europe"
+    },
+    "US": {
+      "en": "United States",
+      "zh-hant": "美國",
+      "continent": "north-america"
+    },
+    "CA": {
+      "en": "Canada",
+      "zh-hant": "加拿大",
+      "continent": "north-america"
+    },
+    "SG": {
+      "en": "Singapore",
+      "zh-hant": "新加坡",
+      "continent": "asia"
+    },
+    "JP": {
+      "en": "Japan",
+      "zh-hant": "日本",
+      "continent": "asia"
+    },
+    "KR": {
+      "en": "South Korea",
+      "zh-hant": "南韓",
+      "continent": "asia"
+    },
+    "TW": {
+      "en": "Taiwan",
+      "zh-hant": "台灣",
+      "continent": "asia"
+    },
+    "CN": {
+      "en": "China",
+      "zh-hant": "中國",
+      "continent": "asia"
+    },
+    "MO": {
+      "en": "Macao",
+      "zh-hant": "澳門",
+      "continent": "asia"
+    },
+    "IN": {
+      "en": "India",
+      "zh-hant": "印度",
+      "continent": "asia"
+    },
+    "ID": {
+      "en": "Indonesia",
+      "zh-hant": "印尼",
+      "continent": "asia"
+    },
+    "MY": {
+      "en": "Malaysia",
+      "zh-hant": "馬來西亞",
+      "continent": "asia"
+    },
+    "PH": {
+      "en": "Philippines",
+      "zh-hant": "菲律賓",
+      "continent": "asia"
+    },
+    "TH": {
+      "en": "Thailand",
+      "zh-hant": "泰國",
+      "continent": "asia"
+    },
+    "VN": {
+      "en": "Vietnam",
+      "zh-hant": "越南",
+      "continent": "asia"
+    },
+    "DE": {
+      "en": "Germany",
+      "zh-hant": "德國",
+      "continent": "europe"
+    },
+    "FR": {
+      "en": "France",
+      "zh-hant": "法國",
+      "continent": "europe"
+    },
+    "NL": {
+      "en": "Netherlands",
+      "zh-hant": "荷蘭",
+      "continent": "europe"
+    },
+    "IE": {
+      "en": "Ireland",
+      "zh-hant": "愛爾蘭",
+      "continent": "europe"
+    },
+    "IT": {
+      "en": "Italy",
+      "zh-hant": "意大利",
+      "continent": "europe"
+    },
+    "ES": {
+      "en": "Spain",
+      "zh-hant": "西班牙",
+      "continent": "europe"
+    },
+    "SE": {
+      "en": "Sweden",
+      "zh-hant": "瑞典",
+      "continent": "europe"
+    },
+    "NO": {
+      "en": "Norway",
+      "zh-hant": "挪威",
+      "continent": "europe"
+    },
+    "DK": {
+      "en": "Denmark",
+      "zh-hant": "丹麥",
+      "continent": "europe"
+    },
+    "FI": {
+      "en": "Finland",
+      "zh-hant": "芬蘭",
+      "continent": "europe"
+    },
+    "CH": {
+      "en": "Switzerland",
+      "zh-hant": "瑞士",
+      "continent": "europe"
+    },
+    "BE": {
+      "en": "Belgium",
+      "zh-hant": "比利時",
+      "continent": "europe"
+    },
+    "AT": {
+      "en": "Austria",
+      "zh-hant": "奧地利",
+      "continent": "europe"
+    },
+    "PL": {
+      "en": "Poland",
+      "zh-hant": "波蘭",
+      "continent": "europe"
+    },
+    "PT": {
+      "en": "Portugal",
+      "zh-hant": "葡萄牙",
+      "continent": "europe"
+    },
+    "GR": {
+      "en": "Greece",
+      "zh-hant": "希臘",
+      "continent": "europe"
+    },
+    "CZ": {
+      "en": "Czechia",
+      "zh-hant": "捷克",
+      "continent": "europe"
+    },
+    "ZA": {
+      "en": "South Africa",
+      "zh-hant": "南非",
+      "continent": "africa"
+    },
+    "AE": {
+      "en": "United Arab Emirates",
+      "zh-hant": "阿聯酋",
+      "continent": "asia"
+    },
+    "BR": {
+      "en": "Brazil",
+      "zh-hant": "巴西",
+      "continent": "south-america"
+    },
+    "MX": {
+      "en": "Mexico",
+      "zh-hant": "墨西哥",
+      "continent": "north-america"
+    },
+    "AR": {
+      "en": "Argentina",
+      "zh-hant": "阿根廷",
+      "continent": "south-america"
+    }
   },
   "cities": {
-    "Sydney": { "country": "AU", "lat": -33.8688, "lon": 151.2093, "zh-hant": "悉尼" },
-    "Melbourne": { "country": "AU", "lat": -37.8136, "lon": 144.9631, "zh-hant": "墨爾本" },
-    "Brisbane": { "country": "AU", "lat": -27.4698, "lon": 153.0251, "zh-hant": "布里斯本" },
-    "Perth": { "country": "AU", "lat": -31.9505, "lon": 115.8605, "zh-hant": "珀斯" },
-    "Adelaide": { "country": "AU", "lat": -34.9285, "lon": 138.6007, "zh-hant": "阿德萊德" },
-    "Canberra": { "country": "AU", "lat": -35.2809, "lon": 149.13, "zh-hant": "坎培拉" },
-    "Hobart": { "country": "AU", "lat": -42.8821, "lon": 147.3272, "zh-hant": "荷巴特" },
-    "Darwin": { "country": "AU", "lat": -12.4634, "lon": 130.8456, "zh-hant": "達爾文" },
-    "Hong Kong": { "country": "HK", "lat": 22.3193, "lon": 114.1694, "zh-hant": "香港" },
-    "London": { "country": "GB", "lat": 51.5072, "lon": -0.1276, "zh-hant": "倫敦" },
-    "New York": { "country": "US", "lat": 40.7128, "lon": -74.006, "zh-hant": "紐約" }
+    "Sydney": {
+      "country": "AU",
+      "lat": -33.8688,
+      "lon": 151.2093,
+      "zh-hant": "悉尼"
+    },
+    "Melbourne": {
+      "country": "AU",
+      "lat": -37.8136,
+      "lon": 144.9631,
+      "zh-hant": "墨爾本"
+    },
+    "Brisbane": {
+      "country": "AU",
+      "lat": -27.4698,
+      "lon": 153.0251,
+      "zh-hant": "布里斯本"
+    },
+    "Perth": {
+      "country": "AU",
+      "lat": -31.9505,
+      "lon": 115.8605,
+      "zh-hant": "珀斯"
+    },
+    "Adelaide": {
+      "country": "AU",
+      "lat": -34.9285,
+      "lon": 138.6007,
+      "zh-hant": "阿德萊德"
+    },
+    "Canberra": {
+      "country": "AU",
+      "lat": -35.2809,
+      "lon": 149.13,
+      "zh-hant": "坎培拉"
+    },
+    "Hobart": {
+      "country": "AU",
+      "lat": -42.8821,
+      "lon": 147.3272,
+      "zh-hant": "荷巴特"
+    },
+    "Darwin": {
+      "country": "AU",
+      "lat": -12.4634,
+      "lon": 130.8456,
+      "zh-hant": "達爾文"
+    },
+    "Hong Kong": {
+      "country": "HK",
+      "lat": 22.3193,
+      "lon": 114.1694,
+      "zh-hant": "香港"
+    },
+    "London": {
+      "country": "GB",
+      "lat": 51.5072,
+      "lon": -0.1276,
+      "zh-hant": "倫敦"
+    },
+    "New York": {
+      "country": "US",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "zh-hant": "紐約"
+    },
+    "South San Francisco": {
+      "country": "US",
+      "lat": 37.65,
+      "lon": -122.41,
+      "zh-hant": "南舊金山"
+    },
+    "Columbus": {
+      "country": "US",
+      "lat": 32.46,
+      "lon": -84.99,
+      "zh-hant": "哥倫布"
+    },
+    "Tokyo": {
+      "country": "JP",
+      "lat": 35.68,
+      "lon": 139.69,
+      "zh-hant": "東京"
+    },
+    "Dallas": {
+      "country": "US",
+      "lat": 32.78,
+      "lon": -96.8,
+      "zh-hant": "達拉斯"
+    },
+    "McLean": {
+      "country": "US",
+      "lat": 38.93,
+      "lon": -77.18,
+      "zh-hant": "麥克萊恩"
+    },
+    "Miami": {
+      "country": "US",
+      "lat": 25.76,
+      "lon": -80.19,
+      "zh-hant": "邁阿密"
+    },
+    "Nashville": {
+      "country": "US",
+      "lat": 36.16,
+      "lon": -86.78,
+      "zh-hant": "納什維爾"
+    },
+    "Singapore": {
+      "country": "SG",
+      "lat": 1.36,
+      "lon": 103.99,
+      "zh-hant": "新加坡"
+    },
+    "San Francisco": {
+      "country": "US",
+      "lat": 37.77,
+      "lon": -122.42,
+      "zh-hant": "三藩市"
+    },
+    "Alpharetta": {
+      "country": "US",
+      "lat": 34.08,
+      "lon": -84.29,
+      "zh-hant": "阿爾法利塔"
+    },
+    "Florham Park": {
+      "country": "US",
+      "lat": 40.79,
+      "lon": -74.39,
+      "zh-hant": "弗洛勒姆帕克"
+    },
+    "Seoul": {
+      "country": "KR",
+      "lat": 37.57,
+      "lon": 126.98,
+      "zh-hant": "首爾"
+    },
+    "Austin": {
+      "country": "US",
+      "lat": 30.27,
+      "lon": -97.74,
+      "zh-hant": "奧斯汀"
+    },
+    "Menlo Park": {
+      "country": "US",
+      "lat": 37.77,
+      "lon": -122.42,
+      "zh-hant": "門洛帕克"
+    },
+    "Salt Lake City": {
+      "country": "US",
+      "lat": 40.76,
+      "lon": -111.89,
+      "zh-hant": "鹽湖城"
+    },
+    "Coventry": {
+      "country": "GB",
+      "lat": 52.41,
+      "lon": -1.51,
+      "zh-hant": "考文垂"
+    },
+    "Boston": {
+      "country": "US",
+      "lat": 42.36,
+      "lon": -71.06,
+      "zh-hant": "波士頓"
+    },
+    "Bethesda": {
+      "country": "US",
+      "lat": 38.98,
+      "lon": -77.1,
+      "zh-hant": "貝塞斯達"
+    },
+    "Redmond": {
+      "country": "US",
+      "lat": 47.67,
+      "lon": -122.12,
+      "zh-hant": "雷德蒙德"
+    },
+    "Burlington": {
+      "country": "US",
+      "lat": 42.5,
+      "lon": -71.2,
+      "zh-hant": "伯靈頓"
+    },
+    "Baltimore": {
+      "country": "US",
+      "lat": 39.36,
+      "lon": -76.61,
+      "zh-hant": "巴爾的摩"
+    },
+    "Coral Springs": {
+      "country": "US",
+      "lat": 26.27,
+      "lon": -80.27,
+      "zh-hant": "珊瑚泉"
+    },
+    "Folsom": {
+      "country": "US",
+      "lat": 38.68,
+      "lon": -121.18,
+      "zh-hant": "福爾瑟姆"
+    },
+    "Bellevue": {
+      "country": "US",
+      "lat": 47.61,
+      "lon": -122.2,
+      "zh-hant": "貝爾維尤"
+    }
+  },
+  "continents": {
+    "oceania": {
+      "en": "Oceania",
+      "zh-hant": "大洋洲"
+    },
+    "asia": {
+      "en": "Asia",
+      "zh-hant": "亞洲"
+    },
+    "europe": {
+      "en": "Europe",
+      "zh-hant": "歐洲"
+    },
+    "north-america": {
+      "en": "North America",
+      "zh-hant": "北美洲"
+    },
+    "south-america": {
+      "en": "South America",
+      "zh-hant": "南美洲"
+    },
+    "africa": {
+      "en": "Africa",
+      "zh-hant": "非洲"
+    }
   }
 }

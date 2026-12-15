@@ -35,18 +35,24 @@ function label(bubble: Bubble): string {
 <g class={className}>
   {
     bubbles.map((bubble) => {
-      const href = bubble.slug
-        ? `#filter-city-${bubble.slug}`
-        : `#filter-country-${(bubble.code ?? '').toLowerCase()}`;
+      const slug = bubble.slug || (bubble.code ?? '').toLowerCase();
+      const href = `?region=${slug}#region-${slug}`;
       const id = bubble.slug ?? `country-${bubble.code}`;
       const name = label(bubble);
+      const shortName = bubble.slug
+        ? name.split(',')[0]
+        : countryName(bubble.code ?? '', lang);
+      const mapView = (bubble.country || bubble.code || 'au').toLowerCase();
       return (
-        <a href={href} data-bubble={id} aria-label={name}>
+        <a href={href} data-bubble={id} data-region={slug} data-map-view={mapView} data-name={shortName} aria-label={name}>
           <title>{name}</title>
           <circle class="bubble-hit" cx={bubble.x} cy={bubble.y} r={bubble.hit}></circle>
           <circle class="bubble" cx={bubble.x} cy={bubble.y} r={bubble.r}></circle>
           <text class="bubble-count" x={bubble.x} y={bubble.y} font-size={bubble.fontSize}>
             {bubble.count}
+          </text>
+          <text class="bubble-label" x={bubble.x + bubble.r + bubble.fontSize * 0.35} y={bubble.y} font-size={bubble.fontSize * 0.85}>
+            {shortName} {bubble.count}
           </text>
         </a>
       );

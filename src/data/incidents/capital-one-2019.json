@@ -1,0 +1,157 @@
+{
+  "slug": "capital-one-2019",
+  "published": "2019-07-29",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "US",
+  "country": "US",
+  "city": "McLean",
+  "organisation": "Capital One",
+  "category": "data-breach",
+  "line": {
+    "en": "credit card application data of about 106 million people",
+    "zh-hant": "約 106百萬人的信用卡申請資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "financial-statement"
+  ],
+  "keep": [
+    "Capital One"
+  ],
+  "title": {
+    "en": "Capital One — credit card application data of about 106 million people",
+    "zh-hant": "Capital One — 約 106百萬人的信用卡申請資料"
+  },
+  "summary": {
+    "en": "Capital One said that on 19 July 2019 it determined that an outside individual gained unauthorised access and obtained certain personal information about Capital One credit card customers and applicants. It said the event affected approximately 100 million individuals in the United States and approximately 6 million in Canada.",
+    "zh-hant": "Capital One 表示，在 2019年7月19日確定有外部人士未經授權取得 Capital One 信用卡客戶及申請人的某些個人資料。它表示，事件影響美國約 100百萬人及加拿大約 6百萬人。"
+  },
+  "known": [
+    {
+      "en": "Capital One said the largest category of information accessed was credit card application information from 2005 through early 2019, including names, addresses, phone numbers, email addresses, dates of birth and self-reported income. It said no credit card account numbers or log-in credentials were compromised, and less than one percent of Social Security numbers were compromised.",
+      "zh-hant": "Capital One 表示，被存取的最大類別是 2005年至 2019年年初的信用卡申請資料，包括姓名、地址、電話號碼、電郵地址、出生日期及自行申報的收入。它表示，沒有信用卡帳戶號碼或登入憑證被盜用，而少於百分之一的社會安全號碼被盜用。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Application details",
+        "zh-hant": "申請資料"
+      },
+      "detail": {
+        "en": "Names, addresses, phone numbers, email addresses and dates of birth.",
+        "zh-hant": "姓名、地址、電話號碼、電郵地址及出生日期。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Social Security numbers and bank account numbers",
+        "zh-hant": "社會安全號碼及銀行帳戶號碼"
+      },
+      "detail": {
+        "en": "Capital One said less than one percent of Social Security numbers were compromised.",
+        "zh-hant": "Capital One 表示少於百分之一的社會安全號碼被盜用。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Credit card account numbers and login credentials",
+        "zh-hant": "信用卡帳戶號碼及登入憑證"
+      },
+      "detail": {
+        "en": "Capital One said these were not compromised.",
+        "zh-hant": "Capital One 表示這些沒有被盜用。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A message that uses your name, booking or order has not proved who sent it.",
+        "zh-hant": "用了你姓名、訂位或訂單的訊息，並未證明發送者是誰。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，用卡上的號碼致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2019-07-19",
+      "text": {
+        "en": "Capital One determined that unauthorised access had occurred.",
+        "zh-hant": "Capital One 確定發生未經授權存取。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Capital One",
+      "publisherZh": "Capital One",
+      "title": "Information on the Capital One Cyber Incident",
+      "url": "https://www.capitalone.com/digital/facts2019/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

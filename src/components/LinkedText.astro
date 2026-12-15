@@ -1,0 +1,19 @@
+---
+import { linkifyMentions } from '../lib/links';
+
+interface Props {
+  text: string;
+}
+const { text } = Astro.props;
+const parts = linkifyMentions(text);
+---
+
+{
+  parts.map((part) =>
+    part.href ? (
+      <a href={part.href}>{part.text}</a>
+    ) : (
+      part.text
+    ),
+  )
+}

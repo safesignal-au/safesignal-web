@@ -70,7 +70,7 @@ Dependabot opens weekly update requests for npm and GitHub Actions.
 
 ## Map data
 
-Country outlines are Natural Earth public-domain vectors. Australia, New Zealand, Hong Kong and the countries around them are 1:10m (`src/data/ne-10m-focus.json.gz`). The rest of the world is 1:50m. `scripts/generate-map.mjs` draws one Web Mercator map, clipped to 60°S–80°N, and crops it with a viewBox for Australia, Hong Kong, or the whole world. City positions in `src/data/places.json` are city-centre reference points for the organisation's base or the incident, not street addresses and not places where affected people live.
+Country outlines are Natural Earth public-domain vectors. Australia, New Zealand, Hong Kong and the countries around them are 1:10m (`src/data/ne-10m-focus.json.gz`). The rest of the world is 1:50m. `scripts/generate-map.mjs` draws one Web Mercator map, clipped to 58°S–84°N, and crops the view to the land so empty ocean does not shrink the continents. The page opens on the whole world. Choosing a region zooms the same drawing. City positions in `src/data/places.json` are city-centre reference points for the organisation's base or the incident, not street addresses and not places where affected people live.
 
 ## Documents
 

@@ -1,0 +1,154 @@
+{
+  "slug": "moneysmart-2026",
+  "published": "2026-11-03",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "MoneySmart",
+  "category": "data-breach",
+  "line": {
+    "en": "customer data copied in Hong Kong and Singapore",
+    "zh-hant": "香港及新加坡客戶資料被複製"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "financial-statement"
+  ],
+  "keep": [
+    "MoneySmart",
+    "CNA"
+  ],
+  "title": {
+    "en": "MoneySmart — customer data copied in Hong Kong and Singapore",
+    "zh-hant": "MoneySmart — 香港及新加坡客戶資料被複製"
+  },
+  "summary": {
+    "en": "On 3 November 2026, MoneySmart said personal data of some of its customers in Singapore and Hong Kong was copied by an unauthorised third party. It said it discovered on 29 October 2026 that the third party had accessed some of its internal IT systems.",
+    "zh-hant": "2026年11月3日，MoneySmart 表示，部分新加坡及香港客戶的個人資料被未經授權的第三方複製。它說在 2026年10月29日發現該第三方存取其部分內部資訊科技系統。"
+  },
+  "known": [
+    {
+      "en": "CNA reported that emails sent to customers said the systems hold personal data such as names and email addresses, and that customers who submitted reward claims may also have had their shipping address and application or policy reference number copied.",
+      "zh-hant": "CNA 報道，發給客戶的電郵說，相關系統載有姓名及電郵地址等個人資料，而曾提交獎賞申領的客戶，其送貨地址及所申領產品的申請或保單參考編號亦可能被複製。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "A figure of about 305,000 Hong Kong records, attributed to the PCPD, appears in secondary reporting. It is not used here because this page did not read the PCPD statement.",
+      "zh-hant": "二手報道中有一個歸於PCPD的數字，約 305,000 項香港紀錄。由於本頁沒有讀到公署聲明，這裡不使用該數字。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, email addresses and some claim details",
+        "zh-hant": "姓名、電郵地址及部分申領資料"
+      },
+      "detail": {
+        "en": "Reported from customer emails seen by CNA.",
+        "zh-hant": "根據 CNA 所見的客戶電郵報道。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, order or booking has not proved who they are. Hong Kong Police warn that scammers use leaked purchase details to sound convincing.",
+        "zh-hant": "知道你姓名、訂單或預訂的來電者，並未證明自己是誰。香港警方提醒，騙徒會利用外洩的購物資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-10-29",
+      "text": {
+        "en": "MoneySmart discovered the access.",
+        "zh-hant": "MoneySmart 發現有關存取。"
+      }
+    },
+    {
+      "date": "2026-11-03",
+      "text": {
+        "en": "MoneySmart disclosed the incident.",
+        "zh-hant": "MoneySmart 披露事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "CNA",
+      "publisherZh": "新加坡亞洲新聞台",
+      "title": "Financial services firm MoneySmart hit by IT security breach, some customers' data copied",
+      "url": "https://www.channelnewsasia.com/singapore/moneysmart-data-breach-security-incident-6515356",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Straits Times",
+      "publisherZh": "海峽時報",
+      "title": "MoneySmart data breach hits S'pore, HK users; IC numbers, financial info potentially exposed",
+      "url": "https://www.straitstimes.com/singapore/moneysmart-data-breach-hits-spore-hk-users-ic-numbers-financial-info-potentially-exposed",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

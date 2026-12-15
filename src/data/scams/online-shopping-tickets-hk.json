@@ -1,0 +1,130 @@
+{
+  "order": 11,
+  "slug": "online-shopping-tickets-hk",
+  "whereCommon": [
+    "HK",
+    "SG"
+  ],
+  "scamCategory": "shopping-delivery-refunds",
+  "keep": [
+    "Kai Tak Sports Park",
+    "2,805",
+    "12,505",
+    "28.9%",
+    "18222"
+  ],
+  "title": {
+    "en": "Online shopping and concert ticket scams",
+    "zh-hant": "網購及演唱會門票騙案"
+  },
+  "summary": {
+    "en": "The Hong Kong Police said e-shopping fraud was the most prevalent deception type in 2025, with 12,505 cases, or 28.9% of all deception cases. Police noted that e-shopping fraud related to concert tickets increased significantly after the opening of the Kai Tak Sports Park in March 2025, with 2,805 cases.",
+    "zh-hant": "香港警方表示，網購騙案是 2025年最普遍的詐騙類別，有 12,505 宗，佔所有詐騙案件的 28.9%。警方指出，Kai Tak Sports Park在 2025年3月啟用後，與演唱會門票相關的網購騙案大幅增加，有 2,805 宗。"
+  },
+  "tactics": [
+    "reward",
+    "urgency"
+  ],
+  "exampleFrom": {
+    "en": "Social media seller",
+    "zh-hant": "社交媒體賣家"
+  },
+  "exampleBody": {
+    "en": "Example concert tickets, front row. Pay by transfer now to reserve. Example only.",
+    "zh-hant": "示例演唱會門票，前排。現在轉帳即可預留。"
+  },
+  "flags": [
+    {
+      "title": {
+        "en": "Payment before seeing the goods",
+        "zh-hant": "未見貨品先付款"
+      },
+      "body": {
+        "en": "The seller asks for a transfer before you can check the item or ticket.",
+        "zh-hant": "賣家要你在能夠檢查貨品或門票之前轉帳。"
+      }
+    },
+    {
+      "title": {
+        "en": "A seller you cannot verify",
+        "zh-hant": "無法核實的賣家"
+      },
+      "body": {
+        "en": "The seller contacts you only through a social media or messaging account.",
+        "zh-hant": "賣家只透過社交媒體或通訊帳戶聯絡你。"
+      }
+    },
+    {
+      "title": {
+        "en": "Pressure to pay quickly",
+        "zh-hant": "催促盡快付款"
+      },
+      "body": {
+        "en": "The seller says someone else will buy it if you wait.",
+        "zh-hant": "賣家說如果你等，別人就會買走。"
+      }
+    }
+  ],
+  "how": [
+    {
+      "title": {
+        "en": "Popular events create demand",
+        "zh-hant": "熱門活動製造需求"
+      },
+      "body": {
+        "en": "Police linked the rise in ticket fraud to the opening of a large sports venue.",
+        "zh-hant": "警方把門票騙案的上升與一個大型體育場館的啟用聯繫起來。"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "title": {
+        "en": "Check the seller",
+        "zh-hant": "查核賣家"
+      },
+      "body": {
+        "en": "Use official ticketing channels where possible.",
+        "zh-hant": "盡可能使用官方售票渠道。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not pay an unverified seller",
+        "zh-hant": "不要付款給無法核實的賣家"
+      },
+      "body": {
+        "en": "A low price and pressure to pay quickly are warning signs.",
+        "zh-hant": "低價及催促付款是警告訊號。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report it",
+        "zh-hant": "舉報"
+      },
+      "body": {
+        "en": "If money moved, call your bank. Call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Hong Kong Police ADCC",
+      "publisherZh": "香港警務處「防騙視伏器」及反詐騙協調中心",
+      "title": "Scam Situation in Hong Kong",
+      "url": "https://www.adcc.gov.hk/en-hk/statistic.html",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Singapore Police Force",
+      "publisherZh": "新加坡警察部隊",
+      "title": "Annual Scam and Cybercrime Brief 2025",
+      "url": "https://www.police.gov.sg/docs/spf/SPF/Advisories/Scams/Annual-Scam-and-Cybercrime-Brief-2025.pdf",
+      "accessed": "2026-12-15"
+    }
+  ]
+}
