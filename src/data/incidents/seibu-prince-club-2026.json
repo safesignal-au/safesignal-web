@@ -1,0 +1,184 @@
+{
+  "slug": "seibu-prince-club-2026",
+  "published": "2026-12-07",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "JP",
+  "country": "JP",
+  "organisation": "Seibu Prince Hotels",
+  "aliases": [
+    "SEIBU PRINCE CLUB",
+    "Seibu Holdings"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "SEIBU PRINCE CLUB member information of about 2.86 million people",
+    "zh-hant": "約 2.86百萬人的 SEIBU PRINCE CLUB 會員資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "phone",
+    "email"
+  ],
+  "keep": [
+    "Seibu Holdings",
+    "Seibu Prince Hotels Worldwide",
+    "SEIBU PRINCE CLUB",
+    "Seibu Prince Global Rewards",
+    "PASMO",
+    "Seibu Group"
+  ],
+  "title": {
+    "en": "Seibu Prince Hotels — SEIBU PRINCE CLUB member information of about 2.86 million people",
+    "zh-hant": "西武 Prince Hotels — 約 2.86百萬人的 SEIBU PRINCE CLUB 會員資料"
+  },
+  "summary": {
+    "en": "On 7 December 2026, Seibu Holdings and Seibu Prince Hotels Worldwide said a third party had gained unauthorised external access to the mechanism used to display the member magazine in the Seibu Prince Global Rewards app, and that part of the SEIBU PRINCE CLUB member information had leaked. They said about 2.86 million people were affected.",
+    "zh-hant": "2026年12月7日，Seibu Holdings 及 Seibu Prince Hotels Worldwide 表示，第三方從外部未經授權存取 Seibu Prince Global Rewards 應用程式內用來顯示會員雜誌的機制，部分 SEIBU PRINCE CLUB 會員資料外洩。它們表示約 2.86百萬人受影響。"
+  },
+  "known": [
+    {
+      "en": "The companies said the leaked information could include, where registered, membership numbers including family members' numbers, full name, date of birth, gender, marital status, address, phone number, email address and points balance. For Japan residents it could also include PASMO numbers and the number of cards linked for payment.",
+      "zh-hant": "兩間公司表示，外洩資料可能包括已登記的會員編號（包括家庭成員的編號）、全名、出生日期、性別、婚姻狀況、地址、電話號碼、電郵地址及積分結餘。日本居民的資料亦可能包括 PASMO 號碼及連結作付款的卡數目。"
+    },
+    {
+      "en": "They said login passwords and credit card numbers were not included. They said the unauthorised access happened repeatedly between 19 November and 1 December 2026.",
+      "zh-hant": "它們表示不包括登入密碼及信用卡號碼。它們說未經授權的存取在 2026年11月19日 至 12月1日 期間多次發生。"
+    },
+    {
+      "en": "The companies said they were sending individual notifications to affected people. They warned that people might receive messages impersonating the Seibu Group, and said neither company would ever ask for a password or credit card number by email, SMS or phone.",
+      "zh-hant": "兩間公司表示正逐一通知受影響人士。它們警告，可能有人收到冒充 Seibu Group 的訊息，並表示兩間公司絕不會透過電郵、短訊或電話索取密碼或信用卡號碼。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The companies said they were still investigating whether registered interest information had been changed or deleted.",
+      "zh-hant": "兩間公司表示仍在調查已登記的興趣資料是否被更改或刪除。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Member names, contact details, dates of birth and points",
+        "zh-hant": "會員姓名、聯絡資料、出生日期及積分"
+      },
+      "detail": {
+        "en": "The companies listed these among the information that could have leaked.",
+        "zh-hant": "兩間公司把這些列為可能外洩的資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Passwords and credit card numbers",
+        "zh-hant": "密碼及信用卡號碼"
+      },
+      "detail": {
+        "en": "The companies said these were not included.",
+        "zh-hant": "兩間公司表示不包括這些資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your booking, membership or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的預訂、會員或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, booking or membership details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、預訂或會員資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give passwords or card details",
+        "zh-hant": "不要提供密碼或卡資料"
+      },
+      "body": {
+        "en": "Do not give anyone your password or card details because of an unexpected message. If money moved, call your bank on the number on your card.",
+        "zh-hant": "不要因為突然收到的訊息而向任何人提供密碼或卡資料。如果金錢已轉出，請用卡上的號碼致電銀行。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-04",
+      "text": {
+        "en": "Suspicious access was discovered.",
+        "zh-hant": "發現可疑存取。"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "text": {
+        "en": "The companies published their notice.",
+        "zh-hant": "兩間公司發布通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Seibu Holdings / Seibu Prince Hotels Worldwide",
+      "publisherZh": "Seibu Holdings／Seibu Prince Hotels Worldwide",
+      "title": "Apology and Notice Regarding Unauthorized Access to SEIBU PRINCE CLUB Member Information",
+      "url": "https://www.seibuholdings.co.jp/file/20261207_spcweb_eng.pdf",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "SBS News",
+      "publisherZh": "SBS News（澳洲特別廣播服務）",
+      "title": "Cyber attacks cause mass disruption worldwide as more Australian companies breached",
+      "url": "https://www.sbs.com.au/news/article/cyber-attacks-cause-mass-disruption-worldwide-as-more-australian-companies-breached/aqxajbe94",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "city": "Tokyo",
+  "organisationZh": "西武 Prince Hotels"
+}

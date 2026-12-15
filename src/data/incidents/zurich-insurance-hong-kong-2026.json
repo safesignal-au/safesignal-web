@@ -36,8 +36,8 @@
   ],
   "unknown": [
     {
-      "en": "A figure of 38,453 people, attributed to the PCPD, appears in secondary reporting and is not used here because this page did not read the PCPD statement.",
-      "zh-hant": "二手報道中有一個歸於PCPD的 38,453 人數字。由於本頁沒有讀到公署聲明，這裡不使用。"
+      "en": "A figure of 38,453 people, attributed to the PCPD, appears in secondary reporting. Zurich Insurance (Hong Kong) has not given a figure.",
+      "zh-hant": "二手報道中有一個歸於PCPD的 38,453 人數字。Zurich Insurance (Hong Kong) 沒有提供受影響人數。"
     }
   ],
   "exposure": [
@@ -121,6 +121,13 @@
       "text": {
         "en": "Page published on 15 December 2026.",
         "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Clarified what the organisation has said about the number of people affected.",
+        "zh-hant": "釐清機構就受影響人數的說法。"
       }
     }
   ],

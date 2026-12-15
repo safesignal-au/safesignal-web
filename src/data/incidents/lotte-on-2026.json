@@ -1,0 +1,189 @@
+{
+  "slug": "lotte-on-2026",
+  "published": "2026-12-10",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "KR",
+  "country": "KR",
+  "organisation": "Lotte On",
+  "aliases": [
+    "Lotte Shopping"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "personal information of about 7.14 million members",
+    "zh-hant": "約 7.14百萬名會員的個人資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "email",
+    "dob",
+    "id-document",
+    "financial-statement"
+  ],
+  "keep": [
+    "Lotte On",
+    "KISA",
+    "Yonhap"
+  ],
+  "title": {
+    "en": "Lotte On — personal information of about 7.14 million members",
+    "zh-hant": "樂天 Lotte On — 約 7.14百萬名會員的個人資料"
+  },
+  "summary": {
+    "en": "On 10 December 2026, Lotte On, the e-commerce platform of Lotte Shopping, said the personal information of about 7.14 million individual members had been leaked. Yonhap reported that an illegal login through an abnormal external system call happened at about 10am on 5 December 2026.",
+    "zh-hant": "2026年12月10日，樂天購物旗下的電商平台 Lotte On 表示，約 7.14百萬名個人會員的個人資料外洩。韓聯社（Yonhap）報道，2026年12月5日 上午約10時，有人透過異常的外部系統呼叫非法登入。"
+  },
+  "known": [
+    {
+      "en": "Yonhap reported that 3.36 million of the members had only their connecting information (CI) exposed, while 3.78 million had other membership details leaked as well. Lotte On said technical limits made it hard to identify exactly which items were leaked for each customer, so it listed all items that might have been leaked.",
+      "zh-hant": "Yonhap 報道，其中 3.36百萬名會員只外洩了連接資料（CI），另外 3.78百萬名會員亦外洩了其他會員資料。Lotte On 表示，因技術限制難以確定每名顧客實際外洩的項目，所以列出所有可能外洩的項目。"
+    },
+    {
+      "en": "Yonhap reported that the listed items included membership numbers, names, mobile phone numbers, email addresses, user IDs, dates of birth, gender, refund account details, delivery addresses and contact details, building entrance door codes and order histories. Seoul Economic Daily listed the same kinds of items and also listed personal customs clearance codes.",
+      "zh-hant": "Yonhap（韓聯社）報道，列出的項目包括會員編號、姓名、手提電話號碼、電郵地址、用戶名稱、出生日期、性別、退款帳戶資料、送貨地址及聯絡資料、大廈大門密碼及訂購商品紀錄。首爾經濟日報（Seoul Economic Daily）列出同類項目，亦列出個人通關編號。"
+    },
+    {
+      "en": "Yonhap reported that Lotte On noticed the incident around 7 December, blocked the attacking IP address and access path, and reported it to the Korea Internet & Security Agency (KISA) and the Personal Information Protection Commission. It said the company asked police to investigate and notified affected customers individually.",
+      "zh-hant": "Yonhap 報道，Lotte On 約在12月7日 察覺事故，封鎖了攻擊的 IP 地址及存取路徑，並向韓國互聯網振興院（KISA）及個人資料保護委員會報告。報道說公司已要求警方調查，並逐一通知受影響顧客。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Yonhap reported that the exact circumstances and whether there was further damage were still being investigated.",
+      "zh-hant": "Yonhap 報道，確實經過及是否有進一步損害仍在調查。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Member names, contact details and delivery details",
+        "zh-hant": "會員姓名、聯絡資料及送貨資料"
+      },
+      "detail": {
+        "en": "Lotte On listed these among the items that might have been leaked.",
+        "zh-hant": "Lotte On 把這些列為可能外洩的項目。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Refund account details and building entrance door codes",
+        "zh-hant": "退款帳戶資料及大廈大門密碼"
+      },
+      "detail": {
+        "en": "Both reports listed these among the items that might have been leaked.",
+        "zh-hant": "兩篇報道都把這些列為可能外洩的項目。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your booking, membership or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的預訂、會員或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or delivery details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或送貨資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact Lotte On yourself",
+        "zh-hant": "自己聯絡 Lotte On"
+      },
+      "body": {
+        "en": "Open the Lotte On app or type its website address yourself, or call a number you look up yourself. Lotte On urged customers to be cautious about clicking links from unidentified sources.",
+        "zh-hant": "自己開啟 Lotte On 應用程式或輸入其網址，或打你自行查到的號碼。Lotte On 呼籲顧客小心點擊來源不明的連結。"
+      }
+    },
+    {
+      "title": {
+        "en": "Change door codes if you were told they were exposed",
+        "zh-hant": "如獲告知大門密碼外洩，請更改密碼"
+      },
+      "body": {
+        "en": "If a notice says your building entrance door code may have been leaked, consider changing it. Do not give anyone bank or card details because of an unexpected message.",
+        "zh-hant": "如果通知說你的大廈大門密碼可能外洩，可考慮更改。不要因為突然收到的訊息而向任何人提供銀行或卡資料。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-05",
+      "text": {
+        "en": "Lotte On said an illegal login occurred.",
+        "zh-hant": "Lotte On 表示發生非法登入。"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "Lotte On announced the leak.",
+        "zh-hant": "Lotte On 公布資料外洩。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Yonhap News Agency",
+      "publisherZh": "韓聯社",
+      "title": "Lotte On: personal information of 7.14 million members leaked, announced on website and by text",
+      "url": "https://www.yna.co.kr/view/AKR20261210140051030",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Seoul Economic Daily",
+      "publisherZh": "首爾經濟日報",
+      "title": "Lotte On Data Breach Exposes Information of 7.14 Million Members",
+      "url": "https://en.sedaily.com/business/2026/12/10/lotte-on-data-breach-exposes-information-of-714-million",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "city": "Seoul",
+  "organisationZh": "樂天 Lotte On"
+}

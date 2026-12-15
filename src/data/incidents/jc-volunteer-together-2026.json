@@ -1,0 +1,184 @@
+{
+  "slug": "jc-volunteer-together-2026",
+  "published": "2026-12-11",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "JC Volunteer Together platform",
+  "aliases": [
+    "Social Career"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "data of about 38,646 volunteers may be affected",
+    "zh-hant": "約 38,646 名義工的資料可能受影響"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "email",
+    "dob"
+  ],
+  "keep": [
+    "JC Volunteer Together",
+    "Social Career",
+    "The Standard",
+    "PCPD"
+  ],
+  "title": {
+    "en": "JC Volunteer Together platform — data of about 38,646 volunteers may be affected",
+    "zh-hant": "賽馬會眾心行善平台 — 約 38,646 名義工的資料可能受影響"
+  },
+  "summary": {
+    "en": "On 11 December 2026, The Standard reported that the Office of the Privacy Commissioner for Personal Data had received a data breach notification from Social Career Limited, the operator of the Jockey Club-funded JC Volunteer Together platform. Preliminary information indicated that about 38,646 volunteers could be affected, though the operator said the final number was still to be confirmed.",
+    "zh-hant": "2026年12月11日，The Standard 報道，個人資料私隱專員公署（PCPD）接獲 Social Career Limited 的資料外洩通報，該機構營運由賽馬會資助的 JC Volunteer Together 平台。初步資料顯示約 38,646 名義工可能受影響，但營運機構表示最終數字仍有待確認。"
+  },
+  "known": [
+    {
+      "en": "The Standard reports that the PCPD said the information that may have been compromised includes names, years of birth, phone numbers, email addresses, residential districts, volunteering interests and service hours.",
+      "zh-hant": "The Standard 報道，私隱專員公署表示可能外洩的資料包括姓名、出生年份、電話號碼、電郵地址、居住地區、義工服務興趣及服務時數。"
+    },
+    {
+      "en": "Social Career said it detected unusual network activity on the platform's servers on the afternoon of 7 December 2026 and suspected a cyber security incident. It took the platform offline and said the platform would stay suspended until investigation, repairs and security testing were complete.",
+      "zh-hant": "Social Career 表示，在 2026年12月7日 下午偵測到平台伺服器出現異常網絡活動，懷疑發生網絡安全事故。它把平台下線，並說平台會繼續暫停，直至完成調查、修復及安全測試。"
+    },
+    {
+      "en": "The Standard reports that this was the second cyber security incident involving Social Career within days, after an incident on its own platform disclosed on 1 December 2026. It reports that the organisation said it would never ask for login passwords, one-time passwords or payment details by email, text message or call.",
+      "zh-hant": "The Standard 報道，這是 Social Career 在數天內第二宗網絡安全事故，之前該機構在 2026年12月1日 公布其自家平台的事故。報道指該機構表示絕不會透過電郵、短訊或來電索取登入密碼、一次性密碼或付款資料。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The final number of volunteers affected has not been confirmed.",
+      "zh-hant": "受影響義工的最終人數尚未確認。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Volunteers' names and contact details",
+        "zh-hant": "義工的姓名及聯絡資料"
+      },
+      "detail": {
+        "en": "The PCPD listed names, phone numbers, email addresses and residential districts among the data that may have been compromised.",
+        "zh-hant": "私隱專員公署把姓名、電話號碼、電郵地址及居住地區列為可能外洩的資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, order or booking has not proved who they are. Hong Kong Police warn that scammers use leaked purchase details to sound convincing.",
+        "zh-hant": "知道你姓名、訂單或預訂的來電者，並未證明自己是誰。香港警方提醒，騙徒會利用外洩的購物資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-07",
+      "text": {
+        "en": "Social Career detected unusual network activity on the platform's servers.",
+        "zh-hant": "Social Career 偵測到平台伺服器出現異常網絡活動。"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "The PCPD received the notification, according to The Standard.",
+        "zh-hant": "據 The Standard 報道，私隱專員公署接獲通報。"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "The Standard reported the PCPD figures.",
+        "zh-hant": "The Standard 報道私隱專員公署的數字。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "The Standard",
+      "publisherZh": "《英文虎報》",
+      "title": "Over 38,600 volunteers' data at risk after Volunteer Matching Platform breach",
+      "url": "https://www.thestandard.com.hk/news/article/351052/Over-38600-volunteers-data-at-risk-after-Jockey-Club-platform-breach",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "TVB News",
+      "publisherZh": "無綫新聞",
+      "title": "盈立證券資料外洩涉姓名電話等　私隱署：或涉及逾3.1萬人個人資料",
+      "url": "https://news.tvb.com/tc/1211205-%E7%9B%88%E7%AB%8B%E8%AD%89%E5%88%B8%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E6%B6%89%E5%A7%93%E5%90%8D%E9%9B%BB%E8%A9%B1%E7%AD%89%E3%80%80%E7%A7%81%E9%9A%B1%E7%BD%B2%EF%BC%9A%E6%88%96%E6%B6%89%E5%8F%8A%E9%80%BE3-1%E8%90%AC%E4%BA%BA%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "organisationZh": "賽馬會眾心行善平台"
+}

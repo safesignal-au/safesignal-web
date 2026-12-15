@@ -2,7 +2,7 @@
   "slug": "nine-2021",
   "published": "2021-03-28",
   "updated": "2026-12-14",
-  "tag": "officially-confirmed",
+  "tag": "media-reported",
   "risk": "medium",
   "region": "AU",
   "country": "AU",
@@ -165,6 +165,13 @@
       "text": {
         "en": "Page published from Mumbrella and iTnews. Personal-information fields are marked not reported because the articles do not describe them.",
         "zh-hant": "本頁根據 Mumbrella 及 iTnews 刊登。個人資料欄位標為未見報道，因為文章沒有描述它們。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
       }
     }
   ],

@@ -1,0 +1,159 @@
+{
+  "slug": "tafe-nsw-2026",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "TAFE NSW",
+  "category": "data-breach",
+  "line": {
+    "en": "email addresses and user IDs of about 1,600 people accessed",
+    "zh-hant": "約 1,600 人的電郵地址及用戶編號被存取"
+  },
+  "dataTypes": [
+    "email"
+  ],
+  "keep": [
+    "TAFE NSW",
+    "ABC News",
+    "Cyber Security NSW",
+    "Steve Whan"
+  ],
+  "title": {
+    "en": "TAFE NSW — email addresses and user IDs of about 1,600 people accessed",
+    "zh-hant": "TAFE NSW — 約 1,600 人的電郵地址及用戶編號被存取"
+  },
+  "summary": {
+    "en": "ABC News reported on 15 December 2026 that TAFE NSW had become the latest organisation affected by a cyber security incident, after an external party gained unauthorised access to information about staff and students. It reported that the email addresses and TAFE user IDs of about 1,600 people were accessed.",
+    "zh-hant": "ABC News 在 2026年12月15日 報道，TAFE NSW 成為最新受網絡安全事故影響的機構，有外部人士未經授權存取職員及學生的資料。約 1,600 人的電郵地址及 TAFE 用戶編號被存取。"
+  },
+  "known": [
+    {
+      "en": "NSW Skills Minister Steve Whan said the information was from the student management system. He said that although the information was visible, it did not appear to have been downloaded, and that there was no evidence at this stage that any data had been taken from TAFE NSW systems.",
+      "zh-hant": "新南威爾士州技能部長 Steve Whan 表示，資料來自學生管理系統。他說雖然資料可被看到，但似乎沒有被下載，而現階段沒有證據顯示有任何資料從 TAFE NSW 的系統被取走。"
+    },
+    {
+      "en": "The minister said the incident was detected in the past couple of days. He said the system had automatically changed the passwords of the students and staff whose data was accessed. TAFE NSW notified the NSW privacy commissioner and the people affected, and is working with Cyber Security NSW.",
+      "zh-hant": "部長表示，事件在過去數天內被發現。他說系統已自動更改資料被存取的學生及職員的密碼。TAFE NSW 已通知新南威爾士州私隱專員及受影響人士，並正與 Cyber Security NSW 合作。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "ABC News reports that the source of the breach remains unclear. The minister said it was not yet known who started the attack.",
+      "zh-hant": "ABC News 報道，事件的源頭仍不清楚。部長表示仍不知道是誰發動攻擊。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Email addresses and TAFE user IDs",
+        "zh-hant": "電郵地址及 TAFE 用戶編號"
+      },
+      "detail": {
+        "en": "ABC News reports that these were accessed for about 1,600 people, and that the minister said they did not appear to have been downloaded.",
+        "zh-hant": "ABC News 報道約 1,600 人的這些資料被存取，部長表示這些資料似乎沒有被下載。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use the new password set by TAFE NSW",
+        "zh-hant": "使用 TAFE NSW 設定的新密碼"
+      },
+      "body": {
+        "en": "The minister said the system automatically changed the passwords of the students and staff whose data was accessed. If you were affected, use the new password from TAFE NSW. Do not use a link in an unexpected message to change it.",
+        "zh-hant": "部長表示，系統已自動更改資料被存取的學生及職員的密碼。如果你受影響，請使用 TAFE NSW 提供的新密碼。不要使用突然收到的訊息裡的連結更改密碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "The minister confirmed the incident, and ABC News reported it.",
+        "zh-hant": "部長確認事件，ABC News 作出報道。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "ABC News（澳洲廣播公司）",
+      "title": "Cyber security incident at TAFE NSW, unauthorised student and staff information accessed",
+      "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Sydney Morning Herald",
+      "publisherZh": "《悉尼先驅晨報》",
+      "title": "NSW Legal Aid, NSW Police and TAFE latest victims of cyberattacks",
+      "url": "https://www.smh.com.au/national/nsw/nsw-legal-aid-nsw-police-and-tafe-latest-victims-of-cyberattacks-20261215-p61mod.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

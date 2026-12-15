@@ -2,7 +2,7 @@
   "slug": "hong-kong-metropolitan-university-2026",
   "published": "2026-11-16",
   "updated": "2026-12-15",
-  "tag": "officially-confirmed",
+  "tag": "media-reported",
   "risk": "high",
   "region": "HK",
   "country": "HK",
@@ -142,6 +142,13 @@
       "text": {
         "en": "Removed the sentence that earlier reports said about 5,000 people were confirmed affected. Neither cited source supports it.",
         "zh-hant": "已刪除「較早的報道說約 5,000 人確認受影響」這句。所引來源都不支持這句。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
       }
     }
   ],

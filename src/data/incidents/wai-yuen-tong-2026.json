@@ -34,12 +34,16 @@
     {
       "en": "RTHK reported that the database contained membership information including names, gender, age, telephone numbers, email addresses and addresses. The company said patient health records, credit card details or payment information were not compromised, and that the extent of access remained subject to verification.",
       "zh-hant": "RTHK報道，資料庫載有會員資料，包括姓名、性別、年齡、電話號碼、電郵地址及地址。公司表示，病人健康紀錄、信用卡資料或付款資料沒有受影響，而存取範圍仍有待核實。"
+    },
+    {
+      "en": "RTHK reported that the Privacy Commissioner for Personal Data said preliminary information showed the incident may affect the personal data of more than 427,000 people, possibly including names, dates of birth, addresses, email addresses, phone numbers and age groups.",
+      "zh-hant": "RTHK 報道，個人資料私隱專員公署（PCPD）表示，初步資料顯示事故可能影響 427,000 多人的個人資料，可能包括姓名、出生日期、地址、電郵地址、電話號碼及年齡組別。"
     }
   ],
   "unknown": [
     {
-      "en": "A figure of 427,019 people, attributed to the PCPD, appears in secondary reporting and is not used here because this page did not read the PCPD statement.",
-      "zh-hant": "二手報道中有一個歸於PCPD的 427,019 人數字。由於本頁沒有讀到公署聲明，這裡不使用。"
+      "en": "Wai Yuen Tong has not given a number of people affected. It said the extent of any unauthorised access or extraction remains subject to further verification.",
+      "zh-hant": "位元堂沒有提供受影響人數。它說資料遭未經授權存取或提取的具體範圍仍有待進一步核實。"
     }
   ],
   "exposure": [
@@ -121,10 +125,17 @@
   "technical": [],
   "timeline": [
     {
+      "date": "2026-12-07",
+      "text": {
+        "en": "The PCPD notification said suspicious activity was found on this date, according to RTHK.",
+        "zh-hant": "據 RTHK 報道，私隱專員公署接獲的通報指這天發現可疑活動。"
+      }
+    },
+    {
       "date": "2026-12-09",
       "text": {
-        "en": "The company identified the incident.",
-        "zh-hant": "公司發現事件。"
+        "en": "The company says its subsidiary found the incident through an internal security review.",
+        "zh-hant": "公司表示，其附屬公司透過內部保安檢討發現事件。"
       }
     },
     {
@@ -141,6 +152,13 @@
       "text": {
         "en": "Page published on 15 December 2026.",
         "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Added the PCPD's preliminary figure as reported by RTHK. Clarified what the organisation has said about the number of people affected.",
+        "zh-hant": "加入 RTHK 報道的私隱專員公署初步數字。釐清機構就受影響人數的說法。"
       }
     }
   ],
@@ -159,6 +177,14 @@
       "publisherZh": "位元堂藥業控股（港交所公告）",
       "title": "Inside information: data security incident (11 December 2026, Chinese)",
       "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101180_c.pdf",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "私隱專員公署：位元堂個人資料外洩事故或影響逾42萬人",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881224-20261211.htm",
       "accessed": "2026-12-15"
     }
   ],

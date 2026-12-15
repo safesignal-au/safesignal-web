@@ -2,7 +2,7 @@
   "slug": "anu-2019",
   "published": "2019-06-04",
   "updated": "2026-12-14",
-  "tag": "officially-confirmed",
+  "tag": "media-reported",
   "risk": "high",
   "region": "AU",
   "country": "AU",
@@ -201,6 +201,13 @@
       "text": {
         "en": "Page published from ABC News and The Guardian. Statements are attributed to those reports. Guesses about who was responsible are left out.",
         "zh-hant": "本頁根據 ABC News 及 The Guardian 刊登。說法都歸於這兩篇報道。關於是誰所為的猜測沒有寫入。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
       }
     }
   ],

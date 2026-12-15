@@ -1,0 +1,196 @@
+{
+  "slug": "broadway-circuit-2026",
+  "published": "2026-12-07",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Broadway Circuit",
+  "category": "network-intrusion",
+  "line": {
+    "en": "membership system attacked, about 30,000 members",
+    "zh-hant": "會員系統受網絡攻擊，涉及約 30,000 名會員"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "email",
+    "dob"
+  ],
+  "keep": [
+    "Broadway Circuit",
+    "HK01",
+    "RTHK",
+    "PCPD"
+  ],
+  "title": {
+    "en": "Broadway Circuit — membership system attacked, about 30,000 members",
+    "zh-hant": "百老匯院線 — 會員系統受網絡攻擊，涉及約 30,000 名會員"
+  },
+  "summary": {
+    "en": "On 7 December 2026, HK01 and RTHK reported that Broadway Circuit said it had detected a cyber attack on its membership system on 5 December. The company said the incident involved the personal data of about 30,000 members, including members' names, phone numbers, email addresses and dates of birth.",
+    "zh-hant": "2026年12月7日，香港01及 RTHK 報道，百老匯院線（Broadway Circuit）表示在 12月5日 偵測到會員系統受到網絡攻擊。公司表示事件涉及約 30,000 名會員的個人資料，包括會員名稱、電話號碼、會員電郵及生日日期。"
+  },
+  "known": [
+    {
+      "en": "The company said some records may also include membership numbers, points balances and ticket purchase records, but not credit card or other financial data. It said all credit card transactions go through banks and payment gateways, and that it does not store credit card information.",
+      "zh-hant": "公司表示部分紀錄亦可能涉及會員編號、積分結餘及購票紀錄，但不涉及信用卡等財務資料。它說所有信用卡交易均經銀行及支付網關處理，公司沒有儲存信用卡資料。"
+    },
+    {
+      "en": "HK01 reports that the Privacy Commissioner for Personal Data said it received the notification on 5 December 2026, and that preliminary information suggested the personal data of about 33,105 members may be affected. The company said it would email affected customers and reset the passwords of all affected members.",
+      "zh-hant": "HK01 報道，個人資料私隱專員公署（PCPD）表示在 2026年12月5日 接獲通報，初步資料顯示約 33,105 名會員的個人資料可能受影響。公司表示會以電郵通知受影響客戶，並會為所有受影響會員重設密碼。"
+    },
+    {
+      "en": "The company said it had informed the Police and the Privacy Commissioner, and asked customers to watch for unusual account activity and suspicious calls, text messages, emails or links.",
+      "zh-hant": "公司表示已知會警方及私隱專員公署，並呼籲客戶留意帳戶有否異常活動，以及提防可疑來電、短訊、電郵或連結。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The company said about 30,000 members were involved. HK01 reports that the Privacy Commissioner put the figure at about 33,105 members who may be affected. The investigation is continuing.",
+      "zh-hant": "公司表示事件涉及約 30,000 名會員。香港01 報道，私隱專員公署表示約 33,105 名會員的個人資料可能受影響。調查仍在進行。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Members' names, phone numbers, email addresses and dates of birth",
+        "zh-hant": "會員名稱、電話號碼、電郵及生日日期"
+      },
+      "detail": {
+        "en": "The company listed these for about 30,000 members.",
+        "zh-hant": "公司就約 30,000 名會員列出這些資料。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Membership numbers, points and ticket records",
+        "zh-hant": "會員編號、積分及購票紀錄"
+      },
+      "detail": {
+        "en": "The company said some members' records may include these.",
+        "zh-hant": "公司表示部分會員的紀錄可能包括這些資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Credit card details",
+        "zh-hant": "信用卡資料"
+      },
+      "detail": {
+        "en": "The company said it does not store credit card information.",
+        "zh-hant": "公司表示沒有儲存信用卡資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, order or booking has not proved who they are. Hong Kong Police warn that scammers use leaked purchase details to sound convincing.",
+        "zh-hant": "知道你姓名、訂單或預訂的來電者，並未證明自己是誰。香港警方提醒，騙徒會利用外洩的購物資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-05",
+      "text": {
+        "en": "Broadway Circuit detected the attack on its membership system.",
+        "zh-hant": "百老匯院線偵測到會員系統受到攻擊。"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "text": {
+        "en": "HK01 and RTHK reported the company's notice.",
+        "zh-hant": "香港01及 RTHK 報道公司的通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "HK01",
+      "publisherZh": "香港01",
+      "title": "百老匯院線系統遭入侵　涉3萬會員電話、電郵等　不涉信用卡資料",
+      "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60419204/%E7%99%BE%E8%80%81%E5%8C%AF%E9%99%A2%E7%B7%9A%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%85%A5%E4%BE%B5",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "百老匯院線受網絡攻擊涉三萬會員電話電郵等　不涉信用卡資料",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880641-20261207.htm",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "organisationZh": "百老匯院線"
+}

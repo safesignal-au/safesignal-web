@@ -1,0 +1,193 @@
+{
+  "slug": "weee-park-donation-system-2026",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "WEEE·PARK donation system",
+  "aliases": [
+    "WEEE PARK"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "data of about 5,400 applicants in a contractor's system",
+    "zh-hant": "承辦商系統內約 5,400 名申請人的資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "id-document"
+  ],
+  "keep": [
+    "WEEE·PARK",
+    "PCPD"
+  ],
+  "title": {
+    "en": "WEEE·PARK donation system — data of about 5,400 applicants in a contractor's system",
+    "zh-hant": "WEEE·PARK 電器捐贈系統 — 承辦商系統內約 5,400 名申請人的資料"
+  },
+  "summary": {
+    "en": "On 15 December 2026, the Environmental Protection Department said the contractor of the WEEE·PARK recycling facility had reported unauthorised access to its electrical appliance donation application system. Preliminary findings suggested the incident involved the personal data of about 5,400 applicants, including names, telephone numbers, addresses and partial identity document numbers, and the contact details of around 1,300 social workers or staff of non-governmental organisations who helped with applications.",
+    "zh-hant": "2026年12月15日，環境保護署表示，廢電器電子產品處理及回收設施 WEEE·PARK 的承辦商通報，其電器捐贈申請系統遭未經授權存取。初步調查顯示，事件涉及約 5,400 名申請人的個人資料，包括姓名、電話號碼、地址及部分身份證明文件號碼，以及約 1,300 名協助申請的社工或非政府機構人員的聯絡資料。"
+  },
+  "known": [
+    {
+      "en": "The department said the contractor reported the incident on 14 December 2026. It said the contractor suspended the system and disconnected the relevant servers from outside connections, and reported the incident to the Police and the Privacy Commissioner for Personal Data.",
+      "zh-hant": "環保署表示，承辦商在 2026年12月14日 通報事件。它說承辦商已中斷系統運作，並切斷相關伺服器的對外連接，亦已向警方報案及通知個人資料私隱專員公署（PCPD）。"
+    },
+    {
+      "en": "The department said the system was developed and is owned by the contractor, and is under internal testing and not yet available for use. It asked the contractor to submit a report within seven days. It said the contractor is arranging to inform the affected people.",
+      "zh-hant": "環保署表示，該系統由承辦商自資開發及擁有，現正進行內部測試，尚未推出使用。它要求承辦商在七天內提交報告，並說承辦商正安排通知受影響人士。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The full extent of the access is still being investigated. The department has not said whether the data was copied.",
+      "zh-hant": "存取的完整範圍仍在調查中。環保署沒有說明資料是否被複製。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Applicants' names, phone numbers and addresses",
+        "zh-hant": "申請人的姓名、電話號碼及地址"
+      },
+      "detail": {
+        "en": "The department listed these for about 5,400 applicants.",
+        "zh-hant": "環保署就約 5,400 名申請人列出這些資料。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Partial identity document numbers",
+        "zh-hant": "部分身份證明文件號碼"
+      },
+      "detail": {
+        "en": "The department said partial identity document numbers of applicants were involved.",
+        "zh-hant": "環保署表示涉及申請人的部分身份證明文件號碼。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Contact details of social workers and NGO staff",
+        "zh-hant": "社工及非政府機構人員的聯絡資料"
+      },
+      "detail": {
+        "en": "The department said the contact details of around 1,300 people who helped with applications were involved.",
+        "zh-hant": "環保署表示涉及約 1,300 名協助申請人士的聯絡資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, order or booking has not proved who they are. Hong Kong Police warn that scammers use leaked purchase details to sound convincing.",
+        "zh-hant": "知道你姓名、訂單或預訂的來電者，並未證明自己是誰。香港警方提醒，騙徒會利用外洩的購物資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "The contractor reported the incident to the department.",
+        "zh-hant": "承辦商向環保署通報事件。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "The department announced the incident.",
+        "zh-hant": "環保署公布事件。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Environmental Protection Department (info.gov.hk)",
+      "publisherZh": "環境保護署（香港政府新聞公報）",
+      "title": "EPD reports information security incident",
+      "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500237.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Environmental Protection Department (info.gov.hk)",
+      "publisherZh": "環境保護署（香港政府新聞公報）",
+      "title": "環保署公布資訊保安事故",
+      "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500206.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "Local appliances donation system hacked: EPD",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1881580-20261215.htm",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "organisationZh": "WEEE·PARK 電器捐贈系統"
+}

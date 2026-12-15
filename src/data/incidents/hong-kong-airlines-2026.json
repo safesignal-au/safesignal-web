@@ -1,0 +1,207 @@
+{
+  "slug": "hong-kong-airlines-2026",
+  "published": "2026-10-27",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Hong Kong Airlines",
+  "category": "data-breach",
+  "line": {
+    "en": "815 passengers received suspected scam calls after a data breach",
+    "zh-hant": "815 名乘客在資料外洩後接獲懷疑詐騙來電"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone"
+  ],
+  "keep": [
+    "Hong Kong Airlines",
+    "YOHO",
+    "RTHK",
+    "The Standard",
+    "Hong Kong Free Press",
+    "PCPD",
+    "HK$100,000"
+  ],
+  "title": {
+    "en": "Hong Kong Airlines — 815 passengers received suspected scam calls after a data breach",
+    "zh-hant": "香港航空 — 815 名乘客在資料外洩後接獲懷疑詐騙來電"
+  },
+  "summary": {
+    "en": "On 27 October 2026, RTHK reported that the Office of the Privacy Commissioner for Personal Data had confirmed data breaches at Hong Kong Airlines and the electronics retailer YOHO Hong Kong. For Hong Kong Airlines, the PCPD said 815 passengers who were due to depart between 29 September and 22 October had received suspected scam calls, and that the data involved their names, phone numbers and flight information.",
+    "zh-hant": "2026年10月27日，RTHK 報道，個人資料私隱專員公署（PCPD）證實香港航空（Hong Kong Airlines）及電子產品零售商友和（YOHO）發生資料外洩事故。就香港航空而言，私隱專員公署表示，815 名於 9月29日 至 10月22日 期間出發的乘客接獲懷疑詐騙來電，涉及的資料包括姓名、電話號碼及航班資料。"
+  },
+  "known": [
+    {
+      "en": "The Standard and Hong Kong Free Press report that the PCPD received the notification from Hong Kong Airlines on 2 October 2026. They report that the leaked data included names, phone numbers, flight dates, flight numbers and routes, and that the calls claimed the passengers' flights had been cancelled and offered compensation.",
+      "zh-hant": "The Standard 及 Hong Kong Free Press 報道，私隱專員公署在 2026年10月2日 接獲香港航空的通報。報道指外洩資料包括姓名、電話號碼、航班日期、航班編號及航線，而來電聲稱乘客的航班已取消，並提出賠償。"
+    },
+    {
+      "en": "Ta Kung Pao reports that Hong Kong Airlines posted a notice saying some people were posing as its staff and calling passengers to say their flights had been cancelled, offering compensation, refunds or alternative flights, and in some cases asking for personal or payment details. It reports that the airline said it would only contact customers through its official numbers, 3916 3666 (Hong Kong) and 9507 1500 (mainland China).",
+      "zh-hant": "《大公報》報道，香港航空在網站發出通知，指有人冒充該公司人員致電旅客，訛稱航班已被取消，並聲稱可提供賠償、退款或替代航班安排，部分個案更要求旅客提供個人或付款相關資料。報道指航空公司表示只會透過官方電話號碼 3916 3666（香港）或 9507 1500（內地）聯絡客戶。"
+    },
+    {
+      "en": "On 29 October 2026, The Standard reported that the Privacy Commissioner said the PCPD had launched formal investigations, and that some cases involved financial losses of more than HK$100,000.",
+      "zh-hant": "2026年10月29日，The Standard 報道，私隱專員表示私隱專員公署已展開正式調查，部分個案涉及超過 HK$100,000 的金錢損失。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Hong Kong Airlines has not said publicly how the data was exposed.",
+      "zh-hant": "香港航空沒有公開說明資料如何外洩。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, phone numbers and flight details",
+        "zh-hant": "姓名、電話號碼及航班資料"
+      },
+      "detail": {
+        "en": "RTHK reports that the PCPD listed names, phone numbers and flight information for the 815 passengers.",
+        "zh-hant": "RTHK報道，私隱專員公署就這 815 名乘客列出姓名、電話號碼及航班資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, order or booking has not proved who they are. Hong Kong Police warn that scammers use leaked purchase details to sound convincing.",
+        "zh-hant": "知道你姓名、訂單或預訂的來電者，並未證明自己是誰。香港警方提醒，騙徒會利用外洩的購物資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-10-02",
+      "text": {
+        "en": "The PCPD received the notification from Hong Kong Airlines, according to The Standard and Hong Kong Free Press.",
+        "zh-hant": "據 The Standard 及 Hong Kong Free Press 報道，私隱專員公署接獲香港航空的通報。"
+      }
+    },
+    {
+      "date": "2026-10-27",
+      "text": {
+        "en": "RTHK reported the PCPD figures.",
+        "zh-hant": "RTHK報道私隱專員公署的數字。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "Over 1,600 affected in airline, retailer data breaches",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1875475-20261027.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "香港航空、友和香港及百老滙資料外洩　涉逾1600名市民資料",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1875456-20261027.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Standard",
+      "publisherZh": "《英文虎報》",
+      "title": "At least 1,600 affected in Hong Kong airline, retail data breaches",
+      "url": "https://www.thestandard.com.hk/news/article/346598/At-least-1600-affected-in-Hong-Kong-airline-and-retail-data-breaches",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Hong Kong Free Press",
+      "publisherZh": "《Hong Kong Free Press》",
+      "title": "Data breach at Hong Kong Airlines, YOHO, and Broadway affects 1,600 customers",
+      "url": "https://hongkongfp.com/2026/10/28/data-breach-at-hong-kong-airlines-yoho-and-broadway-affects-1600-customers/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Ta Kung Pao",
+      "publisherZh": "《大公報》",
+      "title": "三公司資料外洩 1600人接詐騙來電",
+      "url": "https://www.tkww.hk/epaper/view/newsDetail/2115148813407752192.html",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Standard",
+      "publisherZh": "《英文虎報》",
+      "title": "Privacy watchdog hit with 85 complaints over HK Airlines, YOHO, and Broadway data breaches",
+      "url": "https://www.thestandard.com.hk/news/article/346878/Privacy-watchdog-hit-with-85-complaints-over-HK-Airlines-YOHO-and-Broadway-data-breaches",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "organisationZh": "香港航空"
+}

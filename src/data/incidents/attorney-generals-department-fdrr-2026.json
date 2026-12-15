@@ -1,0 +1,197 @@
+{
+  "slug": "attorney-generals-department-fdrr-2026",
+  "published": "2026-12-10",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Canberra",
+  "organisation": "Attorney-General's Department",
+  "category": "data-breach",
+  "line": {
+    "en": "Family Dispute Resolution Register accessed",
+    "zh-hant": "家庭爭議解決登記冊被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "employment"
+  ],
+  "keep": [
+    "Attorney-General's Department",
+    "Family Dispute Resolution",
+    "FDR",
+    "ABC News",
+    "Cyber Daily",
+    "Sydney Morning Herald",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "Attorney-General's Department — Family Dispute Resolution Register accessed",
+    "zh-hant": "澳洲總檢察長部門 — 家庭爭議解決登記冊被存取"
+  },
+  "summary": {
+    "en": "ABC News and Cyber Daily report that the Attorney-General's Department said it is responding to a cyber incident involving unauthorised access to personal information held in the Family Dispute Resolution (FDR) Register. They reported on 11 December 2026 that the department said the register holds information on 2,500 legal practitioners.",
+    "zh-hant": "ABC News 及 Cyber Daily 報道，澳洲總檢察長部門（Attorney-General's Department）表示，正處理一宗網絡事故，涉及 Family Dispute Resolution（FDR）登記冊內的個人資料被未經授權存取。它們在 2026年12月11日 報道，該部表示登記冊載有 2,500 名法律執業者的資料。"
+  },
+  "known": [
+    {
+      "en": "ABC News and Cyber Daily report that the department said registered practitioners may have had personal information accessed, including full name, gender, email address, phone number, residential address and date of birth. They report that the department said there is no evidence that proof-of-identity documents were obtained, and that financial records and client information are not collected on the register.",
+      "zh-hant": "ABC News 及 Cyber Daily 報道，該部表示登記執業者的個人資料可能被存取，包括全名、性別、電郵地址、電話號碼、住址及出生日期。它們報道，該部表示沒有證據顯示身份證明文件被取得，而登記冊不收集財務紀錄，也不收集當事人資料。"
+    },
+    {
+      "en": "ABC News and Cyber Daily report that the department said it is notifying a small group of practitioners confirmed to be affected, and all potentially affected people, with advice and support. They report that the department said the incident has been contained and the vulnerability identified and fixed.",
+      "zh-hant": "ABC News 及 Cyber Daily 報道，該部表示正通知一小部分已確認受影響的執業者，以及所有可能受影響的人士，並提供建議及支援。它們報道，該部表示事故已受控，漏洞已找出並修補。"
+    },
+    {
+      "en": "ABC News and the Sydney Morning Herald report that the department's email to practitioners advised them to consider their safety.",
+      "zh-hant": "ABC News 及 Sydney Morning Herald 報道，該部給執業者的電郵建議他們留意自身安全。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "ABC News and Cyber Daily do not give a total number of practitioners affected.",
+      "zh-hant": "ABC News 及 Cyber Daily 沒有列出合共有多少名執業者受影響。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Practitioners' names, contact details, addresses and dates of birth",
+        "zh-hant": "執業者的姓名、聯絡資料、地址及出生日期"
+      },
+      "detail": {
+        "en": "ABC News and Cyber Daily report that the department said registered practitioners may have had these accessed.",
+        "zh-hant": "ABC News 及 Cyber Daily 報道，該部表示登記執業者的這些資料可能被存取。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Identity documents and client information",
+        "zh-hant": "身份證明文件及當事人資料"
+      },
+      "detail": {
+        "en": "ABC News and Cyber Daily report that the department said there is no evidence identity documents were obtained, and that client information is not held on the register.",
+        "zh-hant": "ABC News 及 Cyber Daily 報道，該部表示沒有證據顯示身份證明文件被取得，而登記冊不儲存當事人資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "The Sydney Morning Herald reports that practitioners received notice of the breach that evening.",
+        "zh-hant": "Sydney Morning Herald 報道，執業者在當晚接獲事故通知。"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "ABC News and Cyber Daily reported the department's statement.",
+        "zh-hant": "ABC News 及 Cyber Daily 報道該部的聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "ABC News（澳洲廣播公司）",
+      "title": "Safety risks flagged for family lawyers after attorney-general cyber attack",
+      "url": "https://www.abc.net.au/news/2026-12-11/australian-attorney-general-department-hit-by-cyber-attack/107489054",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Cyber Daily",
+      "publisherZh": "Cyber Daily",
+      "title": "Federal A-G’s Department hit by cyber attack",
+      "url": "https://www.cyberdaily.au/security/14568-federal-a-g-s-department-hit-by-cyber-attack",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Sydney Morning Herald",
+      "publisherZh": "Sydney Morning Herald（《悉尼先驅晨報》）",
+      "title": "AG’s department hacked, safety warning for family court practitioners, domestic violence cases",
+      "url": "https://www.smh.com.au/national/ag-s-department-hacked-safety-warning-for-family-court-domestic-violence-cases-20261211-p61lnq.html",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "organisationZh": "澳洲總檢察長部門"
+}
