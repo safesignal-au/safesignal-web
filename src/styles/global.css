@@ -775,9 +775,9 @@ ul.plain li { margin: 0.35rem 0; }
 html.js-map .map-fallback { display: none !important; }
 html.js-map .map-primary { display: block !important; }
 
-.map-primary .bubbles-country,
+.map-primary .bubbles-city,
 .map-primary .bubbles-hk { display: none; }
-.map-primary .bubbles-city { display: block; }
+.map-primary .bubbles-country { display: block; }
 
 html.js-map .map-primary[data-view="world"] .bubbles-city,
 html.js-map .map-primary[data-view="world"] .bubbles-hk,
@@ -902,13 +902,43 @@ a[data-bubble]:focus-visible {
   padding: 0.1rem 0.6rem;
   font-size: 0.85rem;
 }
-.result-line, .month-jumps {
+.result-line {
   display: flex;
   flex-wrap: wrap;
   gap: 0.35rem 0.7rem;
   align-items: center;
 }
-.month-jumps a, .reset-link { color: var(--cyan); font-weight: 700; }
+.date-nav { display: grid; gap: 0.45rem; }
+.year-tabs {
+  display: flex;
+  gap: 0.4rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.year-tabs::-webkit-scrollbar { display: none; }
+.year-tab, .month-chip {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.5rem;
+  padding: 0.15rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.55);
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 700;
+}
+.year-tab[aria-current="true"] {
+  background: #0e7490;
+  color: #f8fafc;
+  border-color: #0e7490;
+}
+.year-months { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+#incident-browser.js-dates .year-months { display: none; }
+#incident-browser.js-dates .year-months.is-on { display: flex; }
+.month-chip { min-height: 2.15rem; font-size: 0.92rem; }
+.reset-link { color: var(--cyan); font-weight: 700; }
 .feed-row.search-miss,
 .feed-row.region-miss,
 .feed-row.cat-miss { display: none !important; }
@@ -938,16 +968,10 @@ a[data-bubble][data-off] { display: none; }
   font-weight: 700;
 }
 
-.browser:not(:has(.region-anchor:target)) a[data-region="au"] {
+.browser:not(:has(.region-anchor:target)) a[data-region="all"] {
   background: #0e7490;
   color: #f8fafc;
   border-color: #0e7490;
-}
-.browser:not(:has(.region-anchor:target)) .feed-row:not([data-country="AU"]),
-.browser:not(:has(.region-anchor:target)) .year-block:not(:has([data-country="AU"])),
-.browser:not(:has(.region-anchor:target)) .month-block:not(:has([data-country="AU"])),
-.browser:not(:has(.region-anchor:target)) .day-block:not(:has([data-country="AU"])) {
-  display: none;
 }
 .empty-region { display: none; }
 .empty-region.is-shown { display: block; }
@@ -1143,6 +1167,139 @@ h4.month-head { margin: 0; font-size: 1.15rem; }
   }
   .home-aside { position: sticky; top: 5.5rem; }
 }
+
+.header-tools { display: flex; align-items: center; justify-content: flex-end; gap: 0.5rem; flex-wrap: wrap; }
+.reader-picker { position: relative; }
+.reader-picker summary {
+  cursor: pointer;
+  list-style: none;
+  min-height: 2.75rem;
+  display: flex;
+  align-items: center;
+  padding: 0 0.7rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  background: #0f172a;
+}
+.reader-picker summary::-webkit-details-marker { display: none; }
+.site-header { overflow: visible; }
+.reader-menu {
+  position: absolute;
+  right: 0;
+  z-index: 30;
+  min-width: 12rem;
+  max-height: min(22rem, 70dvh);
+  overflow-y: scroll;
+  scrollbar-width: thin;
+  scrollbar-color: #67e8f9 #1e293b;
+  display: grid;
+  gap: 0.15rem;
+  margin-top: 0.3rem;
+  padding: 0.4rem 0.55rem 0.4rem 0.4rem;
+  background: #0f172a;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.reader-menu::-webkit-scrollbar { width: 10px; }
+.reader-menu::-webkit-scrollbar-track { background: #1e293b; border-radius: 8px; }
+.reader-menu::-webkit-scrollbar-thumb { background: #67e8f9; border-radius: 8px; }
+@media (max-width: 799px) {
+  .reader-menu {
+    position: fixed;
+    top: 4.6rem;
+    right: 0.75rem;
+    left: 0.75rem;
+    width: auto;
+    min-width: 0;
+    max-height: calc(100dvh - 5.5rem);
+  }
+}
+.reader-menu a {
+  padding: 0.45rem 0.6rem;
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--text);
+}
+.reader-menu a[aria-current="true"] { background: #0e7490; color: #f8fafc; }
+
+.help-panel { display: grid; gap: 0.6rem; }
+.help-panel h2 { margin: 0; font-size: 1.15rem; }
+.help-set { display: flex; flex-direction: column; gap: 0.8rem; }
+.help-block h3 { margin: 0 0 0.3rem; font-size: 1rem; }
+.help-reader { display: none; }
+.help-reader.help-fallback,
+.help-incident,
+.help-fixed { display: block; }
+body:has(.reader-anchor:target) .help-reader { display: none; }
+#reader-AU:target ~ main .help-reader[data-region="AU"],
+#reader-AU:target ~ .site-footer .help-reader[data-region="AU"],
+#reader-HK:target ~ main .help-reader[data-region="HK"],
+#reader-HK:target ~ .site-footer .help-reader[data-region="HK"],
+#reader-CA:target ~ main .help-reader[data-region="CA"],
+#reader-CA:target ~ .site-footer .help-reader[data-region="CA"],
+#reader-IE:target ~ main .help-reader[data-region="IE"],
+#reader-IE:target ~ .site-footer .help-reader[data-region="IE"],
+#reader-JP:target ~ main .help-reader[data-region="JP"],
+#reader-JP:target ~ .site-footer .help-reader[data-region="JP"],
+#reader-NZ:target ~ main .help-reader[data-region="NZ"],
+#reader-NZ:target ~ .site-footer .help-reader[data-region="NZ"],
+#reader-NO:target ~ main .help-reader[data-region="NO"],
+#reader-NO:target ~ .site-footer .help-reader[data-region="NO"],
+#reader-SG:target ~ main .help-reader[data-region="SG"],
+#reader-SG:target ~ .site-footer .help-reader[data-region="SG"],
+#reader-KR:target ~ main .help-reader[data-region="KR"],
+#reader-KR:target ~ .site-footer .help-reader[data-region="KR"],
+#reader-TW:target ~ main .help-reader[data-region="TW"],
+#reader-TW:target ~ .site-footer .help-reader[data-region="TW"],
+#reader-GB:target ~ main .help-reader[data-region="GB"],
+#reader-GB:target ~ .site-footer .help-reader[data-region="GB"],
+#reader-US:target ~ main .help-reader[data-region="US"],
+#reader-US:target ~ .site-footer .help-reader[data-region="US"] { display: block; }
+#reader-AU:target ~ main .help-incident[data-region="AU"],
+#reader-HK:target ~ main .help-incident[data-region="HK"],
+#reader-CA:target ~ main .help-incident[data-region="CA"],
+#reader-IE:target ~ main .help-incident[data-region="IE"],
+#reader-JP:target ~ main .help-incident[data-region="JP"],
+#reader-NZ:target ~ main .help-incident[data-region="NZ"],
+#reader-NO:target ~ main .help-incident[data-region="NO"],
+#reader-SG:target ~ main .help-incident[data-region="SG"],
+#reader-KR:target ~ main .help-incident[data-region="KR"],
+#reader-TW:target ~ main .help-incident[data-region="TW"],
+#reader-GB:target ~ main .help-incident[data-region="GB"],
+#reader-US:target ~ main .help-incident[data-region="US"] { display: none; }
+html.js-region .help-reader { display: none !important; }
+html.js-region[data-reader="AU"] .help-reader[data-region="AU"],
+html.js-region[data-reader="HK"] .help-reader[data-region="HK"],
+html.js-region[data-reader="CA"] .help-reader[data-region="CA"],
+html.js-region[data-reader="IE"] .help-reader[data-region="IE"],
+html.js-region[data-reader="JP"] .help-reader[data-region="JP"],
+html.js-region[data-reader="NZ"] .help-reader[data-region="NZ"],
+html.js-region[data-reader="NO"] .help-reader[data-region="NO"],
+html.js-region[data-reader="SG"] .help-reader[data-region="SG"],
+html.js-region[data-reader="KR"] .help-reader[data-region="KR"],
+html.js-region[data-reader="TW"] .help-reader[data-region="TW"],
+html.js-region[data-reader="GB"] .help-reader[data-region="GB"],
+html.js-region[data-reader="US"] .help-reader[data-region="US"] { display: block !important; }
+html.js-region[data-reader="AU"] .help-incident[data-region="AU"],
+html.js-region[data-reader="HK"] .help-incident[data-region="HK"],
+html.js-region[data-reader="CA"] .help-incident[data-region="CA"],
+html.js-region[data-reader="IE"] .help-incident[data-region="IE"],
+html.js-region[data-reader="JP"] .help-incident[data-region="JP"],
+html.js-region[data-reader="NZ"] .help-incident[data-region="NZ"],
+html.js-region[data-reader="NO"] .help-incident[data-region="NO"],
+html.js-region[data-reader="SG"] .help-incident[data-region="SG"],
+html.js-region[data-reader="KR"] .help-incident[data-region="KR"],
+html.js-region[data-reader="TW"] .help-incident[data-region="TW"],
+html.js-region[data-reader="GB"] .help-incident[data-region="GB"],
+html.js-region[data-reader="US"] .help-incident[data-region="US"] { display: none !important; }
+html.js-region[data-reader="AU"] .help-fixed[data-region="AU"],
+html.js-region[data-reader="HK"] .help-fixed[data-region="HK"],
+html.js-region[data-reader="SG"] .help-fixed[data-region="SG"] { order: -1; }
+
+#scam-place-au:target ~ .scam-list .card:not([data-where~="AU"]),
+#scam-place-hk:target ~ .scam-list .card:not([data-where~="HK"]) { display: none; }
+#scam-place-au:target ~ .scam-list .scam-group:not(:has([data-where~="AU"])),
+#scam-place-hk:target ~ .scam-list .scam-group:not(:has([data-where~="HK"])) { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

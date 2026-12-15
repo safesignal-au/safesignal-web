@@ -9,7 +9,7 @@ export function getStaticPaths() {
 const { lang } = Astro.params;
 if (!isLang(lang)) throw new Error('Unsupported language');
 const groups = scamsByCategory();
-const catIds = ['scam-all', ...groups.map((group) => `scam-${group.category}`)];
+const catIds = ['scam-all', ...groups.map((group) => `scam-${group.category}`), 'scam-place-au', 'scam-place-hk'];
 ---
 
 <Base lang={lang} title={t(lang, 'scams.title')} description={t(lang, 'scams.lede')} section="scams">
@@ -20,6 +20,11 @@ const catIds = ['scam-all', ...groups.map((group) => `scam-${group.category}`)];
       <h1>{t(lang, 'scams.title')}</h1>
       <p class="lede">{t(lang, 'scams.lede')}</p>
     </div>
+    <nav class="scam-chips" aria-label={t(lang, 'help.filter')}>
+      <a class="loc-chip" href="#scam-all" data-scam-place="all">{t(lang, 'feed.all')}</a>
+      <a class="loc-chip" href="#scam-place-au" data-scam-place="AU">{countryName('AU', lang)}</a>
+      <a class="loc-chip" href="#scam-place-hk" data-scam-place="HK">{countryName('HK', lang)}</a>
+    </nav>
     <nav class="scam-chips" aria-label={t(lang, 'feed.category')}>
       <a class="loc-chip" href="#scam-all" data-scam-cat="all">
         {t(lang, 'feed.all')} {scams.length}
@@ -39,7 +44,7 @@ const catIds = ['scam-all', ...groups.map((group) => `scam-${group.category}`)];
             <h2>{t(lang, `scams.categories.${group.category}`)}</h2>
             {
               group.items.map((item) => (
-                <article class="card">
+                <article class="card" data-where={item.whereCommon.join(' ')}>
                   <h3>
                     <a href={`/${lang}/scams/${item.slug}/`}>{tx(item.title, lang)}</a>
                   </h3>

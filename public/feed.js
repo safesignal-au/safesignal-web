@@ -42,7 +42,13 @@
   }
 
   function rowHidden(row) {
-    return row.classList.contains('search-miss') || row.classList.contains('region-miss') || row.classList.contains('cat-miss');
+    if (row.classList.contains('search-miss') || row.classList.contains('region-miss') || row.classList.contains('cat-miss')) return true;
+    var checked = root.querySelector('input[name="dtype"]:checked');
+    if (checked && checked.id !== 'type-any') {
+      var type = checked.id.replace(/^type-/, '');
+      if (!row.classList.contains('type-' + type)) return true;
+    }
+    return false;
   }
 
   function visibleRows() {
@@ -356,9 +362,9 @@
     var slug = hashRegion();
     var explicit = Boolean(slug);
     if (slug && !root.querySelector('[data-region="' + slug + '"]')) slug = '';
-    var active = slug || 'au';
+    var active = slug || 'all';
     var chip = root.querySelector('.region-menu [data-region="' + active + '"]');
-    var view = chip ? chip.getAttribute('data-map-view') || 'au' : 'au';
+    var view = chip ? chip.getAttribute('data-map-view') || 'world' : 'world';
     if (active === 'all') view = 'world';
     if (svg && svg.clientWidth) {
       var zoomed = view !== 'world' && view !== 'au';
@@ -386,7 +392,7 @@
     }
     if (summary && chip) summary.textContent = chip.textContent.replace(/\s+/g, ' ').trim();
     var needle = queryValue().toLowerCase();
-    var filter = chip ? chip.getAttribute('data-filter') : 'country:AU';
+    var filter = chip ? chip.getAttribute('data-filter') : 'all';
     var category = categoryValue();
     var rows = root.querySelectorAll('.feed-row');
     for (var r = 0; r < rows.length; r += 1) {
@@ -402,11 +408,7 @@
       for (var n = 0; n < groupRows.length; n += 1) if (!rowHidden(groupRows[n])) any = true;
       groups[h].classList.toggle('group-empty', !any);
     }
-    var jumps = root.querySelectorAll('[data-month-jump]');
-    for (var m = 0; m < jumps.length; m += 1) {
-      var month = document.getElementById('month-' + jumps[m].getAttribute('data-month-jump'));
-      jumps[m].hidden = !month || month.classList.contains('group-empty');
-    }
+    updateDates();
     var count = visibleRows();
     var empty = document.getElementById('empty-filter');
     if (empty) empty.classList.toggle('is-shown', count === 0);
@@ -414,7 +416,8 @@
     if (canvas && canvas.classList && svg && svg.clientWidth && drawnView === view) canvas.classList.add('is-ready');
     else if (svg && !svg.clientWidth) requestAnimationFrame(function () { apply(false); });
     if (result) {
-      var place = chip ? chip.getAttribute('data-name') || 'Australia' : 'Australia';
+      var worldwide = root.querySelector('.region-menu [data-region="all"]');
+      var place = chip ? chip.getAttribute('data-name') || '' : worldwide ? worldwide.getAttribute('data-name') || '' : '';
       var categoryName = 'All';
       var categoryInput = root.querySelector('#cat-' + category);
       if (categoryInput && category !== 'all') {
@@ -443,11 +446,68 @@
     }
   }
 
+  function sectionCount(section) {
+    if (!section) return 0;
+    var year = section.classList.contains('year-block') ? section : section.closest('.year-block');
+    if (year && window.getComputedStyle(year).display === 'none') return 0;
+    if (window.getComputedStyle(section).display === 'none') return 0;
+    return visibleIn(section);
+  }
+
+  function visibleIn(scope) {
+    var rows = scope.querySelectorAll('.feed-row');
+    var count = 0;
+    for (var i = 0; i < rows.length; i += 1) if (!rowHidden(rows[i])) count += 1;
+    return count;
+  }
+
+  function updateDates() {
+    root.classList.add('js-dates');
+    var tabs = root.querySelectorAll('[data-year-tab]');
+    var newest = '';
+    for (var i = 0; i < tabs.length; i += 1) {
+      var year = tabs[i].getAttribute('data-year-tab');
+      var block = root.querySelector('.year-block[data-year="' + year + '"]');
+      var count = sectionCount(block);
+      var slot = tabs[i].querySelector('[data-year-count]');
+      if (slot) slot.textContent = String(count);
+      tabs[i].hidden = count === 0;
+      if (count > 0 && !newest) newest = year;
+    }
+    var current = root.getAttribute('data-year-current') || '';
+    var currentTab = current ? root.querySelector('[data-year-tab="' + current + '"]') : null;
+    if (!current || !currentTab || currentTab.hidden) current = newest;
+    if (current) root.setAttribute('data-year-current', current);
+    var panels = root.querySelectorAll('[data-year-months]');
+    for (var p = 0; p < panels.length; p += 1) {
+      panels[p].classList.toggle('is-on', panels[p].getAttribute('data-year-months') === current);
+    }
+    for (var t = 0; t < tabs.length; t += 1) {
+      if (tabs[t].getAttribute('data-year-tab') === current) tabs[t].setAttribute('aria-current', 'true');
+      else tabs[t].removeAttribute('aria-current');
+    }
+    var chips = root.querySelectorAll('[data-month-jump]');
+    for (var m = 0; m < chips.length; m += 1) {
+      var month = document.getElementById('month-' + chips[m].getAttribute('data-month-jump'));
+      var monthCount = sectionCount(month);
+      var monthSlot = chips[m].querySelector('[data-month-count]');
+      if (monthSlot) monthSlot.textContent = String(monthCount);
+      chips[m].hidden = monthCount === 0;
+    }
+  }
+
   function go(region, zoom) {
     location.href = buildUrl(region, categoryValue(), queryValue(), zoom);
   }
 
   root.addEventListener('click', function (event) {
+    var yearTab = event.target.closest('[data-year-tab]');
+    if (yearTab && root.contains(yearTab)) {
+      event.preventDefault();
+      if (!yearTab.hidden) root.setAttribute('data-year-current', yearTab.getAttribute('data-year-tab'));
+      updateDates();
+      return;
+    }
     var link = event.target.closest('a[data-region]');
     if (!link || !root.contains(link)) return;
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.button === 1) return;

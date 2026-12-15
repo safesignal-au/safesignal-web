@@ -1,7 +1,8 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Sources from '../../../components/Sources.astro';
-import { formatDate, isLang, languages, protect, protectPhases, t, tx } from '../../../lib/site';
+import HelpChannels from '../../../components/HelpChannels.astro';
+import { formatDate, helpRegionOrder, isLang, languages, protect, protectPhases, t, tx } from '../../../lib/site';
 
 export function getStaticPaths() {
   return languages.flatMap((lang) => protectPhases.map((phase) => ({ params: { lang, phase } })));
@@ -17,6 +18,7 @@ const page = protect[phase as keyof typeof protect];
     <p class="kicker">{t(lang, 'protect.kicker')}</p>
     <h1>{tx(page.title, lang)}</h1>
     <p class="lede">{tx(page.intro, lang)}</p>
+    <HelpChannels lang={lang} mode="reader" regions={helpRegionOrder} heading={t(lang, 'help.where')} />
     <p class="notice">
       {lang === 'zh-hant' ? t(lang, 'common.aiZh') : t(lang, 'common.aiEn')}{' '}
       <a href={`/${lang}/methodology/`}>{t(lang, 'common.seeMethod')}</a>
