@@ -19,8 +19,10 @@ for (const file of htmlFiles) {
   const rel = file.slice(root.length);
   const scriptTags = html.match(/<script\b[^>]*>[\s\S]*?<\/script>/gi) ?? [];
   const srcs = scriptTags.map((tag) => {
-    const match = tag.match(/^<script src="([^"]+)"><\/script>$/);
-    return match ? match[1] : '';
+    const open = '<script src="';
+    const close = '"></script>';
+    if (!tag.startsWith(open) || !tag.endsWith(close)) return '';
+    return tag.slice(open.length, tag.length - close.length);
   });
   const is404 = rel.endsWith('/404.html');
   const usesSite = rel.startsWith('/en/') || rel.startsWith('/zh-hant/');
