@@ -11,6 +11,7 @@ interface Bubble {
   r: number;
   hit: number;
   fontSize: number;
+  labelDy?: number;
 }
 interface Props {
   lang: Lang;
@@ -26,6 +27,7 @@ function label(bubble: Bubble): string {
     const found = Object.entries(places.cities).find(([name]) => citySlug(name) === bubble.slug);
     const city = found ? cityName(found[0], lang) : bubble.slug;
     const country = found ? countryName(found[1].country, lang) : '';
+    if (city === country) return `${city}, ${count}`;
     return `${city}, ${country}, ${count}`;
   }
   return `${countryName(bubble.code ?? '', lang)}, ${count}`;
@@ -44,14 +46,27 @@ function label(bubble: Bubble): string {
         : countryName(bubble.code ?? '', lang);
       const mapView = (bubble.country || bubble.code || 'au').toLowerCase();
       return (
-        <a href={href} data-bubble={id} data-region={slug} data-map-view={mapView} data-name={shortName} aria-label={name}>
+        <a
+          href={href}
+          data-bubble={id}
+          data-region={slug}
+          data-map-view={mapView}
+          data-name={shortName}
+          data-count={bubble.count}
+          aria-label={name}
+        >
           <title>{name}</title>
           <circle class="bubble-hit" cx={bubble.x} cy={bubble.y} r={bubble.hit}></circle>
           <circle class="bubble" cx={bubble.x} cy={bubble.y} r={bubble.r}></circle>
           <text class="bubble-count" x={bubble.x} y={bubble.y} font-size={bubble.fontSize}>
             {bubble.count}
           </text>
-          <text class="bubble-label" x={bubble.x + bubble.r + bubble.fontSize * 0.35} y={bubble.y} font-size={bubble.fontSize * 0.85}>
+          <text
+            class="bubble-label"
+            x={bubble.x + bubble.r + bubble.fontSize * 0.35}
+            y={bubble.y + (bubble.labelDy ?? 0)}
+            font-size={bubble.fontSize * 0.85}
+          >
             {shortName} {bubble.count}
           </text>
         </a>

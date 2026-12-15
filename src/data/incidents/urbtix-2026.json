@@ -24,7 +24,7 @@
   ],
   "title": {
     "en": "URBTIX — personal data of around 1,300,000 users",
-    "zh-hant": "URBTIX — 約 1,300,000 名用戶的個人資料"
+    "zh-hant": "城市售票網 — 約 1,300,000 名用戶的個人資料"
   },
   "summary": {
     "en": "On 25 November 2026, the Leisure and Cultural Services Department said the contractor of the URBTIX system had reported illegal access through hacking on 24 November. Preliminary findings suggested the incident involved the personal data of around 1,300,000 users, including usernames or names, telephone numbers and email addresses.",
@@ -148,5 +148,6 @@
       "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500565.htm",
       "accessed": "2026-12-15"
     }
-  ]
+  ],
+  "organisationZh": "城市售票網"
 }

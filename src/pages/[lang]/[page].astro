@@ -37,6 +37,6 @@ const doc = staticPages[page as keyof typeof staticPages];
         );
       })
     }
-    <p class="dim">{t(lang, 'common.pageDate')}</p>
+    <p class="dim">{'updatedNote' in doc && doc.updatedNote ? tx(doc.updatedNote, lang) : t(lang, 'common.pageDate')}</p>
   </div>
 </Base>

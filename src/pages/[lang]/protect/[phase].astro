@@ -17,7 +17,10 @@ const page = protect[phase as keyof typeof protect];
     <p class="kicker">{t(lang, 'protect.kicker')}</p>
     <h1>{tx(page.title, lang)}</h1>
     <p class="lede">{tx(page.intro, lang)}</p>
-    <p class="notice"><a href={`/${lang}/ai/`}>{lang === 'zh-hant' ? t(lang, 'common.aiZh') : t(lang, 'common.aiEn')}</a></p>
+    <p class="notice">
+      {lang === 'zh-hant' ? t(lang, 'common.aiZh') : t(lang, 'common.aiEn')}{' '}
+      <a href={`/${lang}/methodology/`}>{t(lang, 'common.seeMethod')}</a>
+    </p>
     {
       page.sections.map((section) => (
         <section>

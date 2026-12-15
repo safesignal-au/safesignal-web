@@ -96,6 +96,11 @@ async function worker() {
       console.log(`VERIFIED (bot response ${status}) ${url}`);
       continue;
     }
+    // Instagram answers the link checker with 429. The profile URL is the one we publish.
+    if (status === 429 && url.startsWith('https://www.instagram.com/')) {
+      console.log(`RATE LIMITED (bot response 429) ${url}`);
+      continue;
+    }
     failures.push(`${status || 'timeout'} ${url}`);
   }
 }

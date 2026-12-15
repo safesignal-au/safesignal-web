@@ -8,7 +8,7 @@
   "country": "HK",
   "city": "Hong Kong",
   "organisation": "Harbour Plaza hotels",
-  "organisationZh": "Harbour Plaza 酒店集團",
+  "organisationZh": "海逸酒店",
   "category": "data-breach",
   "line": {
     "en": "booking details of more than 1.2 million guests",
@@ -25,16 +25,16 @@
   ],
   "title": {
     "en": "Harbour Plaza hotels — booking details of more than 1.2 million guests",
-    "zh-hant": "Harbour Plaza 酒店集團 — 超過 1.2百萬名住客的訂房資料"
+    "zh-hant": "海逸酒店 — 超過 1.2百萬名住客的訂房資料"
   },
   "summary": {
-    "en": "On 11 February 2022, the South China Morning Post reported that Hong Kong's privacy watchdog was investigating a cyberattack on the Harbour Plaza hotel group. The report said the Office of the Privacy Commissioner for Personal Data had received reports from Harbour Plaza Hotel Management about a cybersecurity incident involving several room reservation databases, and that the booking details of more than 1.2 million guests were exposed.",
-    "zh-hant": "2022年2月11日，South China Morning Post報道，香港的私隱監管機構正調查針對Harbour Plaza 酒店集團的網絡攻擊。報道說，PCPD接獲Harbour Plaza Hotel Management就涉及多個訂房數據庫的網絡安全事故作出的通報，超過 1.2百萬名住客的訂房資料外洩。"
+    "en": "On 11 February 2022, the Office of the Privacy Commissioner for Personal Data said it had started an investigation after Harbour Plaza Hotel Management reported a cybersecurity attack on some of its hotels' accommodation reservation databases. The PCPD said the personal data of approximately 1.2 million customers were affected.",
+    "zh-hant": "2022年2月11日，個人資料私隱專員公署表示，Harbour Plaza Hotel Management通報部分酒店的訂房數據庫遭網絡攻擊後，公署已展開調查。公署說，約 1.2百萬名顧客的個人資料受影響。"
   },
   "known": [
     {
-      "en": "The report said the privacy office had approached the company for more information, including what type of personal data was leaked.",
-      "zh-hant": "報道說，PCPD已聯絡該公司索取更多資料，包括外洩了哪類個人資料。"
+      "en": "The PCPD said it had asked Harbour Plaza for more information, including the types of personal data involved.",
+      "zh-hant": "PCPD表示已要求Harbour Plaza提供更多資料，包括涉及的個人資料類別。"
     }
   ],
   "unknown": [
@@ -113,8 +113,8 @@
     {
       "date": "2022-02-11",
       "text": {
-        "en": "The privacy office said it had launched an investigation, as reported by the South China Morning Post.",
-        "zh-hant": "據South China Morning Post報道，PCPD表示已展開調查。"
+        "en": "The PCPD said it had launched an investigation.",
+        "zh-hant": "PCPD表示已展開調查。"
       }
     }
   ],
@@ -128,14 +128,6 @@
     }
   ],
   "sources": [
-    {
-      "tier": 2,
-      "publisher": "South China Morning Post",
-      "publisherZh": "南華早報",
-      "title": "Cyberattack on Harbour Plaza hotels in Hong Kong exposes personal data of more than 1.2 million guests",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3166739/cyberattack-harbour-plaza-hotels-hong-kong-exposes",
-      "accessed": "2026-12-15"
-    },
     {
       "tier": 1,
       "publisher": "PCPD",

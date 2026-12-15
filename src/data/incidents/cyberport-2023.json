@@ -24,7 +24,7 @@
   ],
   "title": {
     "en": "Cyberport — ransomware attack on its systems",
-    "zh-hant": "Cyberport — 系統遭勒索軟件攻擊"
+    "zh-hant": "數碼港 — 系統遭勒索軟件攻擊"
   },
   "summary": {
     "en": "On 6 September 2023, Cyberport announced a cyber security incident involving unauthorised third-party access to part of its computer system. In an update on 12 September 2023, it said the intrusion was discovered in mid August. It said the information involved included names and contact details, human-resources data of employees, ex-employees and job applicants, and a small number of credit card records.",
@@ -183,5 +183,6 @@
       "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3257558/hong-kong-cyberport-data-breach-last-year-affected-13632-staff-and-jobseekers-privacy-watchdog-says",
       "accessed": "2026-12-15"
     }
-  ]
+  ],
+  "organisationZh": "數碼港"
 }

@@ -26,7 +26,7 @@
   ],
   "title": {
     "en": "Pricerite — member data of about 1,339,650 members",
-    "zh-hant": "Pricerite — 約 1,339,650 名會員的資料"
+    "zh-hant": "實惠 — 約 1,339,650 名會員的資料"
   },
   "summary": {
     "en": "On 12 December 2026, RTHK reported that the Office of the Privacy Commissioner for Personal Data had received a data breach notification from Pricerite Group on 18 November. The company said it had discovered on 9 November a suspected hacking incident in which member-account data had been changed without authorisation.",
@@ -159,11 +159,12 @@
     },
     {
       "tier": 2,
-      "publisher": "South China Morning Post",
-      "publisherZh": "南華早報",
-      "title": "Hong Kong retailer Pricerite hit by data breach affecting 1.3 million members",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3377831/hong-kong-retailer-pricerite-hit-data-breach-affecting-13-million-members",
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "私隱公署接獲實惠通報疑遭黑客入侵 初步涉約134萬會員資料",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881284-20261212.htm",
       "accessed": "2026-12-15"
     }
-  ]
+  ],
+  "organisationZh": "實惠"
 }

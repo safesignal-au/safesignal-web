@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import IncidentBrowser from '../../components/IncidentBrowser.astro';
-import { formatShortDate, incidents, isLang, languages, scamsByCategory, t, tx } from '../../lib/site';
+import { formatShortDate, incidents, isLang, languages, organisationName, scamsByCategory, t, tx } from '../../lib/site';
 
 export function getStaticPaths() {
   return languages.map((lang) => ({ params: { lang } }));
@@ -24,7 +24,7 @@ const latest = incidents.slice(0, 3);
           latest.map((item) => (
             <a href={`/${lang}/alerts/${item.slug}/`}>
               <time datetime={item.published}>{formatShortDate(item.published, lang)}</time>
-              {item.organisation}
+              {organisationName(item, lang)}
             </a>
           ))
         }

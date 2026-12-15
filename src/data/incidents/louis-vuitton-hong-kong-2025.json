@@ -8,7 +8,7 @@
   "country": "HK",
   "city": "Hong Kong",
   "organisation": "Louis Vuitton Hong Kong",
-  "organisationZh": "Louis Vuitton 香港",
+  "organisationZh": "路易威登香港",
   "category": "data-breach",
   "line": {
     "en": "customer data of about 419,000 people",
@@ -24,16 +24,16 @@
   ],
   "title": {
     "en": "Louis Vuitton Hong Kong — customer data of about 419,000 people",
-    "zh-hant": "Louis Vuitton 香港 — 約 419,000 名顧客的資料"
+    "zh-hant": "路易威登香港 — 約 419,000 名顧客的資料"
   },
   "summary": {
-    "en": "On 19 July 2025, the South China Morning Post reported that the privacy watchdog had launched an investigation after Louis Vuitton Hong Kong suffered a data breach. The report said the breach compromised the personal information of about 419,000 customers in Hong Kong, and that names, passport numbers, addresses and shopping history were among the information leaked.",
-    "zh-hant": "2025年7月19日，South China Morning Post報道，Louis Vuitton 香港發生資料外洩後，私隱監管機構展開調查。報道說，事故影響約 419,000 名香港顧客的個人資料，外洩資料包括姓名、護照號碼、地址及購物紀錄。"
+    "en": "On 19 July 2025, RTHK reported that the privacy watchdog had launched an investigation after Louis Vuitton Hong Kong suffered a data breach. RTHK said the breach included the personal information of about 419,000 customers in Hong Kong, including names, passport numbers, addresses and transaction records.",
+    "zh-hant": "2025年7月19日，RTHK報道，Louis Vuitton 香港發生資料外洩後，私隱監管機構展開調查。RTHK說，事故影響約 419,000 名香港顧客的個人資料，外洩資料包括姓名、護照號碼、地址及交易紀錄。"
   },
   "known": [
     {
-      "en": "The report said the Office of the Privacy Commissioner for Personal Data said Louis Vuitton Hong Kong had notified it of the breach, and that the company said its French head office had first detected suspicious activity on 13 June.",
-      "zh-hant": "報道說，PCPD表示 Louis Vuitton 香港已向它通報事故，而公司說其法國總部在 6月13日首次發現可疑活動。"
+      "en": "RTHK reported that the PCPD said it was notified more than two weeks after Louis Vuitton's global headquarters first detected the breach on 13 June.",
+      "zh-hant": "RTHK報道，PCPD表示它在 Louis Vuitton 全球總部於 6月13日首次發現事故超過兩星期後，才接獲通報。"
     }
   ],
   "unknown": [],
@@ -41,8 +41,8 @@
     {
       "level": "exposed",
       "title": {
-        "en": "Names, passport numbers, addresses and shopping history",
-        "zh-hant": "姓名、護照號碼、地址及購物紀錄"
+        "en": "Names, passport numbers, addresses and transaction records",
+        "zh-hant": "姓名、護照號碼、地址及交易紀錄"
       },
       "detail": {
         "en": "The report lists these among the information leaked.",
@@ -114,8 +114,8 @@
     {
       "date": "2025-07-19",
       "text": {
-        "en": "The South China Morning Post reported the investigation.",
-        "zh-hant": "South China Morning Post報道有關調查。"
+        "en": "RTHK reported the investigation.",
+        "zh-hant": "RTHK報道有關調查。"
       }
     }
   ],
@@ -131,10 +131,10 @@
   "sources": [
     {
       "tier": 2,
-      "publisher": "South China Morning Post",
-      "publisherZh": "南華早報",
-      "title": "Louis Vuitton Hong Kong faces probe for data breach affecting 419,000 customers",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3318858/louis-vuitton-hong-kong-faces-probe-data-breach-affecting-419000-customers",
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "Data of 419,000 Louis Vuitton customers in HK leaked",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1814186-20250719.htm",
       "accessed": "2026-12-15"
     },
     {

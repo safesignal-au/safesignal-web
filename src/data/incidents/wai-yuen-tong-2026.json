@@ -24,7 +24,7 @@
   ],
   "title": {
     "en": "Wai Yuen Tong — membership database accessed",
-    "zh-hant": "Wai Yuen Tong — 會員資料庫被存取"
+    "zh-hant": "位元堂 — 會員資料庫被存取"
   },
   "summary": {
     "en": "On 11 December 2026, RTHK reported that Wai Yuen Tong Medicine Holdings said its subsidiary had identified unauthorised access by an external party to information in its membership database. The company found out about the incident on 9 December through an internal security review.",
@@ -161,5 +161,6 @@
       "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101180_c.pdf",
       "accessed": "2026-12-15"
     }
-  ]
+  ],
+  "organisationZh": "位元堂"
 }

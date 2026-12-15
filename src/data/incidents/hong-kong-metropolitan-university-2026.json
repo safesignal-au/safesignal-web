@@ -25,7 +25,7 @@
   ],
   "title": {
     "en": "Hong Kong Metropolitan University — data of about 670,000 people",
-    "zh-hant": "Hong Kong Metropolitan University — 約 670,000人的資料"
+    "zh-hant": "香港都會大學 — 約 670,000人的資料"
   },
   "summary": {
     "en": "On 4 December 2026, RTHK reported that Hong Kong Metropolitan University had confirmed a data breach after hackers broke into its IT systems. The Office of the Privacy Commissioner for Personal Data said it received notification on 9 November, and that the university confirmed 670,000 people could potentially be affected.",
@@ -162,5 +162,6 @@
       "url": "https://www.thestandard.com.hk/news/article/350490/Suspected-cyberattack-at-HKMU-compromises-personal-data-of-over-670000-people",
       "accessed": "2026-12-15"
     }
-  ]
+  ],
+  "organisationZh": "香港都會大學"
 }

@@ -212,7 +212,9 @@ export function placeName(item: Incident, lang: Lang): string {
   if (!item.country) return item.region === 'World' ? t(lang, 'feed.world') : item.region;
   const country = countryName(item.country, lang);
   if (!item.city) return country;
-  return `${cityName(item.city, lang)} · ${country}`;
+  const city = cityName(item.city, lang);
+  if (city === country) return country;
+  return `${city} · ${country}`;
 }
 
 export function placeAnchor(item: Incident): string {
@@ -232,6 +234,8 @@ export interface RegionOption {
   slug: string;
   count: number;
   mapView: string;
+  /** How list rows match this option: all, country:AU, continent:asia, or city:sydney. */
+  filter: string;
   name: string;
   label: string;
   spoken: string;
@@ -253,12 +257,20 @@ function chipCount(count: number, lang: Lang): string {
   return count === 1 ? t(lang, 'feed.countOne') : t(lang, 'feed.countMany').replace('{n}', String(count));
 }
 
-function regionOption(slug: string, name: string, count: number, mapView: string, lang: Lang): RegionOption {
+function regionOption(
+  slug: string,
+  name: string,
+  count: number,
+  mapView: string,
+  lang: Lang,
+  filter: string,
+): RegionOption {
   return {
     id: `region-${slug}`,
     slug,
     count,
     mapView,
+    filter,
     name,
     label: `${name} ${count}`,
     spoken: `${name}, ${chipCount(count, lang)}`,
@@ -276,21 +288,32 @@ export function regionGroups(items: Incident[], lang: Lang): RegionGroup[] {
   }
   const total = items.length;
   const focus = ['AU', 'HK']
-    .map((code) => regionOption(code.toLowerCase(), countryName(code, lang), countryCounts.get(code) ?? 0, code.toLowerCase(), lang))
+    .map((code) =>
+      regionOption(
+        code.toLowerCase(),
+        countryName(code, lang),
+        countryCounts.get(code) ?? 0,
+        code.toLowerCase(),
+        lang,
+        `country:${code}`,
+      ),
+    )
     .filter((option) => option.count > 0);
   const regions = [
-    regionOption('all', t(lang, 'feed.worldwide'), total, 'world', lang),
+    regionOption('all', t(lang, 'feed.worldwide'), total, 'world', lang, 'all'),
     ...Object.entries(placesDoc.continents)
       .map(([slug, names]) => {
         const count = continentCounts.get(slug) ?? 0;
         const name = lang === 'zh-hant' ? names['zh-hant'] : names.en;
-        return regionOption(slug, name, count, slug, lang);
+        return regionOption(slug, name, count, slug, lang, `continent:${slug}`);
       })
       .filter((option) => option.count > 0),
   ];
   const extraCountries = [...countryCounts.entries()]
     .filter(([code, count]) => count > 0 && code !== 'AU' && code !== 'HK')
-    .map(([code, count]) => regionOption(code.toLowerCase(), countryName(code, lang), count, code.toLowerCase(), lang))
+    .map(([code, count]) =>
+      regionOption(code.toLowerCase(), countryName(code, lang), count, code.toLowerCase(), lang, `country:${code}`),
+    )
     .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
   return [
     { id: 'focus', label: t(lang, 'feed.focus'), options: focus },
@@ -303,13 +326,24 @@ export function regionOptions(items: Incident[], lang: Lang): RegionOption[] {
   return regionGroups(items, lang).flatMap((group) => group.options);
 }
 
+function samePlaceAsCountry(country: string | undefined): string | undefined {
+  if (!country) return undefined;
+  const countryEn = placesDoc.countries[country as keyof typeof placesDoc.countries]?.en;
+  const city = countryEn ? placesDoc.cities[countryEn as keyof typeof placesDoc.cities] : undefined;
+  return city && city.country === country ? countryEn : undefined;
+}
+
 export function cityOptions(items: Incident[], lang: Lang): RegionOption[] {
   const counts = new Map<string, number>();
   for (const item of items) {
-    if (!item.city) continue;
-    counts.set(item.city, (counts.get(item.city) ?? 0) + 1);
+    if (item.city) counts.set(item.city, (counts.get(item.city) ?? 0) + 1);
+    else {
+      const city = samePlaceAsCountry(item.country);
+      if (city) counts.set(city, (counts.get(city) ?? 0) + 1);
+    }
   }
   return [...counts.entries()]
+    .filter(([city]) => samePlaceAsCountry(placesDoc.cities[city as keyof typeof placesDoc.cities]?.country) !== city)
     .map(([city, count]) => {
       const slug = citySlug(city);
       const country = placesDoc.cities[city as keyof typeof placesDoc.cities]?.country ?? 'AU';
@@ -319,6 +353,7 @@ export function cityOptions(items: Incident[], lang: Lang): RegionOption[] {
         slug,
         count,
         mapView: country.toLowerCase(),
+        filter: `city:${slug}`,
         name,
         label: `${name} ${count}`,
         spoken: `${name}, ${chipCount(count, lang)}`,
@@ -417,7 +452,7 @@ export function categoryCount(items: Incident[], category: Category): number {
 }
 
 export function noCityCount(items: Incident[]): number {
-  return items.filter((item) => !item.city).length;
+  return items.filter((item) => !item.city && !samePlaceAsCountry(item.country)).length;
 }
 
 function utcDate(iso: string): Date {

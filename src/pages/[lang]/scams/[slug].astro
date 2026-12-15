@@ -23,7 +23,8 @@ if (!item) throw new Error(`Missing scam ${slug}`);
       {t(lang, 'scams.where')}: {item.whereCommon.map((code) => countryName(code, lang)).join(lang === 'zh-hant' ? '、' : ', ')}
     </p>
     <p class="notice">
-      <a href={`/${lang}/ai/`}>{lang === 'zh-hant' ? t(lang, 'common.aiZh') : t(lang, 'common.aiEn')}</a>
+      {lang === 'zh-hant' ? t(lang, 'common.aiZh') : t(lang, 'common.aiEn')}{' '}
+      <a href={`/${lang}/methodology/`}>{t(lang, 'common.seeMethod')}</a>
     </p>
     <p>
       {t(lang, 'common.tactics')}:{' '}

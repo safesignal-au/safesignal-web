@@ -23,11 +23,11 @@
   ],
   "title": {
     "en": "Oxfam Hong Kong — cyberattack on its systems",
-    "zh-hant": "Oxfam Hong Kong — 系統遭網絡攻擊"
+    "zh-hant": "樂施會 — 系統遭網絡攻擊"
   },
   "summary": {
-    "en": "On 26 July 2024, the South China Morning Post reported that Oxfam Hong Kong had revealed it suffered a cyberattack, discovered on the morning of 10 July 2024. The charity said the attack affected certain of its systems, including the Oxfam Trailwalker system, and that it was investigating whether personal data was leaked.",
-    "zh-hant": "2024年7月26日，South China Morning Post報道，Oxfam Hong Kong披露曾遭網絡攻擊，並於 2024年7月10日早上發現。該機構說，攻擊影響其部分系統，包括Oxfam Trailwalker系統，並正調查是否有個人資料外洩。"
+    "en": "On 26 July 2024, Hong Kong Free Press reported that Oxfam Hong Kong had revealed it suffered a cyberattack, discovered on the morning of 10 July 2024. The charity said the attack affected certain of its systems, including the Oxfam Trailwalker system, and that it was investigating whether personal data was leaked.",
+    "zh-hant": "2024年7月26日，Hong Kong Free Press報道，Oxfam Hong Kong披露曾遭網絡攻擊，並於 2024年7月10日早上發現。該機構說，攻擊影響其部分系統，包括Oxfam Trailwalker系統，並正調查是否有個人資料外洩。"
   },
   "known": [
     {
@@ -118,8 +118,8 @@
     {
       "date": "2024-07-26",
       "text": {
-        "en": "The South China Morning Post reported the disclosure.",
-        "zh-hant": "South China Morning Post報道有關披露。"
+        "en": "Hong Kong Free Press reported the disclosure.",
+        "zh-hant": "Hong Kong Free Press報道有關披露。"
       }
     }
   ],
@@ -135,10 +135,10 @@
   "sources": [
     {
       "tier": 2,
-      "publisher": "South China Morning Post",
-      "publisherZh": "南華早報",
-      "title": "Oxfam Hong Kong investigating possible data leak after revealing it suffered cyberattack",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3272005/oxfam-hong-kong-investigating-possible-data-leak-after-revealing-it-suffered-cyberattack",
+      "publisher": "Hong Kong Free Press",
+      "publisherZh": "香港自由新聞",
+      "title": "Oxfam Hong Kong investigates potential data breach following cyberattack",
+      "url": "https://hongkongfp.com/2024/07/26/oxfam-hong-kong-investigates-potential-data-breach-following-cyberattack/",
       "accessed": "2026-12-15"
     },
     {
@@ -149,5 +149,6 @@
       "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20250123.html",
       "accessed": "2026-12-15"
     }
-  ]
+  ],
+  "organisationZh": "樂施會"
 }

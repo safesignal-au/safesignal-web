@@ -26,7 +26,7 @@
   ],
   "title": {
     "en": "Cathay Pacific — passenger data of up to 9.4 million people",
-    "zh-hant": "Cathay Pacific — 最多 9.4百萬人的乘客資料"
+    "zh-hant": "國泰航空 — 最多 9.4百萬人的乘客資料"
   },
   "summary": {
     "en": "On 24 October 2018, Cathay Pacific announced unauthorised access to some of its information systems holding passenger data of up to 9.4 million people. The data accessed included names, nationality, dates of birth, phone numbers, email addresses, addresses, passport numbers, identity card numbers, frequent flyer membership numbers and historical travel information. The airline said 403 expired credit card numbers and 27 credit card numbers without CVV were also accessed, and that no passwords were compromised.",
@@ -154,5 +154,6 @@
       "url": "https://news.cathaypacific.com/cathay-pacific-announces-data-security-event-affecting-passenger-data",
       "accessed": "2026-12-15"
     }
-  ]
+  ],
+  "organisationZh": "國泰航空"
 }
