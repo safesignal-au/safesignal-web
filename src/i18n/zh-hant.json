@@ -141,6 +141,11 @@
     "places": "地方",
     "category": "類別",
     "list": "事件名單",
+    "columns": {
+      "org": "機構",
+      "affected": "受影響資料",
+      "meta": "狀態・類型・地點"
+    },
     "countOne": "1 宗事件",
     "countMany": "{n} 宗事件",
     "showingOne": "顯示 1 宗事件",
