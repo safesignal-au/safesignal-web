@@ -47,8 +47,8 @@
         "zh-hant": "姓名、出生日期、香港身份證號碼及電話號碼"
       },
       "detail": {
-        "en": "Health authorities listed these, as reported by RTHK.",
-        "zh-hant": "據RTHK報道，衞生當局列出這些資料。"
+        "en": "The Health Bureau and the Department of Health listed these in their notices.",
+        "zh-hant": "醫務衞生局及衞生署在公告中列出這些資料。"
       }
     },
     {
@@ -132,9 +132,32 @@
         "en": "Draft prepared for maintainer review. Not published.",
         "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
       }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Replaced the Dimsum Daily source with the Health Bureau press release, and added the Department of Health release from the same day.",
+        "zh-hant": "已以醫務衞生局新聞公報取代 Dimsum Daily 來源，並加入同日的衞生署新聞公報。"
+      }
     }
   ],
   "sources": [
+    {
+      "tier": 1,
+      "publisher": "Health Bureau (info.gov.hk)",
+      "publisherZh": "醫務衞生局（香港政府新聞公報）",
+      "title": "Health Bureau suspends Quality HealthCare Medical Services' eHealth system connection",
+      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000679.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Department of Health (info.gov.hk)",
+      "publisherZh": "衞生署（香港政府新聞公報）",
+      "title": "DH follows up on cybersecurity incident involving Quality Healthcare Medical Services",
+      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000703.htm",
+      "accessed": "2026-12-15"
+    },
     {
       "tier": 2,
       "publisher": "RTHK",
@@ -149,14 +172,6 @@
       "publisherZh": "香港電台",
       "title": "個人資料私隱專員公署指卓健醫療事故或影響約30萬人個人資料",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1879831-20261130.htm",
-      "accessed": "2026-12-15"
-    },
-    {
-      "tier": 2,
-      "publisher": "Dimsum Daily",
-      "publisherZh": "Dimsum Daily",
-      "title": "Health Bureau suspends Quality HealthCare Medical Services connection to eHealth after data breach",
-      "url": "https://www.dimsumdaily.hk/health-bureau-suspends-quality-healthcare-medical-services-connection-to-ehealth-after-data-breach/",
       "accessed": "2026-12-15"
     }
   ]

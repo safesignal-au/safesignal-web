@@ -43,8 +43,8 @@
   ],
   "unknown": [
     {
-      "en": "Earlier reports said about 5,000 people were confirmed affected. This page uses the later figure of 670,000 people potentially affected reported by RTHK.",
-      "zh-hant": "較早的報道說約 5,000 人確認受影響。本頁採用RTHK其後報道的約 670,000名潛在受影響人士。"
+      "en": "This page uses the figure of 670,000 people potentially affected reported by RTHK.",
+      "zh-hant": "本頁採用RTHK報道的 670,000 名潛在受影響人士。"
     }
   ],
   "exposure": [
@@ -135,6 +135,13 @@
       "text": {
         "en": "Draft prepared for maintainer review. Not published.",
         "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Removed the sentence that earlier reports said about 5,000 people were confirmed affected. Neither cited source supports it.",
+        "zh-hant": "已刪除「較早的報道說約 5,000 人確認受影響」這句。所引來源都不支持這句。"
       }
     }
   ],
