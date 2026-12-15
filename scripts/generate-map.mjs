@@ -172,16 +172,30 @@ function rdp(points, epsilon) {
   return points.filter((_, index) => keep[index]);
 }
 
-function simplifyPath(d, epsilon, places) {
+function simplifyPath(d, epsilon, places, minSpan = 0) {
   const factor = 10 ** places;
   const snap = (value) => Math.round(value * factor) / factor;
   return parseSubpaths(d)
     .map((points) => {
-      const span = Math.max(...points.map((point) => point[0])) - Math.min(...points.map((point) => point[0]));
-      const tolerance = span < 18 ? Math.min(epsilon, 0.05) : epsilon;
-      const kept = rdp(points, tolerance);
-      if (kept.length < 3) return '';
-      return `M${kept.map(([x, y]) => `${snap(x)},${snap(y)}`).join('L')}Z`;
+    const kept = rdp(points, epsilon);
+    if (kept.length < 3) return '';
+    const pieces = [[]];
+    for (const point of kept) {
+      const piece = pieces[pieces.length - 1];
+      const prev = piece[piece.length - 1];
+      if (prev && Math.hypot(point[0] - prev[0], point[1] - prev[1]) > JUMP) pieces.push([point]);
+      else piece.push(point);
+    }
+    return pieces
+      .filter((piece) => {
+        if (piece.length < 3) return false;
+        if (!minSpan) return true;
+        const xs = piece.map((point) => point[0]);
+        const ys = piece.map((point) => point[1]);
+        return Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)) >= minSpan;
+      })
+      .map((piece) => `M${piece.map(([x, y]) => `${snap(x)},${snap(y)}`).join('L')}Z`)
+      .join('');
     })
     .join('');
 }
@@ -273,15 +287,79 @@ function viewFromBounds(left, top, right, bottom, pad) {
   };
 }
 
-function viewContaining(coords) {
-  const points = coords.map(([lon, lat]) => projection([lon, lat]));
-  return viewFromBounds(
-    Math.min(...points.map((point) => point[0])),
-    Math.min(...points.map((point) => point[1])),
-    Math.max(...points.map((point) => point[0])),
-    Math.max(...points.map((point) => point[1])),
-    0.05,
+const JUMP = 140;
+
+function geometryParts(geometry) {
+  const polygons =
+    geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.type === 'MultiPolygon' ? geometry.coordinates : [];
+  const parts = [];
+  for (const polygon of polygons) {
+    const ring = polygon[0];
+    if (!ring) continue;
+    let chunk = [];
+    const flush = () => {
+      if (chunk.length < 3) {
+        chunk = [];
+        return;
+      }
+      const xs = chunk.map((point) => point[0]);
+      const ys = chunk.map((point) => point[1]);
+      const minX = Math.min(...xs);
+      const maxX = Math.max(...xs);
+      const minY = Math.min(...ys);
+      const maxY = Math.max(...ys);
+      parts.push({ minX, minY, maxX, maxY, area: Math.max(0, maxX - minX) * Math.max(0, maxY - minY) });
+      chunk = [];
+    };
+    let prev = null;
+    for (const [lon, lat] of ring) {
+      const point = projection([lon, lat]);
+      if (!point || !Number.isFinite(point[0]) || !Number.isFinite(point[1])) continue;
+      if (prev && Math.hypot(point[0] - prev[0], point[1] - prev[1]) > JUMP) flush();
+      chunk.push(point);
+      prev = point;
+    }
+    flush();
+  }
+  return parts.filter((part) => part.area > 0.05);
+}
+
+function unionParts(parts) {
+  return parts.reduce(
+    (box, part) => ({
+      minX: Math.min(box.minX, part.minX),
+      minY: Math.min(box.minY, part.minY),
+      maxX: Math.max(box.maxX, part.maxX),
+      maxY: Math.max(box.maxY, part.maxY),
+    }),
+    { minX: Infinity, minY: Infinity, maxX: -Infinity, maxY: -Infinity },
   );
+}
+
+/** Fit a country from its largest land mass, ignoring antimeridian jumps and distant scraps. */
+function fitGeometry(geometry, pad = 0.16) {
+  const parts = geometryParts(geometry);
+  if (!parts.length) return null;
+  const core = parts.reduce((best, part) => (part.area > best.area ? part : best));
+  const selected = [core];
+  let grew = true;
+  while (grew) {
+    grew = false;
+    const box = unionParts(selected);
+    const reach = Math.max(box.maxX - box.minX, box.maxY - box.minY, 8) * 0.65;
+    for (const part of parts) {
+      if (selected.includes(part)) continue;
+      if (part.area < Math.max(1.2, core.area * 0.004)) continue;
+      const cx = (part.minX + part.maxX) / 2;
+      const cy = (part.minY + part.maxY) / 2;
+      if (cx >= box.minX - reach && cx <= box.maxX + reach && cy >= box.minY - reach && cy <= box.maxY + reach) {
+        selected.push(part);
+        grew = true;
+      }
+    }
+  }
+  const box = unionParts(selected);
+  return viewFromBounds(box.minX, box.minY, box.maxX, box.maxY, pad);
 }
 
 const landCollection = {
@@ -307,29 +385,12 @@ for (const [name, lon, lat] of [
   }
 }
 
-const [[auLeft, auTop], [auRight, auBottom]] = path.bounds({ type: 'Feature', geometry: australia.geometry });
-const auView = viewContaining([
-  projection.invert([auLeft, auTop]),
-  projection.invert([auRight, auTop]),
-  projection.invert([auLeft, auBottom]),
-  projection.invert([auRight, auBottom]),
-  [103.8, 1.35],
-  [106.85, -6.2],
-  [140.7, -2.5],
-  [147.2, -9.5],
-  [174.76, -36.85],
-  [170.5, -45.87],
-]);
-const hkView = viewContaining([
-  [113.82, 22.08],
-  [114.48, 22.08],
-  [113.82, 22.62],
-  [114.48, 22.62],
-]);
+const auView = fitGeometry(australia.geometry, 0.14);
+const hkView = fitGeometry(hongKong.geometry, 0.22);
 const nzShape = landInput.find((item) => item.iso === 'NZ');
 if (!nzShape) throw new Error('Natural Earth 1:10m New Zealand was not found.');
-const [[nzLeft, nzTop], [nzRight, nzBottom]] = path.bounds({ type: 'Feature', geometry: nzShape.geometry });
-const nzView = viewFromBounds(nzLeft, nzTop, nzRight, nzBottom, 0.08);
+const nzView = fitGeometry(nzShape.geometry, 0.16);
+if (!auView || !hkView || !nzView) throw new Error('Could not fit Australia, Hong Kong, or New Zealand.');
 
 const ISO_NUM = {
   AU: '036', HK: '344', NZ: '554', GB: '826', US: '840', CA: '124', SG: '702', JP: '392', KR: '410',
@@ -345,22 +406,37 @@ function geometryFor(code) {
   const coarse = countries50.features.find((item) => String(item.id) === id);
   return coarse ? clipGeometry(coarse.geometry) : null;
 }
+function unionViews(views, pad) {
+  let minX = Infinity;
+  let minY = Infinity;
+  let maxX = -Infinity;
+  let maxY = -Infinity;
+  for (const view of views) {
+    const [x, y, w, h] = view.viewBox.split(' ').map(Number);
+    minX = Math.min(minX, x);
+    minY = Math.min(minY, y);
+    maxX = Math.max(maxX, x + w);
+    maxY = Math.max(maxY, y + h);
+  }
+  return viewFromBounds(minX, minY, maxX, maxY, pad);
+}
+
 const extraViews = { nz: nzView };
-for (const [continent, meta] of Object.entries(places.continents)) {
-  const codes = Object.entries(places.countries)
+for (const [continent] of Object.entries(places.continents)) {
+  const fitted = Object.entries(places.countries)
     .filter(([, country]) => country.continent === continent)
-    .map(([code]) => code);
-  const features = codes.map(geometryFor).filter(Boolean).map((geometry) => ({ type: 'Feature', properties: {}, geometry }));
-  if (!features.length) continue;
-  const [[left, top], [right, bottom]] = path.bounds({ type: 'FeatureCollection', features });
-  extraViews[continent] = viewFromBounds(left, top, right, bottom, 0.04);
+    .map(([code]) => geometryFor(code))
+    .filter(Boolean)
+    .map((geometry) => fitGeometry(geometry, 0.02))
+    .filter(Boolean);
+  if (fitted.length) extraViews[continent] = unionViews(fitted, 0.06);
 }
 for (const code of Object.keys(places.countries)) {
   if (code === 'AU' || code === 'HK' || code === 'NZ') continue;
   const geometry = geometryFor(code);
   if (!geometry) continue;
-  const [[left, top], [right, bottom]] = path.bounds({ type: 'Feature', properties: {}, geometry });
-  extraViews[code.toLowerCase()] = viewFromBounds(left, top, right, bottom, 0.12);
+  const fitted = fitGeometry(geometry, 0.18);
+  if (fitted) extraViews[code.toLowerCase()] = fitted;
 }
 
 const referenceD = path({ type: 'Feature', geometry: australia.geometry });
@@ -368,8 +444,15 @@ const land = [];
 for (const item of landInput) {
   const drawn = path({ type: 'Feature', geometry: item.geometry });
   if (!drawn) continue;
-  const epsilon = item.iso === 'HK' || item.iso === 'MO' ? 0.004 : item.iso === 'CN' ? 0.008 : item.focus ? 0.12 : 0.85;
-  const d = simplifyPath(drawn, epsilon, item.focus ? 2 : 1);
+  const [[x0, y0], [x1, y1]] = path.bounds({ type: 'Feature', geometry: item.geometry });
+  const span = Math.max(x1 - x0, y1 - y0);
+  const detailed = item.iso === 'AU' || item.iso === 'HK' || item.iso === 'MO';
+  const epsilon = detailed
+    ? item.iso === 'AU'
+      ? 0.22
+      : 0.04
+    : Math.min(8, Math.max(0.4, span * 0.012));
+  const d = simplifyPath(drawn, epsilon, detailed ? 1 : 0, detailed ? 0 : 0.35);
   if (d) land.push({ code: item.code, d });
 }
 
@@ -418,6 +501,34 @@ function bubbleMetrics(count, font, minRadius = 0) {
   return { r, fontSize: round(size), hit: r };
 }
 
+function textWidth(text, font) {
+  let width = 0;
+  for (const char of text) width += char.codePointAt(0) > 255 ? font : font * 0.56;
+  return width;
+}
+
+function labelTexts(bubble) {
+  if (bubble.code) {
+    const country = places.countries[bubble.code];
+    return [`${country.en} ${bubble.count}`, `${country['zh-hant']} ${bubble.count}`];
+  }
+  const name = Object.keys(places.cities).find((item) => citySlug(item) === bubble.slug);
+  const city = places.cities[name];
+  return [`${name} ${bubble.count}`, `${city['zh-hant']} ${bubble.count}`];
+}
+
+function labelBox(bubble) {
+  const font = bubble.fontSize * 0.85;
+  const width = Math.max(...labelTexts(bubble).map((text) => textWidth(text, font)));
+  const x = bubble.x + bubble.r + bubble.fontSize * 0.35;
+  const y = bubble.y + (bubble.labelDy || 0);
+  return { l: x, r: x + width, t: y - font * 0.7, b: y + font * 0.45 };
+}
+
+function boxesOverlap(a, b) {
+  return a.l < b.r && b.l < a.r && a.t < b.b && b.t < a.b;
+}
+
 function separate(bubbles) {
   for (let pass = 0; pass < 60; pass += 1) {
     let moved = false;
@@ -437,6 +548,36 @@ function separate(bubbles) {
         a.y = round(a.y - dy * push);
         b.x = round(b.x + dx * push);
         b.y = round(b.y + dy * push);
+        moved = true;
+      }
+    }
+    if (!moved) break;
+  }
+  for (const bubble of bubbles) bubble.labelDy = 0;
+  for (let pass = 0; pass < 14; pass += 1) {
+    let moved = false;
+    for (let i = 0; i < bubbles.length; i += 1) {
+      for (let j = i + 1; j < bubbles.length; j += 1) {
+        const a = bubbles[i];
+        const b = bubbles[j];
+        const aLabel = labelBox(a);
+        const bLabel = labelBox(b);
+        const aCircle = { l: a.x - a.r, r: a.x + a.r, t: a.y - a.r, b: a.y + a.r };
+        const bCircle = { l: b.x - b.r, r: b.x + b.r, t: b.y - b.r, b: b.y + b.r };
+        if (!boxesOverlap(aLabel, bLabel) && !boxesOverlap(aLabel, bCircle) && !boxesOverlap(bLabel, aCircle)) {
+          continue;
+        }
+        const step = round(Math.max(a.fontSize, b.fontSize) * 1.15);
+        const cap = round(Math.max(a.fontSize, b.fontSize) * 3.4);
+        const aMid = a.y + a.labelDy;
+        const bMid = b.y + b.labelDy;
+        if (aMid <= bMid) {
+          a.labelDy = Math.max(-cap, round(a.labelDy - step));
+          b.labelDy = Math.min(cap, round(b.labelDy + step));
+        } else {
+          b.labelDy = Math.max(-cap, round(b.labelDy - step));
+          a.labelDy = Math.min(cap, round(a.labelDy + step));
+        }
         moved = true;
       }
     }
@@ -463,10 +604,13 @@ const cityFont = round(auView.w / 42);
 const worldFont = round(worldView.w / 62);
 const hkFont = round(hkView.w / 18);
 const cityBubbles = [];
-for (const [key, count] of cityCounts) {
+for (const [key, cityCount] of cityCounts) {
   const [country, name] = key.split(':');
   const city = places.cities[name];
   if (!city) throw new Error(`No coordinates for city ${name}`);
+  // Hong Kong the city and Hong Kong the country are the same place. A claim
+  // with no city still belongs in that count, so both bubbles use the country total.
+  const count = places.countries[country]?.en === name ? countryCounts.get(country) : cityCount;
   const [x, y] = project(city.lon, city.lat);
   const font = country === 'HK' ? hkFont : cityFont;
   const minRadius = country === 'HK' ? hkView.w * 0.07 : 0;
@@ -540,6 +684,42 @@ const bytes = Buffer.byteLength(payload);
 if (bytes > 600 * 1024) {
   throw new Error(`Map JSON is ${bytes} bytes, above the 600 KB limit.`);
 }
+function assertInside(label, lon, lat, view) {
+  const [x, y] = project(lon, lat);
+  const [vx, vy, vw, vh] = view.viewBox.split(' ').map(Number);
+  if (x < vx || x > vx + vw || y < vy || y > vy + vh) {
+    throw new Error(`${label} (${lon}, ${lat}) is outside its fitted view ${view.viewBox}.`);
+  }
+  if (vw > worldView.w * 0.95) {
+    throw new Error(`${label} view is ${vw} wide, almost the whole world (${worldView.w}).`);
+  }
+}
+assertInside('Australia', 133.8, -25.3, auView);
+assertInside('Sydney', 151.21, -33.87, auView);
+assertInside('Perth', 115.86, -31.95, auView);
+assertInside('Hobart', 147.33, -42.88, auView);
+assertInside('Hong Kong', 114.17, 22.32, hkView);
+assertInside('Japan', 139.69, 35.69, extraViews.jp);
+assertInside('South Korea', 126.98, 37.57, extraViews.kr);
+assertInside('United States', -77.04, 38.91, extraViews.us);
+assertInside('United Kingdom', -0.13, 51.51, extraViews.gb);
+assertInside('Singapore', 103.82, 1.35, extraViews.sg);
+for (const [lon, lat] of [
+  [133.8, -25.3],
+  [114.17, 22.32],
+  [139.69, 35.69],
+  [126.98, 37.57],
+  [-77.04, 38.91],
+  [-0.13, 51.51],
+  [103.82, 1.35],
+]) {
+  const [x, y] = project(lon, lat);
+  const [vx, vy, vw, vh] = worldView.viewBox.split(' ').map(Number);
+  if (x < vx || x > vx + vw || y < vy || y > vy + vh) {
+    throw new Error(`World view does not contain ${lon}, ${lat}.`);
+  }
+}
+
 console.log(`Wrote Mercator world map (${land.length} shapes, ${bytes} bytes).`);
 console.log(`Views: world ${worldView.viewBox}; AU ${auView.viewBox}; HK ${hkView.viewBox}`);
 for (const bubble of [...cityBubbles, ...countryBubbles]) {

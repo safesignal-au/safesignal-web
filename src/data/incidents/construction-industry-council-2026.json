@@ -8,7 +8,7 @@
   "country": "HK",
   "city": "Hong Kong",
   "organisation": "Construction Industry Council app",
-  "organisationZh": "Construction Industry Council應用程式",
+  "organisationZh": "建造業議會應用程式",
   "category": "data-breach",
   "line": {
     "en": "data of about 500,000 registered workers",
@@ -26,7 +26,7 @@
   ],
   "title": {
     "en": "Construction Industry Council app — data of about 500,000 registered workers",
-    "zh-hant": "Construction Industry Council應用程式 — 約 500,000名註冊工人的資料"
+    "zh-hant": "建造業議會應用程式 — 約 500,000名註冊工人的資料"
   },
   "summary": {
     "en": "On 28 November 2026, the Construction Industry Council announced that it had detected suspicious activity on the server of its CIC app on 27 November, and found unauthorised access to personal data. Its preliminary investigation said the incident may involve the data of about 500,000 registered workers, including names, dates of birth, gender, phone numbers and identity document numbers, but no financial data.",

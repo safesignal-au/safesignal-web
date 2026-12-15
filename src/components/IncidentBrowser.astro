@@ -72,54 +72,31 @@ const bubbles = map.bubbles as {
     <section class="map-panel" aria-labelledby="map-heading">
       <h2 id="map-heading">{t(lang, 'alerts.mapTitle')}</h2>
       <div class="map-canvas map-slot">
-        <svg class="map-defs" aria-hidden="true" focusable="false">
-          <defs>
-            <g id="land-paths">
-              {
-                land.map((shape) => (
-                  <path
-                    class:list={['land', shape.code === 'AU' && 'land-au', shape.code === 'HK' && 'land-hk']}
-                    d={shape.d}
-                    vector-effect="non-scaling-stroke"
-                    stroke-width="1"
-                  ></path>
-                ))
-              }
-            </g>
-          </defs>
-        </svg>
+        <p class="map-skeleton">{t(lang, 'alerts.mapTitle')}</p>
         <svg
           id="incident-map"
           class="incident-map map-primary"
-          viewBox={views.world}
-          data-view="world"
+          viewBox={views.au}
+          data-view="au"
           preserveAspectRatio="xMidYMid meet"
           role="group"
           aria-labelledby="map-heading"
           {...Object.fromEntries(Object.entries(views).map(([key, box]) => [`data-view-${key}`, box]))}
         >
-          <use href="#land-paths"></use>
+          {
+            land.map((shape) => (
+              <path
+                class:list={['land', shape.code === 'AU' && 'land-au', shape.code === 'HK' && 'land-hk']}
+                d={shape.d}
+                vector-effect="non-scaling-stroke"
+                stroke-width="1"
+              ></path>
+            ))
+          }
           <MapBubbles lang={lang} className="bubbles-city" bubbles={bubbles.city} />
           <MapBubbles lang={lang} className="bubbles-country" bubbles={bubbles.country} />
           <MapBubbles lang={lang} className="bubbles-hk" bubbles={bubbles.hk} />
         </svg>
-        {
-          [...new Set(regions.map((option) => option.mapView))]
-            .filter((view) => view !== 'world' && views[view])
-            .map((view) => (
-              <svg
-                class={`incident-map map-fallback map-view-${view}`}
-                viewBox={views[view]}
-                preserveAspectRatio="xMidYMid meet"
-                role="group"
-                aria-labelledby="map-heading"
-              >
-                <use href="#land-paths"></use>
-                {view === 'au' && <MapBubbles lang={lang} className="bubbles-city" bubbles={bubbles.city} />}
-                {view === 'hk' && <MapBubbles lang={lang} className="bubbles-hk" bubbles={bubbles.hk} />}
-              </svg>
-            ))
-        }
       </div>
       <p class="map-note">{t(lang, 'alerts.mapNote')}</p>
       {
@@ -149,6 +126,7 @@ const bubbles = map.bubbles as {
                         href={`?region=${option.slug}${option.slug === 'au' ? '#region-au' : `#region-${option.slug}`}`}
                         data-region={option.slug}
                         data-map-view={option.mapView}
+                        data-filter={option.filter}
                         data-name={option.name}
                         aria-label={option.spoken}
                       >

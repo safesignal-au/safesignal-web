@@ -25,7 +25,7 @@
   ],
   "title": {
     "en": "Consumer Council — ransomware attack on its computer system",
-    "zh-hant": "Consumer Council — 電腦系統遭勒索軟件攻擊"
+    "zh-hant": "消費者委員會 — 電腦系統遭勒索軟件攻擊"
   },
   "summary": {
     "en": "On 22 September 2023, the Consumer Council confirmed a ransomware attack on its computer system, identified on 20 September 2023. It said the attack caused almost 80% damage to the computer system and disrupted its hotline services and price comparison updates.",
@@ -142,5 +142,6 @@
       "url": "https://www.consumer.org.hk/en/press-release/p-systemhacked",
       "accessed": "2026-12-15"
     }
-  ]
+  ],
+  "organisationZh": "消費者委員會"
 }

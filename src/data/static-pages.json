@@ -33,6 +33,20 @@
           "en": "The public site is safesignal.au. Messages that use another address, or that ask you to log in, are not from this project.",
           "zh-hant": "公開網站是 safesignal.au。使用其他網址，或叫你登入的訊息，不是來自這個項目。"
         }
+      },
+      {
+        "type": "h2",
+        "text": { "en": "Social accounts", "zh-hant": "社交帳戶" }
+      },
+      {
+        "type": "link",
+        "label": { "en": "Instagram @safesignal.au", "zh-hant": "Instagram @safesignal.au" },
+        "url": "https://www.instagram.com/safesignal.au/"
+      },
+      {
+        "type": "link",
+        "label": { "en": "Threads @safesignal.au", "zh-hant": "Threads @safesignal.au" },
+        "url": "https://www.threads.net/@safesignal.au"
       }
     ]
   },
@@ -72,6 +86,10 @@
           {
             "en": "Clarified or false — a later statement corrected the record. The page stays so the correction is visible.",
             "zh-hant": "已澄清或不成立 — 後來的說明更正了紀錄。頁面會保留，讓更正可以被看見。"
+          },
+          {
+            "en": "Example only — used on scam pages for an illustrative example. It is not a real message.",
+            "zh-hant": "僅作例子 — 用在詐騙頁，標示說明用的例子。那不是真的訊息。"
           }
         ]
       },
@@ -89,7 +107,11 @@
           "zh-hant": "在判決另有說明之前，訴訟會被描述為指控。我們不描述入侵是怎樣進行的。"
         }
       }
-    ]
+    ],
+    "updatedNote": {
+      "en": "Page updated 15 December 2026.",
+      "zh-hant": "頁面於 2026年12月15日更新。"
+    }
   },
   "ai": {
     "title": { "en": "How AI is used", "zh-hant": "AI 怎樣被使用" },
@@ -108,8 +130,8 @@
       {
         "type": "p",
         "text": {
-          "en": "Chinese pages are labelled AI-translated. Company names, product names, regulator names, web addresses and figures are kept the same as in English.",
-          "zh-hant": "中文頁會標明 AI 翻譯。公司名稱、產品名稱、監管機構名稱、網址及數字與英文版保持相同。"
+          "en": "Where an organisation has an established Traditional Chinese name, the Chinese page uses it. Product names, regulator abbreviations, web addresses and figures stay as in English.",
+          "zh-hant": "機構如有通行的繁體中文名稱，中文頁會使用該名稱。產品名稱、監管機構簡稱、網址及數字與英文版保持相同。"
         }
       },
       {

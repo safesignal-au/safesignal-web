@@ -8,7 +8,7 @@
   "country": "HK",
   "city": "Hong Kong",
   "organisation": "Hong Kong Institute of CPAs",
-  "organisationZh": "Hong Kong Institute of Certified Public Accountants",
+  "organisationZh": "香港會計師公會",
   "category": "network-intrusion",
   "line": {
     "en": "data of around 110,000 members",
@@ -27,7 +27,7 @@
   ],
   "title": {
     "en": "Hong Kong Institute of CPAs — data of around 110,000 members",
-    "zh-hant": "Hong Kong Institute of Certified Public Accountants — 約 110,000名會員的資料"
+    "zh-hant": "香港會計師公會 — 約 110,000名會員的資料"
   },
   "summary": {
     "en": "On 5 December 2026, RTHK reported that the Hong Kong Institute of Certified Public Accountants had reported a data breach, with the personal information of around 110,000 current, former and student members exposed. The compromised information includes names, identity document numbers, correspondence addresses, phone numbers and email addresses.",

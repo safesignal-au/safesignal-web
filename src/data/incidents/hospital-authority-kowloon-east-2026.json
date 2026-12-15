@@ -26,7 +26,7 @@
   ],
   "title": {
     "en": "Hospital Authority — patient data from a Kowloon East operating room system",
-    "zh-hant": "Hospital Authority — 九龍東手術室系統的病人資料"
+    "zh-hant": "醫院管理局 — 九龍東手術室系統的病人資料"
   },
   "summary": {
     "en": "On 8 April 2026, RTHK reported that police had arrested a man working for a contractor commissioned by the Hospital Authority, on suspicion of stealing the personal data of tens of thousands of patients. Police said details of more than 56,000 patients from the Kowloon East Cluster were taken without authorisation and leaked on a third-party platform.",
@@ -173,5 +173,6 @@
       "url": "https://www.info.gov.hk/gia/general/202610/30/P2026103000353.htm",
       "accessed": "2026-12-15"
     }
-  ]
+  ],
+  "organisationZh": "醫院管理局"
 }

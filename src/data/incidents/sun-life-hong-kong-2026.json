@@ -25,7 +25,7 @@
   ],
   "title": {
     "en": "Sun Life Hong Kong — client data in one system",
-    "zh-hant": "Sun Life Hong Kong — 一個系統內的客戶資料"
+    "zh-hant": "香港永明金融 — 一個系統內的客戶資料"
   },
   "summary": {
     "en": "On 2 December 2026, RTHK reported that Sun Life Hong Kong said it had discovered an information security incident involving unauthorised access to one of its systems, which may have led to some client data being accessed. The company said the incident involved only its life and health business, and that MPF accounts and MPF clients were not affected.",
@@ -151,5 +151,6 @@
       "url": "https://www.bastillepost.com/hongkong/article/17309721",
       "accessed": "2026-12-15"
     }
-  ]
+  ],
+  "organisationZh": "香港永明金融"
 }

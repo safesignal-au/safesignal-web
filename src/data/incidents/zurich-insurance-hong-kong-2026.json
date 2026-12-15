@@ -22,7 +22,7 @@
   ],
   "title": {
     "en": "Zurich Insurance (Hong Kong) — unauthorised access to a customer portal",
-    "zh-hant": "Zurich Insurance (Hong Kong) — 客戶網上平台遭未經授權存取"
+    "zh-hant": "蘇黎世保險（香港） — 客戶網上平台遭未經授權存取"
   },
   "summary": {
     "en": "In a notice dated 19 November 2026, Zurich Insurance (Hong Kong) said it had identified data security activity involving unauthorised access to its customer portal. It said the activity affected a limited number of customers, and that it had temporarily taken the customer portal offline.",
@@ -133,5 +133,6 @@
       "url": "https://www.zurich.com.hk/en/important-notice/data-security-activity",
       "accessed": "2026-12-15"
     }
-  ]
+  ],
+  "organisationZh": "蘇黎世保險（香港）"
 }

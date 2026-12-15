@@ -60,20 +60,6 @@ function showCount(hash, className) {
   lines.push(`${hash}:target ~ .home-layout .${className} { display: inline; }`);
 }
 
-function hideGroups(hash, attr, value) {
-  for (const group of groups) {
-    lines.push(
-      `${hash}:target ~ .home-layout ${group}:not(:has([${attr}="${value}"])) { display: none; }`,
-    );
-  }
-}
-
-function mapRule(hash, view) {
-  if (view === 'world') return;
-  lines.push(`${hash}:target ~ .browser-top .map-primary, ${hash}:target ~ .browser-top .map-fallback { display: none; }`);
-  lines.push(`${hash}:target ~ .browser-top .map-view-${view} { display: block; }`);
-}
-
 const continentOf = Object.fromEntries(
   Object.entries(places.countries).map(([code, country]) => [code, country.continent]),
 );
@@ -132,25 +118,8 @@ const placesFilters = regionFilters;
 
 for (const place of placesFilters) {
   const hash = `#${place.id}`;
-  if (place.rows) {
-    hideRows(hash, place.rows.attr, place.rows.value);
-    hideGroups(hash, place.rows.attr, place.rows.value);
-  }
+  if (place.rows) hideRows(hash, place.rows.attr, place.rows.value);
   showCount(hash, place.count);
-  mapRule(hash, place.view);
-  lines.push(
-    `.browser:has(${hash}:target) a[data-region="${place.id.replace('region-', '')}"] { background: #0e7490; color: #f8fafc; border-color: #0e7490; }`,
-  );
-  if (place.rows && place.rows.attr === 'data-city') {
-    lines.push(
-      `.browser:has(${hash}:target) a[data-bubble="${place.rows.value}"] .bubble { fill: #fde68a; stroke: #1c1917; }`,
-    );
-  }
-  if (place.rows && place.rows.attr === 'data-country') {
-    lines.push(
-      `.browser:has(${hash}:target) a[data-bubble="country-${place.rows.value}"] .bubble { fill: #fde68a; stroke: #1c1917; }`,
-    );
-  }
   if (place.empty) {
     lines.push(`${hash}:target ~ .home-layout .showing { display: none; }`);
     lines.push(`${hash}:target ~ .home-layout .empty-region { display: block; }`);
@@ -161,44 +130,9 @@ for (const category of categories) {
   lines.push(
     `body:has(#cat-${category}:checked) .feed-row:not([data-category="${category}"]) { display: none; }`,
   );
-  lines.push(`body:has(#cat-${category}:checked) .mc { display: none; }`);
-  lines.push(
-    `body:has(#cat-${category}:checked) .mc-p-region-au-c-${category} { display: inline; }`,
-  );
-  for (const group of groups) {
-    lines.push(
-      `body:has(#cat-${category}:checked) ${group}:not(:has([data-category="${category}"])) { display: none; }`,
-    );
-  }
   lines.push(
     `body:has(#cat-${category}:checked) .empty-cat-${category} { display: block; }`,
   );
-  for (const place of placesFilters) {
-    if (!place.rows) {
-      const countClass = `mc-c-${category}`;
-      lines.push(
-        `body:has(#cat-${category}:checked) #${place.id}:target ~ .home-layout .mc { display: none; }`,
-      );
-      lines.push(
-        `body:has(#cat-${category}:checked) #${place.id}:target ~ .home-layout .${countClass} { display: inline; }`,
-      );
-      continue;
-    }
-    const countClass = `mc-p-${place.id.replace('filter-', '')}-c-${category}`;
-    const attr = place.rows.attr;
-    const value = place.rows.value;
-    lines.push(
-      `body:has(#cat-${category}:checked) #${place.id}:target ~ .home-layout .mc { display: none; }`,
-    );
-    lines.push(
-      `body:has(#cat-${category}:checked) #${place.id}:target ~ .home-layout .${countClass} { display: inline; }`,
-    );
-    for (const group of groups) {
-      lines.push(
-        `body:has(#cat-${category}:checked) #${place.id}:target ~ .home-layout ${group}:not(:has([${attr}="${value}"][data-category="${category}"])) { display: none; }`,
-      );
-    }
-  }
 }
 
 const scamCategories = [

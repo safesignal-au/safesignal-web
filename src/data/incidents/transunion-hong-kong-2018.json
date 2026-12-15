@@ -8,7 +8,7 @@
   "country": "HK",
   "city": "Hong Kong",
   "organisation": "TransUnion Hong Kong",
-  "organisationZh": "TransUnion香港",
+  "organisationZh": "環聯香港",
   "category": "data-breach",
   "line": {
     "en": "credit reports accessed online",
@@ -26,11 +26,11 @@
   ],
   "title": {
     "en": "TransUnion Hong Kong — credit reports accessed online",
-    "zh-hant": "TransUnion香港 — 信貸報告在網上被取得"
+    "zh-hant": "環聯香港 — 信貸報告在網上被取得"
   },
   "summary": {
-    "en": "In November 2018, TransUnion, the credit reporting agency used by banks in Hong Kong, suspended its online services after the newspaper Ming Pao reported that it had obtained credit reports of public figures through simple online authentication procedures. The South China Morning Post reported that TransUnion handles the data of 5.4 million consumers in Hong Kong, and that police were investigating the company's complaint about unauthorised access.",
-    "zh-hant": "2018年11月，供香港銀行使用的信貸資料機構TransUnion暫停網上服務，此前Ming Pao報道，該報透過簡單的網上認證程序取得了公眾人物的信貸報告。South China Morning Post報道，TransUnion處理 5.4百萬名香港消費者的資料，而警方正調查該公司就未經授權存取提出的投訴。"
+    "en": "In November 2018, TransUnion, the credit reporting agency used by banks in Hong Kong, suspended its online services after the newspaper Ming Pao reported that it had obtained credit reports of public figures through simple online authentication procedures. Hong Kong Free Press reported that TransUnion has around 5.4 million customers in Hong Kong, and that the firm said the reports were accessed illegally and it had contacted law enforcement.",
+    "zh-hant": "2018年11月，供香港銀行使用的信貸資料機構TransUnion暫停網上服務，此前Ming Pao報道，該報透過簡單的網上認證程序取得了公眾人物的信貸報告。Hong Kong Free Press報道，TransUnion在香港約有 5.4百萬名客戶，該公司說這些報告是被非法取得，並已聯絡執法部門。"
   },
   "known": [
     {
@@ -149,10 +149,10 @@
   "sources": [
     {
       "tier": 2,
-      "publisher": "South China Morning Post",
-      "publisherZh": "南華早報",
-      "title": "Credit reporting agency TransUnion forced to suspend online services over personal data security flaw",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/2175654/credit-agency-transunion-suspends-online-services",
+      "publisher": "Hong Kong Free Press",
+      "publisherZh": "香港自由新聞",
+      "title": "Firm launches investigation after a public figure's credit report was accessed",
+      "url": "https://hongkongfp.com/2018/11/29/firm-launches-investigation-chief-exec-carrie-lams-personal-credit-check-report-accessed/",
       "accessed": "2026-12-15"
     },
     {

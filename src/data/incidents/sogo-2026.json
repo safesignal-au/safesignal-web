@@ -25,7 +25,7 @@
   ],
   "title": {
     "en": "SOGO — membership data of about 820,000 members",
-    "zh-hant": "SOGO — 約 820,000名會員的資料"
+    "zh-hant": "崇光 — 約 820,000名會員的資料"
   },
   "summary": {
     "en": "On 12 November 2026, RTHK reported that SOGO (Hong Kong) said its membership system had been accessed by unauthorised persons. The affected data mainly involved some membership numbers, names, contact phone numbers, email addresses and membership points. The Office of the Privacy Commissioner for Personal Data said the incident may affect the personal data of about 820,000 members.",
@@ -133,11 +133,12 @@
     },
     {
       "tier": 2,
-      "publisher": "South China Morning Post",
-      "publisherZh": "南華早報",
-      "title": "820,000 Sogo members at risk as department store, Chow Sang Sang hit by data breaches",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3374260/hong-kong-sogo-data-breach-puts-personal-information-820000-members-risk",
+      "publisher": "Dimsum Daily",
+      "publisherZh": "Dimsum Daily",
+      "title": "Sogo Hong Kong says 820,000 members hit by data leak",
+      "url": "https://www.dimsumdaily.hk/sogo-hong-kong-says-820000-members-hit-by-data-leak/",
       "accessed": "2026-12-15"
     }
-  ]
+  ],
+  "organisationZh": "崇光"
 }

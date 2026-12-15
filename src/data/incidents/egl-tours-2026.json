@@ -26,7 +26,7 @@
   ],
   "title": {
     "en": "EGL Tours — customer data exposed through a service provider",
-    "zh-hant": "EGL Tours — 客戶資料經服務供應商外洩"
+    "zh-hant": "東瀛遊 — 客戶資料經服務供應商外洩"
   },
   "summary": {
     "en": "On 16 November 2026, EGL Tours said its third-party technology service provider's system was accessed by unauthorised parties, exposing some customers' personal data including names, Hong Kong identity card numbers and travel document numbers. It said credit card data was not involved.",
@@ -163,5 +163,6 @@
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1878034-20261116.htm",
       "accessed": "2026-12-15"
     }
-  ]
+  ],
+  "organisationZh": "東瀛遊"
 }

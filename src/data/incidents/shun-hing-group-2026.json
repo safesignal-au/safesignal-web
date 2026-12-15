@@ -25,16 +25,16 @@
   ],
   "title": {
     "en": "Shun Hing Group — customer data of more than 1 million people",
-    "zh-hant": "Shun Hing Group — 超過 1百萬人的客戶資料"
+    "zh-hant": "信興集團 — 超過 1百萬人的客戶資料"
   },
   "summary": {
-    "en": "On 3 July 2026, the South China Morning Post reported that a cyberattack on Shun Hing Group had compromised the personal information of more than 1 million people, according to the privacy watchdog. The report said the personal data of more than 920,000 customers, including names, addresses and email addresses, was involved.",
-    "zh-hant": "2026年7月3日，South China Morning Post報道，據私隱監管機構表示，Shun Hing Group遭網絡攻擊，超過 1百萬人的個人資料受影響。報道說，涉及超過 920,000 名顧客的個人資料，包括姓名、地址及電郵地址。"
+    "en": "On 3 July 2026, Marketing-Interactive reported that a cyberattack on Shun Hing Group had compromised the personal information of more than 1 million people, according to the privacy watchdog. The report said the personal data of more than 920,000 customers, including names, addresses, phone numbers and email addresses, was involved.",
+    "zh-hant": "2026年7月3日，Marketing-Interactive報道，據私隱監管機構表示，Shun Hing Group遭網絡攻擊，超過 1百萬人的個人資料受影響。報道說，涉及超過 920,000 名顧客的個人資料，包括姓名、地址、電話號碼及電郵地址。"
   },
   "known": [
     {
-      "en": "The report said the Office of the Privacy Commissioner for Personal Data received a data breach report from Shun Hing Group on 23 March, and that the company's latest information suggested the personal data of as many as 1.05 million people, mostly customers, had been maliciously encrypted.",
-      "zh-hant": "報道說，PCPD在 3月23日接獲Shun Hing Group的資料外洩通報，而公司最新資料顯示，多達 1.05百萬人（大部分為顧客）的個人資料遭惡意加密。"
+      "en": "Marketing-Interactive reported that the Office of the Privacy Commissioner for Personal Data received a data breach report from Shun Hing Group on 23 March, and that the personal data of about 1.05 million people, mostly customers, had been maliciously encrypted.",
+      "zh-hant": "Marketing-Interactive報道，PCPD在 3月23日接獲Shun Hing Group的資料外洩通報，而約 1.05百萬人（大部分為顧客）的個人資料遭惡意加密。"
     },
     {
       "en": "In an update dated 9 July 2026, Shun Hing Group said data potentially involved includes names, phone numbers, email addresses, and billing or mailing addresses, and that it had no evidence at the time that the data had been misused. It said the PanaClub system had been suspended.",
@@ -112,15 +112,15 @@
     {
       "date": "2026-03-23",
       "text": {
-        "en": "The PCPD received a data breach report from Shun Hing Group, as reported by the South China Morning Post.",
-        "zh-hant": "據South China Morning Post報道，PCPD於當日接獲Shun Hing Group的資料外洩通報。"
+        "en": "The PCPD received a data breach report from Shun Hing Group, as reported by Marketing-Interactive.",
+        "zh-hant": "據Marketing-Interactive報道，PCPD於當日接獲Shun Hing Group的資料外洩通報。"
       }
     },
     {
       "date": "2026-07-03",
       "text": {
-        "en": "The South China Morning Post reported the privacy watchdog's figures.",
-        "zh-hant": "South China Morning Post報道私隱監管機構的數字。"
+        "en": "Marketing-Interactive reported the privacy watchdog's figures.",
+        "zh-hant": "Marketing-Interactive報道私隱監管機構的數字。"
       }
     },
     {
@@ -151,11 +151,12 @@
     },
     {
       "tier": 2,
-      "publisher": "South China Morning Post",
-      "publisherZh": "南華早報",
-      "title": "Cyberattack on Hong Kong's Shun Hing Group affects data of 1 million people",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3359218/cyberattack-hong-kongs-shun-hing-group-affects-data-1-million-people",
+      "publisher": "Marketing-Interactive",
+      "publisherZh": "Marketing-Interactive",
+      "title": "Shun Hing Group data breach impacts over 920,000 customers",
+      "url": "https://www.marketing-interactive.com/shun-hing-data-breach-impacts-over-920000-customers",
       "accessed": "2026-12-15"
     }
-  ]
+  ],
+  "organisationZh": "信興集團"
 }

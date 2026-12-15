@@ -26,7 +26,7 @@
   ],
   "title": {
     "en": "Octopus — customer, merchant and Faster Payment System payee records",
-    "zh-hant": "Octopus — 客戶、商戶及Faster Payment System收款人紀錄"
+    "zh-hant": "八達通 — 客戶、商戶及Faster Payment System收款人紀錄"
   },
   "summary": {
     "en": "Octopus Cards said it detected abnormal activity from a cyberattack on the morning of 27 November 2026. RTHK reported that about 7,500 Octopus users had personal data such as names and photographs leaked, and that data of about 22,000 merchants was compromised. On 2 December 2026, Octopus said the attack also involved around 600,000 payee records obtained through its connection to the Faster Payment System.",
@@ -173,5 +173,6 @@
       "url": "https://news.rthk.hk/rthk/en/component/k2/1879534-20261127.htm",
       "accessed": "2026-12-15"
     }
-  ]
+  ],
+  "organisationZh": "八達通"
 }

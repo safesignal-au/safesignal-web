@@ -26,7 +26,7 @@
   ],
   "title": {
     "en": "Quality HealthCare — personal data in a database",
-    "zh-hant": "Quality HealthCare — 資料庫內的個人資料"
+    "zh-hant": "卓健 — 資料庫內的個人資料"
   },
   "summary": {
     "en": "On 30 November 2026, RTHK reported that Quality HealthCare Medical Services had reported a data breach involving one of its databases. Health authorities said the provider notified them of unauthorised access to certain personal data, including names, birth dates, HKID numbers and phone numbers.",
@@ -174,5 +174,6 @@
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1879831-20261130.htm",
       "accessed": "2026-12-15"
     }
-  ]
+  ],
+  "organisationZh": "卓健"
 }

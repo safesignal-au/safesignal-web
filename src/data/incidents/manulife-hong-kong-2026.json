@@ -8,7 +8,7 @@
   "country": "HK",
   "city": "Hong Kong",
   "organisation": "Manulife Hong Kong",
-  "organisationZh": "Manulife香港",
+  "organisationZh": "宏利香港",
   "category": "data-breach",
   "line": {
     "en": "client and agent data, more than 75,000 people",
@@ -25,7 +25,7 @@
   ],
   "title": {
     "en": "Manulife Hong Kong — client and agent data, more than 75,000 people",
-    "zh-hant": "Manulife香港 — 客戶及經紀資料，超過 75,000 人"
+    "zh-hant": "宏利香港 — 客戶及經紀資料，超過 75,000 人"
   },
   "summary": {
     "en": "On 6 December 2026, RTHK reported that Manulife had reported a data breach that might involve the personal data of more than 75,000 customers and agents. Manulife said it had identified unauthorised access to a non-customer facing application containing information on some clients and agents, and that no passwords were compromised.",
