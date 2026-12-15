@@ -1,10 +1,11 @@
 {
   "skip": "Skip to content",
-  "brand": { "sub": "Worldwide" },
+  "brand": { "sub": "Cyber alerts" },
   "nav": {
     "label": "Primary",
     "language": "Language",
     "alerts": "Alerts",
+    "check": "Check",
     "scams": "Scams",
     "protect": "Protect"
   },
@@ -181,6 +182,47 @@
     "gap": "We have not collected scam patterns for {place} yet. Showing common patterns from other places.",
     "homeTitle": "Common scam patterns",
     "homeAll": "All scam patterns"
+  },
+  "check": {
+    "kicker": "Check",
+    "title": "Am I affected?",
+    "lede": "Tick the companies and services you use. This page compares them with incidents already published here.",
+    "note": "Results only reflect incidents this site has published from public reports. No match does not mean you are safe.",
+    "search": "Search companies",
+    "listLabel": "Companies and services",
+    "empty": "Tick a company to see its published incidents. Nothing you tick is sent anywhere.",
+    "none": "No listed company matches that search.",
+    "clear": "Clear",
+    "incidents": "Published incidents",
+    "exposed": "Information mentioned",
+    "steps": "What you can do",
+    "read": "Read this alert",
+    "risk": {
+      "high": "Higher concern",
+      "medium": "Some personal details",
+      "low": "Name or email"
+    },
+    "riskBody": {
+      "high": "A published report mentions an identity document, health information, or account details.",
+      "medium": "A published report mentions a date of birth, address, phone number, or work details.",
+      "low": "A published report mentions a name or email address."
+    },
+    "stepCredit": {
+      "title": "Ask about a free credit ban",
+      "body": "If an identity document or account details were mentioned, the aftercare guide explains a free credit ban and calling your bank."
+    },
+    "stepPassword": {
+      "title": "Change a reused password",
+      "body": "If an email address was mentioned, change any password you also use elsewhere, and turn on a second sign-in step where the service offers it."
+    },
+    "stepCalls": {
+      "title": "Be wary of calls that already know these details",
+      "body": "A message that uses your name, address, or phone number has not proved who sent it. The during guide says what to write down and who to tell."
+    },
+    "stepHealth": {
+      "title": "Do not discuss health details with an unexpected caller",
+      "body": "Hang up and use a number you look up yourself. The during guide covers that call."
+    }
   },
   "protect": {
     "kicker": "Protect",

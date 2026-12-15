@@ -7,6 +7,7 @@ export const GET: APIRoute = ({ site }) => {
   for (const lang of languages) {
     paths.add(`/${lang}/`);
     paths.add(`/${lang}/alerts/`);
+    paths.add(`/${lang}/check/`);
     paths.add(`/${lang}/scams/`);
     paths.add(`/${lang}/protect/`);
     for (const phase of protectPhases) paths.add(`/${lang}/protect/${phase}/`);

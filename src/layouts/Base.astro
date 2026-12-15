@@ -8,7 +8,7 @@ interface Props {
   lang: Lang;
   title: string;
   description: string;
-  section?: 'home' | 'alerts' | 'scams' | 'protect' | 'more';
+  section?: 'home' | 'alerts' | 'check' | 'scams' | 'protect' | 'more';
 }
 const { lang, title, description, section = 'more' } = Astro.props;
 const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
