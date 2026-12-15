@@ -2,8 +2,11 @@
   "order": 6,
   "slug": "investment-crypto",
   "whereCommon": [
-    "AU"
+    "AU",
+    "HK",
+    "SG"
   ],
+  "scamCategory": "investment-crypto",
   "keep": [
     "Scamwatch",
     "ASIC",
@@ -140,6 +143,22 @@
       "url": "https://moneysmart.gov.au/financial-scams/investment-scams",
       "accessed": "2026-12-14",
       "publisherZh": "澳洲證券及投資委員會的理財網站"
+    },
+    {
+      "tier": 1,
+      "publisher": "Hong Kong Police ADCC",
+      "publisherZh": "香港警務處「防騙視伏器」及反詐騙協調中心",
+      "title": "Scam Situation in Hong Kong",
+      "url": "https://www.adcc.gov.hk/en-hk/statistic.html",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Singapore Police Force",
+      "publisherZh": "新加坡警察部隊",
+      "title": "Annual Scam and Cybercrime Brief 2025",
+      "url": "https://www.police.gov.sg/docs/spf/SPF/Advisories/Scams/Annual-Scam-and-Cybercrime-Brief-2025.pdf",
+      "accessed": "2026-12-15"
     }
   ]
 }

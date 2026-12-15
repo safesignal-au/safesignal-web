@@ -1,0 +1,152 @@
+{
+  "slug": "urbtix-2026",
+  "published": "2026-11-25",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "URBTIX",
+  "category": "network-intrusion",
+  "line": {
+    "en": "personal data of around 1,300,000 users",
+    "zh-hant": "約 1,300,000 名用戶的個人資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "email"
+  ],
+  "keep": [
+    "URBTIX",
+    "LCSD"
+  ],
+  "title": {
+    "en": "URBTIX — personal data of around 1,300,000 users",
+    "zh-hant": "URBTIX — 約 1,300,000 名用戶的個人資料"
+  },
+  "summary": {
+    "en": "On 25 November 2026, the Leisure and Cultural Services Department said the contractor of the URBTIX system had reported illegal access through hacking on 24 November. Preliminary findings suggested the incident involved the personal data of around 1,300,000 users, including usernames or names, telephone numbers and email addresses.",
+    "zh-hant": "2026年11月25日，LCSD表示，URBTIX系統的承辦商在 11月24日報告系統遭黑客非法進入。初步調查顯示，事故涉及約 1,300,000 名用戶的個人資料，包括用戶名稱或姓名、電話號碼及電郵地址。"
+  },
+  "known": [
+    {
+      "en": "The department said the system does not collect users' identity document information and masks credit card information. It said the system was developed and is owned by the contractor.",
+      "zh-hant": "LCSD表示，系統沒有收集用戶的身份證明文件資料，並會遮蔽信用卡資料。它說系統由承辦商開發及擁有。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, phone numbers and email addresses",
+        "zh-hant": "姓名、電話號碼及電郵地址"
+      },
+      "detail": {
+        "en": "The department listed these as the personal data involved.",
+        "zh-hant": "LCSD列出這些涉及的個人資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Identity documents",
+        "zh-hant": "身份證明文件"
+      },
+      "detail": {
+        "en": "The department said the system does not collect identity document information.",
+        "zh-hant": "LCSD表示系統沒有收集身份證明文件資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, order or booking has not proved who they are. Hong Kong Police warn that scammers use leaked purchase details to sound convincing.",
+        "zh-hant": "知道你姓名、訂單或預訂的來電者，並未證明自己是誰。香港警方提醒，騙徒會利用外洩的購物資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-24",
+      "text": {
+        "en": "The contractor reported the illegal access.",
+        "zh-hant": "承辦商報告非法進入。"
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "text": {
+        "en": "The department publicised the incident.",
+        "zh-hant": "LCSD公布事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Leisure and Cultural Services Department (info.gov.hk)",
+      "publisherZh": "康樂及文化事務署（香港政府新聞公報）",
+      "title": "LCSD reports information security incident",
+      "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500565.htm",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

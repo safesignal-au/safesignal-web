@@ -1,0 +1,163 @@
+{
+  "slug": "quality-healthcare-2026",
+  "published": "2026-11-30",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Quality HealthCare",
+  "category": "data-breach",
+  "line": {
+    "en": "personal data in a database",
+    "zh-hant": "資料庫內的個人資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "id-document",
+    "phone"
+  ],
+  "keep": [
+    "Quality HealthCare",
+    "RTHK",
+    "eHealth"
+  ],
+  "title": {
+    "en": "Quality HealthCare — personal data in a database",
+    "zh-hant": "Quality HealthCare — 資料庫內的個人資料"
+  },
+  "summary": {
+    "en": "On 30 November 2026, RTHK reported that Quality HealthCare Medical Services had reported a data breach involving one of its databases. Health authorities said the provider notified them of unauthorised access to certain personal data, including names, birth dates, HKID numbers and phone numbers.",
+    "zh-hant": "2026年11月30日，RTHK報道，Quality HealthCare報告其一資料庫涉及資料外洩。衞生當局表示，該醫療機構通報有人未經授權存取部分個人資料，包括姓名、出生日期、香港身份證號碼及電話號碼。"
+  },
+  "known": [
+    {
+      "en": "Quality HealthCare said its core clinical systems were not involved, and that no patient health records, credit card details or payment information were accessed. The Health Bureau suspended the provider's connection to eHealth as a precaution, and said there was no evidence that eHealth was compromised.",
+      "zh-hant": "Quality HealthCare表示，其核心臨床系統沒有涉及，亦沒有病人健康紀錄、信用卡資料或付款資料被存取。醫務衞生局預防性暫停該機構與eHealth的連接，並表示沒有證據顯示eHealth被入侵。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, dates of birth, HKID numbers and phone numbers",
+        "zh-hant": "姓名、出生日期、香港身份證號碼及電話號碼"
+      },
+      "detail": {
+        "en": "Health authorities listed these, as reported by RTHK.",
+        "zh-hant": "據RTHK報道，衞生當局列出這些資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Health records and payment data",
+        "zh-hant": "健康紀錄及付款資料"
+      },
+      "detail": {
+        "en": "Quality HealthCare said these were not accessed.",
+        "zh-hant": "Quality HealthCare表示這些沒有被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Watch for calls that already know you",
+        "zh-hant": "留意已經知道你資料的來電"
+      },
+      "body": {
+        "en": "Identity document numbers cannot be changed. Treat any unexpected call or message that uses your name or ID details as something to check.",
+        "zh-hant": "身份證明文件號碼不能更改。任何突然收到、用了你姓名或證件資料的來電或訊息，都應先查證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Never confirm extra identity details",
+        "zh-hant": "不要確認額外的身份資料"
+      },
+      "body": {
+        "en": "Do not confirm your identity card number, passport number or bank details to an unexpected caller, even if they already know some of them.",
+        "zh-hant": "即使對方已經知道部分資料，也不要向突然聯絡你的人確認身份證號碼、護照號碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check accounts and report",
+        "zh-hant": "檢查帳戶並舉報"
+      },
+      "body": {
+        "en": "Watch bank and card statements for payments you do not recognise. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "留意銀行及信用卡月結單上有沒有不認識的交易。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-30",
+      "text": {
+        "en": "RTHK reported the breach.",
+        "zh-hant": "RTHK報道有關外洩。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "Quality HealthCare reports data breach",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1879827-20261130.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "個人資料私隱專員公署指卓健醫療事故或影響約30萬人個人資料",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1879831-20261130.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Dimsum Daily",
+      "publisherZh": "Dimsum Daily",
+      "title": "Health Bureau suspends Quality HealthCare Medical Services connection to eHealth after data breach",
+      "url": "https://www.dimsumdaily.hk/health-bureau-suspends-quality-healthcare-medical-services-connection-to-ehealth-after-data-breach/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

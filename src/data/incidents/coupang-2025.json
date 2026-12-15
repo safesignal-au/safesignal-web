@@ -1,0 +1,158 @@
+{
+  "slug": "coupang-2025",
+  "published": "2025-11-29",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "KR",
+  "country": "KR",
+  "city": "Seoul",
+  "organisation": "Coupang",
+  "category": "data-breach",
+  "line": {
+    "en": "data of about 33.7 million customer accounts",
+    "zh-hant": "約 33.7百萬個客戶帳戶的資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "Coupang"
+  ],
+  "title": {
+    "en": "Coupang — data of about 33.7 million customer accounts",
+    "zh-hant": "Coupang — 約 33.7百萬個客戶帳戶的資料"
+  },
+  "summary": {
+    "en": "On 29 November 2025, Coupang said that on 18 November it became aware of unauthorised access involving about 4,500 customer accounts, and that a later investigation found about 33.7 million customer accounts in Korea were exposed. It said the exposed data was limited to names, email addresses, phone numbers, shipping addresses and certain order histories.",
+    "zh-hant": "2025年11月29日，Coupang 表示在 11月18日得悉約 4,500 個客戶帳戶涉及未經授權存取，其後調查發現韓國約 33.7百萬個客戶帳戶的資料外洩。它表示，外洩資料限於姓名、電郵地址、電話號碼、送貨地址及部分訂單紀錄。"
+  },
+  "known": [
+    {
+      "en": "Coupang said no payment details, credit card numbers or login credentials were exposed. It said it believed unauthorised access began on 24 June 2025.",
+      "zh-hant": "Coupang 表示沒有付款資料、信用卡號碼或登入憑證外洩。它表示相信未經授權存取由 2025年6月24日開始。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, contact and delivery details, and some orders",
+        "zh-hant": "姓名、聯絡及送貨資料，以及部分訂單"
+      },
+      "detail": {
+        "en": "Coupang listed these.",
+        "zh-hant": "Coupang 列出這些資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Payment, card and login details",
+        "zh-hant": "付款、卡及登入資料"
+      },
+      "detail": {
+        "en": "Coupang said these were not exposed.",
+        "zh-hant": "Coupang 表示這些沒有外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A message that uses your name, booking or order has not proved who sent it.",
+        "zh-hant": "用了你姓名、訂位或訂單的訊息，並未證明發送者是誰。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，用卡上的號碼致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2025-06-24",
+      "text": {
+        "en": "Coupang believes unauthorised access began.",
+        "zh-hant": "Coupang 相信未經授權存取由此開始。"
+      }
+    },
+    {
+      "date": "2025-11-18",
+      "text": {
+        "en": "Coupang became aware of the incident.",
+        "zh-hant": "Coupang 得悉事故。"
+      }
+    },
+    {
+      "date": "2025-11-29",
+      "text": {
+        "en": "Coupang published the larger figure.",
+        "zh-hant": "Coupang 公布較大的數字。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Coupang",
+      "publisherZh": "Coupang",
+      "title": "쿠팡에서 알려드립니다 (Coupang notice, with English text)",
+      "url": "https://news.coupang.com/archives/58849/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

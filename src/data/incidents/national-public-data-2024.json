@@ -1,0 +1,150 @@
+{
+  "slug": "national-public-data-2024",
+  "published": "2024-08-17",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "US",
+  "country": "US",
+  "city": "Coral Springs",
+  "organisation": "National Public Data",
+  "category": "data-breach",
+  "line": {
+    "en": "names, addresses and Social Security numbers",
+    "zh-hant": "姓名、地址及社會安全號碼"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "id-document"
+  ],
+  "keep": [
+    "National Public Data",
+    "USA Today"
+  ],
+  "title": {
+    "en": "National Public Data — names, addresses and Social Security numbers",
+    "zh-hant": "National Public Data — 姓名、地址及社會安全號碼"
+  },
+  "summary": {
+    "en": "On 17 August 2024, USA Today reported that National Public Data, a background check data company, had confirmed a data breach involving Social Security numbers and other personal data. The company's notice said the incident was believed to involve a third-party bad actor trying to hack into data in late December 2023.",
+    "zh-hant": "2024年8月17日，USA Today報道，背景審查資料公司 National Public Data 確認發生涉及社會安全號碼及其他個人資料的資料外洩。公司的通知說，相信事件涉及第三方不法分子在 2023年12月下旬嘗試入侵資料。"
+  },
+  "known": [
+    {
+      "en": "USA Today reported that the company said the breached data included names, email addresses, phone numbers, mailing addresses and Social Security numbers. It reported a figure of 2.9 billion records, attributed to a law firm that filed a class action lawsuit.",
+      "zh-hant": "USA Today報道，公司表示外洩資料包括姓名、電郵地址、電話號碼、郵寄地址及社會安全號碼。報道引述提出集體訴訟的律師事務所，指涉及 2.9 billion 項紀錄。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, contact details and Social Security numbers",
+        "zh-hant": "姓名、聯絡資料及社會安全號碼"
+      },
+      "detail": {
+        "en": "Listed by the company, as reported by USA Today.",
+        "zh-hant": "據USA Today報道，由公司列出。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat identity numbers as long-term risk",
+        "zh-hant": "身份號碼屬長期風險"
+      },
+      "body": {
+        "en": "Identity numbers such as passport, licence or national ID numbers cannot easily be changed. Watch for approaches that use them.",
+        "zh-hant": "護照、駕駛執照或身份證明號碼不容易更改。留意利用這些號碼的接觸。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch financial accounts",
+        "zh-hant": "留意財務帳戶"
+      },
+      "body": {
+        "en": "Check bank and card statements for accounts or payments you do not recognise.",
+        "zh-hant": "檢查銀行及信用卡月結單，看看有沒有不認識的帳戶或交易。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2023-12-01",
+      "text": {
+        "en": "Month in which the company said the attempt began.",
+        "zh-hant": "公司所指嘗試開始的月份。"
+      }
+    },
+    {
+      "date": "2024-08-17",
+      "text": {
+        "en": "USA Today reported the confirmation.",
+        "zh-hant": "USA Today報道有關確認。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "USA Today",
+      "publisherZh": "今日美國",
+      "title": "National Public Data confirms massive data breach included Social Security numbers",
+      "url": "https://www.usatoday.com/story/tech/2024/08/17/social-security-hack-national-public-data-confirms/74843810007/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "PCMag",
+      "publisherZh": "PCMag",
+      "title": "Is Your SSN in the National Public Data Breach? Here's How to Find Out",
+      "url": "https://au.pcmag.com/security/106852/is-your-ssn-in-the-national-public-data-breach-heres-how-to-find-out",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

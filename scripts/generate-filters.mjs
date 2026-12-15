@@ -43,7 +43,7 @@ for (const item of incidents) {
 }
 
 const countryCodes = new Set(['AU', 'HK']);
-for (const item of incidents) countryCodes.add(item.country);
+for (const item of incidents) if (item.country) countryCodes.add(item.country);
 const countries = [...countryCodes].map((code) => ({
   id: `filter-country-${code.toLowerCase()}`,
   code,

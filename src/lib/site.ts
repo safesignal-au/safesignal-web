@@ -41,11 +41,13 @@ export interface Incident {
   risk: 'high' | 'medium';
   /** AU, HK, or the same ISO code as country when the incident is outside those focus regions. */
   region: string;
-  /** ISO 3166-1 alpha-2 country of the organisation or the incident, not of the people affected. */
-  country: string;
+  /** ISO 3166-1 alpha-2 country of the organisation or the incident, not of the people affected. Omitted only on a claim-only entry with no known country; it is then counted under region. */
+  country?: string;
   /** City where the organisation is based, or where the incident happened. Omitted when that is unclear. */
   city?: string;
   organisation: string;
+  /** Chinese organisation name, only when the Traditional Chinese title uses a different form. */
+  organisationZh?: string;
   category: Category;
   line: Bilingual;
   dataTypes: string[];
@@ -63,6 +65,8 @@ export interface Incident {
   changelog: { date: string; text: Bilingual }[];
   /** Approved leak-site claim, shown apart from the confirmed facts. */
   claim?: Bilingual;
+  /** Generic attribution text used instead of source links on claim-only entries. */
+  attribution?: Bilingual;
   sources: Source[];
 }
 
@@ -172,6 +176,24 @@ export function countryName(code: string, lang: Lang): string {
   return lang === 'zh-hant' ? country['zh-hant'] : country.en;
 }
 
+export function organisationName(item: Incident, lang: Lang): string {
+  return lang === 'zh-hant' && item.organisationZh ? item.organisationZh : item.organisation;
+}
+
+/** Place shown on a feed row or incident page: city and country, country, or the region when no country is known. */
+export function placeName(item: Incident, lang: Lang): string {
+  if (!item.country) return item.region === 'World' ? t(lang, 'feed.world') : item.region;
+  const country = countryName(item.country, lang);
+  if (!item.city) return country;
+  return `${cityName(item.city, lang)} · ${country}`;
+}
+
+export function placeAnchor(item: Incident): string {
+  if (item.city) return `filter-city-${citySlug(item.city)}`;
+  if (item.country) return `filter-country-${item.country.toLowerCase()}`;
+  return 'filter-world';
+}
+
 export function cityName(name: string, lang: Lang): string {
   const city = places.cities[name];
   if (!city || lang === 'en') return name;
@@ -200,6 +222,7 @@ export function placeChips(items: Incident[], lang: Lang): { all: PlaceChip; wor
   const countryCounts = new Map<string, number>();
   const cityCounts = new Map<string, number>();
   for (const item of items) {
+    if (!item.country) continue;
     countryCounts.set(item.country, (countryCounts.get(item.country) ?? 0) + 1);
     if (item.city) cityCounts.set(`${item.country}:${item.city}`, (cityCounts.get(`${item.country}:${item.city}`) ?? 0) + 1);
   }

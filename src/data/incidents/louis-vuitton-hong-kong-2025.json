@@ -1,0 +1,149 @@
+{
+  "slug": "louis-vuitton-hong-kong-2025",
+  "published": "2025-07-19",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Louis Vuitton Hong Kong",
+  "organisationZh": "Louis Vuitton 香港",
+  "category": "data-breach",
+  "line": {
+    "en": "customer data of about 419,000 people",
+    "zh-hant": "約 419,000 名顧客的資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "id-document"
+  ],
+  "keep": [
+    "Louis Vuitton",
+    "PCPD"
+  ],
+  "title": {
+    "en": "Louis Vuitton Hong Kong — customer data of about 419,000 people",
+    "zh-hant": "Louis Vuitton 香港 — 約 419,000 名顧客的資料"
+  },
+  "summary": {
+    "en": "On 19 July 2025, the South China Morning Post reported that the privacy watchdog had launched an investigation after Louis Vuitton Hong Kong suffered a data breach. The report said the breach compromised the personal information of about 419,000 customers in Hong Kong, and that names, passport numbers, addresses and shopping history were among the information leaked.",
+    "zh-hant": "2025年7月19日，South China Morning Post報道，Louis Vuitton 香港發生資料外洩後，私隱監管機構展開調查。報道說，事故影響約 419,000 名香港顧客的個人資料，外洩資料包括姓名、護照號碼、地址及購物紀錄。"
+  },
+  "known": [
+    {
+      "en": "The report said the Office of the Privacy Commissioner for Personal Data said Louis Vuitton Hong Kong had notified it of the breach, and that the company said its French head office had first detected suspicious activity on 13 June.",
+      "zh-hant": "報道說，PCPD表示 Louis Vuitton 香港已向它通報事故，而公司說其法國總部在 6月13日首次發現可疑活動。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, passport numbers, addresses and shopping history",
+        "zh-hant": "姓名、護照號碼、地址及購物紀錄"
+      },
+      "detail": {
+        "en": "The report lists these among the information leaked.",
+        "zh-hant": "報道列出這些外洩資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Watch for calls that already know you",
+        "zh-hant": "留意已經知道你資料的來電"
+      },
+      "body": {
+        "en": "Identity document numbers cannot be changed. Treat any unexpected call or message that uses your name or ID details as something to check.",
+        "zh-hant": "身份證明文件號碼不能更改。任何突然收到、用了你姓名或證件資料的來電或訊息，都應先查證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Never confirm extra identity details",
+        "zh-hant": "不要確認額外的身份資料"
+      },
+      "body": {
+        "en": "Do not confirm your identity card number, passport number or bank details to an unexpected caller, even if they already know some of them.",
+        "zh-hant": "即使對方已經知道部分資料，也不要向突然聯絡你的人確認身份證號碼、護照號碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check accounts and report",
+        "zh-hant": "檢查帳戶並舉報"
+      },
+      "body": {
+        "en": "Watch bank and card statements for payments you do not recognise. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "留意銀行及信用卡月結單上有沒有不認識的交易。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2025-06-13",
+      "text": {
+        "en": "The company said suspicious activity was first detected.",
+        "zh-hant": "公司說首次發現可疑活動。"
+      }
+    },
+    {
+      "date": "2025-07-19",
+      "text": {
+        "en": "The South China Morning Post reported the investigation.",
+        "zh-hant": "South China Morning Post報道有關調查。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "South China Morning Post",
+      "publisherZh": "南華早報",
+      "title": "Louis Vuitton Hong Kong faces probe for data breach affecting 419,000 customers",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3318858/louis-vuitton-hong-kong-faces-probe-data-breach-affecting-419000-customers",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "個人資料私隱專員公署",
+      "title": "Response to media enquiry (Chinese)",
+      "url": "https://www.pcpd.org.hk/tc_chi/news_events/media_enquiry/enquiry_20250719.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

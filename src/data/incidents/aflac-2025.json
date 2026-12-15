@@ -1,0 +1,150 @@
+{
+  "slug": "aflac-2025",
+  "published": "2025-06-01",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "US",
+  "country": "US",
+  "city": "Columbus",
+  "organisation": "Aflac",
+  "category": "data-breach",
+  "line": {
+    "en": "personal and health data of about 22.6 million people",
+    "zh-hant": "約 22.6百萬人的個人及健康資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "id-document",
+    "health"
+  ],
+  "keep": [
+    "Aflac",
+    "TechCrunch"
+  ],
+  "title": {
+    "en": "Aflac — personal and health data of about 22.6 million people",
+    "zh-hant": "Aflac — 約 22.6百萬人的個人及健康資料"
+  },
+  "summary": {
+    "en": "TechCrunch reported on 23 December 2025 that Aflac had disclosed a data breach in June 2025, in which hackers stole customers' personal information, including Social Security numbers and health information. It said Aflac confirmed it had begun notifying around 22.65 million people.",
+    "zh-hant": "TechCrunch 在 2025年12月23日報道，Aflac 在 2025年6月披露資料外洩，黑客盜取了客戶的個人資料，包括社會安全號碼及健康資料。報道說，Aflac 確認已開始通知約 22.65百萬人。"
+  },
+  "known": [
+    {
+      "en": "TechCrunch reported that, in a filing, Aflac said the stolen data includes names, dates of birth, addresses, government ID and driver's licence numbers, Social Security numbers, and medical and health insurance information.",
+      "zh-hant": "TechCrunch 報道，Aflac 在一份文件中表示，被盜資料包括姓名、出生日期、地址、政府身份證明及駕駛執照號碼、社會安全號碼，以及醫療及健康保險資料。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Identity, contact and health information",
+        "zh-hant": "身份、聯絡及健康資料"
+      },
+      "detail": {
+        "en": "Reported from Aflac's filing.",
+        "zh-hant": "根據 Aflac 的文件報道。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat identity numbers as long-term risk",
+        "zh-hant": "身份號碼屬長期風險"
+      },
+      "body": {
+        "en": "Identity numbers such as passport, licence or national ID numbers cannot easily be changed. Watch for approaches that use them.",
+        "zh-hant": "護照、駕駛執照或身份證明號碼不容易更改。留意利用這些號碼的接觸。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch financial accounts",
+        "zh-hant": "留意財務帳戶"
+      },
+      "body": {
+        "en": "Check bank and card statements for accounts or payments you do not recognise.",
+        "zh-hant": "檢查銀行及信用卡月結單，看看有沒有不認識的帳戶或交易。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2025-06-01",
+      "text": {
+        "en": "Month in which Aflac disclosed the breach, as reported.",
+        "zh-hant": "據報道，Aflac 披露外洩的月份。"
+      }
+    },
+    {
+      "date": "2025-12-23",
+      "text": {
+        "en": "TechCrunch reported the notification figure.",
+        "zh-hant": "TechCrunch 報道通知人數。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "TechCrunch",
+      "publisherZh": "TechCrunch",
+      "title": "US insurance giant Aflac says hackers stole personal and health data of 22.6 million people",
+      "url": "https://techcrunch.com/2025/12/23/us-insurance-giant-aflac-says-hackers-stole-personal-and-health-data-of-22-6-million-people/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Aflac (US SEC Form 8-K)",
+      "publisherZh": "Aflac（美國證券交易委員會 8-K 表格）",
+      "title": "Form 8-K, Item 8.01: cybersecurity incident identified 12 June 2025",
+      "url": "https://www.sec.gov/Archives/edgar/data/4977/000000497725000128/afl-20250620.htm",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

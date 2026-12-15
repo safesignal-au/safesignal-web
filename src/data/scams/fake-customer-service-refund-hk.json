@@ -1,0 +1,126 @@
+{
+  "order": 10,
+  "slug": "fake-customer-service-refund-hk",
+  "whereCommon": [
+    "HK"
+  ],
+  "scamCategory": "shopping-delivery-refunds",
+  "keep": [
+    "18222"
+  ],
+  "title": {
+    "en": "Fake customer service refund calls",
+    "zh-hant": "假冒客服退款電話"
+  },
+  "summary": {
+    "en": "The Standard reported on 21 November 2026 that Hong Kong police warned of an online shopping scam in which fraudsters impersonate customer service staff, citing victims' real names, purchase histories and delivery addresses, to lure them into bogus refund schemes. Police said the perpetrators appear to be exploiting personal records exposed in recent corporate data breaches.",
+    "zh-hant": "The Standard在 2026年11月21日報道，香港警方警告一種網購騙案：騙徒假冒客服人員，說出受害人的真實姓名、購物紀錄及送貨地址，誘使他們參與虛假退款計劃。警方表示，犯案者似乎利用近期企業資料外洩所披露的個人紀錄。"
+  },
+  "tactics": [
+    "familiarity",
+    "authority",
+    "urgency"
+  ],
+  "exampleFrom": {
+    "en": "Customer service",
+    "zh-hant": "客戶服務"
+  },
+  "exampleBody": {
+    "en": "Hello, this is customer service from an example shop. Your order has a problem and we will arrange a refund. Please open the link we send and enter your card details. Example only.",
+    "zh-hant": "你好，這裡是示例商店的客戶服務。你的訂單出現問題，我們會安排退款。請打開我們發送的連結並輸入你的信用卡資料。"
+  },
+  "flags": [
+    {
+      "title": {
+        "en": "The caller knows your order",
+        "zh-hant": "來電者知道你的訂單"
+      },
+      "body": {
+        "en": "Police said callers cite real names, purchase histories and delivery addresses.",
+        "zh-hant": "警方表示，來電者會說出真實姓名、購物紀錄及送貨地址。"
+      }
+    },
+    {
+      "title": {
+        "en": "A refund that needs your card",
+        "zh-hant": "需要你信用卡資料的退款"
+      },
+      "body": {
+        "en": "A real refund does not need you to enter card details on a link sent by a caller.",
+        "zh-hant": "真正的退款不需要你在來電者發送的連結上輸入信用卡資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "A request for a code",
+        "zh-hant": "索取驗證碼"
+      },
+      "body": {
+        "en": "Police advised never to disclose card security codes or one-time passcodes over the phone or on unverified websites.",
+        "zh-hant": "警方建議，切勿在電話中或未經核實的網站上透露信用卡安全碼或一次性密碼。"
+      }
+    }
+  ],
+  "how": [
+    {
+      "title": {
+        "en": "Leaked data makes the call convincing",
+        "zh-hant": "外洩資料令來電顯得可信"
+      },
+      "body": {
+        "en": "Knowing your order does not prove the caller is from the shop.",
+        "zh-hant": "知道你的訂單，並不證明來電者來自該商店。"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "title": {
+        "en": "Hang up and check",
+        "zh-hant": "掛線並查證"
+      },
+      "body": {
+        "en": "Verify through the shop's official customer service channels.",
+        "zh-hant": "透過商店的官方客戶服務渠道核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not open the link",
+        "zh-hant": "不要打開連結"
+      },
+      "body": {
+        "en": "Do not enter details on a link sent in the call or message.",
+        "zh-hant": "不要在電話或訊息中發送的連結輸入資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report it",
+        "zh-hant": "舉報"
+      },
+      "body": {
+        "en": "If money moved, call your bank. Call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "The Standard",
+      "publisherZh": "英文虎報",
+      "title": "Police warn of fake refund scams using leaked customer purchase data",
+      "url": "https://www.thestandard.com.hk/news/article/349168/Police-warn-of-fake-refund-scams-using-leaked-customer-purchase-data",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Hong Kong Police ADCC",
+      "publisherZh": "香港警務處「防騙視伏器」及反詐騙協調中心",
+      "title": "Scam Situation in Hong Kong",
+      "url": "https://www.adcc.gov.hk/en-hk/statistic.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

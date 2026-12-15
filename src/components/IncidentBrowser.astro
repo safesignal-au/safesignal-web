@@ -5,10 +5,8 @@ import {
   badgeClass,
   categories,
   categoryCount,
-  cityName,
   citySlug,
   countSpans,
-  countryName,
   formatDate,
   formatDayHeading,
   formatMonthName,
@@ -16,7 +14,10 @@ import {
   groupIncidents,
   incidents,
   noCityCount,
+  organisationName,
+  placeAnchor,
   placeChips,
+  placeName,
   t,
   tx,
   type Category,
@@ -64,12 +65,6 @@ const bubbles = map.bubbles as {
   country: { code: string; count: number; x: number; y: number; r: number; hit: number }[];
   hk: { slug?: string; code?: string; country?: string; count: number; x: number; y: number; r: number; hit: number }[];
 };
-
-function locationLabel(country: string, city?: string): string {
-  const countryLabel = countryName(country, lang);
-  if (!city) return countryLabel;
-  return `${cityName(city, lang)} · ${countryLabel}`;
-}
 ---
 
 <div class="browser" id="incident-browser">
@@ -257,9 +252,7 @@ function locationLabel(country: string, city?: string): string {
                             <h5 class="day-head">{formatDayHeading(day.iso, lang)}</h5>
                             {
                               day.items.map((item) => {
-                                const placeHref = item.city
-                                  ? `#filter-city-${citySlug(item.city)}`
-                                  : `#filter-country-${item.country.toLowerCase()}`;
+                                const placeHref = `#${placeAnchor(item)}`;
                                 return (
                                   <article
                                     class:list={['feed-row', 'incident-card', ...item.dataTypes.map((type) => `type-${type}`)]}
@@ -270,7 +263,7 @@ function locationLabel(country: string, city?: string): string {
                                   >
                                     <a class="feed-link" href={`/${lang}/alerts/${item.slug}/`}>
                                       <time datetime={item.published}>{formatShortDate(item.published, lang)}</time>
-                                      <span class="feed-org">{item.organisation}</span>
+                                      <span class="feed-org">{organisationName(item, lang)}</span>
                                       <span class="feed-line">{tx(item.line, lang)}</span>
                                       <svg class="chevron" viewBox="0 0 12 20" aria-hidden="true">
                                         <path d="M2 2 L10 10 L2 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
@@ -281,7 +274,7 @@ function locationLabel(country: string, city?: string): string {
                                     <label class="chip" for={`cat-${item.category as Category}`}>
                                       {t(lang, `category.${item.category}`)}
                                     </label>
-                                    <a class="chip" href={placeHref}>{locationLabel(item.country, item.city)}</a>
+                                    <a class="chip" href={placeHref}>{placeName(item, lang)}</a>
                                   </article>
                                 );
                               })

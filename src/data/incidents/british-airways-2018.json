@@ -1,0 +1,146 @@
+{
+  "slug": "british-airways-2018",
+  "published": "2018-09-06",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "GB",
+  "country": "GB",
+  "city": "London",
+  "organisation": "British Airways",
+  "category": "data-breach",
+  "line": {
+    "en": "customer personal and financial details",
+    "zh-hant": "顧客個人及財務資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "financial-statement"
+  ],
+  "keep": [
+    "British Airways",
+    "ICO",
+    "GDPR"
+  ],
+  "title": {
+    "en": "British Airways — customer personal and financial details",
+    "zh-hant": "British Airways — 顧客個人及財務資料"
+  },
+  "summary": {
+    "en": "On 19 October 2020, the UK Information Commissioner's Office said it had fined British Airways £20m for failing to protect the personal and financial details of more than 400,000 of its customers. It said the airline was the subject of a cyber-attack during 2018, which it did not detect for more than two months.",
+    "zh-hant": "2020年10月19日，ICO表示，因British Airways未能保護超過 400,000 名顧客的個人及財務資料，向其罰款 £20百萬。它表示，該航空公司在 2018年遭受網絡攻擊，超過兩個月都沒有發現。"
+  },
+  "known": [
+    {
+      "en": "The ICO said the breach happened in June 2018, and that it investigated on behalf of all EU authorities as lead supervisory authority under the GDPR.",
+      "zh-hant": "ICO表示，外洩發生在 2018年6月，而它根據GDPR作為主導監管機構，代表所有歐盟機關進行調查。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The ICO release read for this page does not list the data fields.",
+      "zh-hant": "本頁所讀的ICO新聞稿沒有列出資料欄位。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Personal and financial details",
+        "zh-hant": "個人及財務資料"
+      },
+      "detail": {
+        "en": "The ICO referred to personal and financial details of customers.",
+        "zh-hant": "ICO提及顧客的個人及財務資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A message that uses your name, booking or order has not proved who sent it.",
+        "zh-hant": "用了你姓名、訂位或訂單的訊息，並未證明發送者是誰。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，用卡上的號碼致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2018-06-01",
+      "text": {
+        "en": "Month in which the ICO said the breach happened.",
+        "zh-hant": "ICO所指外洩發生的月份。"
+      }
+    },
+    {
+      "date": "2020-10-19",
+      "text": {
+        "en": "The ICO announced the fine.",
+        "zh-hant": "ICO公布罰款。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "ICO (via Wired-Gov)",
+      "publisherZh": "英國資訊專員辦公室（經 Wired-Gov）",
+      "title": "ICO fines British Airways £20m for data breach affecting more than 400,000 customers",
+      "url": "https://www.wired-gov.net/wg/news.nsf/articles/ICO+fines+British+Airways+20m+for+data+breach+affecting+more+than+400000+customers+19102020122500",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

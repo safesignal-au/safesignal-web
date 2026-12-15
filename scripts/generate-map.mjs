@@ -38,6 +38,14 @@ const FOCUS_ID = {
   '704': 'VN',
 };
 
+// ISO 3166-1 alpha-2 to numeric, for matching world-atlas 1:50m country ids.
+const ISO_NUMERIC = {
+  AU: '036', NZ: '554', GB: '826', US: '840', CA: '124', SG: '702', JP: '392', KR: '410',
+  TW: '158', CN: '156', HK: '344', MO: '446', IN: '356', ID: '360', MY: '458', PH: '608',
+  TH: '764', VN: '704', DE: '276', FR: '250', NL: '528', IE: '372', IT: '380', ES: '724',
+  SE: '752', NO: '578', DK: '208', FI: '246', CH: '756', BE: '056', AT: '040', PL: '616',
+  PT: '620', GR: '300', CZ: '203', ZA: '710', AE: '784', BR: '076', MX: '484', AR: '032',
+};
 const atlas = require('world-atlas/countries-50m.json');
 const countries50 = feature(atlas, atlas.objects.countries);
 const focus = JSON.parse(gunzipSync(readFileSync(join(root, 'src/data/ne-10m-focus.json.gz'))));
@@ -398,7 +406,13 @@ separate(cityBubbles.filter((item) => item.country === 'HK'));
 
 const countryBubbles = [];
 for (const [code, count] of countryCounts) {
-  const shape = code === 'AU' ? australia.geometry : code === 'HK' ? hongKong.geometry : null;
+  const numeric = ISO_NUMERIC[code];
+  const shape =
+    code === 'AU'
+      ? australia.geometry
+      : code === 'HK'
+        ? hongKong.geometry
+        : detailed.get(code)?.geometry ?? countries50.features.find((item) => String(item.id) === numeric)?.geometry ?? null;
   if (!shape) throw new Error(`No map shape for country ${code}.`);
   const [x, y] = path.centroid({ type: 'Feature', geometry: shape });
   countryBubbles.push({ code, count, x: round(x), y: round(y), ...bubbleMetrics(count, worldFont) });

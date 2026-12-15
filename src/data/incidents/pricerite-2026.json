@@ -1,0 +1,169 @@
+{
+  "slug": "pricerite-2026",
+  "published": "2026-12-12",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Pricerite",
+  "category": "data-breach",
+  "line": {
+    "en": "member data of about 1,339,650 members",
+    "zh-hant": "約 1,339,650 名會員的資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "Pricerite",
+    "Pricerite Home",
+    "RTHK",
+    "PCPD"
+  ],
+  "title": {
+    "en": "Pricerite — member data of about 1,339,650 members",
+    "zh-hant": "Pricerite — 約 1,339,650 名會員的資料"
+  },
+  "summary": {
+    "en": "On 12 December 2026, RTHK reported that the Office of the Privacy Commissioner for Personal Data had received a data breach notification from Pricerite Group on 18 November. The company said it had discovered on 9 November a suspected hacking incident in which member-account data had been changed without authorisation.",
+    "zh-hant": "2026年12月12日，RTHK報道，PCPD在 11月18日接獲Pricerite Group的資料外洩通報。公司表示在 11月9日發現懷疑黑客入侵事件，會員帳戶資料被未經授權更改。"
+  },
+  "known": [
+    {
+      "en": "The PCPD said the names, email addresses and membership numbers of about 1,339,650 members may have been affected, and that another 18 members may also have had phone numbers and addresses exposed. The privacy office also received a separate notification from Pricerite Home on 9 November, where the number affected has not been determined.",
+      "zh-hant": "PCPD表示，約 1,339,650 名會員的姓名、電郵地址及會員編號可能受影響，另有 18 名會員的電話號碼及地址亦可能外洩。公署亦在 11月9日接獲Pricerite Home的另一宗通報，受影響人數尚未確定。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, email addresses and membership numbers",
+        "zh-hant": "姓名、電郵地址及會員編號"
+      },
+      "detail": {
+        "en": "The PCPD listed these for about 1,339,650 members.",
+        "zh-hant": "PCPD就約 1,339,650 名會員列出這些資料。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Phone numbers and addresses",
+        "zh-hant": "電話號碼及地址"
+      },
+      "detail": {
+        "en": "The PCPD said another 18 members may have had these exposed.",
+        "zh-hant": "PCPD表示另有 18 名會員的這些資料可能外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, order or booking has not proved who they are. Hong Kong Police warn that scammers use leaked purchase details to sound convincing.",
+        "zh-hant": "知道你姓名、訂單或預訂的來電者，並未證明自己是誰。香港警方提醒，騙徒會利用外洩的購物資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-09",
+      "text": {
+        "en": "Pricerite Group discovered the suspected hacking.",
+        "zh-hant": "Pricerite Group發現懷疑入侵。"
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "text": {
+        "en": "The PCPD received the notification.",
+        "zh-hant": "PCPD接獲通報。"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "text": {
+        "en": "RTHK reported the PCPD figures.",
+        "zh-hant": "RTHK報道PCPD的數字。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "Pricerite and AXA hit in latest data-breach attacks",
+      "url": "https://newsprd.rthk.hk/rthk/en/component/k2/1881283-20261212.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "South China Morning Post",
+      "publisherZh": "南華早報",
+      "title": "Hong Kong retailer Pricerite hit by data breach affecting 1.3 million members",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377831/hong-kong-retailer-pricerite-hit-data-breach-affecting-13-million-members",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

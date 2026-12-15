@@ -1,0 +1,162 @@
+{
+  "slug": "construction-industry-council-2026",
+  "published": "2026-11-28",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Construction Industry Council app",
+  "organisationZh": "Construction Industry Council應用程式",
+  "category": "data-breach",
+  "line": {
+    "en": "data of about 500,000 registered workers",
+    "zh-hant": "約 500,000名註冊工人的資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "dob",
+    "id-document"
+  ],
+  "keep": [
+    "Construction Industry Council",
+    "PCPD"
+  ],
+  "title": {
+    "en": "Construction Industry Council app — data of about 500,000 registered workers",
+    "zh-hant": "Construction Industry Council應用程式 — 約 500,000名註冊工人的資料"
+  },
+  "summary": {
+    "en": "On 28 November 2026, the Construction Industry Council announced that it had detected suspicious activity on the server of its CIC app on 27 November, and found unauthorised access to personal data. Its preliminary investigation said the incident may involve the data of about 500,000 registered workers, including names, dates of birth, gender, phone numbers and identity document numbers, but no financial data.",
+    "zh-hant": "2026年11月28日，Construction Industry Council公布，在 11月27日偵測到其「Construction Industry Council應用程式」伺服器出現可疑活動，並發現有未經授權人士存取個人資料。初步調查顯示，事件可能涉及約 500,000名註冊工人的資料，包括姓名、出生日期、性別、電話號碼及身份證明文件號碼，但不涉及財務資料。"
+  },
+  "known": [
+    {
+      "en": "The council said it had suspended the app, reported the case to police, and notified the PCPD and the Digital Policy Office. It said other council systems and the site access card system were not affected.",
+      "zh-hant": "議會表示已暫停該應用程式、向警方報案，並通報PCPD及數字政策辦公室。它說議會其他系統及工地拍卡系統沒有受影響。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Worker identity and contact details",
+        "zh-hant": "工人身份及聯絡資料"
+      },
+      "detail": {
+        "en": "The council listed names, dates of birth, gender, phone numbers and identity document numbers.",
+        "zh-hant": "議會列出姓名、出生日期、性別、電話號碼及身份證明文件號碼。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Financial data",
+        "zh-hant": "財務資料"
+      },
+      "detail": {
+        "en": "The council said no financial data was involved.",
+        "zh-hant": "議會表示不涉及財務資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Watch for calls that already know you",
+        "zh-hant": "留意已經知道你資料的來電"
+      },
+      "body": {
+        "en": "Identity document numbers cannot be changed. Treat any unexpected call or message that uses your name or ID details as something to check.",
+        "zh-hant": "身份證明文件號碼不能更改。任何突然收到、用了你姓名或證件資料的來電或訊息，都應先查證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Never confirm extra identity details",
+        "zh-hant": "不要確認額外的身份資料"
+      },
+      "body": {
+        "en": "Do not confirm your identity card number, passport number or bank details to an unexpected caller, even if they already know some of them.",
+        "zh-hant": "即使對方已經知道部分資料，也不要向突然聯絡你的人確認身份證號碼、護照號碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check accounts and report",
+        "zh-hant": "檢查帳戶並舉報"
+      },
+      "body": {
+        "en": "Watch bank and card statements for payments you do not recognise. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "留意銀行及信用卡月結單上有沒有不認識的交易。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-27",
+      "text": {
+        "en": "The council detected suspicious activity.",
+        "zh-hant": "議會偵測到可疑活動。"
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "text": {
+        "en": "The council announced the incident.",
+        "zh-hant": "議會公布事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "YSK Limited (summary quoting the council's official notice)",
+      "publisherZh": "YSK Limited（轉述議會官方通告的摘要）",
+      "title": "建造業議會／官方：公布資訊保安事件",
+      "url": "https://ysk.hk/news/2206/%E5%BB%BA%E9%80%A0%E6%A5%AD%E8%AD%B0%E6%9C%83%E5%AE%98%E6%96%B9%E5%85%AC%E5%B8%83%E8%B3%87%E8%A8%8A%E4%BF%9D%E5%AE%89%E4%BA%8B%E4%BB%B6%E7%B4%84%E4%BA%94%E5%8D%81%E8%90%AC%E5%90%8D%E8%A8%BB%E5%86%8A%E5%B7%A5%E4%BA%BA%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E6%88%96%E5%8F%97%E5%BD%B1%E9%9F%BF%EF%BC%8C%E5%8C%85%E6%8B%AC%E5%A7%93%E5%90%8D%E3%80%81%E9%9B%BB%E8%A9%B1%E5%8F%8A%E8%BA%AB%E4%BB%BD%E8%AD%89%E6%98%8E%E6%96%87%E4%BB%B6%E8%99%9F%E7%A2%BC%EF%BC%9B%E5%B7%B2%E6%9A%AB%E5%81%9C%E6%87%89%E7%94%A8%E7%A8%8B%E5%BC%8F%E4%B8%A6%E5%A0%B1%E8%AD%A6%E5%8F%8A%E9%80%9A%E5%A0%B1%E7%A7%81%E9%9A%B1%E5%B0%88%E5%93%A1%E5%85%AC%E7%BD%B2",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "App breach may expose 500,000 construction workers",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1879607-20261128.htm",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

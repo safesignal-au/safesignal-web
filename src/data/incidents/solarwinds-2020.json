@@ -1,0 +1,133 @@
+{
+  "slug": "solarwinds-2020",
+  "published": "2020-12-13",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "US",
+  "country": "US",
+  "city": "Austin",
+  "organisation": "SolarWinds Orion",
+  "category": "network-intrusion",
+  "line": {
+    "en": "supply chain compromise",
+    "zh-hant": "供應鏈入侵"
+  },
+  "dataTypes": [
+    "email"
+  ],
+  "keep": [
+    "SolarWinds",
+    "Orion",
+    "CISA"
+  ],
+  "title": {
+    "en": "SolarWinds Orion — supply chain compromise",
+    "zh-hant": "SolarWinds Orion — 供應鏈入侵"
+  },
+  "summary": {
+    "en": "On 13 December 2020, the US Cybersecurity and Infrastructure Security Agency issued an emergency directive in response to a known compromise involving SolarWinds Orion network management products. It called on federal civilian agencies to review their networks for indicators of compromise and disconnect or power down SolarWinds Orion products immediately.",
+    "zh-hant": "2020年12月13日，美國網絡安全及基礎設施安全局就已知涉及 SolarWinds Orion 網絡管理產品的入侵發出緊急指令。它要求聯邦民事機構檢查其網絡有否入侵跡象，並立即中斷或關閉 SolarWinds Orion 產品。"
+  },
+  "known": [
+    {
+      "en": "The directive concerned organisations that used the software. It did not describe personal data of consumers being exposed.",
+      "zh-hant": "該指令涉及使用該軟件的機構，沒有描述消費者個人資料外洩。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Consumer personal data",
+        "zh-hant": "消費者個人資料"
+      },
+      "detail": {
+        "en": "The CISA notice read for this page does not describe consumer personal data.",
+        "zh-hant": "本頁所讀的 CISA 通知沒有描述消費者個人資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use official updates only",
+        "zh-hant": "只看官方更新"
+      },
+      "body": {
+        "en": "Follow updates from the organisation's own website or official channels, not from forwarded messages.",
+        "zh-hant": "跟進機構自己網站或官方渠道的更新，不要相信轉發的訊息。"
+      }
+    },
+    {
+      "title": {
+        "en": "Beware of fake support offers",
+        "zh-hant": "提防假冒支援"
+      },
+      "body": {
+        "en": "After an outage, scammers may offer \"support\" or refunds. Do not install software or give access because of an unexpected message.",
+        "zh-hant": "服務中斷後，騙徒可能提供「支援」或退款。不要因為突然收到的訊息而安裝軟件或讓人遙距存取。"
+      }
+    },
+    {
+      "title": {
+        "en": "Keep a backup way to reach services",
+        "zh-hant": "準備後備方法聯絡服務"
+      },
+      "body": {
+        "en": "Keep phone numbers and key documents you may need if an online service is unavailable.",
+        "zh-hant": "保留電話號碼及重要文件，以備網上服務無法使用時需要。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2020-12-13",
+      "text": {
+        "en": "CISA issued Emergency Directive 21-01.",
+        "zh-hant": "CISA 發出緊急指令 21-01。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "CISA",
+      "publisherZh": "美國網絡安全及基礎設施安全局",
+      "title": "CISA Issues Emergency Directive to Mitigate the Compromise of SolarWinds Orion Network Management Products",
+      "url": "https://www.cisa.gov/news-events/news/cisa-issues-emergency-directive-mitigate-compromise-solarwinds-orion-network-management-products",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

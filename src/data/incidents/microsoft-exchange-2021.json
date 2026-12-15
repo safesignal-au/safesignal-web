@@ -1,0 +1,140 @@
+{
+  "slug": "microsoft-exchange-2021",
+  "published": "2021-03-02",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "US",
+  "country": "US",
+  "city": "Redmond",
+  "organisation": "Microsoft Exchange Server",
+  "category": "network-intrusion",
+  "line": {
+    "en": "widespread exploitation of email servers",
+    "zh-hant": "電郵伺服器遭廣泛利用"
+  },
+  "dataTypes": [
+    "email"
+  ],
+  "keep": [
+    "Microsoft",
+    "Exchange Server",
+    "Exchange Online",
+    "Microsoft 365",
+    "CISA"
+  ],
+  "title": {
+    "en": "Microsoft Exchange Server — widespread exploitation of email servers",
+    "zh-hant": "Microsoft Exchange Server — 電郵伺服器遭廣泛利用"
+  },
+  "summary": {
+    "en": "CISA reported active exploitation of vulnerabilities in on-premises Microsoft Exchange Server products. It said successful exploitation allows an unauthenticated attacker to execute code on vulnerable servers and gain access to files and mailboxes on the server.",
+    "zh-hant": "CISA 報告，本地部署的 Microsoft Exchange Server 產品的漏洞正被積極利用。它表示，成功利用漏洞可讓未經認證的攻擊者在有漏洞的伺服器上執行程式碼，並取得伺服器上的檔案及郵箱。"
+  },
+  "known": [
+    {
+      "en": "CISA said the vulnerabilities impact on-premises Exchange Servers and are not known to impact Exchange Online or Microsoft 365 cloud email services. Microsoft released out-of-band patches.",
+      "zh-hant": "CISA 表示，漏洞影響本地部署的 Exchange Server，據知不影響 Exchange Online 或 Microsoft 365 雲端電郵服務。Microsoft 發布了非預定的修補程式。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The alert does not give a count of affected organisations or people.",
+      "zh-hant": "警示沒有提供受影響機構或人數。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Email server files and mailboxes",
+        "zh-hant": "電郵伺服器檔案及郵箱"
+      },
+      "detail": {
+        "en": "Organisations running unpatched on-premises servers were at risk.",
+        "zh-hant": "運行未修補本地伺服器的機構面臨風險。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Change the password from the real site",
+        "zh-hant": "在真正的網站更改密碼"
+      },
+      "body": {
+        "en": "If a password was involved, change it by typing the service's address yourself. Change it anywhere else you reused it.",
+        "zh-hant": "如果涉及密碼，請自行輸入服務的網址更改密碼。其他用了相同密碼的地方也要更改。"
+      }
+    },
+    {
+      "title": {
+        "en": "Turn on two-step verification",
+        "zh-hant": "開啟兩步驗證"
+      },
+      "body": {
+        "en": "Turn on two-step verification, also called multi-factor authentication, where the service offers it.",
+        "zh-hant": "如服務提供兩步驗證（又稱多重認證），請開啟。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ignore unexpected login messages",
+        "zh-hant": "不理會突然收到的登入訊息"
+      },
+      "body": {
+        "en": "Do not use links in unexpected emails or texts about your account. Open the service yourself.",
+        "zh-hant": "不要使用突然收到、關於你帳戶的電郵或短訊裡的連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2021-03-02",
+      "text": {
+        "en": "Microsoft released out-of-band patches and CISA issued its alert.",
+        "zh-hant": "Microsoft 發布非預定修補程式，CISA 發出警示。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "CISA",
+      "publisherZh": "美國網絡安全及基礎設施安全局",
+      "title": "Mitigate Microsoft Exchange Server Vulnerabilities",
+      "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa21-062a",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

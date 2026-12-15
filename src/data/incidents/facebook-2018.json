@@ -1,0 +1,139 @@
+{
+  "slug": "facebook-2018",
+  "published": "2018-09-28",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "US",
+  "country": "US",
+  "city": "Menlo Park",
+  "organisation": "Facebook",
+  "category": "network-intrusion",
+  "line": {
+    "en": "access tokens for almost 50 million accounts",
+    "zh-hant": "接近 50百萬個帳戶的存取權杖"
+  },
+  "dataTypes": [
+    "email"
+  ],
+  "keep": [
+    "Facebook",
+    "View As"
+  ],
+  "title": {
+    "en": "Facebook — access tokens for almost 50 million accounts",
+    "zh-hant": "Facebook — 接近 50百萬個帳戶的存取權杖"
+  },
+  "summary": {
+    "en": "On 28 September 2018, Facebook said a security issue affected almost 50 million accounts. It said attackers exploited a vulnerability in its code that affected the \"View As\" feature, allowing them to steal Facebook access tokens that could be used to take over accounts.",
+    "zh-hant": "2018年9月28日，Facebook 表示一項保安問題影響接近 50百萬個帳戶。它表示，攻擊者利用其程式碼中影響「View As」功能的漏洞，盜取 Facebook 存取權杖，可用來接管帳戶。"
+  },
+  "known": [
+    {
+      "en": "Facebook said it reset the access tokens of the almost 50 million affected accounts, and as a precaution also reset tokens for another 40 million accounts. It said around 90 million people would have to log back in.",
+      "zh-hant": "Facebook 表示已重設接近 50百萬個受影響帳戶的存取權杖，並預防性地重設另外 40百萬個帳戶的權杖。它表示約 90百萬人需要重新登入。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Account access tokens",
+        "zh-hant": "帳戶存取權杖"
+      },
+      "detail": {
+        "en": "Tokens could be used to take over accounts.",
+        "zh-hant": "權杖可用來接管帳戶。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Change the password from the real site",
+        "zh-hant": "在真正的網站更改密碼"
+      },
+      "body": {
+        "en": "If a password was involved, change it by typing the service's address yourself. Change it anywhere else you reused it.",
+        "zh-hant": "如果涉及密碼，請自行輸入服務的網址更改密碼。其他用了相同密碼的地方也要更改。"
+      }
+    },
+    {
+      "title": {
+        "en": "Turn on two-step verification",
+        "zh-hant": "開啟兩步驗證"
+      },
+      "body": {
+        "en": "Turn on two-step verification, also called multi-factor authentication, where the service offers it.",
+        "zh-hant": "如服務提供兩步驗證（又稱多重認證），請開啟。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ignore unexpected login messages",
+        "zh-hant": "不理會突然收到的登入訊息"
+      },
+      "body": {
+        "en": "Do not use links in unexpected emails or texts about your account. Open the service yourself.",
+        "zh-hant": "不要使用突然收到、關於你帳戶的電郵或短訊裡的連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2018-09-25",
+      "text": {
+        "en": "Facebook discovered the security issue.",
+        "zh-hant": "Facebook 發現保安問題。"
+      }
+    },
+    {
+      "date": "2018-09-28",
+      "text": {
+        "en": "Facebook published its security update.",
+        "zh-hant": "Facebook 發表保安更新。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Meta (Facebook Newsroom)",
+      "publisherZh": "Meta（Facebook 新聞室）",
+      "title": "Security Update",
+      "url": "https://about.fb.com/news/2018/09/security-update/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

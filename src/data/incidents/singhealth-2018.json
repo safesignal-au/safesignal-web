@@ -1,0 +1,167 @@
+{
+  "slug": "singhealth-2018",
+  "published": "2018-07-20",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "SG",
+  "country": "SG",
+  "city": "Singapore",
+  "organisation": "SingHealth",
+  "category": "network-intrusion",
+  "line": {
+    "en": "patient particulars of about 1.5 million patients",
+    "zh-hant": "約 1.5百萬名病人的個人資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "id-document",
+    "health"
+  ],
+  "keep": [
+    "SingHealth"
+  ],
+  "title": {
+    "en": "SingHealth — patient particulars of about 1.5 million patients",
+    "zh-hant": "SingHealth — 約 1.5百萬名病人的個人資料"
+  },
+  "summary": {
+    "en": "On 20 July 2018, Singapore's Ministry of Health and Ministry of Communications and Information announced that SingHealth's database of patient personal particulars and outpatient dispensed medicines had been the target of a major cyberattack. About 1.5 million patients had their non-medical personal particulars illegally accessed and copied, including name, NRIC number, address, gender, race and date of birth.",
+    "zh-hant": "2018年7月20日，新加坡衛生部及通訊及新聞部宣布，SingHealth載有病人個人資料及門診配藥資料的數據庫成為重大網絡攻擊的目標。約 1.5百萬名病人的非醫療個人資料被非法存取及複製，包括姓名、身份證號碼、地址、性別、種族及出生日期。"
+  },
+  "known": [
+    {
+      "en": "The ministries said information on outpatient dispensed medicines of about 160,000 of these patients was also taken. They said no other patient records, such as diagnosis, test results or doctors' notes, were breached.",
+      "zh-hant": "兩個部門表示，其中約 160,000 名病人的門診配藥資料亦被取走。它們表示，其他病人紀錄如診斷、化驗結果或醫生筆記沒有外洩。"
+    },
+    {
+      "en": "The ministries said the attackers specifically and repeatedly targeted Prime Minister Lee Hsien Loong's personal particulars and outpatient medicine information.",
+      "zh-hant": "兩個部門表示，攻擊者特別及多次針對李顯龍總理的個人資料及門診藥物資料。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, NRIC numbers, addresses and dates of birth",
+        "zh-hant": "姓名、身份證號碼、地址及出生日期"
+      },
+      "detail": {
+        "en": "The ministries listed these non-medical particulars.",
+        "zh-hant": "兩個部門列出這些非醫療個人資料。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Outpatient dispensed medicines",
+        "zh-hant": "門診配藥資料"
+      },
+      "detail": {
+        "en": "Taken for about 160,000 patients.",
+        "zh-hant": "約 160,000 名病人的這類資料被取走。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Diagnoses, test results and doctors' notes",
+        "zh-hant": "診斷、化驗結果及醫生筆記"
+      },
+      "detail": {
+        "en": "The ministries said these were not breached.",
+        "zh-hant": "兩個部門表示這些沒有外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat identity numbers as long-term risk",
+        "zh-hant": "身份號碼屬長期風險"
+      },
+      "body": {
+        "en": "Identity numbers such as passport, licence or national ID numbers cannot easily be changed. Watch for approaches that use them.",
+        "zh-hant": "護照、駕駛執照或身份證明號碼不容易更改。留意利用這些號碼的接觸。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch financial accounts",
+        "zh-hant": "留意財務帳戶"
+      },
+      "body": {
+        "en": "Check bank and card statements for accounts or payments you do not recognise.",
+        "zh-hant": "檢查銀行及信用卡月結單，看看有沒有不認識的帳戶或交易。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2018-07-04",
+      "text": {
+        "en": "Database administrators detected unusual activity.",
+        "zh-hant": "數據庫管理員發現異常活動。"
+      }
+    },
+    {
+      "date": "2018-07-20",
+      "text": {
+        "en": "The ministries announced the cyberattack.",
+        "zh-hant": "兩個部門公布網絡攻擊。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Ministry of Health, Singapore",
+      "publisherZh": "新加坡衛生部",
+      "title": "SingHealth's IT System Target of Cyberattack",
+      "url": "https://www.moh.gov.sg/newsroom/singhealth's-it-system-target-of-cyberattack/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

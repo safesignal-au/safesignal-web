@@ -1,0 +1,167 @@
+{
+  "slug": "transunion-hong-kong-2018",
+  "published": "2018-11-28",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "TransUnion Hong Kong",
+  "organisationZh": "TransUnion香港",
+  "category": "data-breach",
+  "line": {
+    "en": "credit reports accessed online",
+    "zh-hant": "信貸報告在網上被取得"
+  },
+  "dataTypes": [
+    "financial-statement",
+    "id-document",
+    "name-address"
+  ],
+  "keep": [
+    "TransUnion",
+    "Ming Pao",
+    "PCPD"
+  ],
+  "title": {
+    "en": "TransUnion Hong Kong — credit reports accessed online",
+    "zh-hant": "TransUnion香港 — 信貸報告在網上被取得"
+  },
+  "summary": {
+    "en": "In November 2018, TransUnion, the credit reporting agency used by banks in Hong Kong, suspended its online services after the newspaper Ming Pao reported that it had obtained credit reports of public figures through simple online authentication procedures. The South China Morning Post reported that TransUnion handles the data of 5.4 million consumers in Hong Kong, and that police were investigating the company's complaint about unauthorised access.",
+    "zh-hant": "2018年11月，供香港銀行使用的信貸資料機構TransUnion暫停網上服務，此前Ming Pao報道，該報透過簡單的網上認證程序取得了公眾人物的信貸報告。South China Morning Post報道，TransUnion處理 5.4百萬名香港消費者的資料，而警方正調查該公司就未經授權存取提出的投訴。"
+  },
+  "known": [
+    {
+      "en": "The Privacy Commissioner for Personal Data later published an investigation report on the incident, according to its media statement of 9 December 2019.",
+      "zh-hant": "根據PCPD 2019年12月9日的傳媒聲明，公署其後就這宗事故發表了調查報告。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The reports read for this page do not say how many credit reports were accessed without authorisation.",
+      "zh-hant": "本頁所讀的報道沒有說有多少份信貸報告被未經授權取得。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Credit report information",
+        "zh-hant": "信貸報告資料"
+      },
+      "detail": {
+        "en": "The newspaper reported obtaining credit reports through the online service.",
+        "zh-hant": "該報報道透過網上服務取得信貸報告。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Watch for calls that already know you",
+        "zh-hant": "留意已經知道你資料的來電"
+      },
+      "body": {
+        "en": "Identity document numbers cannot be changed. Treat any unexpected call or message that uses your name or ID details as something to check.",
+        "zh-hant": "身份證明文件號碼不能更改。任何突然收到、用了你姓名或證件資料的來電或訊息，都應先查證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Never confirm extra identity details",
+        "zh-hant": "不要確認額外的身份資料"
+      },
+      "body": {
+        "en": "Do not confirm your identity card number, passport number or bank details to an unexpected caller, even if they already know some of them.",
+        "zh-hant": "即使對方已經知道部分資料，也不要向突然聯絡你的人確認身份證號碼、護照號碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check accounts and report",
+        "zh-hant": "檢查帳戶並舉報"
+      },
+      "body": {
+        "en": "Watch bank and card statements for payments you do not recognise. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "留意銀行及信用卡月結單上有沒有不認識的交易。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": {
+        "en": "Note on sources",
+        "zh-hant": "來源說明"
+      },
+      "value": {
+        "en": "The PCPD website blocks automated checks. The PCPD link is listed from search results and should be opened by a person before publishing.",
+        "zh-hant": "PCPD網站阻止自動檢查。該連結來自搜尋結果，刊登前應由人手打開確認。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2018-11-28",
+      "text": {
+        "en": "TransUnion reported the matter to police after the newspaper report.",
+        "zh-hant": "TransUnion在報章報道後向警方報案。"
+      }
+    },
+    {
+      "date": "2019-12-09",
+      "text": {
+        "en": "The PCPD published its findings.",
+        "zh-hant": "PCPD發表調查結果。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "South China Morning Post",
+      "publisherZh": "南華早報",
+      "title": "Credit reporting agency TransUnion forced to suspend online services over personal data security flaw",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/2175654/credit-agency-transunion-suspends-online-services",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "個人資料私隱專員公署",
+      "title": "Media statement — TransUnion data breach incident",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20191209.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

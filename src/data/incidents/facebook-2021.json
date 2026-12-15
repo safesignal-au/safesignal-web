@@ -1,0 +1,150 @@
+{
+  "slug": "facebook-2021",
+  "published": "2021-04-03",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "US",
+  "country": "US",
+  "city": "Menlo Park",
+  "organisation": "Facebook",
+  "category": "data-breach",
+  "line": {
+    "en": "phone numbers and profile details of about 533 million users",
+    "zh-hant": "約 533百萬名用戶的電話號碼及個人檔案資料"
+  },
+  "dataTypes": [
+    "phone",
+    "name-address",
+    "email",
+    "dob"
+  ],
+  "keep": [
+    "Facebook",
+    "BleepingComputer"
+  ],
+  "title": {
+    "en": "Facebook — phone numbers and profile details of about 533 million users",
+    "zh-hant": "Facebook — 約 533百萬名用戶的電話號碼及個人檔案資料"
+  },
+  "summary": {
+    "en": "On 3 April 2021, BleepingComputer reported that mobile phone numbers and other personal information for approximately 533 million Facebook users worldwide had been posted on a hacking forum. It said the data included mobile numbers, Facebook IDs, names, gender, location and, for some, dates of birth and email addresses.",
+    "zh-hant": "2021年4月3日，BleepingComputer 報道，全球約 533百萬名 Facebook 用戶的手機號碼及其他個人資料被張貼在黑客論壇。報道說，資料包括手機號碼、Facebook ID、姓名、性別、所在地，部分還有出生日期及電郵地址。"
+  },
+  "known": [
+    {
+      "en": "BleepingComputer reported that Facebook told it the data was the same data harvested in 2019, and quoted a Facebook spokesperson saying the issue was found and fixed in August 2019. BleepingComputer's country breakdown listed Hong Kong among the locations, with 2,937,841 users.",
+      "zh-hant": "BleepingComputer 報道，Facebook 告訴它這些資料與 2019年被收集的資料相同，並引述 Facebook 發言人說該問題在 2019年8月被發現及修補。BleepingComputer 的地區分項把香港列為其中一個地方，有 2,937,841 名用戶。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Phone numbers, names and profile details",
+        "zh-hant": "電話號碼、姓名及個人檔案資料"
+      },
+      "detail": {
+        "en": "Reported from samples of the posted data.",
+        "zh-hant": "根據被張貼資料的樣本報道。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A message that uses your name, booking or order has not proved who sent it.",
+        "zh-hant": "用了你姓名、訂位或訂單的訊息，並未證明發送者是誰。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，用卡上的號碼致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2019-08-01",
+      "text": {
+        "en": "Month in which Facebook said the issue was found and fixed.",
+        "zh-hant": "Facebook 所指發現及修補問題的月份。"
+      }
+    },
+    {
+      "date": "2021-04-03",
+      "text": {
+        "en": "BleepingComputer reported the data had been posted for free.",
+        "zh-hant": "BleepingComputer 報道資料被免費張貼。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "BleepingComputer",
+      "publisherZh": "BleepingComputer",
+      "title": "533 million Facebook users' phone numbers leaked on hacker forum",
+      "url": "https://www.bleepingcomputer.com/news/security/533-million-facebook-users-phone-numbers-leaked-on-hacker-forum/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "PCMag",
+      "publisherZh": "PCMag",
+      "title": "How to Find Out If Your Phone Number Is in the Facebook Data Leak",
+      "url": "https://au.pcmag.com/social-media/86473/why-is-facebook-not-warning-anyone-about-the-533-million-user-data-leak",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

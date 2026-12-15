@@ -1,0 +1,149 @@
+{
+  "slug": "conduent-2025",
+  "published": "2025-01-13",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "US",
+  "country": "US",
+  "city": "Florham Park",
+  "organisation": "Conduent",
+  "category": "data-breach",
+  "line": {
+    "en": "health and personal data of more than 62.2 million people",
+    "zh-hant": "超過 62.2百萬人的健康及個人資料"
+  },
+  "dataTypes": [
+    "health",
+    "name-address",
+    "id-document"
+  ],
+  "keep": [
+    "Conduent",
+    "HIPAA Journal"
+  ],
+  "title": {
+    "en": "Conduent — health and personal data of more than 62.2 million people",
+    "zh-hant": "Conduent — 超過 62.2百萬人的健康及個人資料"
+  },
+  "summary": {
+    "en": "HIPAA Journal reported that Conduent Business Services, a vendor that provides services to healthcare providers, health plans and government agencies, first identified a security breach on 13 January 2025. It said the investigation found hackers had access to its network from 21 October 2024.",
+    "zh-hant": "HIPAA Journal 報道，為醫療服務提供者、健康計劃及政府機構提供服務的供應商 Conduent Business Services，在 2025年1月13日首次發現保安漏洞。報道說，調查發現黑客由 2024年10月21日起已能進入其網絡。"
+  },
+  "known": [
+    {
+      "en": "HIPAA Journal reported that Conduent reported to the US Department of Health and Human Services that the protected health information of at least 62,224,658 individuals was compromised.",
+      "zh-hant": "HIPAA Journal 報道，Conduent 向HHS報告，最少 62,224,658 人的受保護健康資料被盜用。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Health and personal information",
+        "zh-hant": "健康及個人資料"
+      },
+      "detail": {
+        "en": "Reported as protected health information.",
+        "zh-hant": "報道指為受保護健康資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real, including to people in Australia and Hong Kong who use the service.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的，使用該服務的澳洲及香港人士亦可能收到。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message that quotes your details",
+        "zh-hant": "引用你資料的訊息"
+      },
+      "sign": {
+        "en": "A caller, text or email names your account, booking or order and asks you to log in, verify details or pay.",
+        "zh-hant": "來電、短訊或電郵說出你的帳戶、訂位或訂單，並要你登入、核實資料或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the organisation through its own app or a number you look up.",
+        "zh-hant": "不要使用該連結。透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat identity numbers as long-term risk",
+        "zh-hant": "身份號碼屬長期風險"
+      },
+      "body": {
+        "en": "Identity numbers such as passport, licence or national ID numbers cannot easily be changed. Watch for approaches that use them.",
+        "zh-hant": "護照、駕駛執照或身份證明號碼不容易更改。留意利用這些號碼的接觸。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch financial accounts",
+        "zh-hant": "留意財務帳戶"
+      },
+      "body": {
+        "en": "Check bank and card statements for accounts or payments you do not recognise.",
+        "zh-hant": "檢查銀行及信用卡月結單，看看有沒有不認識的帳戶或交易。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "舉報騙案接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank. In Australia, report scams to Scamwatch. In Hong Kong, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。在澳洲，向 Scamwatch 舉報騙案。在香港，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2024-10-21",
+      "text": {
+        "en": "Hackers gained access, according to the investigation reported.",
+        "zh-hant": "根據報道的調查，黑客由此取得存取權。"
+      }
+    },
+    {
+      "date": "2025-01-13",
+      "text": {
+        "en": "Conduent identified the breach.",
+        "zh-hant": "Conduent 發現漏洞。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "HIPAA Journal",
+      "publisherZh": "HIPAA Journal",
+      "title": "Conduent Business Services Data Breach Affected More Than 62.2 Million Individuals",
+      "url": "https://www.hipaajournal.com/conduent-business-solutions-data-breach/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "CRN",
+      "publisherZh": "CRN",
+      "title": "Conduent Breach Affected At Least 10.5M Victims: Disclosure",
+      "url": "https://www.crn.com/news/security/2025/conduent-breach-affected-at-least-10-5m-victims-disclosure",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

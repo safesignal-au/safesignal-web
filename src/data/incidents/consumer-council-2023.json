@@ -1,0 +1,146 @@
+{
+  "slug": "consumer-council-2023",
+  "published": "2023-09-22",
+  "updated": "2026-12-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Consumer Council",
+  "category": "ransomware",
+  "line": {
+    "en": "ransomware attack on its computer system",
+    "zh-hant": "電腦系統遭勒索軟件攻擊"
+  },
+  "dataTypes": [
+    "name-address",
+    "id-document",
+    "employment",
+    "financial-statement"
+  ],
+  "keep": [
+    "Consumer Council",
+    "CHOICE"
+  ],
+  "title": {
+    "en": "Consumer Council — ransomware attack on its computer system",
+    "zh-hant": "Consumer Council — 電腦系統遭勒索軟件攻擊"
+  },
+  "summary": {
+    "en": "On 22 September 2023, the Consumer Council confirmed a ransomware attack on its computer system, identified on 20 September 2023. It said the attack caused almost 80% damage to the computer system and disrupted its hotline services and price comparison updates.",
+    "zh-hant": "2023年9月22日，Consumer Council確認其電腦系統遭勒索軟件攻擊，事故於 2023年9月20日發現。Consumer Council說，攻擊令電腦系統近 80% 受損，並影響熱線服務及價格比較工具的更新。"
+  },
+  "known": [
+    {
+      "en": "The Council said the ransomware note claimed certain data had been obtained, including employee and client data. It said a data transfer volume 65GB higher than usual was observed, and that it remained to be confirmed whether a personal data breach was involved.",
+      "zh-hant": "Consumer Council說，勒索訊息聲稱取得了某些資料，包括員工及客戶資料。它說發現資料傳輸量比平時多 65GB，而是否涉及個人資料外洩仍有待確認。"
+    },
+    {
+      "en": "The Council said potentially affected people included current and former staff and their family members, job applicants, CHOICE subscribers including 8,000 subscribers who had provided credit card information, complainants, and work partners.",
+      "zh-hant": "Consumer Council說，可能受影響的人士包括現任及前任員工及其家人、求職者、CHOICE月刊訂戶（包括 8,000 名曾向Consumer Council提供信用卡資料的訂戶）、投訴人及合作夥伴。"
+    }
+  ],
+  "unknown": [],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Possibly staff, subscriber and complainant data",
+        "zh-hant": "可能包括員工、訂戶及投訴人資料"
+      },
+      "detail": {
+        "en": "The Council listed these groups as potentially involved, based on risk assessment.",
+        "zh-hant": "Consumer Council根據風險評估，列出這些組別可能受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call that quotes your details",
+        "zh-hant": "引用你資料的來電"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, membership or ID details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、會員或證件資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, order or booking has not proved who they are. Hong Kong Police warn that scammers use leaked purchase details to sound convincing.",
+        "zh-hant": "知道你姓名、訂單或預訂的來電者，並未證明自己是誰。香港警方提醒，騙徒會利用外洩的購物資料，令自己聽起來可信。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2023-09-20",
+      "text": {
+        "en": "The Council identified the attack.",
+        "zh-hant": "Consumer Council發現攻擊。"
+      }
+    },
+    {
+      "date": "2023-09-22",
+      "text": {
+        "en": "The Council confirmed the attack publicly.",
+        "zh-hant": "Consumer Council公開確認攻擊。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Draft prepared for maintainer review. Not published.",
+        "zh-hant": "已擬備草稿供維護者審閱。尚未刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Consumer Council",
+      "publisherZh": "消費者委員會",
+      "title": "Cyberattack on the Consumer Council's Computer System",
+      "url": "https://www.consumer.org.hk/en/press-release/p-systemhacked",
+      "accessed": "2026-12-15"
+    }
+  ]
+}
