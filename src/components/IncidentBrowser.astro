@@ -84,7 +84,12 @@ function locationLabel(country: string, city?: string): string {
             <g id="land-paths">
               {
                 land.map((shape) => (
-                  <path class:list={['land', shape.code === 'AU' && 'land-au', shape.code === 'HK' && 'land-hk']} d={shape.d}></path>
+                  <path
+                    class:list={['land', shape.code === 'AU' && 'land-au', shape.code === 'HK' && 'land-hk']}
+                    d={shape.d}
+                    vector-effect="non-scaling-stroke"
+                    stroke-width="1"
+                  ></path>
                 ))
               }
             </g>

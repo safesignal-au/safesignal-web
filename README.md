@@ -70,7 +70,7 @@ Dependabot opens weekly update requests for npm and GitHub Actions.
 
 ## Map data
 
-Country outlines are Natural Earth public-domain cultural vectors, packaged as TopoJSON by `world-atlas` (1:110m for the world, 1:50m for Australia and Hong Kong). `scripts/generate-map.mjs` draws them at build time. City positions in `src/data/places.json` are approximate city-centre reference points for the organisation's base or the incident, not street addresses and not places where affected people live.
+Country outlines are Natural Earth 1:50m admin-0 public-domain vectors, packaged as TopoJSON by `world-atlas`. `scripts/generate-map.mjs` draws the whole world at build time and crops it with a viewBox: Australia with its neighbours, Hong Kong, or the full world. City positions in `src/data/places.json` are city-centre reference points for the organisation's base or the incident, not street addresses and not places where affected people live.
 
 ## Documents
 

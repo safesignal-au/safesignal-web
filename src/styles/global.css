@@ -420,7 +420,7 @@ summary:focus-visible { outline-offset: 4px; }
 
 .map-canvas svg { display: block; width: 100%; height: auto; }
 
-.land { fill: #16324a; stroke: #67e8f9; stroke-width: 1.2; }
+.land { fill: #16324a; stroke: #67e8f9; stroke-width: 1; vector-effect: non-scaling-stroke; }
 
 .pin-link { text-decoration: none; }
 
@@ -765,7 +765,7 @@ html.js-map .map-primary[data-view="au"] .bubbles-hk { display: none; }
 html.js-map .map-primary[data-view="au"] .bubbles-city { display: block; }
 
 .land-au { fill: #1d4e73; }
-.land-hk { fill: #1d4e73; }
+.land-hk { fill: #3d8eb4; }
 
 .bubble-hit { fill: transparent; }
 .bubble { fill: #0e7490; stroke: #cffafe; stroke-width: 2; vector-effect: non-scaling-stroke; }
