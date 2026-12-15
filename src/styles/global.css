@@ -796,6 +796,7 @@ html.js-map .map-primary:not([data-view="world"]):not([data-view="au"]):not([dat
 .land-au { fill: #1d4e73; }
 .land-hk { fill: #3d8eb4; }
 
+.bubble-leader { fill: none; stroke: #cffafe; stroke-width: 1; vector-effect: non-scaling-stroke; }
 .bubble-hit { fill: transparent; }
 .bubble { fill: #0e7490; stroke: #cffafe; stroke-width: 2; vector-effect: non-scaling-stroke; }
 .bubble-count {

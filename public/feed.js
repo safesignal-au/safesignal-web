@@ -63,9 +63,9 @@
     return true;
   }
 
-  function radiusFor(count) {
+  function radiusFor(count, narrow) {
     var t = Math.min(1, Math.log(count + 1) / Math.log(28));
-    return 12 + t * 16;
+    return narrow ? 9 + t * 7 : 12 + t * 16;
   }
 
   function groupOn(name, view) {
@@ -90,14 +90,24 @@
     return (x - cx) * (x - cx) + (y - cy) * (y - cy) < r * r;
   }
 
+  function circlesHit(a, b, gap) {
+    var dx = a.x - b.x;
+    var dy = a.y - b.y;
+    var need = a.r + b.r + gap;
+    return dx * dx + dy * dy < need * need;
+  }
+
   function scaleBubbles(view) {
     if (!svg || !svg.clientWidth) return;
     var vb = svg.viewBox.baseVal;
     if (!vb.width) return;
+    var narrow = svg.clientWidth < 900;
     var unit = svg.clientWidth / vb.width;
-    var font = 13 / unit;
-    var gap = 4 / unit;
-    var pad = 8 / unit;
+    var fontPx = narrow ? 12 : 13;
+    var font = fontPx / unit;
+    var gap = (narrow ? 3 : 4) / unit;
+    var pad = 6 / unit;
+    var ns = 'http://www.w3.org/2000/svg';
     var groups = svg.querySelectorAll('g');
     var shown = [];
     for (var g = 0; g < groups.length; g += 1) {
@@ -105,65 +115,157 @@
       var links = groups[g].querySelectorAll('a[data-bubble]');
       for (var i = 0; i < links.length; i += 1) {
         var link = links[i];
-        var count = Number(link.getAttribute('data-count') || '1');
-        var rPx = radiusFor(count);
-        var r = rPx / unit;
         var dot = link.querySelector('.bubble');
         var hit = link.querySelector('.bubble-hit');
         var num = link.querySelector('.bubble-count');
         var label = link.querySelector('.bubble-label');
-        var cx = dot ? Number(dot.getAttribute('cx')) : 0;
-        var cy = dot ? Number(dot.getAttribute('cy')) : 0;
-        if (dot) dot.setAttribute('r', String(r));
-        if (hit) hit.setAttribute('r', String(Math.max(r, 16 / unit)));
-        if (num) num.setAttribute('font-size', String(Math.min(font, r * 0.85)));
-        var inView = cx + r > vb.x && cx - r < vb.x + vb.width && cy + r > vb.y && cy - r < vb.y + vb.height;
+        if (!dot) continue;
+        if (!dot.hasAttribute('data-home-x')) {
+          dot.setAttribute('data-home-x', dot.getAttribute('cx'));
+          dot.setAttribute('data-home-y', dot.getAttribute('cy'));
+        }
+        var homeX = Number(dot.getAttribute('data-home-x'));
+        var homeY = Number(dot.getAttribute('data-home-y'));
+        var count = Number(link.getAttribute('data-count') || '1');
+        var r = radiusFor(count, narrow) / unit;
+        var inView = homeX + r > vb.x && homeX - r < vb.x + vb.width && homeY + r > vb.y && homeY - r < vb.y + vb.height;
         if (!active || !inView) {
           link.setAttribute('data-off', '');
           continue;
         }
         link.removeAttribute('data-off');
+        dot.setAttribute('r', String(r));
+        if (hit) hit.setAttribute('r', String(r));
+        if (num) num.setAttribute('font-size', String(Math.min(font, r * 0.72)));
         if (label) label.removeAttribute('hidden');
-        shown.push({ cx: cx, cy: cy, r: r, count: count, label: label, text: label ? label.textContent || '' : '' });
+        shown.push({
+          link: link,
+          dot: dot,
+          hit: hit,
+          num: num,
+          label: label,
+          text: label ? label.textContent || '' : '',
+          homeX: homeX,
+          homeY: homeY,
+          x: homeX,
+          y: homeY,
+          r: r,
+          count: count,
+        });
       }
     }
     shown.sort(function (a, b) { return b.count - a.count; });
-    var placed = [];
+    var anchored = [];
+    var angles = [0, 180, 90, 270, 45, 135, 225, 315, 20, 70, 110, 160, 200, 250, 290, 340];
     for (var n = 0; n < shown.length; n += 1) {
       var bubble = shown[n];
-      if (!bubble.label) continue;
-      var w = textWidth(bubble.text, font);
-      var h = font * 1.15;
+      var clear = true;
+      for (var a = 0; a < anchored.length; a += 1) if (circlesHit(bubble, anchored[a], gap)) clear = false;
+      if (!clear) {
+        var found = false;
+        for (var ring = 1; ring <= 7 && !found; ring += 1) {
+          for (var d = 0; d < angles.length; d += 1) {
+            var theta = angles[d] * Math.PI / 180;
+            var dist = (bubble.r * 2 + gap) * ring;
+            var trial = { x: bubble.homeX + Math.cos(theta) * dist, y: bubble.homeY + Math.sin(theta) * dist, r: bubble.r };
+            if (trial.x - trial.r < vb.x + pad || trial.x + trial.r > vb.x + vb.width - pad) continue;
+            if (trial.y - trial.r < vb.y + pad || trial.y + trial.r > vb.y + vb.height - pad) continue;
+            var blocked = false;
+            for (var b = 0; b < anchored.length; b += 1) if (circlesHit(trial, anchored[b], gap)) blocked = true;
+            if (!blocked) {
+              bubble.x = trial.x;
+              bubble.y = trial.y;
+              found = true;
+              break;
+            }
+          }
+        }
+        if (!found) {
+          bubble.link.setAttribute('data-off', '');
+          if (bubble.label) bubble.label.setAttribute('hidden', '');
+          bubble.skip = true;
+          continue;
+        }
+      }
+      anchored.push(bubble);
+      bubble.dot.setAttribute('cx', String(bubble.x));
+      bubble.dot.setAttribute('cy', String(bubble.y));
+      if (bubble.hit) {
+        bubble.hit.setAttribute('cx', String(bubble.x));
+        bubble.hit.setAttribute('cy', String(bubble.y));
+      }
+      if (bubble.num) {
+        bubble.num.setAttribute('x', String(bubble.x));
+        bubble.num.setAttribute('y', String(bubble.y));
+      }
+      var leader = bubble.link.querySelector('.bubble-leader');
+      var moved = Math.hypot(bubble.x - bubble.homeX, bubble.y - bubble.homeY) > gap;
+      if (moved) {
+        if (!leader) {
+          leader = document.createElementNS(ns, 'line');
+          leader.setAttribute('class', 'bubble-leader');
+          leader.setAttribute('fill', 'none');
+          leader.setAttribute('stroke', '#cffafe');
+          leader.setAttribute('stroke-width', '1');
+          leader.setAttribute('vector-effect', 'non-scaling-stroke');
+          bubble.link.insertBefore(leader, bubble.link.firstChild);
+        }
+        leader.setAttribute('x1', String(bubble.homeX));
+        leader.setAttribute('y1', String(bubble.homeY));
+        leader.setAttribute('x2', String(bubble.x));
+        leader.setAttribute('y2', String(bubble.y));
+        leader.removeAttribute('display');
+      } else if (leader) leader.setAttribute('display', 'none');
+    }
+    var placed = [];
+    for (var q = 0; q < shown.length; q += 1) {
+      var item = shown[q];
+      if (item.skip || !item.label) continue;
+      var w = textWidth(item.text, font) + 2 / unit;
+      var h = font * 1.25;
       var options = [
-        { x: bubble.cx + bubble.r + gap, y: bubble.cy },
-        { x: bubble.cx - bubble.r - gap - w, y: bubble.cy },
-        { x: bubble.cx - w / 2, y: bubble.cy - bubble.r - gap - h * 0.2 },
-        { x: bubble.cx - w / 2, y: bubble.cy + bubble.r + gap + h * 0.85 },
+        { x: item.x + item.r + gap, y: item.y },
+        { x: item.x - item.r - gap - w, y: item.y },
+        { x: item.x - w / 2, y: item.y - item.r - gap - h * 0.15 },
+        { x: item.x - w / 2, y: item.y + item.r + gap + h * 0.9 },
       ];
       var chosen = null;
       for (var o = 0; o < options.length; o += 1) {
-        var box = { x: options[o].x, y: options[o].y - h * 0.7, w: w, h: h };
+        var box = { x: options[o].x, y: options[o].y - h * 0.75, w: w, h: h };
         if (box.x < vb.x + pad || box.y < vb.y + pad || box.x + box.w > vb.x + vb.width - pad || box.y + box.h > vb.y + vb.height - pad) continue;
-        var blocked = false;
-        for (var p = 0; p < placed.length; p += 1) if (boxesHit(box, placed[p])) blocked = true;
+        var busy = false;
+        for (var p = 0; p < placed.length; p += 1) if (boxesHit(box, placed[p])) busy = true;
         for (var s = 0; s < shown.length; s += 1) {
-          if (s === n) continue;
-          if (circleHitsBox(shown[s].cx, shown[s].cy, shown[s].r, box)) blocked = true;
+          if (shown[s] === item || shown[s].skip) continue;
+          if (circleHitsBox(shown[s].x, shown[s].y, shown[s].r, box)) busy = true;
         }
-        if (!blocked) {
+        if (!busy) {
           chosen = { x: options[o].x, y: options[o].y, box: box };
           break;
         }
       }
-      bubble.label.setAttribute('font-size', String(font));
-      bubble.label.setAttribute('text-anchor', 'start');
-      if (!chosen) bubble.label.setAttribute('hidden', '');
+      item.label.setAttribute('font-size', String(font));
+      item.label.setAttribute('text-anchor', 'start');
+      if (!chosen) item.label.setAttribute('hidden', '');
       else {
-        bubble.label.removeAttribute('hidden');
-        bubble.label.setAttribute('x', String(chosen.x));
-        bubble.label.setAttribute('y', String(chosen.y));
+        item.label.removeAttribute('hidden');
+        item.label.setAttribute('x', String(chosen.x));
+        item.label.setAttribute('y', String(chosen.y));
         placed.push(chosen.box);
       }
+    }
+    var seen = [];
+    for (var t = 0; t < shown.length; t += 1) {
+      var lab = shown[t].label;
+      if (!lab || lab.hasAttribute('hidden')) continue;
+      var rect = lab.getBoundingClientRect();
+      var clash = false;
+      for (var u = 0; u < seen.length; u += 1) {
+        var other = seen[u];
+        if (rect.left < other.right && other.left < rect.right && rect.top < other.bottom && other.top < rect.bottom) clash = true;
+      }
+      if (clash) lab.setAttribute('hidden', '');
+      else seen.push(rect);
     }
   }
 
@@ -391,5 +493,13 @@
     if (radio) radio.checked = true;
   }
   if (search && initial.get('q')) search.value = initial.get('q');
+  var resizeTick = 0;
+  window.addEventListener('resize', function () {
+    if (resizeTick) cancelAnimationFrame(resizeTick);
+    resizeTick = requestAnimationFrame(function () {
+      resizeTick = 0;
+      if (drawnView) scaleBubbles(drawnView);
+    });
+  });
   apply(false);
 })();
