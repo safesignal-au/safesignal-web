@@ -49,6 +49,8 @@ export interface Incident {
   organisation: string;
   /** Chinese organisation name, only when the Traditional Chinese title uses a different form. */
   organisationZh?: string;
+  /** Extra names a reader might type on the self-check page. Not shown as the heading. */
+  aliases?: string[];
   category: Category;
   line: Bilingual;
   dataTypes: string[];
@@ -314,7 +316,7 @@ export function checkOrganisations(lang: Lang): CheckOrg[] {
       group = {
         id,
         name: organisationName(item, lang),
-        search: `${item.organisation} ${item.organisationZh ?? ''}`.toLowerCase(),
+        search: [item.organisation, item.organisationZh ?? '', ...(item.aliases ?? [])].join(' ').toLowerCase(),
         incidents: [],
       };
       groups.set(item.organisation, group);

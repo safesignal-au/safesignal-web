@@ -1,0 +1,198 @@
+{
+  "slug": "nab-outage-2026",
+  "published": "2026-12-09",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "NAB",
+  "organisationZh": "澳洲國民銀行",
+  "aliases": [
+    "National Australia Bank"
+  ],
+  "category": "service-outage",
+  "line": {
+    "en": "internet and app banking disrupted",
+    "zh-hant": "網上及應用程式銀行服務中斷"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "NAB",
+    "National Australia Bank",
+    "DDoS",
+    "AEDT",
+    "Scamwatch"
+  ],
+  "title": {
+    "en": "NAB — internet and app banking disrupted",
+    "zh-hant": "澳洲國民銀行 — 網上及應用程式銀行服務中斷"
+  },
+  "summary": {
+    "en": "NAB says that from approximately 4.45pm AEDT on 9 December 2026, customers experienced disruption to internet and app banking. It says the disruption was caused by a distributed denial of service (DDoS) attack, and that services were restored. It says there is no evidence that customer accounts or data were compromised.",
+    "zh-hant": "NAB 說，2026年12月9日 約下午 4.45 AEDT 起，客戶的網上及應用程式銀行服務出現中斷。它說中斷由分散式阻斷服務（DDoS）攻擊造成，服務其後已恢復。它說沒有證據顯示客戶帳戶或資料受損。"
+  },
+  "known": [
+    {
+      "en": "NAB says a DDoS attack deliberately overwhelms online services with large volumes of traffic, to stop customers from accessing them.",
+      "zh-hant": "NAB 說，DDoS 攻擊是故意用大量流量淹沒網上服務，令客戶無法使用。"
+    },
+    {
+      "en": "NAB says this was not a cyber hack to steal data or information.",
+      "zh-hant": "NAB 說，這不是為了盜取資料的網絡入侵。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "NAB's statement does not say how long the disruption lasted or how many customers were affected.",
+      "zh-hant": "NAB 的聲明沒有說中斷持續多久，或有多少客戶受影響。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Customer accounts and data",
+        "zh-hant": "客戶帳戶及資料"
+      },
+      "detail": {
+        "en": "NAB says there is no evidence that customer accounts or data were compromised.",
+        "zh-hant": "NAB 說沒有證據顯示客戶帳戶或資料受損。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Online service availability",
+        "zh-hant": "網上服務可用性"
+      },
+      "detail": {
+        "en": "NAB says internet and app banking were disrupted for a period on 9 December 2026.",
+        "zh-hant": "NAB 說，2026年12月9日 網上及應用程式銀行服務曾中斷一段時間。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "After a public banking outage, scam messages may pretend to be the bank and ask you to 'restore' access.",
+    "zh-hant": "銀行服務公開中斷之後，詐騙訊息可能假裝是銀行，要你「恢復」使用權。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message about restoring your banking",
+        "zh-hant": "關於恢復銀行服務的訊息"
+      },
+      "sign": {
+        "en": "A text or call says your access is locked and asks you to sign in through a link or read out a code.",
+        "zh-hant": "短訊或來電說你的服務被鎖，並要你經連結登入或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Open the NAB app you already have, or type the bank's address yourself. Do not share codes.",
+        "zh-hant": "打開你已有的 NAB 應用程式，或自己輸入銀行網址。不要告訴別人驗證碼。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Do not use a link about the outage",
+        "zh-hant": "不要使用關於這次中斷的連結"
+      },
+      "body": {
+        "en": "A message that mentions NAB or the outage has not proved it is from NAB.",
+        "zh-hant": "提到 NAB 或這次中斷的訊息，並未證明它來自 NAB。"
+      }
+    },
+    {
+      "title": {
+        "en": "Open your banking yourself",
+        "zh-hant": "自己打開銀行服務"
+      },
+      "body": {
+        "en": "Use the app you installed, or type the address. Do not call a number from a text.",
+        "zh-hant": "使用你已安裝的應用程式，或輸入網址。不要打短訊裡的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a request for codes or payments",
+        "zh-hant": "報告索取驗證碼或付款的要求"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report the approach to Scamwatch.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。把這次接觸報告給 Scamwatch。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": {
+        "en": "Organisation",
+        "zh-hant": "機構"
+      },
+      "value": {
+        "en": "National Australia Bank (NAB).",
+        "zh-hant": "National Australia Bank（NAB）。"
+      }
+    },
+    {
+      "label": {
+        "en": "Type of incident",
+        "zh-hant": "事件類型"
+      },
+      "value": {
+        "en": "Service outage caused by a DDoS attack, according to NAB.",
+        "zh-hant": "根據 NAB，這是由 DDoS 攻擊造成的服務中斷。"
+      }
+    },
+    {
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
+      "value": {
+        "en": "A CVE is a public catalogue number for a known software flaw. NAB has not published one for this incident.",
+        "zh-hant": "CVE 是已知軟件漏洞的公開編號。NAB 沒有就這宗事件公布這個編號。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-09",
+      "text": {
+        "en": "NAB says internet and app banking were disrupted from approximately 4.45pm AEDT, and later restored.",
+        "zh-hant": "NAB 說，網上及應用程式銀行服務由約下午 4.45 AEDT 起中斷，其後恢復。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "NAB",
+      "publisherZh": "澳洲國民銀行 NAB",
+      "title": "Service disruption update",
+      "url": "https://www.nab.com.au/news/nab-updates/service-disruption-update",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司的新聞",
+      "title": "Cyber attack behind NAB online banking outage as two other major banks fend off attacks",
+      "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+      "accessed": "2026-12-15"
+    }
+  ]
+}
