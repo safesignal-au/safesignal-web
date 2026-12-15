@@ -33,5 +33,18 @@
   { "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/bunnings-update-on-cyber-security-incident", "note": "verified manually; site blocks bots, 2026-12-15" },
   { "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident", "note": "verified manually; site blocks bots, 2026-12-15" },
   { "url": "https://www.passports.gov.au/news/flight-centre-travel-group-data-breach", "note": "verified manually; site blocks bots, 2026-12-15" },
-  { "url": "https://www.theguardian.com/australia-news/2023/jun/20/ndis-agency-scrambles-over-risk-of-leaked-sensitive-client-information-in-hwl-ebsworth-hack", "note": "verified manually; site blocks bots, 2026-12-15" }
+  { "url": "https://www.theguardian.com/australia-news/2023/jun/20/ndis-agency-scrambles-over-risk-of-leaked-sensitive-client-information-in-hwl-ebsworth-hack", "note": "verified manually; site blocks bots, 2026-12-15" },
+  { "url": "https://www.23andme.org/blog/articles/addressing-data-security-concerns/", "note": "verified manually by the SafeSignal Publisher; site blocks bots, 2026-12-15" },
+  { "url": "https://www.colpipe.com/news-insights/media-resources/post/media-statement-update-colonial-pipeline-system-disruption/", "note": "verified manually by the SafeSignal Publisher; site blocks bots, 2026-12-15" },
+  { "url": "https://www.coinbase.com/blog/protecting-our-customers-standing-up-to-extortionists", "note": "verified manually by the SafeSignal Publisher; site blocks bots, 2026-12-15" },
+  { "url": "https://www.hipaajournal.com/conduent-business-solutions-data-breach/", "note": "verified manually by the SafeSignal Publisher; site blocks bots, 2026-12-15" },
+  { "url": "https://news.coupang.com/archives/58849/", "note": "verified manually by the SafeSignal Publisher; site blocks bots, 2026-12-15" },
+  { "url": "https://www.cyberport.hk/wp-content/uploads/20230906_Cyber-Security-Incident_Press-Release_EN.pdf", "note": "verified manually by the SafeSignal Publisher; site blocks bots, 2026-12-15" },
+  { "url": "https://www.cyberport.hk/wp-content/uploads/20230912_Press-Release-Eng-Update-on-Cyberport-cybersecurity-incident_FinalFinal.pdf", "note": "verified manually by the SafeSignal Publisher; site blocks bots, 2026-12-15" },
+  { "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3257558/hong-kong-cyberport-data-breach-last-year-affected-13632-staff-and-jobseekers-privacy-watchdog-says", "note": "verified manually by the SafeSignal Publisher; site blocks bots, 2026-12-15" },
+  { "url": "https://www.thestandard.com.hk/news/article/348684/EGL-Tours-reports-data-breach-at-third-party-provider-customer-names-and-ID-numbers-leaked", "note": "verified manually by the SafeSignal Publisher; site blocks bots, 2026-12-15" },
+  { "url": "https://www.thestandard.com.hk/news/article/350490/Suspected-cyberattack-at-HKMU-compromises-personal-data-of-over-670000-people", "note": "verified manually by the SafeSignal Publisher; site blocks bots, 2026-12-15" },
+  { "url": "https://www.thestandard.com.hk/news/article/350564/Manulife-reports-unauthorized-app-access-exposing-customer-and-agent-data", "note": "verified manually by the SafeSignal Publisher; site blocks bots, 2026-12-15" },
+  { "url": "https://www.thestandard.com.hk/news/article/349168/Police-warn-of-fake-refund-scams-using-leaked-customer-purchase-data", "note": "verified manually by the SafeSignal Publisher; site blocks bots, 2026-12-15" },
+  { "url": "https://www.usatoday.com/story/tech/2024/08/17/social-security-hack-national-public-data-confirms/74843810007/", "note": "verified manually by the SafeSignal Publisher; site blocks bots, 2026-12-15" }
 ]

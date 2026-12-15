@@ -92,7 +92,7 @@ async function worker() {
       console.log(`OK ${status} ${url}`);
       continue;
     }
-    if (verified.has(url) && (status === 0 || status === 403 || status === 401 || status === 429)) {
+    if (verified.has(url) && (status === 0 || status === 402 || status === 403 || status === 401 || status === 429)) {
       console.log(`VERIFIED (bot response ${status}) ${url}`);
       continue;
     }
