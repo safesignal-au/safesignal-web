@@ -775,9 +775,9 @@ ul.plain li { margin: 0.35rem 0; }
 html.js-map .map-fallback { display: none !important; }
 html.js-map .map-primary { display: block !important; }
 
-.map-primary .bubbles-country,
+.map-primary .bubbles-city,
 .map-primary .bubbles-hk { display: none; }
-.map-primary .bubbles-city { display: block; }
+.map-primary .bubbles-country { display: block; }
 
 html.js-map .map-primary[data-view="world"] .bubbles-city,
 html.js-map .map-primary[data-view="world"] .bubbles-hk,
@@ -902,13 +902,43 @@ a[data-bubble]:focus-visible {
   padding: 0.1rem 0.6rem;
   font-size: 0.85rem;
 }
-.result-line, .month-jumps {
+.result-line {
   display: flex;
   flex-wrap: wrap;
   gap: 0.35rem 0.7rem;
   align-items: center;
 }
-.month-jumps a, .reset-link { color: var(--cyan); font-weight: 700; }
+.date-nav { display: grid; gap: 0.45rem; }
+.year-tabs {
+  display: flex;
+  gap: 0.4rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.year-tabs::-webkit-scrollbar { display: none; }
+.year-tab, .month-chip {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.5rem;
+  padding: 0.15rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.55);
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 700;
+}
+.year-tab[aria-current="true"] {
+  background: #0e7490;
+  color: #f8fafc;
+  border-color: #0e7490;
+}
+.year-months { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+#incident-browser.js-dates .year-months { display: none; }
+#incident-browser.js-dates .year-months.is-on { display: flex; }
+.month-chip { min-height: 2.15rem; font-size: 0.92rem; }
+.reset-link { color: var(--cyan); font-weight: 700; }
 .feed-row.search-miss,
 .feed-row.region-miss,
 .feed-row.cat-miss { display: none !important; }
@@ -938,16 +968,10 @@ a[data-bubble][data-off] { display: none; }
   font-weight: 700;
 }
 
-.browser:not(:has(.region-anchor:target)) a[data-region="au"] {
+.browser:not(:has(.region-anchor:target)) a[data-region="all"] {
   background: #0e7490;
   color: #f8fafc;
   border-color: #0e7490;
-}
-.browser:not(:has(.region-anchor:target)) .feed-row:not([data-country="AU"]),
-.browser:not(:has(.region-anchor:target)) .year-block:not(:has([data-country="AU"])),
-.browser:not(:has(.region-anchor:target)) .month-block:not(:has([data-country="AU"])),
-.browser:not(:has(.region-anchor:target)) .day-block:not(:has([data-country="AU"])) {
-  display: none;
 }
 .empty-region { display: none; }
 .empty-region.is-shown { display: block; }

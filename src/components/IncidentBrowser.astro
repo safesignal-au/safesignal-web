@@ -9,6 +9,7 @@ import {
   countSpans,
   formatDate,
   formatDayHeading,
+  formatMonthChip,
   formatMonthName,
   formatShortDate,
   groupIncidents,
@@ -76,8 +77,8 @@ const bubbles = map.bubbles as {
         <svg
           id="incident-map"
           class="incident-map map-primary"
-          viewBox={views.au}
-          data-view="au"
+          viewBox={views.world}
+          data-view="world"
           preserveAspectRatio="xMidYMid meet"
           role="group"
           aria-labelledby="map-heading"
@@ -198,10 +199,30 @@ const bubbles = map.bubbles as {
         </span>
         <a class="reset-link" href={Astro.url.pathname}>{t(lang, 'feed.reset')}</a>
       </p>
-      <nav class="month-jumps" aria-label={t(lang, 'feed.months')}>
+      <nav class="date-nav" aria-label={t(lang, 'feed.months')}>
+        <div class="year-tabs">
+          {
+            grouped.map((year) => {
+              const count = year.months.reduce((sum, month) => sum + month.items.length, 0);
+              return (
+                <a class="year-tab" href={`#feed-year-${year.year}`} data-year-tab={year.year} aria-current={year.year === grouped[0]?.year ? 'true' : undefined}>
+                  {year.year} · <span data-year-count>{count}</span>
+                </a>
+              );
+            })
+          }
+        </div>
         {
-          monthLinks.map((month) => (
-            <a href={`#month-${month.key}`} data-month-jump={month.key}>{formatMonthName(`${month.key}-01`, lang)}</a>
+          grouped.map((year) => (
+            <div class="year-months" data-year-months={year.year}>
+              {
+                year.months.map((month) => (
+                  <a class="month-chip" href={`#month-${month.key}`} data-month-jump={month.key}>
+                    {formatMonthChip(`${month.key}-01`, lang)} · <span data-month-count>{month.items.length}</span>
+                  </a>
+                ))
+              }
+            </div>
           ))
         }
       </nav>
@@ -218,7 +239,7 @@ const bubbles = map.bubbles as {
       <div class="feed-years">
         {
           grouped.map((year) => (
-            <section class="year-block" data-year={year.year}>
+            <section class="year-block" id={`feed-year-${year.year}`} data-year={year.year}>
               <h3>{year.year}</h3>
               {
                 year.months.map((month) => {

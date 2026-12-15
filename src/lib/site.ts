@@ -500,6 +500,13 @@ export function formatDate(iso: string, lang: Lang): string {
   }).format(utcDate(iso));
 }
 
+export function formatMonthChip(iso: string, lang: Lang): string {
+  return new Intl.DateTimeFormat(lang === 'zh-hant' ? 'zh-Hant-HK' : 'en-AU', {
+    month: 'short',
+    timeZone: 'UTC',
+  }).format(utcDate(iso));
+}
+
 export function formatMonthName(iso: string, lang: Lang): string {
   return new Intl.DateTimeFormat(lang === 'zh-hant' ? 'zh-Hant-HK' : 'en-AU', {
     month: 'long',
