@@ -923,11 +923,9 @@ a[data-bubble]:focus-visible {
 .date-nav { display: grid; gap: 0.45rem; }
 .year-tabs {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.4rem;
-  overflow-x: auto;
-  scrollbar-width: none;
 }
-.year-tabs::-webkit-scrollbar { display: none; }
 .year-tab, .month-chip {
   flex: 0 0 auto;
   display: inline-flex;
