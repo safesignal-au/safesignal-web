@@ -37,7 +37,9 @@ Use `officially-confirmed` when the organisation or an authority has confirmed t
 
 ## Add a scam pattern
 
-Add a JSON file in `src/data/scams/` with `order`, `whereCommon` (ISO codes from `src/data/places.json` for places the sources say the pattern is common), both languages, a labelled example message, at least three red-flag notes, and Tier 1 sources (usually Scamwatch or the organisation being impersonated). The example must be obviously fake: use an `.example` address, and do not copy a real brand's logo or colours. The build expects between 6 and 8 patterns.
+Add a JSON file in `src/data/scams/` with `order`, `whereCommon`, both languages, a labelled example message, at least three red-flag notes, and Tier 1 sources (usually Scamwatch or the organisation being impersonated). The example must be obviously fake: use an `.example` address, and do not copy a real brand's logo or colours.
+
+`whereCommon` uses ISO codes from `src/data/places.json`. List a country only when the page body, in both languages, names that country's own local version of the pattern: a brand, agency or service that the country's official source actually names, with that source cited. A category total, or a report that never describes the local version, is not enough. If you cannot point to that sentence, leave the country out. Do not add a new pattern in the same change just because another country's source names a different service.
 
 ## Languages
 

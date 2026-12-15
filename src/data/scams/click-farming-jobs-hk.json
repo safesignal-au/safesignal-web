@@ -9,15 +9,18 @@
   "keep": [
     "4,095",
     "96.5%",
-    "18222"
+    "18222",
+    "WhatsApp",
+    "Facebook",
+    "Telegram"
   ],
   "title": {
     "en": "Online job and \"click farming\" task scams",
     "zh-hant": "網上求職及「刷單」任務騙案"
   },
   "summary": {
-    "en": "The Hong Kong Police said there were 4,095 cases of online employment fraud in 2025. Most of these, 96.5%, were \"click farming\" scams, in which fraudsters falsely claimed that commissions could be earned by making advance payments to boost sales figures.",
-    "zh-hant": "香港警方表示，2025年有 4,095 宗網上求職騙案。其中大部分（96.5%）是「刷單」騙案，騙徒訛稱只要預先付款提升銷售數字，就可以賺取佣金。"
+    "en": "The Hong Kong Police said there were 4,095 cases of online employment fraud in 2025. Most of these, 96.5%, were \"click farming\" scams, in which fraudsters falsely claimed that commissions could be earned by making advance payments to boost sales figures. The Singapore Police Force Annual Scam and Cybercrime Brief 2025 says people are offered work on WhatsApp, Facebook or Telegram, such as liking posts, rating apps or booking hotels for a commission, and are then asked to transfer larger sums.",
+    "zh-hant": "香港警方表示，2025年有 4,095 宗網上求職騙案。其中大部分（96.5%）是「刷單」騙案，騙徒訛稱只要預先付款提升銷售數字，就可以賺取佣金。新加坡警察部隊《2025年詐騙及網絡罪案簡報》說，有人在 WhatsApp、Facebook 或 Telegram 上提供工作，例如為賺取佣金而讚好帖文、為應用程式評分或預訂酒店，然後要求轉帳更大的金額。"
   },
   "tactics": [
     "reward",

@@ -4,20 +4,21 @@
   "scamCategory": "impersonation",
   "whereCommon": [
     "AU",
-    "SG",
-    "HK"
+    "SG"
   ],
   "scamCategory": "impersonation",
   "keep": [
-    "Scamwatch"
+    "Scamwatch",
+    "Unionpay",
+    "NTUC"
   ],
   "title": {
     "en": "Bank impersonation calls",
     "zh-hant": "假冒銀行的來電"
   },
   "summary": {
-    "en": "Scamwatch says scammers can make calls and texts look like your bank, including a text that appears in the same thread as real bank messages. They may ask you to move money to a “safe account”, or to read out a one-time code.",
-    "zh-hant": "Scamwatch 說，騙徒可以令來電和短訊看起來像你的銀行，包括一則出現在真銀行訊息同一串對話裡的短訊。他們可能叫你把錢轉到一個「安全帳戶」，或讀出一次性驗證碼。"
+    "en": "Scamwatch says scammers can make calls and texts look like your bank, including a text that appears in the same thread as real bank messages. They may ask you to move money to a “safe account”, or to read out a one-time code. The Singapore Police Force Annual Scam and Cybercrime Brief 2025 describes calls from people posing as Unionpay or NTUC staff about a suspicious card or insurance transaction. The call is then passed to someone posing as a government officer, who tells the person to move money to a safety account.",
+    "zh-hant": "Scamwatch 說，騙徒可以令來電和短訊看起來像你的銀行，包括一則出現在真銀行訊息同一串對話裡的短訊。他們可能叫你把錢轉到一個「安全帳戶」，或讀出一次性驗證碼。新加坡警察部隊《2025年詐騙及網絡罪案簡報》描述，有人假冒 Unionpay 或 NTUC 職員來電，指信用卡或保單出現可疑交易。電話其後轉給假冒政府人員的人，對方叫受害人把錢轉到一個安全帳戶。"
   },
   "tactics": [
     "authority",
@@ -123,14 +124,6 @@
       "publisherZh": "新加坡警察部隊",
       "title": "Annual Scam and Cybercrime Brief 2025",
       "url": "https://www.police.gov.sg/docs/spf/SPF/Advisories/Scams/Annual-Scam-and-Cybercrime-Brief-2025.pdf",
-      "accessed": "2026-12-15"
-    },
-    {
-      "tier": 1,
-      "publisher": "Hong Kong Police ADCC",
-      "publisherZh": "香港警務處「防騙視伏器」及反詐騙協調中心",
-      "title": "Scam Situation in Hong Kong",
-      "url": "https://www.adcc.gov.hk/en-hk/statistic.html",
       "accessed": "2026-12-15"
     }
   ]

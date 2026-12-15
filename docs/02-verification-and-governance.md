@@ -52,6 +52,10 @@ Compliance check performed 11 December 2026 (read-only: robots.txt, About/Method
 - Never publish or link to stolen data, download links or leak-site pages.
 - Do not name individual victims.
 
+### 2.5 Where a scam pattern is reported
+
+A country in a pattern's `whereCommon` list is allowed only when the page body, in both languages, names that country's own local version: a brand, agency or service named in that country's official source, with the source cited. A category total, or a general statistics page that does not describe the local version, is not enough. If the source has no such sentence, omit the country. Do not open a new pattern in the same change only because another country names a different service.
+
 ## 3. Verification tags
 
 Every incident page carries exactly one tag. The tag is set by the human approver.
