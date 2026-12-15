@@ -80,5 +80,6 @@
   { "url": "https://www.thestandard.com.hk/news/article/349945/Prudential-reports-customer-data-breach-on-service-portal", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 15 Dec 2026" },
   { "url": "https://www.thestandard.com.hk/news/article/346878/Privacy-watchdog-hit-with-85-complaints-over-HK-Airlines-YOHO-and-Broadway-data-breaches", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 15 Dec 2026" },
   { "url": "https://www.thestandard.com.hk/news/article/346598/At-least-1600-affected-in-Hong-Kong-airline-and-retail-data-breaches", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 15 Dec 2026" },
-  { "url": "https://www.thestandard.com.hk/news/article/351052/Over-38600-volunteers-data-at-risk-after-Jockey-Club-platform-breach", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 15 Dec 2026" }
+  { "url": "https://www.thestandard.com.hk/news/article/351052/Over-38600-volunteers-data-at-risk-after-Jockey-Club-platform-breach", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 15 Dec 2026" },
+  { "domain": "thestandard.com.hk", "note": "The Standard blocks automated link checkers; each link is opened manually when drafted. Approved in principle by the site owner on 15 Dec 2026." }
 ]

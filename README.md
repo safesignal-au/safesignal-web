@@ -66,7 +66,7 @@ Do not add a form, an account system, or any analytics host other than Cloudflar
 
 ## Checks
 
-GitHub Actions builds the site, validates HTML, and checks links. Official Australian government sites often answer bots with HTTP 403. URLs confirmed against the live page on 14 December 2026 are listed in `scripts/verified-external.json` so a 403 or a timeout on those URLs does not fail the build. A 404 still fails.
+GitHub Actions builds the site, validates HTML, and checks links. Official Australian government sites often answer bots with HTTP 403. URLs confirmed against the live page on 14 December 2026 are listed in `scripts/verified-external.json` so a 403 or a timeout on those URLs does not fail the build. A 404 still fails. A `domain` entry skips every external link whose hostname is that domain or a subdomain of it.
 
 Dependabot opens weekly update requests for npm and GitHub Actions.
 
