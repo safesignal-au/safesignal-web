@@ -1,0 +1,160 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "registration-electoral-office-2022",
+  "published": "2022-03-23",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Registration and Electoral Office",
+  "organisationZh": "選舉事務處",
+  "category": "data-breach",
+  "line": {
+    "en": "elector and Election Committee contact details sent to the wrong people",
+    "zh-hant": "選民及選舉委員會聯絡資料發給了錯誤的人"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "PCPD",
+    "Registration and Electoral Office"
+  ],
+  "title": {
+    "en": "Registration and Electoral Office — elector and Election Committee contact details sent to the wrong people",
+    "zh-hant": "選舉事務處 — 選民及選舉委員會聯絡資料發給了錯誤的人"
+  },
+  "summary": {
+    "en": "On 29 December 2022 the PCPD published findings on two incidents at the Registration and Electoral Office. On 23 March 2022 a staff member emailed two spreadsheets with the Chinese and English names and residential addresses of about 15,000 electors to an unknown address. On 28 April 2022 a test email to 38 Election Committee members and 26 assistants had the wrong reply slip attached.",
+    "zh-hant": "2022年12月29日，PCPD 公布選舉事務處（Registration and Electoral Office）兩宗事件的調查結果。2022年3月23日，一名職員把載有約 15,000 名選民中英文姓名及住址的兩份試算表，電郵到一個不明地址。2022年4月28日，一封發給 38 名選舉委員會委員及 26 名助手的測試電郵，附上了錯誤的回條。"
+  },
+  "known": [
+    {
+      "en": "The PCPD said the reply slip contained the names, email addresses and phone numbers of one Election Committee member and his assistant, and the member's signature. The Privacy Commissioner found the office had not protected the personal data in either incident and served two enforcement notices.",
+      "zh-hant": "PCPD 說，該回條載有一名選舉委員會委員及其助手的姓名、電郵地址及電話號碼，以及該委員的簽名。私隱專員裁斷選舉事務處在兩宗事件中都沒有保護個人資料，並送達兩份執行通知。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Elector names and addresses",
+        "zh-hant": "選民姓名及地址"
+      },
+      "detail": {
+        "en": "The PCPD said about 15,000 electors' names and residential addresses were emailed to an unknown recipient.",
+        "zh-hant": "PCPD 說，約 15,000 名選民的姓名及住址被電郵到一個不明收件人。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": {
+        "en": "One member's reply slip",
+        "zh-hant": "一名委員的回條"
+      },
+      "detail": {
+        "en": "The PCPD said that slip, including a signature, phone numbers and email addresses, went to 38 members and 26 assistants.",
+        "zh-hant": "PCPD 說，該回條包括簽名、電話號碼及電郵地址，發給了 38 名委員及 26 名助手。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names the Registration and Electoral Office, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及選舉事務處、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, membership or order has not proved they are the Registration and Electoral Office. Hang up and check through a channel you look up yourself.",
+        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是選舉事務處。請掛線，再用你自己查到的途徑核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2022-03-23",
+      "text": {
+        "en": "The elector spreadsheets were sent to the wrong address.",
+        "zh-hant": "選民試算表被發到錯誤地址。"
+      }
+    },
+    {
+      "date": "2022-04-28",
+      "text": {
+        "en": "The wrong reply slip was attached to a test email.",
+        "zh-hant": "測試電郵附上了錯誤的回條。"
+      }
+    },
+    {
+      "date": "2022-12-29",
+      "text": {
+        "en": "The PCPD published the investigation report.",
+        "zh-hant": "PCPD 公布調查報告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "Two personal data breach incidents of the Registration and Electoral Office",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20221229.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

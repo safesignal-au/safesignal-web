@@ -1,0 +1,152 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "adastria-asia-2024",
+  "published": "2024-11-18",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Adastria Asia",
+  "category": "data-breach",
+  "line": {
+    "en": "online order details of dot st HK customers",
+    "zh-hant": "dot st HK 客戶的網上訂單資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone"
+  ],
+  "keep": [
+    "PCPD",
+    "Adastria",
+    "dot st HK"
+  ],
+  "title": {
+    "en": "Adastria Asia — online order details of dot st HK customers",
+    "zh-hant": "Adastria Asia — dot st HK 客戶的網上訂單資料"
+  },
+  "summary": {
+    "en": "Adastria Asia notified the PCPD on 18 November 2024 that an unauthorised party had downloaded customer order information from its platforms for Hong Kong sales, including the dot st HK site. On 21 August 2025 the PCPD said 59,205 customers were affected.",
+    "zh-hant": "Adastria Asia 在 2024年11月18日 通知 PCPD，有未經授權的一方從其香港銷售平台（包括 dot st HK 網站）下載了客戶訂單資料。2025年8月21日，PCPD 說有 59,205 名客戶受影響。"
+  },
+  "known": [
+    {
+      "en": "The PCPD said the data included names, telephone numbers and order information, including order dates, membership numbers, delivery addresses, product names and prices. During the investigation Adastria found the data on the dark web about two months after the incident. Adastria notified affected customers. An enforcement notice was served.",
+      "zh-hant": "PCPD 說，資料包括姓名、電話號碼及訂單資料，包括訂單日期、會員編號、送貨地址、產品名稱及價格。調查期間，Adastria 發現資料在事件約兩個月後出現在暗網。Adastria 已通知受影響客戶，並獲送達執行通知。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, phones and orders",
+        "zh-hant": "姓名、電話及訂單"
+      },
+      "detail": {
+        "en": "The PCPD listed those fields for 59,205 customers, and said the data was later available on the dark web.",
+        "zh-hant": "PCPD 為 59,205 名客戶列出這些欄位，並說資料其後可在暗網取得。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Payment card numbers",
+        "zh-hant": "付款卡號"
+      },
+      "detail": {
+        "en": "The PCPD statement used here does not list payment card numbers.",
+        "zh-hant": "這裡採用的 PCPD 公告沒有列出付款卡號。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names Adastria, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及Adastria、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, membership or order has not proved they are Adastria. Hang up and check through a channel you look up yourself.",
+        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是Adastria。請掛線，再用你自己查到的途徑核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2024-11-18",
+      "text": {
+        "en": "Adastria notified the PCPD.",
+        "zh-hant": "Adastria 通知 PCPD。"
+      }
+    },
+    {
+      "date": "2025-08-21",
+      "text": {
+        "en": "The PCPD published the investigation report.",
+        "zh-hant": "PCPD 公布調查報告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "Investigation reports on Kwong's Art Jewellery, My Jewelry and Adastria",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20250821.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

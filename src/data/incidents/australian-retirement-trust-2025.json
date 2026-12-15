@@ -1,0 +1,150 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "australian-retirement-trust-2025",
+  "published": "2025-04-04",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Brisbane",
+  "organisation": "Australian Retirement Trust",
+  "category": "data-breach",
+  "line": {
+    "en": "unusual logins on several hundred member accounts",
+    "zh-hant": "數百個會員帳戶出現異常登入"
+  },
+  "dataTypes": [
+    "financial-statement"
+  ],
+  "keep": [
+    "Australian Retirement Trust"
+  ],
+  "title": {
+    "en": "Australian Retirement Trust — unusual logins on several hundred member accounts",
+    "zh-hant": "Australian Retirement Trust — 數百個會員帳戶出現異常登入"
+  },
+  "summary": {
+    "en": "On 4 April 2025 Reuters reported that Australian Retirement Trust said it had detected unusual login activity affecting several hundred accounts, locked those accounts, and found no suspicious transactions. The Guardian reported that the national cyber security coordinator named Australian Retirement Trust among the funds hit.",
+    "zh-hant": "2025年4月4日，路透社報道 Australian Retirement Trust 說，它偵測到影響數百個帳戶的異常登入，已鎖定那些帳戶，並且沒有發現可疑交易。衛報報道，國家網絡安全協調員把 Australian Retirement Trust 列為受影響的基金之一。"
+  },
+  "known": [
+    {
+      "en": "The fund's statement, as reported by Reuters, was about logins with details stolen elsewhere. This page does not say the fund's own systems were broken into, and it does not say money was taken.",
+      "zh-hant": "路透社報道的基金聲明，是關於用從別處盜來的資料登入。本頁沒有說基金自己的系統被攻破，也沒有說金錢被取走。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Member logins",
+        "zh-hant": "會員登入"
+      },
+      "detail": {
+        "en": "Reuters reported unusual login activity on several hundred accounts, which the fund locked.",
+        "zh-hant": "路透社報道數百個帳戶有異常登入，基金已鎖定那些帳戶。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Transfers",
+        "zh-hant": "轉帳"
+      },
+      "detail": {
+        "en": "Reuters reported the fund found no suspicious transactions.",
+        "zh-hant": "路透社報道基金沒有發現可疑交易。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names Australian Retirement Trust, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及Australian Retirement Trust、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a number you look up",
+        "zh-hant": "用你自己查到的號碼"
+      },
+      "body": {
+        "en": "If a call or text is about this incident, hang up. Open Australian Retirement Trust yourself through its app or a website address you type, or call the number on your bill or card.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。自己打開Australian Retirement Trust的應用程式，或輸入你查到的網址，或打帳單或卡上的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for follow-up scams",
+        "zh-hant": "留意後續詐騙"
+      },
+      "body": {
+        "en": "Do not give a one-time code, password or bank details to someone who already knows your name. Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber.",
+        "zh-hant": "不要把一次性驗證碼、密碼或銀行資料交給一個已經知道你姓名的人。把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask IDCARE if identity details were involved",
+        "zh-hant": "如果身份資料涉及在內，可以問 IDCARE"
+      },
+      "body": {
+        "en": "IDCARE gives free guidance on identity misuse. If a notice told you a document number was involved, contact the agency that issued it, using a number on that agency's own website.",
+        "zh-hant": "IDCARE 就身份被濫用提供免費指導。如果通知說證件號碼涉及在內，請用該機構自己網站上的號碼聯絡它。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-04-04",
+      "text": {
+        "en": "Reuters and The Guardian reported the fund's confirmation.",
+        "zh-hant": "路透社及衛報報道該基金的確認。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from Reuters and The Guardian.",
+        "zh-hant": "本頁根據路透社及衛報加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Reuters",
+      "publisherZh": "路透社",
+      "title": "Hackers strike Australia's largest pension funds in coordinated attacks",
+      "url": "https://www.reuters.com/technology/cybersecurity/multiple-australian-pension-funds-hit-by-coordinated-hacking-media-reports-say-2025-04-04/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Guardian",
+      "publisherZh": "衛報",
+      "title": "Hackers target Australian super funds, with money taken from some accounts",
+      "url": "https://www.theguardian.com/australia-news/2025/apr/04/australian-super-funds-compromised-cybersecurity-data-breach-hack",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

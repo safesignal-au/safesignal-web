@@ -1,0 +1,155 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "hong-kong-laureate-forum-2023",
+  "published": "2023-09-26",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Hong Kong Laureate Forum",
+  "organisationZh": "香港桂冠論壇",
+  "category": "ransomware",
+  "line": {
+    "en": "subscriber and applicant records encrypted",
+    "zh-hant": "訂閱者及申請人紀錄被加密"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "id-document",
+    "financial-statement"
+  ],
+  "keep": [
+    "PCPD",
+    "Hong Kong Laureate Forum"
+  ],
+  "title": {
+    "en": "Hong Kong Laureate Forum — subscriber and applicant records encrypted",
+    "zh-hant": "香港桂冠論壇 — 訂閱者及申請人紀錄被加密"
+  },
+  "summary": {
+    "en": "The Council of the Hong Kong Laureate Forum told the PCPD on 27 September 2023 that ransomware had attacked its systems. The intrusion began on 26 September 2023. On 8 August 2024 the PCPD said personal data of 8,122 people was affected.",
+    "zh-hant": "香港桂冠論壇（Hong Kong Laureate Forum）議會在 2023年9月27日 告知 PCPD，勒索軟件攻擊了其系統。入侵於 2023年9月26日 開始。2024年8月8日，PCPD 說 8,122 人的個人資料受影響。"
+  },
+  "known": [
+    {
+      "en": "The PCPD said about 7,200 of those people were e-newsletter subscribers, with names and email addresses affected. For the others, the data could include addresses, phone numbers, passport information, full or partial passport or Hong Kong Identity Card numbers, bank account or credit card information, and dates of birth. An enforcement notice was served.",
+      "zh-hant": "PCPD 說，其中約 7,200 人是電子通訊訂閱者，受影響的是姓名及電郵地址。其餘人士的資料可包括地址、電話號碼、護照資料、完整或部分護照或香港身份證號碼、銀行帳戶或信用卡資料，以及出生日期。專員已送達執行通知。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names and email addresses",
+        "zh-hant": "姓名及電郵地址"
+      },
+      "detail": {
+        "en": "The PCPD said about 7,200 subscribers had names and email addresses affected.",
+        "zh-hant": "PCPD 說，約 7,200 名訂閱者的姓名及電郵地址受影響。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Identity and payment details",
+        "zh-hant": "身份及付款資料"
+      },
+      "detail": {
+        "en": "The PCPD said other affected people could have passport, identity-card, bank or credit-card information involved. Not every person had every type.",
+        "zh-hant": "PCPD 說，其他受影響的人可能涉及護照、身份證、銀行或信用卡資料。不是每個人都涉及每一種。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names the Hong Kong Laureate Forum, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及香港桂冠論壇、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, membership or order has not proved they are the Hong Kong Laureate Forum. Hang up and check through a channel you look up yourself.",
+        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是香港桂冠論壇。請掛線，再用你自己查到的途徑核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2023-09-26",
+      "text": {
+        "en": "The PCPD said the intrusion began.",
+        "zh-hant": "PCPD 說入侵在這一天開始。"
+      }
+    },
+    {
+      "date": "2024-08-08",
+      "text": {
+        "en": "The PCPD published its findings.",
+        "zh-hant": "PCPD 公布調查結果。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "Investigation findings on the Hong Kong Laureate Forum and the Hong Kong Ballet",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20240808.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

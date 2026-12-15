@@ -1,0 +1,151 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "tasmania-education-2023",
+  "published": "2023-04-07",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Hobart",
+  "organisation": "Tasmanian Government",
+  "category": "data-breach",
+  "line": {
+    "en": "education documents released after a file-transfer attack",
+    "zh-hant": "檔案傳輸攻擊後教育文件被公開"
+  },
+  "dataTypes": [
+    "name-address",
+    "financial-statement"
+  ],
+  "keep": [
+    "GoAnywhere"
+  ],
+  "title": {
+    "en": "Tasmanian Government — education documents released after a file-transfer attack",
+    "zh-hant": "Tasmanian Government — 檔案傳輸攻擊後教育文件被公開"
+  },
+  "summary": {
+    "en": "Information Age reported that Tasmania's science and technology minister confirmed on Good Friday that approximately 16,000 education-department documents had been released online after the file-transfer service GoAnywhere was hacked. The minister said there was no evidence that Tasmanian government IT systems themselves had been breached.",
+    "zh-hant": "Information Age 報道，塔斯曼尼亞科學及科技部長在耶穌受難日確認，檔案傳輸服務 GoAnywhere 被入侵後，約 16,000 份教育部門文件在網上被公開。部長說沒有證據顯示塔斯曼尼亞政府本身的資訊系統被入侵。"
+  },
+  "known": [
+    {
+      "en": "Information Age said the released documents included invoices, bank statements, student-assistance information, and names and addresses. iTnews had earlier reported the minister saying data that might have been accessed included names, addresses, invoices and bank account numbers, before theft was confirmed.",
+      "zh-hant": "Information Age 說，被公開的文件包括發票、銀行結單、學生援助資料，以及姓名及地址。iTnews 較早報道部長說可能被存取的資料包括姓名、地址、發票及銀行帳戶號碼，當時尚未確認被盜。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, addresses and financial documents",
+        "zh-hant": "姓名、地址及財務文件"
+      },
+      "detail": {
+        "en": "The minister said approximately 16,000 documents were released, including invoices and statements, and that names and addresses might be included.",
+        "zh-hant": "部長說約 16,000 份文件被公開，包括發票及結單，並可能包括姓名及地址。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Bank account numbers",
+        "zh-hant": "銀行帳戶號碼"
+      },
+      "detail": {
+        "en": "iTnews reported the minister saying bank account numbers might have been accessed, before the later confirmation of what had been released.",
+        "zh-hant": "iTnews 報道，在較後確認已公開的內容之前，部長說銀行帳戶號碼可能被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names a school or the education department, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及學校或教育部門、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a number you look up",
+        "zh-hant": "用你自己查到的號碼"
+      },
+      "body": {
+        "en": "If a call or text is about this incident, hang up. Open the Tasmanian Department for Education, Children and Young People yourself through its app or a website address you type, or call the number on your bill or card.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。自己打開the Tasmanian Department for Education, Children and Young People的應用程式，或輸入你查到的網址，或打帳單或卡上的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for follow-up scams",
+        "zh-hant": "留意後續詐騙"
+      },
+      "body": {
+        "en": "Do not give a one-time code, password or bank details to someone who already knows your name. Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber.",
+        "zh-hant": "不要把一次性驗證碼、密碼或銀行資料交給一個已經知道你姓名的人。把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask IDCARE if identity details were involved",
+        "zh-hant": "如果身份資料涉及在內，可以問 IDCARE"
+      },
+      "body": {
+        "en": "IDCARE gives free guidance on identity misuse. If a notice told you a document number was involved, contact the agency that issued it, using a number on that agency's own website.",
+        "zh-hant": "IDCARE 就身份被濫用提供免費指導。如果通知說證件號碼涉及在內，請用該機構自己網站上的號碼聯絡它。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2023-04-07",
+      "text": {
+        "en": "Information Age reported the minister's Good Friday confirmation that approximately 16,000 documents had been released. Good Friday in 2023 was 7 April.",
+        "zh-hant": "Information Age 報道部長在耶穌受難日確認約 16,000 份文件已被公開。2023 年的耶穌受難日是 4月7日。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from Information Age and iTnews. This is the Tasmanian agency impact, separate from the global MOVEit and GoAnywhere software pages.",
+        "zh-hant": "本頁根據 Information Age 及 iTnews 加入。這是塔斯曼尼亞部門所受的影響，與全球 MOVEit 及 GoAnywhere 軟件頁面分開。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Information Age",
+      "publisherZh": "Information Age",
+      "title": "16,000 Tasmanian documents released online following breach",
+      "url": "https://ia.acs.org.au/article/2023/16-000-tasmanian-docs-released-online-following-breach.html",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "iTnews",
+      "publisherZh": "iTnews",
+      "title": "Tas gov details data breached in GoAnywhere hack",
+      "url": "https://www.itnews.com.au/news/tas-gov-details-data-breached-in-goanywhere-hack-593008",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

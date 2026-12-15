@@ -1,0 +1,171 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [
+    {
+      "en": "Hong Kong Ballet told the PCPD it could not determine exactly which data was inside the encrypted files. The 37,840 figure is the organisation's estimate.",
+      "zh-hant": "香港芭蕾舞團告知 PCPD，未能確定被加密檔案內究竟有哪些資料。37,840 這個數字是該機構的估計。"
+    }
+  ],
+  "slug": "hong-kong-ballet-2023",
+  "published": "2023-09-29",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Hong Kong Ballet",
+  "organisationZh": "香港芭蕾舞團",
+  "category": "ransomware",
+  "line": {
+    "en": "estimated audience, donor and staff records",
+    "zh-hant": "估計受影響的觀眾、捐款人及員工紀錄"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "id-document",
+    "health",
+    "financial-statement",
+    "employment"
+  ],
+  "keep": [
+    "PCPD",
+    "Hong Kong Ballet",
+    "LockBit"
+  ],
+  "title": {
+    "en": "Hong Kong Ballet — estimated audience, donor and staff records",
+    "zh-hant": "香港芭蕾舞團 — 估計受影響的觀眾、捐款人及員工紀錄"
+  },
+  "summary": {
+    "en": "Hong Kong Ballet told the PCPD on 16 October 2023 that ransomware had hit four servers on 29 September 2023. On 8 August 2024 the PCPD said Hong Kong Ballet estimated 37,840 people might be affected, and that it could not determine the contents of the encrypted files.",
+    "zh-hant": "香港芭蕾舞團（Hong Kong Ballet）在 2023年10月16日 告知 PCPD，2023年9月29日 有四部伺服器遭勒索軟件攻擊。2024年8月8日，PCPD 說香港芭蕾舞團估計可能有 37,840 人受影響，並且未能確定被加密檔案的內容。"
+  },
+  "known": [
+    {
+      "en": "The PCPD said the ransomware was identified as LockBit, and that files were encrypted and data was exfiltrated. Hong Kong Ballet's estimate of affected people included staff, job applicants, ticket subscribers, donors, sponsors and vendors. The personal data it said was affected included names, Hong Kong Identity Card numbers, passport numbers, dates of birth, contact details, health information, and bank account or credit card numbers without the security code. An enforcement notice was served.",
+      "zh-hant": "PCPD 說，該勒索軟件被識別為 LockBit，檔案被加密，資料被取走。香港芭蕾舞團估計的受影響人士包括員工、求職者、購票訂戶、捐款人、贊助人及供應商。它說受影響的個人資料包括姓名、香港身份證號碼、護照號碼、出生日期、聯絡資料、健康資料，以及沒有保安碼的銀行帳戶或信用卡號碼。專員已送達執行通知。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Identity, contact and payment details",
+        "zh-hant": "身份、聯絡及付款資料"
+      },
+      "detail": {
+        "en": "The PCPD reported Hong Kong Ballet's estimate and the types of data it said were affected. The ballet company could not list the encrypted files one by one.",
+        "zh-hant": "PCPD 轉述了香港芭蕾舞團的估計，以及它說受影響的資料種類。舞團未能逐一列出被加密的檔案。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Health information",
+        "zh-hant": "健康資料"
+      },
+      "detail": {
+        "en": "The PCPD said health information was among the types Hong Kong Ballet listed. No person's medical details are repeated here.",
+        "zh-hant": "PCPD 說，健康資料是香港芭蕾舞團列出的種類之一。這裡不會複述任何人的醫療細節。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names Hong Kong Ballet, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及香港芭蕾舞團、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, membership or order has not proved they are Hong Kong Ballet. Hang up and check through a channel you look up yourself.",
+        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是香港芭蕾舞團。請掛線，再用你自己查到的途徑核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2023-09-15",
+      "text": {
+        "en": "The PCPD said the initial intrusion took place.",
+        "zh-hant": "PCPD 說初次入侵在這一天發生。"
+      }
+    },
+    {
+      "date": "2023-09-29",
+      "text": {
+        "en": "Hong Kong Ballet reported the ransomware attack to the PCPD as occurring on this date.",
+        "zh-hant": "香港芭蕾舞團向 PCPD 報告勒索軟件攻擊在這一天發生。"
+      }
+    },
+    {
+      "date": "2024-08-08",
+      "text": {
+        "en": "The PCPD published its findings.",
+        "zh-hant": "PCPD 公布調查結果。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement. The headcount is Hong Kong Ballet's estimate.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。人數是香港芭蕾舞團的估計。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "Investigation findings on the Hong Kong Laureate Forum and the Hong Kong Ballet",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20240808.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

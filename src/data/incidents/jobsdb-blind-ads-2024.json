@@ -1,0 +1,134 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "jobsdb-blind-ads-2024",
+  "published": "2024-12-09",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "JobsDB",
+  "category": "data-breach",
+  "line": {
+    "en": "job applications collected through ads that hid the employer",
+    "zh-hant": "透過沒有寫明僱主的廣告收集求職申請"
+  },
+  "dataTypes": [
+    "name-address",
+    "employment",
+    "id-document"
+  ],
+  "keep": [
+    "PCPD",
+    "JobsDB"
+  ],
+  "title": {
+    "en": "JobsDB — job applications collected through ads that hid the employer",
+    "zh-hant": "JobsDB — 透過沒有寫明僱主的廣告收集求職申請"
+  },
+  "summary": {
+    "en": "On 9 December 2024 the PCPD said JobsDB and eight recruiting organisations had unfairly collected job applicants' personal data through advertisements that did not identify the employer. The PCPD calls these blind ads. It served an enforcement notice on JobsDB.",
+    "zh-hant": "2024年12月9日，PCPD 說 JobsDB 及八間招聘機構透過沒有寫明僱主的廣告，不公平地收集求職者的個人資料。PCPD 稱這些為盲廣告。它向 JobsDB 送達執行通知。"
+  },
+  "known": [
+    {
+      "en": "The PCPD said a blind ad invites people to send personal data, such as a Hong Kong Identity Card number, contact details or a resume, without identifying the organisation. Since January 2024, applicants could use a Quick apply button, and JobsDB stored what they submitted. The eight advertisers were not named in the public findings.",
+      "zh-hant": "PCPD 說，盲廣告邀請人遞交個人資料，例如香港身份證號碼、聯絡資料或履歷，但沒有指出是哪一間機構。自 2024年1月 起，申請人可以用「Quick apply」按鈕，而 JobsDB 會儲存他們提交的內容。公開的調查結果沒有寫出該八間廣告商的名稱。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Job application details",
+        "zh-hant": "求職申請資料"
+      },
+      "detail": {
+        "en": "The PCPD found the ads collected personal data unfairly. It did not publish how many people applied.",
+        "zh-hant": "PCPD 裁斷這些廣告不公平地收集個人資料。它沒有公布有多少人申請。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "An advertisement that will not say who the employer is can also be used to collect identity details.",
+    "zh-hant": "不肯說明僱主是誰的廣告，也可以被用來收集身份資料。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A job ad with no company name",
+        "zh-hant": "沒有公司名稱的招聘廣告"
+      },
+      "sign": {
+        "en": "The ad asks for an identity number or a resume, and you cannot tell who will receive it.",
+        "zh-hant": "廣告索取身份號碼或履歷，而你無法知道誰會收到。"
+      },
+      "detail": {
+        "en": "Do not send those documents. Look up the employer yourself.",
+        "zh-hant": "不要送出那些文件。請自己查清楚僱主。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Do not send identity documents to an unnamed ad",
+        "zh-hant": "不要把身份證件交給沒有署名的廣告"
+      },
+      "body": {
+        "en": "If the advertisement does not name the employer, do not upload a Hong Kong Identity Card, a resume or a photo through the ad.",
+        "zh-hant": "如果廣告沒有寫出僱主名稱，不要透過該廣告上載香港身份證、履歷或照片。"
+      }
+    },
+    {
+      "title": {
+        "en": "Apply through a channel you can check",
+        "zh-hant": "透過你可以核實的途徑申請"
+      },
+      "body": {
+        "en": "Open the employer's own website, or a JobsDB listing that names the company, and apply there.",
+        "zh-hant": "打開僱主自己的網站，或一則寫明公司名稱的 JobsDB 廣告，再在那裡申請。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask the PCPD if you already sent documents",
+        "zh-hant": "如果你已經送出文件，可以問 PCPD"
+      },
+      "body": {
+        "en": "If you sent identity documents to an ad that hid the employer, call the Police Anti-Scam Helpline 18222 if someone then asks you for money, and contact the PCPD about the advertisement.",
+        "zh-hant": "如果你曾把身份文件交給一則隱藏僱主的廣告，而之後有人向你要錢，請致電警方「防騙易」熱線 18222，並就該廣告聯絡 PCPD。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2024-12-09",
+      "text": {
+        "en": "The PCPD published the findings.",
+        "zh-hant": "PCPD 公布調查結果。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement. The eight advertisers are not named because the findings do not name them.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。八間廣告商沒有寫出名稱，因為調查結果沒有點名。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "Eight organisations placed blind ads on JobsDB",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20241209.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "yau-yat-chuen-garden-city-club-2025",
+  "published": "2025-10-31",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Yau Yat Chuen Garden City Club",
+  "organisationZh": "又一村花園城俱樂部",
+  "category": "ransomware",
+  "line": {
+    "en": "identity numbers of members and former members",
+    "zh-hant": "會員及前會員的身份證件號碼"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "id-document"
+  ],
+  "keep": [
+    "PCPD",
+    "Yau Yat Chuen Garden City Club"
+  ],
+  "title": {
+    "en": "Yau Yat Chuen Garden City Club — identity numbers of members and former members",
+    "zh-hant": "又一村花園城俱樂部 — 會員及前會員的身份證件號碼"
+  },
+  "summary": {
+    "en": "Yau Yat Chuen Garden City Club notified the PCPD on 31 October 2025 that ransomware had encrypted its club management system. On 23 April 2026 the PCPD said 9,045 people were affected, including members, supplementary card holders and former members.",
+    "zh-hant": "又一村花園城俱樂部（Yau Yat Chuen Garden City Club）在 2025年10月31日 通知 PCPD，勒索軟件加密了其會所管理系統。2026年4月23日，PCPD 說有 9,045 人受影響，包括會員、附屬卡持有人及前會員。"
+  },
+  "known": [
+    {
+      "en": "The PCPD said the personal data affected included full names, Hong Kong Identity Card numbers and/or passport numbers, dates of birth, email addresses, contact numbers and addresses. The club notified affected people. The Privacy Commissioner found contraventions of the security and retention principles and served an enforcement notice.",
+      "zh-hant": "PCPD 說，受影響的個人資料包括全名、香港身份證號碼及／或護照號碼、出生日期、電郵地址、聯絡電話及地址。俱樂部已通知受影響的人。私隱專員裁斷違反保安及保留原則，並送達執行通知。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Identity document numbers",
+        "zh-hant": "身份證件號碼"
+      },
+      "detail": {
+        "en": "The PCPD listed Hong Kong Identity Card numbers and/or passport numbers among the affected data.",
+        "zh-hant": "PCPD 把香港身份證號碼及／或護照號碼列在受影響資料之中。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names and contact details",
+        "zh-hant": "姓名及聯絡資料"
+      },
+      "detail": {
+        "en": "The PCPD listed names, dates of birth, email addresses, phone numbers and addresses.",
+        "zh-hant": "PCPD 列出姓名、出生日期、電郵地址、電話號碼及地址。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names Yau Yat Chuen Garden City Club, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及又一村花園城俱樂部、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, membership or order has not proved they are the club. Hang up and check through a channel you look up yourself.",
+        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是該俱樂部。請掛線，再用你自己查到的途徑核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-10-31",
+      "text": {
+        "en": "The club notified the PCPD.",
+        "zh-hant": "俱樂部通知 PCPD。"
+      }
+    },
+    {
+      "date": "2026-04-23",
+      "text": {
+        "en": "The PCPD published the investigation report.",
+        "zh-hant": "PCPD 公布調查報告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "Investigation report on the data breach incident of Yau Yat Chuen Garden City Club",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20260423.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

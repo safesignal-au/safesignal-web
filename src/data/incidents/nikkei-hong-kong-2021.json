@@ -1,0 +1,139 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "nikkei-hong-kong-2021",
+  "published": "2021-03-17",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Nikkei China (Hong Kong)",
+  "category": "network-intrusion",
+  "line": {
+    "en": "customer details forwarded from staff email",
+    "zh-hant": "客戶資料從職員電郵被轉寄"
+  },
+  "dataTypes": [
+    "email"
+  ],
+  "keep": [
+    "PCPD",
+    "Nikkei"
+  ],
+  "title": {
+    "en": "Nikkei China (Hong Kong) — customer details forwarded from staff email",
+    "zh-hant": "Nikkei China (Hong Kong) — 客戶資料從職員電郵被轉寄"
+  },
+  "summary": {
+    "en": "Nikkei China (Hong Kong) notified the PCPD on 17 March 2021 that a hacker had entered six staff email accounts and forwarded incoming mail to two unknown addresses. On 17 February 2022 the PCPD said personal data of over 1,600 customers was leaked.",
+    "zh-hant": "Nikkei China (Hong Kong) 在 2021年3月17日 通知 PCPD，黑客進入了六個職員電郵帳戶，並把收到的郵件轉寄到兩個不明地址。2022年2月17日，PCPD 說超過 1,600 名客戶的個人資料已外洩。"
+  },
+  "known": [
+    {
+      "en": "The Privacy Commissioner found weak password management, obsolete email accounts that were still kept, and a lack of controls on remote access. An enforcement notice was served. The public statement does not list each field inside the forwarded mail.",
+      "zh-hant": "私隱專員裁斷密碼管理薄弱、仍然保留過時的電郵帳戶，以及遙距存取缺乏控制。專員已送達執行通知。公開公告沒有逐項列出被轉寄郵件內的欄位。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Customer personal data in email",
+        "zh-hant": "電郵內的客戶個人資料"
+      },
+      "detail": {
+        "en": "The PCPD said personal data of over 1,600 customers was leaked through the forwarded mail. It did not publish a field list in the statement used here.",
+        "zh-hant": "PCPD 說，超過 1,600 名客戶的個人資料經被轉寄的郵件外洩。這裡採用的公告沒有公布欄位清單。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names Nikkei, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及Nikkei、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, membership or order has not proved they are Nikkei. Hang up and check through a channel you look up yourself.",
+        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是Nikkei。請掛線，再用你自己查到的途徑核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2021-03-17",
+      "text": {
+        "en": "Nikkei notified the PCPD.",
+        "zh-hant": "Nikkei 通知 PCPD。"
+      }
+    },
+    {
+      "date": "2022-02-17",
+      "text": {
+        "en": "The PCPD published the investigation report.",
+        "zh-hant": "PCPD 公布調查報告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "Hacker's intrusion into the email system of Nikkei China (Hong Kong)",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20220217.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

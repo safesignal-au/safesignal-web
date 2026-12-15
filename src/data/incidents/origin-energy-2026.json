@@ -1,0 +1,148 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "origin-energy-2026",
+  "published": "2026-08-21",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Origin Energy",
+  "category": "data-breach",
+  "line": {
+    "en": "contact and partial payment details of about 900,000 customers",
+    "zh-hant": "約 900,000 名客戶的聯絡資料及部分付款資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "dob",
+    "financial-statement",
+    "id-document"
+  ],
+  "keep": [
+    "Origin Energy",
+    "ACSC",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "Origin Energy — contact and partial payment details of about 900,000 customers",
+    "zh-hant": "Origin Energy — 約 900,000 名客戶的聯絡資料及部分付款資料"
+  },
+  "summary": {
+    "en": "On 21 August 2026 Origin Energy said its review was substantially complete and that it had contacted approximately 900,000 current and former customers whose information was accessed without authorisation. For most of them, the information included some combination of name, address, date of birth, phone number, account information and the last four digits of a card or the last three digits of a bank account.",
+    "zh-hant": "2026年8月21日，Origin Energy 說審查已大致完成，並已聯絡約 900,000 名資料遭未經授權存取的現有及前任客戶。對其中大部分人，資料包括姓名、地址、出生日期、電話號碼、帳戶資料的某些組合，以及卡號末四位或銀行帳戶末三位。"
+  },
+  "known": [
+    {
+      "en": "Origin said a smaller group had more information accessed: full bank account numbers for approximately 60 customers, an identity-document number with no scanned copy for approximately 100 customers, and a concession-scheme number with no scanned copy for approximately 15,000 customers. It said the incident was still under criminal investigation, and that it was working with the ACSC and the Australian Federal Police. It offered identity support and 12 months of free credit monitoring.",
+      "zh-hant": "Origin 說，較小的一組人有更多資料被存取：約 60 名客戶的完整銀行帳戶號碼、約 100 名客戶的身份證件號碼（沒有掃描副本），以及約 15,000 名客戶的優惠計劃號碼（沒有掃描副本）。它說事件仍在刑事調查中，並正與 ACSC 及澳洲聯邦警察合作。它提供身份支援（包括 IDCARE）及 12 個月免費信貸監察。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Contact details and partial payment numbers",
+        "zh-hant": "聯絡資料及部分付款號碼"
+      },
+      "detail": {
+        "en": "Origin said most of the approximately 900,000 people had a name, address, date of birth, phone number and only the last digits of a card or bank account.",
+        "zh-hant": "Origin 說，約 900,000 人中的大部分有姓名、地址、出生日期、電話號碼，以及卡或銀行帳戶的末幾位數字。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Full bank numbers and identity numbers",
+        "zh-hant": "完整銀行號碼及身份號碼"
+      },
+      "detail": {
+        "en": "Origin limited these to approximately 60 full bank numbers, approximately 100 identity-document numbers, and approximately 15,000 concession numbers. It said no scans of those documents were affected.",
+        "zh-hant": "Origin 把這些限於約 60 個完整銀行號碼、約 100 個身份證件號碼，以及約 15,000 個優惠號碼。它說這些文件的掃描本沒有受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names Origin Energy, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及Origin Energy、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a number you look up",
+        "zh-hant": "用你自己查到的號碼"
+      },
+      "body": {
+        "en": "If a call or text is about this incident, hang up. Open Origin Energy yourself through its app or a website address you type, or call the number on your bill or card.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。自己打開Origin Energy的應用程式，或輸入你查到的網址，或打帳單或卡上的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for follow-up scams",
+        "zh-hant": "留意後續詐騙"
+      },
+      "body": {
+        "en": "Do not give a one-time code, password or bank details to someone who already knows your name. Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber.",
+        "zh-hant": "不要把一次性驗證碼、密碼或銀行資料交給一個已經知道你姓名的人。把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask IDCARE if identity details were involved",
+        "zh-hant": "如果身份資料涉及在內，可以問 IDCARE"
+      },
+      "body": {
+        "en": "IDCARE gives free guidance on identity misuse. If a notice told you a document number was involved, contact the agency that issued it, using a number on that agency's own website.",
+        "zh-hant": "IDCARE 就身份被濫用提供免費指導。如果通知說證件號碼涉及在內，請用該機構自己網站上的號碼聯絡它。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-08-21",
+      "text": {
+        "en": "Origin published this update and the customer counts.",
+        "zh-hant": "Origin 公布這次更新及客戶人數。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from Origin Energy's 21 August 2026 update.",
+        "zh-hant": "本頁根據 Origin Energy 2026年8月21日 的更新加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Origin Energy",
+      "publisherZh": "Origin Energy",
+      "title": "Update on data security incident, 21 August 2026",
+      "url": "https://www.originenergy.com.au/about/investors-media/update-on-data-security-incident-aug21/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

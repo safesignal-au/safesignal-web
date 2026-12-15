@@ -1,0 +1,146 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "te-credit-reference-2023",
+  "published": "2023-06-01",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "TE Credit Reference System",
+  "organisationZh": "TE 信貸資料庫",
+  "category": "data-breach",
+  "line": {
+    "en": "borrower credit data open to unauthorised lender access",
+    "zh-hant": "借款人信貸資料可被未經授權的放債人存取"
+  },
+  "dataTypes": [
+    "financial-statement",
+    "name-address"
+  ],
+  "keep": [
+    "PCPD",
+    "Softmedia",
+    "TE Credit Reference System"
+  ],
+  "title": {
+    "en": "TE Credit Reference System — borrower credit data open to unauthorised lender access",
+    "zh-hant": "TE 信貸資料庫 — 借款人信貸資料可被未經授權的放債人存取"
+  },
+  "summary": {
+    "en": "On 1 June 2023 the PCPD reported on the TE Credit Reference System, operated by Softmedia. The system was used by around 680 money lenders and held credit data of about 180,000 borrowers. A complainant said eight lenders he did not know had accessed his credit data.",
+    "zh-hant": "2023年6月1日，PCPD 公布對由 Softmedia 營運的 TE 信貸資料庫（TE Credit Reference System）的調查。該系統供約 680 間放債人使用，載有約 180,000 名借款人的信貸資料。一名投訴人說，八間他不認識的放債人曾存取他的信貸資料。"
+  },
+  "known": [
+    {
+      "en": "The Privacy Commissioner found Softmedia had not protected the credit data against unauthorised access, that password management was weak, and that it kept over 50,000 credit records of borrowers who had finished repayments more than five years earlier. An enforcement notice was served. This page does not say every borrower's file was opened.",
+      "zh-hant": "私隱專員裁斷 Softmedia 沒有保護信貸資料免被未經授權存取，密碼管理薄弱，並且保留了超過 50,000 項還款完成已超過五年的借款人信貸紀錄。專員已送達執行通知。本頁沒有說每一名借款人的檔案都被開啟。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Credit records",
+        "zh-hant": "信貸紀錄"
+      },
+      "detail": {
+        "en": "The PCPD confirmed unauthorised access to the complainant's credit data. It also said the system held data of about 180,000 borrowers.",
+        "zh-hant": "PCPD 確認投訴人的信貸資料遭未經授權存取。它亦說系統載有約 180,000 名借款人的資料。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "How many other files were opened",
+        "zh-hant": "還有多少檔案被開啟"
+      },
+      "detail": {
+        "en": "The public statement names the complainant's case. It does not give a count of other borrowers whose files were opened.",
+        "zh-hant": "公開公告點名的是該名投訴人的個案。它沒有給出還有多少其他借款人的檔案被開啟。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names a money lender, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及放債人、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Check unexpected loan contacts",
+        "zh-hant": "查核突然的貸款接觸"
+      },
+      "body": {
+        "en": "A caller who knows a loan or repayment detail has not proved who they are. Do not confirm an identity number or read out a code.",
+        "zh-hant": "知道貸款或還款細節的來電者，並未證明自己是誰。不要確認身份號碼，也不要讀出驗證碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask the credit provider yourself",
+        "zh-hant": "自己向信貸提供者查問"
+      },
+      "body": {
+        "en": "If you are worried a report was pulled, contact the lender or credit reference service on a number you look up. Do not use a number from a text.",
+        "zh-hant": "如果你擔心有人查閱信貸報告，請用你自己查到的號碼聯絡放債人或信貸資料服務。不要用短訊裡的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Call 18222 if money is at risk",
+        "zh-hant": "如果金錢有風險，致電 18222"
+      },
+      "body": {
+        "en": "If someone tried to move money or open credit in your name, call your bank and the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果有人試圖轉走金錢或用你的名義開通信貸，致電你的銀行及警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2023-06-01",
+      "text": {
+        "en": "The PCPD published the investigation report.",
+        "zh-hant": "PCPD 公布調查報告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement. Only the complainant's access is stated as confirmed.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。只有該名投訴人的存取被寫成已確認。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "Unauthorised access to credit data in the TE Credit Reference System",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20230601.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

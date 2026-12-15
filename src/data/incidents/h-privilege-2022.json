@@ -1,0 +1,132 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "h-privilege-2022",
+  "published": "2022-06-13",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "H-Privilege",
+  "category": "data-breach",
+  "line": {
+    "en": "a resident's phone number given to another resident",
+    "zh-hant": "一名住客的電話號碼被交給另一名住客"
+  },
+  "dataTypes": [
+    "phone"
+  ],
+  "keep": [
+    "PCPD",
+    "H-Privilege"
+  ],
+  "title": {
+    "en": "H-Privilege — a resident's phone number given to another resident",
+    "zh-hant": "H-Privilege — 一名住客的電話號碼被交給另一名住客"
+  },
+  "summary": {
+    "en": "On 13 June 2022 the PCPD said a security guard at Parker 33 in Shau Kei Wan, managed by H-Privilege, gave one resident's phone number to another resident. That was outside the company's own rules and outside the reason the number had been collected.",
+    "zh-hant": "2022年6月13日，PCPD 說，由 H-Privilege 管理的筲箕灣 Parker 33，一名保安員把一名住客的電話號碼交給另一名住客。這超出公司自己的規則，也超出收集該號碼的原因。"
+  },
+  "known": [
+    {
+      "en": "The Privacy Commissioner found a contravention of the use principle and served an enforcement notice.",
+      "zh-hant": "私隱專員裁斷違反使用原則，並送達執行通知。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "A phone number",
+        "zh-hant": "一個電話號碼"
+      },
+      "detail": {
+        "en": "The PCPD said the guard disclosed the complainant's phone number without authority.",
+        "zh-hant": "PCPD 說該保安員未經授權披露了投訴人的電話號碼。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names the management office, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及管理處、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, membership or order has not proved they are H-Privilege. Hang up and check through a channel you look up yourself.",
+        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是H-Privilege。請掛線，再用你自己查到的途徑核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2022-06-13",
+      "text": {
+        "en": "The PCPD published the findings.",
+        "zh-hant": "PCPD 公布調查結果。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "Improper handling of residents' data by property managers, including H-Privilege",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20220613.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

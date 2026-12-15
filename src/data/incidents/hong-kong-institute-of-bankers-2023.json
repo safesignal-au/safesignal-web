@@ -1,0 +1,146 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "hong-kong-institute-of-bankers-2023",
+  "published": "2023-02-09",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "The Hong Kong Institute of Bankers",
+  "organisationZh": "香港銀行學會",
+  "category": "ransomware",
+  "line": {
+    "en": "member and non-member records after a ransomware attack",
+    "zh-hant": "勒索軟件攻擊後的會員及非會員紀錄"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "employment"
+  ],
+  "keep": [
+    "PCPD",
+    "The Hong Kong Institute of Bankers"
+  ],
+  "title": {
+    "en": "The Hong Kong Institute of Bankers — member and non-member records after a ransomware attack",
+    "zh-hant": "香港銀行學會 — 勒索軟件攻擊後的會員及非會員紀錄"
+  },
+  "summary": {
+    "en": "On 9 February 2023, the PCPD published an investigation into a ransomware attack on The Hong Kong Institute of Bankers. The PCPD said six servers holding personal data were encrypted, and that personal data of over 13,000 members and about 100,000 non-members had been leaked.",
+    "zh-hant": "2023年2月9日，PCPD 公布對香港銀行學會（The Hong Kong Institute of Bankers）勒索軟件攻擊的調查。PCPD 說，六部載有個人資料的伺服器被加密，超過 13,000 名會員及約 100,000 名非會員的個人資料已外洩。"
+  },
+  "known": [
+    {
+      "en": "The institute reported the attack to the PCPD. The PCPD said a hacker threatened to upload files from the servers and demanded a ransom to unlock them. The Privacy Commissioner found the institute had not taken all practicable steps to protect the personal data, and served an enforcement notice.",
+      "zh-hant": "該學會向 PCPD 報告這次攻擊。PCPD 說，黑客威脅把伺服器內的檔案上載，並要求贖金才解鎖。私隱專員認為該學會沒有採取所有切實可行的步驟保護個人資料，並送達執行通知。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Member and non-member records",
+        "zh-hant": "會員及非會員紀錄"
+      },
+      "detail": {
+        "en": "The PCPD said personal data of over 13,000 members and about 100,000 non-members had been leaked.",
+        "zh-hant": "PCPD 說，超過 13,000 名會員及約 100,000 名非會員的個人資料已外洩。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Payment card numbers",
+        "zh-hant": "付款卡號"
+      },
+      "detail": {
+        "en": "The PCPD statement used here does not list payment card numbers. Do not assume they were included.",
+        "zh-hant": "這裡採用的 PCPD 公告沒有列出付款卡號。不要假設它們在內。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names The Hong Kong Institute of Bankers, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及香港銀行學會、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, membership or order has not proved they are The Hong Kong Institute of Bankers. Hang up and check through a channel you look up yourself.",
+        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是香港銀行學會。請掛線，再用你自己查到的途徑核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2023-02-09",
+      "text": {
+        "en": "The PCPD published the investigation report.",
+        "zh-hant": "PCPD 公布調查報告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement. The enforcement finding is the Commissioner's finding.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。執行上的裁斷是專員的裁斷。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "Privacy Commissioner's Office reports on its work in 2022 and publishes an investigation report",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20230209.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

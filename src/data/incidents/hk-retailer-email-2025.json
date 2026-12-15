@@ -1,0 +1,132 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "hk-retailer-email-2025",
+  "published": "2025-07-07",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "A Hong Kong retailer",
+  "organisationZh": "一間香港零售商",
+  "category": "data-breach",
+  "line": {
+    "en": "member email addresses visible to other members",
+    "zh-hant": "會員電郵地址被其他會員看見"
+  },
+  "dataTypes": [
+    "email"
+  ],
+  "keep": [
+    "PCPD"
+  ],
+  "title": {
+    "en": "A Hong Kong retailer — member email addresses visible to other members",
+    "zh-hant": "一間香港零售商 — 會員電郵地址被其他會員看見"
+  },
+  "summary": {
+    "en": "On 7 July 2025 the PCPD described eight personal-data incidents and did not name the organisations. In one, a retailer sent a promotional email and put every member's address in the recipient field, so recipients could see the email addresses of over 1,000 members.",
+    "zh-hant": "2025年7月7日，PCPD 描述了八宗個人資料事件，沒有寫出機構名稱。其中一宗，一間零售商發出推廣電郵時，把所有會員的地址放在收件人欄，收件人因此看到超過 1,000 名會員的電郵地址。"
+  },
+  "known": [
+    {
+      "en": "The Privacy Commissioner found the organisations in these cases had contravened the use or security principles. The public statement does not name the retailer.",
+      "zh-hant": "私隱專員裁斷這些個案中的機構違反使用或保安原則。公開公告沒有寫出該零售商的名稱。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Email addresses",
+        "zh-hant": "電郵地址"
+      },
+      "detail": {
+        "en": "The PCPD said over 1,000 members' email addresses were visible to the other recipients.",
+        "zh-hant": "PCPD 說超過 1,000 名會員的電郵地址被其他收件人看見。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names a shop, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及商店、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, membership or order has not proved they are the shop. Hang up and check through a channel you look up yourself.",
+        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是該商店。請掛線，再用你自己查到的途徑核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-07-07",
+      "text": {
+        "en": "The PCPD published the case summary.",
+        "zh-hant": "PCPD 公布個案摘要。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement. The retailer is not named because the statement does not name it.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。零售商沒有寫出名稱，因為公告沒有點名。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "Eight personal data security incidents",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20250707.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

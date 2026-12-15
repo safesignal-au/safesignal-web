@@ -1,0 +1,163 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [
+    {
+      "en": "The 29 December update does not say whether health records, staff records or other files were in the data that was removed.",
+      "zh-hant": "12月29日 的更新沒有說被取走的資料是否包括健康紀錄、員工紀錄或其他檔案。"
+    }
+  ],
+  "slug": "st-vincents-health-2023",
+  "published": "2023-12-22",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "St Vincent's Health Australia",
+  "category": "data-breach",
+  "line": {
+    "en": "some data removed from the network, contents still being checked",
+    "zh-hant": "有資料被從網絡取走，內容仍在查核"
+  },
+  "dataTypes": [
+    "health"
+  ],
+  "keep": [
+    "St Vincent's Health Australia",
+    "OAIC",
+    "ACSC"
+  ],
+  "title": {
+    "en": "St Vincent's Health Australia — some data removed from the network, contents still being checked",
+    "zh-hant": "St Vincent's Health Australia — 有資料被從網絡取走，內容仍在查核"
+  },
+  "summary": {
+    "en": "St Vincent's Health Australia said it began responding to a cyber incident on 19 December 2023. On the evening of 21 December it found evidence that some data had been removed from its network, and it told the public on the morning of 22 December. In its 29 December update it said it was still working out what was taken.",
+    "zh-hant": "St Vincent's Health Australia 說，它在 2023年12月19日 開始應對一宗網絡事件。12月21日 晚上，它發現有證據顯示一些資料被從網絡取走，並在 12月22日 早上告訴公眾。在 12月29日 的更新中，它說仍在查清被取走的是甚麼。"
+  },
+  "known": [
+    {
+      "en": "St Vincent's said it had not detected further criminal activity on its networks since 20 December 2023. It said frontline hospital, aged-care and home-health services were still running, with some network disruption during repairs. It said it had updated the ACSC and the OAIC, and that the Australian Federal Police were investigating. It published a support line, 1300 124 507.",
+      "zh-hant": "St Vincent's 說，自 2023年12月20日 起沒有在其網絡上再偵測到犯罪活動。它說前線醫院、安老及家居健康服務仍在運作，維修期間有一些網絡受阻。它說已向 ACSC 及 OAIC 更新，澳洲聯邦警察正在調查。它公布支援熱線 1300 124 507。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Some data was removed",
+        "zh-hant": "有一些資料被取走"
+      },
+      "detail": {
+        "en": "St Vincent's confirmed that some data left the network. It had not yet named the contents.",
+        "zh-hant": "St Vincent's 確認有一些資料離開了網絡。它當時尚未說出內容。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Which health details",
+        "zh-hant": "哪些健康細節"
+      },
+      "detail": {
+        "en": "The update does not say that any particular medical record was stolen. Do not assume a diagnosis was included.",
+        "zh-hant": "該更新沒有說任何特定醫療紀錄被盜。不要假設診斷在內。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names St Vincent's, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及St Vincent's、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a number you look up",
+        "zh-hant": "用你自己查到的號碼"
+      },
+      "body": {
+        "en": "If a call or text is about this incident, hang up. Open St Vincent's yourself through its app or a website address you type, or call the number on your bill or card.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。自己打開St Vincent's的應用程式，或輸入你查到的網址，或打帳單或卡上的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for follow-up scams",
+        "zh-hant": "留意後續詐騙"
+      },
+      "body": {
+        "en": "Do not give a one-time code, password or bank details to someone who already knows your name. Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber.",
+        "zh-hant": "不要把一次性驗證碼、密碼或銀行資料交給一個已經知道你姓名的人。把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask IDCARE if identity details were involved",
+        "zh-hant": "如果身份資料涉及在內，可以問 IDCARE"
+      },
+      "body": {
+        "en": "IDCARE gives free guidance on identity misuse. If a notice told you a document number was involved, contact the agency that issued it, using a number on that agency's own website.",
+        "zh-hant": "IDCARE 就身份被濫用提供免費指導。如果通知說證件號碼涉及在內，請用該機構自己網站上的號碼聯絡它。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2023-12-19",
+      "text": {
+        "en": "St Vincent's said it began responding.",
+        "zh-hant": "St Vincent's 說開始應對。"
+      }
+    },
+    {
+      "date": "2023-12-22",
+      "text": {
+        "en": "St Vincent's told the public that some data had been removed.",
+        "zh-hant": "St Vincent's 告訴公眾有一些資料被取走。"
+      }
+    },
+    {
+      "date": "2023-12-29",
+      "text": {
+        "en": "St Vincent's said the review of what was taken was still going.",
+        "zh-hant": "St Vincent's 說仍在查清被取走的內容。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from St Vincent's 29 December 2023 update. It does not name the stolen files.",
+        "zh-hant": "本頁根據 St Vincent's 2023年12月29日 的更新加入。它沒有點名被取走的檔案。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "St Vincent's Health Australia",
+      "publisherZh": "St Vincent's Health Australia",
+      "title": "Media statement: cyber incident update, 29 December 2023",
+      "url": "https://www.svha.org.au/news/latest/media-statement-cyber-incident-update",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

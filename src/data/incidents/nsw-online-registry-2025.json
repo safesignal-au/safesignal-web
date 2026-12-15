@@ -1,0 +1,162 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [
+    {
+      "en": "The reports do not list every person whose file was opened. People who are worried about an order should contact NSW Police, as the ABC said police asked people to report concerns through ReportCyber.",
+      "zh-hant": "報道沒有列出每一個被開啟檔案的人。擔心某項命令的人應聯絡新州警方。ABC 說警方請人經 ReportCyber 報告疑慮。"
+    }
+  ],
+  "slug": "nsw-online-registry-2025",
+  "published": "2025-03-26",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "NSW Department of Communities and Justice",
+  "category": "data-breach",
+  "line": {
+    "en": "about 9,000 court files downloaded from the online registry",
+    "zh-hant": "網上登記處約 9,000 份法庭檔案被下載"
+  },
+  "dataTypes": [
+    "name-address"
+  ],
+  "keep": [
+    "NSW"
+  ],
+  "title": {
+    "en": "NSW Department of Communities and Justice — about 9,000 court files downloaded from the online registry",
+    "zh-hant": "NSW Department of Communities and Justice — 網上登記處約 9,000 份法庭檔案被下載"
+  },
+  "summary": {
+    "en": "On 26 March 2025 the ABC reported that NSW Police said approximately 9,000 sensitive court files, including apprehended violence orders and affidavits, had been downloaded from the NSW Online Registry, which the Department of Communities and Justice oversees.",
+    "zh-hant": "2025年3月26日，ABC 報道新州警方說，約 9,000 份敏感法庭檔案被從新州網上登記處下載，包括人身保護令及誓章。該登記處由 Department of Communities and Justice 管理。"
+  },
+  "known": [
+    {
+      "en": "The Sydney Morning Herald later reported that police said the access used a registered user's account between 29 January and 20 March 2025, and that a man had been charged. The acting attorney-general said that, at that stage, no information had been detected on the internet or the dark web. Police had said the downloaded files included apprehended violence orders and affidavits.",
+      "zh-hant": "悉尼晨鋒報其後報道，警方說存取使用了一個已登記用戶的帳戶，時間在 2025年1月29日 至 3月20日，並已有一名男子被控。署理律政司說，在該階段沒有發現資料出現在互聯網或暗網。警方曾說被下載的檔案包括人身保護令及誓章。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Court files",
+        "zh-hant": "法庭檔案"
+      },
+      "detail": {
+        "en": "Police told the ABC that approximately 9,000 files, including violence orders and affidavits, were downloaded.",
+        "zh-hant": "警方告訴 ABC，約 9,000 份檔案被下載，包括人身保護令及誓章。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Publication on the dark web",
+        "zh-hant": "在暗網公開"
+      },
+      "detail": {
+        "en": "The Herald reported the acting attorney-general saying no information had been detected on the internet or the dark web at that stage.",
+        "zh-hant": "晨鋒報報道，署理律政司說在該階段沒有發現資料出現在互聯網或暗網。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names a court or the police, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及法院或警方、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "If you have a protection order, contact police on a number you look up",
+        "zh-hant": "如果你有保護令，用你查到的號碼聯絡警方"
+      },
+      "body": {
+        "en": "Do not use a number from a text about this breach. If you fear for your safety, contact NSW Police or emergency services.",
+        "zh-hant": "不要用關於這次外洩的短訊裡的號碼。如果你擔心安全，聯絡新州警方或緊急服務。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report identity concerns through ReportCyber",
+        "zh-hant": "經 ReportCyber 報告身份疑慮"
+      },
+      "body": {
+        "en": "The ABC said police asked people who think their details were compromised to report through ReportCyber.",
+        "zh-hant": "ABC 說，警方請認為自己資料受影響的人經 ReportCyber 報告。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ignore links that claim to show your court file",
+        "zh-hant": "不要理聲稱展示你法庭檔案的連結"
+      },
+      "body": {
+        "en": "Do not open a link or pay anyone who says they have your affidavit. Ask IDCARE if you are worried about identity misuse.",
+        "zh-hant": "不要打開連結，也不要付款給聲稱持有你誓章的人。如果你擔心身份被濫用，可以問 IDCARE。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-03-26",
+      "text": {
+        "en": "The ABC reported the police statement.",
+        "zh-hant": "ABC 報道警方的聲明。"
+      }
+    },
+    {
+      "date": "2025-04-23",
+      "text": {
+        "en": "The Herald reported that a man had been charged.",
+        "zh-hant": "晨鋒報報道一名男子已被控。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from ABC News and the Sydney Morning Herald.",
+        "zh-hant": "本頁根據 ABC News 及悉尼晨鋒報加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司",
+      "title": "NSW court website involved in major data breach, 9,000 documents downloaded",
+      "url": "https://www.abc.net.au/news/2025-03-26/nsw-court-website-major-data-breach-documents-leaked/105100678",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Sydney Morning Herald",
+      "publisherZh": "悉尼晨鋒報",
+      "title": "Man charged over data breach that exposed thousands of sensitive court documents",
+      "url": "https://www.smh.com.au/national/nsw/maroubra-man-charged-over-data-breach-that-exposed-thousands-of-sensitive-court-documents-20250423-p5lttg.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "court-services-victoria-2023",
+  "published": "2024-01-02",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Court Services Victoria",
+  "category": "data-breach",
+  "line": {
+    "en": "court hearing recordings accessed",
+    "zh-hant": "法庭聆訊錄音被存取"
+  },
+  "dataTypes": [
+    "name-address"
+  ],
+  "keep": [
+    "Court Services Victoria"
+  ],
+  "title": {
+    "en": "Court Services Victoria — court hearing recordings accessed",
+    "zh-hant": "Court Services Victoria — 法庭聆訊錄音被存取"
+  },
+  "summary": {
+    "en": "Court Services Victoria said unauthorised access in December 2023 was confined to video and audio recordings of hearings. RNZ reported the chief executive saying recordings of some hearings between 1 November and 21 December 2023 may have been stolen, and that some earlier hearings might also be affected. The ABC reported that employee and financial data were not accessed.",
+    "zh-hant": "Court Services Victoria 說，2023年12月 的未經授權存取只限於聆訊的影像及聲音紀錄。RNZ 報道行政總裁說，2023年11月1日 至 12月21日 部分聆訊的錄音可能被盜，更早的一些聆訊亦可能受影響。ABC 報道，員工及財務資料沒有被存取。"
+  },
+  "known": [
+    {
+      "en": "The ABC reported that recordings from the Supreme Court, the County Court, the Magistrates' Court and the Coroners Court were accessed, and potentially one Children's Court hearing. Court Services Victoria said January hearings would proceed. It had not confirmed a ransom demand.",
+      "zh-hant": "ABC 報道，最高法院、郡法院、裁判法院及死因裁判法院的錄音被存取，以及可能有一宗兒童法院聆訊。Court Services Victoria 說一月的聆訊會照常進行。它沒有確認有人提出贖金要求。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Hearing recordings",
+        "zh-hant": "聆訊錄音"
+      },
+      "detail": {
+        "en": "Court Services Victoria said the access was to video and audio recordings, not to the wider court record.",
+        "zh-hant": "Court Services Victoria 說存取的是影像及聲音紀錄，不是更廣泛的法庭檔案。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Employee and financial records",
+        "zh-hant": "員工及財務紀錄"
+      },
+      "detail": {
+        "en": "The ABC reported Court Services Victoria's statement that those records were not accessed.",
+        "zh-hant": "ABC 報道 Court Services Victoria 的聲明，指那些紀錄沒有被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names Court Services Victoria, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及Court Services Victoria、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a number you look up",
+        "zh-hant": "用你自己查到的號碼"
+      },
+      "body": {
+        "en": "If a call or text is about this incident, hang up. Open Court Services Victoria yourself through its app or a website address you type, or call the number on your bill or card.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。自己打開Court Services Victoria的應用程式，或輸入你查到的網址，或打帳單或卡上的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for follow-up scams",
+        "zh-hant": "留意後續詐騙"
+      },
+      "body": {
+        "en": "Do not give a one-time code, password or bank details to someone who already knows your name. Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber.",
+        "zh-hant": "不要把一次性驗證碼、密碼或銀行資料交給一個已經知道你姓名的人。把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask IDCARE if identity details were involved",
+        "zh-hant": "如果身份資料涉及在內，可以問 IDCARE"
+      },
+      "body": {
+        "en": "IDCARE gives free guidance on identity misuse. If a notice told you a document number was involved, contact the agency that issued it, using a number on that agency's own website.",
+        "zh-hant": "IDCARE 就身份被濫用提供免費指導。如果通知說證件號碼涉及在內，請用該機構自己網站上的號碼聯絡它。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2024-01-02",
+      "text": {
+        "en": "RNZ and, soon after, the ABC reported Court Services Victoria's statement.",
+        "zh-hant": "RNZ 以及不久之後的 ABC 報道了 Court Services Victoria 的聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from ABC News and RNZ reports of Court Services Victoria's statement.",
+        "zh-hant": "本頁根據 ABC News 及 RNZ 對 Court Services Victoria 聲明的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司",
+      "title": "Victoria's courts hit by cyber attack on hearing recordings",
+      "url": "https://www.abc.net.au/news/2024-01-06/ransomware-attacks-court-systems-australia/103287138",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "RNZ",
+      "publisherZh": "新西蘭電台",
+      "title": "Hackers hit Australian state's court recording database",
+      "url": "https://www.rnz.co.nz/news/world/505926/hackers-hit-australian-state-s-court-recording-database",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

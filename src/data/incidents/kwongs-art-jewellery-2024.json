@@ -1,0 +1,155 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "kwongs-art-jewellery-2024",
+  "published": "2024-11-11",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Kwong's Art Jewellery and My Jewelry",
+  "category": "data-breach",
+  "line": {
+    "en": "customer and employee records stolen from a shared system",
+    "zh-hant": "共用系統內的客戶及僱員紀錄被盜"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "id-document",
+    "employment"
+  ],
+  "keep": [
+    "PCPD",
+    "My Jewelry"
+  ],
+  "title": {
+    "en": "Kwong's Art Jewellery and My Jewelry — customer and employee records stolen from a shared system",
+    "zh-hant": "Kwong's Art Jewellery and My Jewelry — 共用系統內的客戶及僱員紀錄被盜"
+  },
+  "summary": {
+    "en": "On 11 November 2024, Kwong's Art Jewellery and My Jewelry told the PCPD that data on their shared systems had been stolen and deleted. On 21 August 2025 the PCPD said approximately 79,400 people were affected, including customers and current and former employees.",
+    "zh-hant": "2024年11月11日，Kwong's Art Jewellery 及 My Jewelry 告知 PCPD，共用系統上的資料被盜並被刪除。2025年8月21日，PCPD 說約 79,400 人受影響，包括客戶以及現任及前任僱員。"
+  },
+  "known": [
+    {
+      "en": "The PCPD said customer data included names, the first four characters of Hong Kong Identity Card numbers, year and month of birth, telephone numbers, email addresses and membership numbers. Employee data included names, full Hong Kong Identity Card numbers, dates of birth, telephone numbers, addresses and employment start dates. The companies notified affected people. Enforcement notices were served.",
+      "zh-hant": "PCPD 說，客戶資料包括姓名、香港身份證號碼首四個字元、出生年份及月份、電話號碼、電郵地址及會員編號。僱員資料包括姓名、完整香港身份證號碼、出生日期、電話號碼、地址及受僱開始日期。兩間公司已通知受影響的人，並獲送達執行通知。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Customer and employee identity details",
+        "zh-hant": "客戶及僱員身份資料"
+      },
+      "detail": {
+        "en": "The PCPD said the stolen data included Hong Kong Identity Card details for customers and employees. Customer identity numbers were limited to the first four characters.",
+        "zh-hant": "PCPD 說，被盜資料包括客戶及僱員的香港身份證資料。客戶的身份號碼只限首四個字元。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Contact details",
+        "zh-hant": "聯絡資料"
+      },
+      "detail": {
+        "en": "The PCPD listed telephone numbers, and email addresses for customers.",
+        "zh-hant": "PCPD 列出電話號碼，以及客戶的電郵地址。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names My Jewelry, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及My Jewelry、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, membership or order has not proved they are My Jewelry. Hang up and check through a channel you look up yourself.",
+        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是My Jewelry。請掛線，再用你自己查到的途徑核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2024-11-11",
+      "text": {
+        "en": "The companies notified the PCPD.",
+        "zh-hant": "兩間公司通知 PCPD。"
+      }
+    },
+    {
+      "date": "2025-08-21",
+      "text": {
+        "en": "The PCPD published the investigation report.",
+        "zh-hant": "PCPD 公布調查報告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "Investigation reports on Kwong's Art Jewellery, My Jewelry and Adastria",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20250821.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

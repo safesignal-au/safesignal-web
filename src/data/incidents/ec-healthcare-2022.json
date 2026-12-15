@@ -1,0 +1,146 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "ec-healthcare-2022",
+  "published": "2022-11-14",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "EC Healthcare",
+  "organisationZh": "醫思健康",
+  "category": "data-breach",
+  "line": {
+    "en": "client details shared across clinic brands",
+    "zh-hant": "客戶資料在診所品牌之間共用"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "health"
+  ],
+  "keep": [
+    "PCPD",
+    "EC Healthcare"
+  ],
+  "title": {
+    "en": "EC Healthcare — client details shared across clinic brands",
+    "zh-hant": "醫思健康 — 客戶資料在診所品牌之間共用"
+  },
+  "summary": {
+    "en": "On 14 November 2022 the PCPD said EC Healthcare stored client data from acquired clinics in one system and shared parts of it across 28 brands, so frontline staff of other brands could see it. The PCPD said 28 of EC Healthcare's brands used the system, which held data of about 1.08 million members.",
+    "zh-hant": "2022年11月14日，PCPD 說醫思健康（EC Healthcare）把收購診所的客戶資料放進同一個系統，並在 28 個品牌之間共用部分資料，使其他品牌的前線員工可以看見。PCPD 說，醫思健康有 28 個品牌使用該系統，系統載有約 1.08 百萬名會員的資料。"
+  },
+  "known": [
+    {
+      "en": "The finding came from two complaints. In one, a child's clinic details were later available to another brand. In the other, staff of a different brand could see a caller's full name and a past visit date. The Privacy Commissioner found the sharing was not the original purpose of collection and served an enforcement notice. This page does not say the records were posted on the internet.",
+      "zh-hant": "裁斷來自兩宗投訴。其中一宗，一名兒童的診所資料其後可被另一品牌取得。另一宗，不同品牌的職員能看到來電者的全名及一次過往求診日期。私隱專員裁斷這種共用並非收集資料的原來目的，並送達執行通知。本頁沒有說這些紀錄被放上互聯網。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Clinic client details",
+        "zh-hant": "診所客戶資料"
+      },
+      "detail": {
+        "en": "The PCPD said parts of client data were accessible to frontline staff of other brands in the group. It confirmed that in the two complaints.",
+        "zh-hant": "PCPD 說，客戶資料的一部分可被集團內其他品牌的前線員工存取。它確認了該兩宗投訴。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Publication online",
+        "zh-hant": "在網上公開"
+      },
+      "detail": {
+        "en": "The PCPD statement describes sharing inside the group. It does not say the data was published on the internet.",
+        "zh-hant": "PCPD 公告描述的是集團內部共用。它沒有說資料在互聯網上被公開。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names a clinic in the group, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及集團內的診所、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, membership or order has not proved they are EC Healthcare. Hang up and check through a channel you look up yourself.",
+        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是醫思健康。請掛線，再用你自己查到的途徑核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2022-11-14",
+      "text": {
+        "en": "The PCPD published the investigation report.",
+        "zh-hant": "PCPD 公布調查報告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "EC Healthcare's sharing of clients' personal data among its brands",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20221114.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

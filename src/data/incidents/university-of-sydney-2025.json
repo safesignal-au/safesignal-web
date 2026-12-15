@@ -1,0 +1,159 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [
+    {
+      "en": "The university's notice does not list the fields inside the alumni and student sets. People who receive a direct notice should rely on that notice.",
+      "zh-hant": "大學的公告沒有列出校友及學生資料集內的欄位。收到直接通知的人，應以該通知為準。"
+    }
+  ],
+  "slug": "university-of-sydney-2025",
+  "published": "2025-12-18",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "University of Sydney",
+  "organisationZh": "悉尼大學",
+  "category": "data-breach",
+  "line": {
+    "en": "historical staff and student files in a code library",
+    "zh-hant": "程式庫內的舊員工及學生檔案"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "dob",
+    "employment"
+  ],
+  "keep": [
+    "University of Sydney",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "University of Sydney — historical staff and student files in a code library",
+    "zh-hant": "悉尼大學 — 程式庫內的舊員工及學生檔案"
+  },
+  "summary": {
+    "en": "On 18 December 2025 the University of Sydney said a code library had been accessed without authorisation, and that historical data files in it included personal information. It said this covered around 10,000 current staff and affiliates and around 12,500 former staff and affiliates, as at 4 September 2018, plus historical sets with personal information of around 5000 alumni and students and six supporters.",
+    "zh-hant": "2025年12月18日，悉尼大學（University of Sydney）說一個程式庫遭未經授權存取，裡面的舊資料檔包含個人資料。它說這包括截至 2018年9月4日 的約 10,000 名現職員工及關聯人士、約 12,500 名前員工及關聯人士，以及載有約 5000 名校友和學生及六名支持者個人資料的舊資料集。"
+  },
+  "known": [
+    {
+      "en": "For the staff file, the university said the information included name, date of birth, phone number, home address and basic job information such as job title and employment dates. It said the data had been accessed and downloaded, and that to its knowledge it had not been published. It notified the NSW Privacy Commissioner and the ACSC.",
+      "zh-hant": "就該員工檔案，大學說資料包括姓名、出生日期、電話號碼、住址，以及職稱和受僱日期等基本工作資料。它說資料已被存取及下載，而據它所知尚未被公開。它已通知新州私隱專員及 ACSC。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Staff names, contact details and jobs",
+        "zh-hant": "員工姓名、聯絡資料及職位"
+      },
+      "detail": {
+        "en": "The university listed name, date of birth, phone, home address and basic job information for the 2018 staff file.",
+        "zh-hant": "大學為 2018 年的員工檔案列出姓名、出生日期、電話、住址及基本工作資料。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Alumni and student files",
+        "zh-hant": "校友及學生檔案"
+      },
+      "detail": {
+        "en": "The university said historical sets held personal information of around 5000 alumni and students. It did not list the fields.",
+        "zh-hant": "大學說舊資料集載有約 5000 名校友及學生的個人資料。它沒有列出欄位。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names the University of Sydney, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及悉尼大學、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a number you look up",
+        "zh-hant": "用你自己查到的號碼"
+      },
+      "body": {
+        "en": "If a call or text is about this incident, hang up. Open the University of Sydney yourself through its app or a website address you type, or call the number on your bill or card.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。自己打開the University of Sydney的應用程式，或輸入你查到的網址，或打帳單或卡上的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for follow-up scams",
+        "zh-hant": "留意後續詐騙"
+      },
+      "body": {
+        "en": "Do not give a one-time code, password or bank details to someone who already knows your name. Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber.",
+        "zh-hant": "不要把一次性驗證碼、密碼或銀行資料交給一個已經知道你姓名的人。把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask IDCARE if identity details were involved",
+        "zh-hant": "如果身份資料涉及在內，可以問 IDCARE"
+      },
+      "body": {
+        "en": "IDCARE gives free guidance on identity misuse. If a notice told you a document number was involved, contact the agency that issued it, using a number on that agency's own website.",
+        "zh-hant": "IDCARE 就身份被濫用提供免費指導。如果通知說證件號碼涉及在內，請用該機構自己網站上的號碼聯絡它。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2018-09-04",
+      "text": {
+        "en": "The staff file described people employed or affiliated on this date.",
+        "zh-hant": "該員工檔案描述在這一天受僱或有關聯的人。"
+      }
+    },
+    {
+      "date": "2025-12-18",
+      "text": {
+        "en": "The university published the notice.",
+        "zh-hant": "大學公布這則通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the University of Sydney's notice. The page was marked as updated on 30 January 2026.",
+        "zh-hant": "本頁根據悉尼大學的通知加入。該頁標明於 2026年1月30日 更新。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "University of Sydney",
+      "publisherZh": "悉尼大學",
+      "title": "Notification of cyber and data breach",
+      "url": "https://www.sydney.edu.au/news-opinion/news/2025/12/18/notification-of-cyber-and-data-breach.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

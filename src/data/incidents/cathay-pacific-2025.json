@@ -1,0 +1,159 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "cathay-pacific-2025",
+  "published": "2025-07-24",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Cathay Pacific",
+  "organisationZh": "國泰航空",
+  "category": "data-breach",
+  "line": {
+    "en": "Asia Miles accounts and member details",
+    "zh-hant": "Asia Miles 帳戶及會員資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "id-document"
+  ],
+  "keep": [
+    "Cathay Pacific",
+    "Asia Miles",
+    "PCPD",
+    "RTHK",
+    "SCMP"
+  ],
+  "title": {
+    "en": "Cathay Pacific — Asia Miles accounts and member details",
+    "zh-hant": "國泰航空 — Asia Miles 帳戶及會員資料"
+  },
+  "summary": {
+    "en": "On 24 July 2025 Cathay Pacific apologised after unauthorised access to about 1,000 Asia Miles accounts. RTHK and the South China Morning Post report that the PCPD said 724 of those accounts belonged to Hong Kong members, and that personal information of 2,216 Hong Kong customers might have been compromised. Cathay said no credit card information was exposed.",
+    "zh-hant": "2025年7月24日，國泰航空（Cathay Pacific）就約 1,000 個 Asia Miles 帳戶遭未經授權存取致歉。RTHK 及南華早報（SCMP）報道，PCPD 說其中 724 個帳戶屬於香港會員，2,216 名香港客戶的個人資料可能受影響。國泰航空說沒有信用卡資料外洩。"
+  },
+  "known": [
+    {
+      "en": "Cathay said the unauthorised parties used valid member credentials, some of which had been exposed on the internet, and bypassed a secondary verification check to take Asia Miles. It said the check had been fixed. The PCPD, as reported by SCMP, said compromised data could include name, gender, date of birth, email, mobile number, address, and travel-document details of redemption-group members. Most affected members were being contacted and lost miles reinstated.",
+      "zh-hant": "國泰航空說，未經授權的一方使用了有效的會員登入資料，其中一些曾在互聯網上曝光，並繞過第二重核對以取走 Asia Miles。它說該核對已經修復。SCMP 報道，PCPD 說受影響資料可包括姓名、性別、出生日期、電郵、手提電話號碼、地址，以及換領同行人士的旅行證件資料。大部分受影響會員已獲聯絡，被取走的里數已補回。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Member profile and travel details",
+        "zh-hant": "會員資料及行程資料"
+      },
+      "detail": {
+        "en": "Cathay said personal particulars and travel details were accessed for the affected accounts.",
+        "zh-hant": "國泰航空說，受影響帳戶的個人資料及行程資料被存取。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Credit cards",
+        "zh-hant": "信用卡"
+      },
+      "detail": {
+        "en": "Cathay said no credit card information was exposed.",
+        "zh-hant": "國泰航空說沒有信用卡資料外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names Cathay Pacific, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及國泰航空、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, membership or order has not proved they are Cathay Pacific. Hang up and check through a channel you look up yourself.",
+        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是國泰航空。請掛線，再用你自己查到的途徑核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-07-24",
+      "text": {
+        "en": "Cathay Pacific publicly apologised. The PCPD said it had been notified.",
+        "zh-hant": "國泰航空公開致歉。PCPD 說已接獲通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from RTHK and the South China Morning Post. This is separate from the 2018 Cathay Pacific breach.",
+        "zh-hant": "本頁根據 RTHK 及南華早報加入。這與 2018 年的國泰航空外洩是不同事件。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "Miles stolen, personal info exposed in CX data breach",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1814961-20250724.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "South China Morning Post",
+      "publisherZh": "南華早報",
+      "title": "Cathay Pacific apologises after 1,000 Asia Miles accounts hacked",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3319455/cathay-pacific-apologises-after-1000-customers-have-asia-miles-accounts-hacked",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

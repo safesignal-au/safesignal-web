@@ -1,0 +1,154 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "the-good-guys-2023",
+  "published": "2023-02-23",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "The Good Guys",
+  "category": "data-breach",
+  "line": {
+    "en": "loyalty-program contact details held by a former supplier",
+    "zh-hant": "前供應商所持的會員聯絡資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob"
+  ],
+  "keep": [
+    "The Good Guys",
+    "My Rewards"
+  ],
+  "title": {
+    "en": "The Good Guys — loyalty-program contact details held by a former supplier",
+    "zh-hant": "The Good Guys — 前供應商所持的會員聯絡資料"
+  },
+  "summary": {
+    "en": "On 23 February 2023 The Good Guys said a former supplier, My Rewards, formerly Pegasus Group Australia, had been accessed by an unauthorised user. The ABC reports the access was believed to have happened in August 2021. The retailer said it had contacted 325,000 Concierge members who had a My Rewards account, and a further 1.5 million whose contact details might have been affected.",
+    "zh-hant": "2023年2月23日，The Good Guys 說前供應商 My Rewards（前稱 Pegasus Group Australia）遭未經授權的人存取。ABC 報道，該存取相信發生在 2021年8月。零售商說已聯絡 325,000 名曾開設 My Rewards 帳戶的 Concierge 會員，以及另外 1.5 百萬名聯絡資料可能受影響的人。"
+  },
+  "known": [
+    {
+      "en": "The Good Guys said the supplier had collected names, addresses, phone numbers and emails and, for some people, dates of birth. It said driver licences, passports and credit card data were not involved. It said it no longer uses My Rewards. ZDNet reported that My Rewards also confirmed unauthorised access in August 2021.",
+      "zh-hant": "The Good Guys 說，該供應商收集了姓名、地址、電話號碼及電郵，以及部分人的出生日期。它說駕駛執照、護照及信用卡資料不涉及在內。它說已不再使用 My Rewards。ZDNet 報道，My Rewards 亦確認 2021年8月 的未經授權存取。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Loyalty contact details",
+        "zh-hant": "會員聯絡資料"
+      },
+      "detail": {
+        "en": "The Good Guys listed names, addresses, phone numbers, emails and some dates of birth.",
+        "zh-hant": "The Good Guys 列出姓名、地址、電話號碼、電郵及部分出生日期。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Identity documents and cards",
+        "zh-hant": "身份證件及卡"
+      },
+      "detail": {
+        "en": "The Good Guys said driver licences, passports and credit cards were not involved.",
+        "zh-hant": "The Good Guys 說駕駛執照、護照及信用卡不涉及在內。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names The Good Guys, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及The Good Guys、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a number you look up",
+        "zh-hant": "用你自己查到的號碼"
+      },
+      "body": {
+        "en": "If a call or text is about this incident, hang up. Open The Good Guys yourself through its app or a website address you type, or call the number on your bill or card.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。自己打開The Good Guys的應用程式，或輸入你查到的網址，或打帳單或卡上的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for follow-up scams",
+        "zh-hant": "留意後續詐騙"
+      },
+      "body": {
+        "en": "Do not give a one-time code, password or bank details to someone who already knows your name. Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber.",
+        "zh-hant": "不要把一次性驗證碼、密碼或銀行資料交給一個已經知道你姓名的人。把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask IDCARE if identity details were involved",
+        "zh-hant": "如果身份資料涉及在內，可以問 IDCARE"
+      },
+      "body": {
+        "en": "IDCARE gives free guidance on identity misuse. If a notice told you a document number was involved, contact the agency that issued it, using a number on that agency's own website.",
+        "zh-hant": "IDCARE 就身份被濫用提供免費指導。如果通知說證件號碼涉及在內，請用該機構自己網站上的號碼聯絡它。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2023-02-23",
+      "text": {
+        "en": "The Good Guys publicly described the breach and said the supplier access was believed to have occurred in August 2021.",
+        "zh-hant": "The Good Guys 公開描述這次外洩，並說供應商被存取相信發生在 2021年8月。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from ABC News and ZDNet reports of the companies' statements. The August 2021 timing is as The Good Guys described it.",
+        "zh-hant": "本頁根據 ABC News 及 ZDNet 對公司聲明的報道加入。2021年8月 的時間按 The Good Guys 的描述。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司",
+      "title": "The Good Guys customers possibly affected by My Rewards data breach",
+      "url": "https://www.abc.net.au/news/2023-02-23/good-guys-customers-possibly-affected-by-my-rewards-data-breach/102014976",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "ZDNet",
+      "publisherZh": "ZDNet",
+      "title": "Australia retailer's customer data compromised in third-party breach",
+      "url": "https://www.zdnet.com/article/australia-retailers-customer-data-compromised-in-third-party-breach/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}
