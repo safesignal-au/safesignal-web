@@ -125,7 +125,7 @@
     },
     "mapTitle": "事件地圖",
     "mapNote": "圓點上的數字，是該國家或城市已列出的事件數目。城市是指機構的所在地，或事件發生的地方，不是受影響人士居住的地方。",
-    "mapCredit": "地圖輪廓來自公有領域的 Natural Earth 數據，採用 Web Mercator 投影。"
+    "mapCredit": "地圖輪廓來自公有領域的 Natural Earth 數據。新加坡的放大圖另用 geoBoundaries（CC BY 4.0）。投影為 Web Mercator。"
   },
   "feed": {
     "all": "全部",

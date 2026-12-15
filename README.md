@@ -72,7 +72,7 @@ Dependabot opens weekly update requests for npm and GitHub Actions.
 
 ## Map data
 
-Country outlines are Natural Earth public-domain vectors. Australia, New Zealand, Hong Kong and the countries around them are 1:10m (`src/data/ne-10m-focus.json.gz`). The rest of the world is 1:50m. `scripts/generate-map.mjs` draws one Web Mercator map, clipped to 58°S–84°N, and crops the view to the land so empty ocean does not shrink the continents. The page opens on the whole world. Choosing a region zooms the same drawing. City positions in `src/data/places.json` are city-centre reference points for the organisation's base or the incident, not street addresses and not places where affected people live.
+Country outlines are Natural Earth public-domain vectors. The page opens on the whole world: Australia, New Zealand, Hong Kong and the countries around them are 1:10m (`src/data/ne-10m-focus.json.gz`), and the rest of that drawing is 1:50m. `scripts/generate-map.mjs` draws one Web Mercator map, clipped to 58°S–84°N, and crops the view to the land so empty ocean does not shrink the continents. Choosing a region loads a 1:10m coastline clipped to that zoom (`public/map-regions/`), simplified only as far as that view needs, so Hong Kong keeps its harbour and islands. Natural Earth draws Singapore as one coarse island, so that zoom uses a geoBoundaries extract (Runfola et al. 2020, CC BY 4.0) for Singapore and the Johor Strait. City positions in `src/data/places.json` are city-centre reference points for the organisation's base or the incident, not street addresses and not places where affected people live.
 
 ## Documents
 

@@ -1,4 +1,4 @@
-import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
@@ -7,9 +7,10 @@ import { feature } from 'topojson-client';
 import { geoContains, geoMercator, geoPath } from 'd3-geo';
 
 // One Web Mercator world, clipped to 58°S–84°N so Greenland and northern Canada
-// stay in frame and Antarctica does not. Australia, New Zealand, Hong Kong and
-// their neighbours use Natural Earth 1:10m. The rest of the world uses 1:50m.
-// Views only change the SVG viewBox. Natural Earth data is public domain.
+// stay in frame and Antarctica does not. The opening world view uses Natural Earth
+// 1:10m for Australia, New Zealand, Hong Kong and their neighbours, and 1:50m
+// elsewhere. Each regional zoom loads a 1:10m coastline clipped to that view.
+// Natural Earth data is public domain.
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const require = createRequire(import.meta.url);
 const width = 960;
@@ -458,23 +459,258 @@ for (const item of landInput) {
   if (d) land.push({ code: item.code, d });
 }
 
-const detail = [];
-for (const item of landInput) {
-  const drawn = path({ type: 'Feature', geometry: item.geometry });
-  if (!drawn) continue;
-  const [[x0, y0], [x1, y1]] = path.bounds({ type: 'Feature', geometry: item.geometry });
-  const span = Math.max(x1 - x0, y1 - y0);
-  const epsilon =
-    item.iso === 'HK' || item.iso === 'MO'
-      ? 0.012
-      : span < 30
-        ? Math.max(0.01, span * 0.012)
-        : Math.min(0.28, Math.max(0.08, span * 0.0009));
-  const d = simplifyPath(drawn, epsilon, span < 40 ? 2 : 1, span < 2 ? 0 : 0.08);
-  if (d) detail.push({ code: item.code || '', d });
+function closeRing(ring) {
+  if (!ring.length) return ring;
+  const first = ring[0];
+  const last = ring[ring.length - 1];
+  if (first[0] !== last[0] || first[1] !== last[1]) return ring.concat([[first[0], first[1]]]);
+  return ring;
 }
-writeFileSync(join(root, 'public', 'map-detail.json'), JSON.stringify(detail));
-console.log(`Wrote zoom coastline (${detail.length} shapes, ${Buffer.byteLength(JSON.stringify(detail))} bytes).`);
+
+function splitAntimeridian(ring) {
+  const closed = closeRing(ring);
+  const parts = [];
+  let chunk = [closed[0]];
+  for (let i = 1; i < closed.length; i += 1) {
+    const point = closed[i];
+    if (Math.abs(point[0] - chunk[chunk.length - 1][0]) > 180) {
+      if (chunk.length >= 4) parts.push(closeRing(chunk));
+      chunk = [point];
+    } else chunk.push(point);
+  }
+  if (chunk.length >= 4) parts.push(closeRing(chunk));
+  return parts;
+}
+
+function clipRingToBox(ring, box) {
+  let points = closeRing(ring);
+  const edges = ['left', 'right', 'bottom', 'top'];
+  for (const edge of edges) {
+    if (points.length < 4) return [];
+    const next = [];
+    const inside = (point) => {
+      if (edge === 'left') return point[0] >= box.minLon;
+      if (edge === 'right') return point[0] <= box.maxLon;
+      if (edge === 'bottom') return point[1] >= box.minLat;
+      return point[1] <= box.maxLat;
+    };
+    const cross = (a, b) => {
+      const dx = b[0] - a[0] || 1e-12;
+      const dy = b[1] - a[1] || 1e-12;
+      if (edge === 'left' || edge === 'right') {
+        const x = edge === 'left' ? box.minLon : box.maxLon;
+        return [x, a[1] + dy * ((x - a[0]) / dx)];
+      }
+      const y = edge === 'bottom' ? box.minLat : box.maxLat;
+      return [a[0] + dx * ((y - a[1]) / dy), y];
+    };
+    for (let i = 0; i < points.length - 1; i += 1) {
+      const a = points[i];
+      const b = points[i + 1];
+      const aIn = inside(a);
+      const bIn = inside(b);
+      if (aIn && bIn) next.push(a);
+      else if (aIn && !bIn) next.push(a, cross(a, b));
+      else if (!aIn && bIn) next.push(cross(a, b));
+    }
+    points = closeRing(next);
+  }
+  return points.length >= 4 ? points : [];
+}
+
+function geometryBounds(geometry) {
+  let minLon = Infinity;
+  let minLat = Infinity;
+  let maxLon = -Infinity;
+  let maxLat = -Infinity;
+  const visit = (coord) => {
+    if (typeof coord[0] === 'number') {
+      minLon = Math.min(minLon, coord[0]);
+      maxLon = Math.max(maxLon, coord[0]);
+      minLat = Math.min(minLat, coord[1]);
+      maxLat = Math.max(maxLat, coord[1]);
+      return;
+    }
+    for (const child of coord) visit(child);
+  };
+  visit(geometry.coordinates);
+  return { minLon, minLat, maxLon, maxLat };
+}
+
+function boundsHit(a, b) {
+  return a.minLon <= b.maxLon && b.minLon <= a.maxLon && a.minLat <= b.maxLat && b.minLat <= a.maxLat;
+}
+
+function clipGeometryToBox(geometry, box) {
+  const polygons = geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.type === 'MultiPolygon' ? geometry.coordinates : [];
+  const kept = [];
+  for (const polygon of polygons) {
+    const outers = [];
+    const holes = [];
+    polygon.forEach((ring, index) => {
+      const target = index === 0 ? outers : holes;
+      for (const part of splitAntimeridian(ring)) {
+        const clipped = clipRingToBox(part, box);
+        if (clipped.length >= 4) target.push(clipped);
+      }
+    });
+    if (outers.length === 1) kept.push([outers[0], ...holes]);
+    else outers.forEach((outer) => kept.push([outer]));
+  }
+  if (!kept.length) return null;
+  return kept.length === 1 ? { type: 'Polygon', coordinates: kept[0] } : { type: 'MultiPolygon', coordinates: kept };
+}
+
+function viewBoxToLonLat(viewBox) {
+  const [x, y, w, h] = viewBox.split(' ').map(Number);
+  const padX = w * 0.04;
+  const padY = h * 0.04;
+  const left = x - padX;
+  const right = x + w + padX;
+  const top = y - padY;
+  const bottom = y + h + padY;
+  const corner = (px, py) => {
+    const point = projection.invert([px, py]);
+    if (!point || !Number.isFinite(point[0]) || !Number.isFinite(point[1])) {
+      throw new Error(`Could not invert view ${viewBox}`);
+    }
+    return point;
+  };
+  const tl = corner(left, top);
+  const tr = corner(right, top);
+  const bl = corner(left, bottom);
+  const br = corner(right, bottom);
+  const minLat = Math.min(tl[1], tr[1], bl[1], br[1]);
+  const maxLat = Math.max(tl[1], tr[1], bl[1], br[1]);
+  const leftLon = Math.min(tl[0], bl[0]);
+  const rightLon = Math.max(tr[0], br[0]);
+  // A view that crosses the date line has a left edge east of its right edge.
+  if (leftLon <= rightLon) return [{ minLon: leftLon, maxLon: rightLon, minLat, maxLat }];
+  return [
+    { minLon: leftLon, maxLon: 180, minLat, maxLat },
+    { minLon: -180, maxLon: rightLon, minLat, maxLat },
+  ];
+}
+
+const atlas10 = require('world-atlas/countries-10m.json');
+const countries10 = feature(atlas10, atlas10.objects.countries);
+// Natural Earth 1:10m draws Singapore as one coarse island. This extract is the
+// same view with the islands and the Johor Strait, from geoBoundaries (CC BY 4.0).
+const sgCoast = JSON.parse(gunzipSync(readFileSync(join(root, 'src/data/sg-view-coast.json.gz'))));
+const isoByNumeric = new Map();
+for (const [iso, numeric] of Object.entries(ISO_NUMERIC)) {
+  isoByNumeric.set(String(numeric), iso);
+  isoByNumeric.set(String(Number(numeric)), iso);
+}
+const countriesDetailed = countries10.features
+  .filter((item) => item.geometry)
+  .map((item) => ({
+    iso: isoByNumeric.get(String(item.id)) || '',
+    geometry: item.geometry,
+    bounds: geometryBounds(item.geometry),
+  }));
+
+function clipToBoxes(geometry, boxes) {
+  const parts = [];
+  for (const box of boxes) {
+    const clipped = clipGeometryToBox(geometry, box);
+    if (!clipped) continue;
+    const polygons = clipped.type === 'Polygon' ? [clipped.coordinates] : clipped.coordinates;
+    parts.push(...polygons);
+  }
+  if (!parts.length) return null;
+  return parts.length === 1 ? { type: 'Polygon', coordinates: parts[0] } : { type: 'MultiPolygon', coordinates: parts };
+}
+
+function coastForView(name, view) {
+  const boxes = viewBoxToLonLat(view.viewBox);
+  const digits = view.w < 8 ? 3 : view.w < 40 ? 2 : 1;
+  path.digits(digits);
+  let epsilon = Math.max(view.w / 900, 0.001);
+  let minSpan = view.w / 450;
+  let shapes = [];
+  for (let attempt = 0; attempt < 5; attempt += 1) {
+    shapes = [];
+    const source = name === 'sg'
+      ? sgCoast.features.map((item) => ({ iso: '', geometry: item.geometry, bounds: geometryBounds(item.geometry) }))
+      : countriesDetailed;
+    for (const item of source) {
+      const crossesDateLine = item.bounds.maxLon - item.bounds.minLon > 180;
+      if (!crossesDateLine && !boxes.some((box) => boundsHit(item.bounds, box))) continue;
+      const clipped = clipToBoxes(item.geometry, boxes);
+      if (!clipped) continue;
+      const drawn = path({ type: 'Feature', geometry: clipped });
+      if (!drawn) continue;
+      const d = simplifyPath(drawn, epsilon, digits, minSpan);
+      if (!d) continue;
+      const code = item.iso === 'AU' || item.iso === 'HK' ? item.iso : '';
+      shapes.push({ code, d });
+    }
+    const bytes = Buffer.byteLength(JSON.stringify(shapes));
+    if (bytes <= 120 * 1024 || attempt === 4) return { shapes, bytes, epsilon, boxes };
+    epsilon *= 1.7;
+    minSpan *= 1.4;
+  }
+  return { shapes, bytes: 0, epsilon, boxes };
+}
+
+const regionDir = join(root, 'public', 'map-regions');
+rmSync(regionDir, { recursive: true, force: true });
+mkdirSync(regionDir, { recursive: true });
+rmSync(join(root, 'public', 'map-detail.json'), { force: true });
+const regionViews = { au: auView, hk: hkView, ...extraViews };
+const regionReport = {};
+for (const [name, view] of Object.entries(regionViews)) {
+  const coast = coastForView(name, view);
+  writeFileSync(join(regionDir, `${name}.json`), JSON.stringify(coast.shapes));
+  regionReport[name] = {
+    shapes: coast.shapes.length,
+    bytes: coast.bytes,
+    points: coast.shapes.reduce((sum, shape) => sum + parseSubpaths(shape.d).reduce((count, part) => count + part.length, 0), 0),
+    parts: coast.shapes.reduce((sum, shape) => sum + parseSubpaths(shape.d).length, 0),
+  };
+  console.log(`Region ${name}: ${regionReport[name].shapes} shapes, ${regionReport[name].parts} outlines, ${regionReport[name].points} points, ${regionReport[name].bytes} bytes`);
+}
+const menuRegions = ['au', 'hk', 'ca', 'ie', 'jp', 'nz', 'no', 'sg', 'kr', 'tw', 'gb', 'us'];
+for (const name of menuRegions) {
+  const report = regionReport[name];
+  if (!report) throw new Error(`Missing zoomed coastline for ${name}`);
+  if (report.points < 150) throw new Error(`${name} coastline has only ${report.points} points`);
+  if ((name === 'hk' || name === 'sg') && report.parts < 4) {
+    throw new Error(`${name} coastline has only ${report.parts} outlines; islands are missing`);
+  }
+  const [vx, vy, vw, vh] = regionViews[name].viewBox.split(' ').map(Number);
+  let minX = Infinity;
+  let minY = Infinity;
+  let maxX = -Infinity;
+  let maxY = -Infinity;
+  for (const shape of JSON.parse(readFileSync(join(regionDir, `${name}.json`), 'utf8'))) {
+    for (const part of parseSubpaths(shape.d)) {
+      for (const [px, py] of part) {
+        minX = Math.min(minX, px);
+        maxX = Math.max(maxX, px);
+        minY = Math.min(minY, py);
+        maxY = Math.max(maxY, py);
+      }
+    }
+  }
+  if (maxX < vx || minX > vx + vw || maxY < vy || minY > vy + vh) {
+    throw new Error(`${name} coastline does not overlap its zoom.`);
+  }
+}
+function zoomContains(iso, lon, lat) {
+  const view = regionViews[iso.toLowerCase()];
+  const item = countriesDetailed.find((entry) => entry.iso === iso);
+  const clipped = item && clipToBoxes(item.geometry, viewBoxToLonLat(view.viewBox));
+  if (!clipped || !geoContains({ type: 'Feature', geometry: clipped }, [lon, lat])) {
+    throw new Error(`${iso} zoomed coastline no longer contains ${lat}, ${lon}.`);
+  }
+}
+zoomContains('HK', 114.15, 22.28);
+zoomContains('SG', 103.82, 1.35);
+zoomContains('US', -77.04, 38.91);
+zoomContains('NZ', 174.78, -41.29);
+zoomContains('CA', -79.38, 43.65);
 
 function pathEast(d, lat) {
   let best = -Infinity;
