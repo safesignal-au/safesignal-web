@@ -20,7 +20,8 @@
     var saved = JSON.parse(localStorage.getItem(key) || '[]');
     if (Array.isArray(saved)) {
       for (var s = 0; s < saved.length; s += 1) {
-        if (byId[saved[s]]) selected[saved[s]] = true;
+        var savedId = saved[s];
+        if (typeof savedId === 'string' && /^[a-z0-9-]{1,80}$/.test(savedId) && byId[savedId]) selected[savedId] = true;
       }
     }
   } catch (error) {
@@ -32,6 +33,32 @@
     if (className) node.className = className;
     if (text) node.textContent = text;
     return node;
+  }
+
+  function pageLang() {
+    if (document.documentElement.lang === 'zh-Hant') return 'zh-hant';
+    return 'en';
+  }
+
+  function alertPath(slug) {
+    var text = String(slug == null ? '' : slug).replace(/[^a-z0-9-]/g, '');
+    if (!/^[a-z0-9-]{1,80}$/.test(text)) return '';
+    return '/' + pageLang() + '/alerts/' + text + '/';
+  }
+
+  function protectPath(id) {
+    var lang = pageLang();
+    if (id === 'credit') return '/' + lang + '/protect/after/';
+    if (id === 'password') return '/' + lang + '/protect/before/';
+    if (id === 'calls' || id === 'health' || id === 'unknown') return '/' + lang + '/protect/during/';
+    return '';
+  }
+
+  function riskClass(level) {
+    if (level === 'high') return 'chip risk-high';
+    if (level === 'medium') return 'chip risk-medium';
+    if (level === 'low') return 'chip risk-low';
+    return 'chip risk-unknown';
   }
 
   function remember() {
@@ -103,7 +130,7 @@
       var card = el('article', 'card check-result');
       var head = el('div', 'check-head');
       head.appendChild(el('h2', '', org.name));
-      head.appendChild(el('span', 'chip risk-' + level, data.copy.risk[level]));
+      head.appendChild(el('span', riskClass(level), data.copy.risk[level]));
       card.appendChild(head);
       card.appendChild(el('p', '', data.copy.riskBody[level]));
       card.appendChild(el('h3', '', data.copy.incidents));
@@ -112,11 +139,16 @@
         var item = org.incidents[n];
         for (var t = 0; t < item.types.length; t += 1) types[item.types[t]] = true;
         var li = document.createElement('li');
-        var link = document.createElement('a');
-        var lang = document.documentElement.lang === 'zh-Hant' ? 'zh-hant' : 'en';
-        link.href = '/' + lang + '/alerts/' + item.slug + '/';
-        link.textContent = item.dateLabel + ' — ' + data.copy.read;
-        li.appendChild(link);
+        var path = alertPath(item.slug);
+        var label = item.dateLabel + ' — ' + data.copy.read;
+        if (path) {
+          var link = document.createElement('a');
+          link.href = path;
+          link.textContent = label;
+          li.appendChild(link);
+        } else {
+          li.appendChild(el('span', '', label));
+        }
         var meta = el('p', 'dim', item.tagLabel + ' · ' + data.copy.exposed + ': ' + item.typeLabels.join(', '));
         li.appendChild(meta);
         incidents.appendChild(li);
@@ -135,9 +167,11 @@
       var list = el('ul', 'check-steps');
       for (var s = 0; s < steps.length; s += 1) {
         var step = steps[s];
+        var path = protectPath(step.id);
+        if (!path) continue;
         var item = document.createElement('li');
         var anchor = document.createElement('a');
-        anchor.href = step.href;
+        anchor.href = path;
         anchor.textContent = step.title;
         item.appendChild(anchor);
         item.appendChild(el('p', '', step.body));
@@ -163,8 +197,10 @@
   list.addEventListener('change', function (event) {
     var box = event.target;
     if (!box || box.type !== 'checkbox') return;
-    if (box.checked) selected[box.value] = true;
-    else delete selected[box.value];
+    var id = box.value;
+    if (!/^[a-z0-9-]{1,80}$/.test(id) || !byId[id]) return;
+    if (box.checked) selected[id] = true;
+    else delete selected[id];
     remember();
     renderResults();
   });
