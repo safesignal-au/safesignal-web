@@ -201,6 +201,11 @@ for (const { path, data } of incidents) {
   if (data.organisationZh !== undefined && (typeof data.organisationZh !== 'string' || !data.organisationZh.trim())) {
     fail(`${label}: organisationZh must be a non-empty string`);
   }
+  if (data.aliases !== undefined) {
+    if (!Array.isArray(data.aliases) || data.aliases.length === 0 || data.aliases.some((name) => typeof name !== 'string' || !name.trim())) {
+      fail(`${label}: aliases must be a non-empty list of names`);
+    }
+  }
   const organisationZh = data.organisationZh ?? data.organisation;
   if (data.title?.['zh-hant'] && organisationZh && !data.title['zh-hant'].startsWith(`${organisationZh} — `)) {
     fail(`${label}: Chinese title must start with the organisation name`);

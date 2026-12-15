@@ -24,7 +24,6 @@
   "keep": [
     "Hong Kong Arts Festival",
     "HKAF",
-    "The Standard",
     "PCPD"
   ],
   "title": {
@@ -37,8 +36,8 @@
   },
   "known": [
     {
-      "en": "The Hong Kong Economic Times reports that the data that may have been viewed included names, phone numbers, email addresses, postal addresses and credit card numbers, but not credit card security codes (CVV).",
-      "zh-hant": "《香港經濟日報》報道，可能被閱覽的資料包括姓名、電話號碼、電郵地址、郵寄地址及信用卡號碼，但不包括信用卡安全碼（CVV）。"
+      "en": "now.com reports that the data that may have been viewed included names, phone numbers, email addresses, postal addresses and credit card numbers, but not credit card security codes (CVV).",
+      "zh-hant": "now.com 新聞報道，可能被閱覽的資料包括姓名、電話號碼、電郵地址、郵寄地址及信用卡號碼，但不包括信用卡安全碼（CVV）。"
     },
     {
       "en": "The society said it reported the incident to the police and the Privacy Commissioner for Personal Data (PCPD), investigated with its outsourced website and cloud hosting contractor, and notified potentially affected ticket buyers by email.",
@@ -54,8 +53,8 @@
         "zh-hant": "姓名、聯絡資料及郵寄地址"
       },
       "detail": {
-        "en": "The Hong Kong Economic Times reports these may have been viewed.",
-        "zh-hant": "《香港經濟日報》報道這些資料可能被閱覽。"
+        "en": "now.com reports these may have been viewed.",
+        "zh-hant": "now.com 新聞報道這些資料可能被閱覽。"
       }
     },
     {
@@ -65,8 +64,8 @@
         "zh-hant": "信用卡號碼"
       },
       "detail": {
-        "en": "The Hong Kong Economic Times reports these may have been viewed, but not the CVV security codes.",
-        "zh-hant": "《香港經濟日報》報道這些資料可能被閱覽，但不包括CVV安全碼。"
+        "en": "now.com reports these may have been viewed, but not the CVV security codes.",
+        "zh-hant": "now.com 新聞報道這些資料可能被閱覽，但不包括CVV安全碼。"
       }
     }
   ],
@@ -137,13 +136,6 @@
         "en": "The society issued its announcement and notified affected ticket buyers.",
         "zh-hant": "協會發出公告並通知受影響的購票觀眾。"
       }
-    },
-    {
-      "date": "2026-11-26",
-      "text": {
-        "en": "The Standard reported the society's announcement.",
-        "zh-hant": "The Standard 報道協會的公告。"
-      }
     }
   ],
   "changelog": [
@@ -174,11 +166,15 @@
     },
     {
       "tier": 2,
-      "publisher": "Hong Kong Economic Times",
-      "publisherZh": "《香港經濟日報》",
-      "title": "資料洩漏｜香港藝術節網站被入侵　信用卡號碼或被非法取閱",
-      "url": "https://news.hket.com/article/4231055/",
+      "publisher": "now.com",
+      "publisherZh": "now.com 新聞",
+      "title": "香港藝術節網站遭入侵 數千購票者個人資料或外洩",
+      "url": "https://hk.news.yahoo.com/%E9%A6%99%E6%B8%AF%E8%97%9D%E8%A1%93%E7%AF%80%E7%B6%B2%E7%AB%99%E9%81%AD%E5%85%A5%E4%BE%B5-%E6%95%B8%E5%8D%83%E8%B3%BC%E7%A5%A8%E8%80%85%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E6%88%96%E5%A4%96%E6%B4%A9-001225327.html",
       "accessed": "2026-12-15"
     }
+  ],
+  "aliases": [
+    "HKAF",
+    "香港藝術節協會"
   ]
 }

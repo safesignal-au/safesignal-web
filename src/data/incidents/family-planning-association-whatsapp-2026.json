@@ -149,7 +149,7 @@
       "publisher": "Family Planning Association of Hong Kong",
       "publisherZh": "香港家庭計劃指導會",
       "title": "家計會就上水婦女會WhatsApp帳戶被黑客入侵的傳媒聲明 (1 October 2026)",
-      "url": "https://www.famplan.org.hk/textonly/zh/media-centre/press-releases/detail/hacking-incident-whatsapp",
+      "url": "https://www.famplan.org.hk/zh/media-centre/press-releases/detail/hacking-incident-whatsapp",
       "accessed": "2026-12-15"
     },
     {
@@ -160,5 +160,9 @@
       "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60395498/",
       "accessed": "2026-12-15"
     }
+  ],
+  "aliases": [
+    "家計會",
+    "上水婦女會"
   ]
 }
