@@ -237,6 +237,11 @@ const bubbles = map.bubbles as {
           .map((category) => <p class={`empty-cat empty-cat-${category}`}>{t(lang, 'feed.emptyCategory')}</p>)
       }
       <div class="feed-years">
+        <div class="feed-colhead">
+          <span>{t(lang, 'feed.columns.org')}</span>
+          <span>{t(lang, 'feed.columns.affected')}</span>
+          <span>{t(lang, 'feed.columns.meta')}</span>
+        </div>
         {
           grouped.map((year) => (
             <section class="year-block" id={`feed-year-${year.year}`} data-year={year.year}>
@@ -277,8 +282,12 @@ const bubbles = map.bubbles as {
                                       </label>
                                       <span class="chip">{placeName(item, lang)}</span>
                                     </div>
-                                    <a class="feed-link" href={`/${lang}/alerts/${item.slug}/`}>
-                                      <time datetime={item.published}>{formatShortDate(item.published, lang)}</time>
+                                    <a
+                                      class="feed-link"
+                                      href={`/${lang}/alerts/${item.slug}/`}
+                                      aria-label={`${formatShortDate(item.published, lang)}, ${organisationName(item, lang)}, ${tx(item.line, lang)}`}
+                                    >
+                                      <time class="visually-hidden" datetime={item.published}>{formatShortDate(item.published, lang)}</time>
                                       <span class="feed-org">{organisationName(item, lang)}</span>
                                       <span class="feed-line">{tx(item.line, lang)}</span>
                                       <svg class="chevron" viewBox="0 0 12 20" aria-hidden="true">

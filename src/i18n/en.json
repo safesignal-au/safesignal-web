@@ -141,6 +141,11 @@
     "places": "Places",
     "category": "Category",
     "list": "Incident list",
+    "columns": {
+      "org": "Organisation",
+      "affected": "What was affected",
+      "meta": "Status · Type · Location"
+    },
     "countOne": "1 incident",
     "countMany": "{n} incidents",
     "showingOne": "Showing 1 incident",
