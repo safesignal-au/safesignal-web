@@ -1,0 +1,137 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "cabrini-health-2026",
+  "published": "2026-12-09",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Cabrini Health",
+  "category": "data-breach",
+  "line": {
+    "en": "one staff account, some patient information",
+    "zh-hant": "一個員工帳戶，部分病人資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "health"
+  ],
+  "keep": [],
+  "title": {
+    "en": "Cabrini Health — one staff account, some patient information",
+    "zh-hant": "Cabrini Health — 一個員工帳戶，部分病人資料"
+  },
+  "summary": {
+    "en": "Cabrini Health said it detected a cyber security incident on 3 December 2026. The incident was unauthorised access to one administrative staff account. On 9 December it said the compromised information was mainly administrative, and that some limited patient information was in it.",
+    "zh-hant": "Cabrini Health 說，它在2026年12月3日偵測到一宗網絡保安事件。事件是一個行政員工帳戶遭未經授權存取。12月9日，它說被入侵的資料主要是行政及業務資料，當中有一些有限的病人資料。"
+  },
+  "known": [
+    {
+      "en": "Cabrini said it sent an SMS to people who might be affected and for whom it had contact details, and that it was still working through more data. It said its text alerts about this incident will not include links. The support line is 03 9508 8988. This page does not describe any patient's care.",
+      "zh-hant": "Cabrini 說已向可能受影響、並且有聯絡資料的人發送短訊，仍在處理其餘資料。它說關於這宗事件的短訊不會包含連結。支援電話是 03 9508 8988。本頁不會描述任何病人的治療。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Limited patient information",
+        "zh-hant": "有限的病人資料"
+      },
+      "detail": {
+        "en": "Cabrini said some patient information was in the compromised data. It did not list the fields.",
+        "zh-hant": "Cabrini 說被入侵的資料中有一些病人資料。它沒有列出欄位。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Cabrini Health and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及Cabrini Health，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "Do not open a link in a text about this incident. Cabrini said its alerts will not include links. Call 03 9508 8988 if you need to ask.",
+        "zh-hant": "不要打開關於這宗事件的短訊裡的連結。Cabrini 說它的提示短訊不會包含連結。如需查詢，致電 03 9508 8988。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not describe a diagnosis or send a medical record to an unexpected caller.",
+        "zh-hant": "不要向突然打來的人描述診斷，也不要傳送病歷。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber. IDCARE can give free guidance on identity misuse.",
+        "zh-hant": "把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。IDCARE 可就身份被濫用提供免費指導。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "text": {
+        "en": "Cabrini said it detected the incident.",
+        "zh-hant": "Cabrini 說偵測到事件。"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "text": {
+        "en": "Cabrini published this update.",
+        "zh-hant": "Cabrini 公布這次更新。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from Cabrini's update. No patient is named.",
+        "zh-hant": "本頁根據 Cabrini 的更新加入。沒有點名任何病人。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Cabrini Health",
+      "publisherZh": "Cabrini Health",
+      "title": "Update on cyber security incident, 9 December",
+      "url": "https://www.cabrini.com.au/update-on-cyber-security-incident-9-december/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

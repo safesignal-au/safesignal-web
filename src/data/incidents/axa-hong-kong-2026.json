@@ -1,0 +1,144 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "axa-hong-kong-2026",
+  "published": "2026-12-08",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "AXA Hong Kong and Macau",
+  "organisationZh": "安盛香港及澳門",
+  "category": "data-breach",
+  "line": {
+    "en": "some customer and consultant details accessed",
+    "zh-hant": "部分客戶及顧問資料被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "employment"
+  ],
+  "keep": [
+    "AXA"
+  ],
+  "title": {
+    "en": "AXA Hong Kong and Macau — some customer and consultant details accessed",
+    "zh-hant": "安盛香港及澳門 — 部分客戶及顧問資料被存取"
+  },
+  "summary": {
+    "en": "On 8 December 2026 AXA Hong Kong and Macau said it found an information security incident in a system that customers do not use directly. It said the incident gave unauthorised access to some personal information of some customers and their financial consultants. Customer services continued.",
+    "zh-hant": "2026年12月8日，安盛香港及澳門（AXA Hong Kong and Macau）說，它在一個客戶不會直接使用的系統發現資訊保安事故。它說事件令部分客戶及其財務顧問的一些個人資料遭未經授權存取。客戶服務繼續運作。"
+  },
+  "known": [
+    {
+      "en": "AXA said it contained the incident, suspended the affected function, strengthened monitoring, and reported it to the relevant regulators. It is contacting affected people. The notice does not list each data field. For enquiries it gave a Hong Kong line, +852 2894 4674.",
+      "zh-hant": "AXA 說已控制事件、暫停受影響功能、加強監察，並向相關監管機構通報。它正在聯絡受影響人士。公告沒有逐項列出資料欄位。查詢可打香港熱線 +852 2894 4674。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Personal information",
+        "zh-hant": "個人資料"
+      },
+      "detail": {
+        "en": "AXA said some personal information of some customers and financial consultants was accessed. It did not publish a field list or a headcount.",
+        "zh-hant": "AXA 說部分客戶及財務顧問的一些個人資料被存取。它沒有公布欄位清單或人數。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Customer-facing systems",
+        "zh-hant": "客戶直接使用的系統"
+      },
+      "detail": {
+        "en": "AXA said the incident was in a non-customer-facing system and that customer services continued.",
+        "zh-hant": "AXA 說事件發生在客戶不會直接使用的系統，客戶服務繼續運作。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names AXA Hong Kong and Macau and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及安盛香港及澳門，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "If a call or text is about this incident, hang up. Open AXA through its app or a website address you type, or call +852 2894 4674.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。用應用程式或你輸入的網址打開 AXA，或致電 +852 2894 4674。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not give a password, a one-time code, or payment details to someone who already knows your name.",
+        "zh-hant": "不要把密碼、一次性驗證碼或付款資料交給一個已經知道你姓名的人。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "If money moved, call your bank. If a message worries you, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。如果訊息令你擔心，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "text": {
+        "en": "AXA published this notice.",
+        "zh-hant": "AXA 公布這則通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from AXA's notice.",
+        "zh-hant": "本頁根據 AXA 的通知加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "AXA Hong Kong and Macau",
+      "publisherZh": "安盛香港及澳門",
+      "title": "Information Security Incident",
+      "url": "https://www.axa.com.hk/en/article/information-security-incident",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

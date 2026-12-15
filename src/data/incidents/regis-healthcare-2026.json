@@ -1,0 +1,143 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "regis-healthcare-2026",
+  "published": "2026-12-08",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Regis Healthcare",
+  "category": "data-breach",
+  "line": {
+    "en": "limited employee, resident and visitor data",
+    "zh-hant": "有限的員工、住客及訪客資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "employment"
+  ],
+  "keep": [
+    "ACSC",
+    "OAIC"
+  ],
+  "title": {
+    "en": "Regis Healthcare — limited employee, resident and visitor data",
+    "zh-hant": "Regis Healthcare — 有限的員工、住客及訪客資料"
+  },
+  "summary": {
+    "en": "On 8 December 2026 Regis Healthcare said it was investigating a cyber security incident and that some limited employee, resident and visitor data had been impacted. It said its initial investigation had not found any impact on resident clinical information, identity documents, government identifiers, or bank details.",
+    "zh-hant": "2026年12月8日，Regis Healthcare 說正在調查一宗網絡保安事件，一些有限的員工、住客及訪客資料受影響。它說初步調查沒有發現住客臨床資料、身份證件、政府識別號碼或銀行資料受影響。"
+  },
+  "known": [
+    {
+      "en": "Regis said care and operations were continuing. It informed the ACSC, the OAIC and law enforcement. It said it would contact impacted people directly. This page does not name any resident.",
+      "zh-hant": "Regis 說照顧及運作繼續。它已通知 ACSC、OAIC 及執法部門。它說會直接聯絡受影響人士。本頁不會點名任何住客。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Limited staff, resident and visitor data",
+        "zh-hant": "有限的員工、住客及訪客資料"
+      },
+      "detail": {
+        "en": "Regis said some limited data in those groups was impacted. It did not list every field.",
+        "zh-hant": "Regis 說這些組別中一些有限資料受影響。它沒有列出每一個欄位。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Clinical files, identity documents and bank details",
+        "zh-hant": "臨床檔案、身份證件及銀行資料"
+      },
+      "detail": {
+        "en": "Regis said the initial investigation had not found an impact on those categories.",
+        "zh-hant": "Regis 說初步調查沒有發現這些類別受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Regis Healthcare and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及Regis Healthcare，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "If a caller mentions a resident, hang up and use a number you already have for the home.",
+        "zh-hant": "如果來電者提及住客，請掛線，然後用你已有的院舍號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not send bank details, an identity number, or a clinical detail.",
+        "zh-hant": "不要傳送銀行資料、身份號碼或臨床細節。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber. IDCARE can give free guidance on identity misuse.",
+        "zh-hant": "把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。IDCARE 可就身份被濫用提供免費指導。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "text": {
+        "en": "Regis published this notice.",
+        "zh-hant": "Regis 公布這則通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from Regis Healthcare's notice.",
+        "zh-hant": "本頁根據 Regis Healthcare 的通知加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Regis Healthcare",
+      "publisherZh": "Regis Healthcare",
+      "title": "Important message about a cyber security incident",
+      "url": "https://www.regis.com.au/newsroom-important-message-about-a-cyber-security-incident-affecting-regis-healthcare/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

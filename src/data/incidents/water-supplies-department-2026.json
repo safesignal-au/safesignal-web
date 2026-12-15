@@ -1,0 +1,152 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "water-supplies-department-2026",
+  "published": "2026-12-05",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Water Supplies Department",
+  "organisationZh": "水務署",
+  "category": "network-intrusion",
+  "line": {
+    "en": "company application accounts, not household users",
+    "zh-hant": "公司申請帳戶，不是住戶用戶"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "PCPD"
+  ],
+  "title": {
+    "en": "Water Supplies Department — company application accounts, not household users",
+    "zh-hant": "水務署 — 公司申請帳戶，不是住戶用戶"
+  },
+  "summary": {
+    "en": "On 5 December 2026 the Water Supplies Department said it learned on the evening of 3 December that its e-Application System had been broken into. It said every affected user was a company or organisation, not a household user. The system held records for about 1400 users.",
+    "zh-hant": "2026年12月5日，水務署說它在12月3日傍晚得悉，電子申請系統被入侵。它說受影響用戶全部是公司或團體，不是住戶。系統載有約 1400 名用戶的資料。"
+  },
+  "known": [
+    {
+      "en": "The department said the records were company name, contact name, phone, correspondence address, fax and email, and did not include identity-document numbers. It said two users received a verification-code email from the system and were told to ignore it. It reported the case to the police, the PCPD and the Digital Policy Office. The enquiry line is 2824 5000.",
+      "zh-hant": "署方說資料是公司名稱、聯絡人姓名、電話、通訊地址、傳真及電郵，不包括身份證明文件號碼。它說有兩名用戶收到系統發出的驗證碼電郵，並已通知他們不要理會。它已向警方、PCPD 及數字政策辦公室報案。查詢熱線是 2824 5000。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Business contact details",
+        "zh-hant": "商業聯絡資料"
+      },
+      "detail": {
+        "en": "The department listed company and contact details for about 1400 system users. It said household users were not involved.",
+        "zh-hant": "署方列出約 1400 名系統用戶的公司及聯絡資料。它說不涉及住戶用戶。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Identity documents",
+        "zh-hant": "身份證明文件"
+      },
+      "detail": {
+        "en": "The department said the system did not hold identity-document numbers.",
+        "zh-hant": "署方說系統沒有身份證明文件號碼。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Water Supplies Department and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及水務署，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "If you use a Water Supplies Department online application for a company, ignore unexpected emails from that system and do not open links. Call 2824 5000 if you are unsure.",
+        "zh-hant": "如果你以公司身份使用水務署的網上申請，請不要理會該系統突然發出的電郵，也不要打開連結。如有懷疑，致電 2824 5000。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not send a verification code or a company login to a message.",
+        "zh-hant": "不要把驗證碼或公司登入資料交給一則訊息。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "If money moved, call your bank. If a message worries you, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。如果訊息令你擔心，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "text": {
+        "en": "The department said it learned of the intrusion that evening.",
+        "zh-hant": "署方說於當晚得悉入侵。"
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "text": {
+        "en": "The department published this notice.",
+        "zh-hant": "署方公布這則通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the department's notice. The count is written as 1400, matching the notice.",
+        "zh-hant": "本頁根據署方通知加入。人數寫成 1400，與通知相同。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Water Supplies Department",
+      "publisherZh": "水務署",
+      "title": "Water Supplies Department announces an information security incident",
+      "url": "https://www.info.gov.hk/gia/general/202612/05/P2026120500613.htm",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

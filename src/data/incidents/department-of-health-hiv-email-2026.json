@@ -1,0 +1,130 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "department-of-health-hiv-email-2026",
+  "published": "2026-10-24",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Department of Health",
+  "organisationZh": "衞生署",
+  "category": "scam-impersonation",
+  "line": {
+    "en": "HIV testing mailbox misused, no data loss found",
+    "zh-hant": "愛滋病測試電郵被不當使用，未發現資料遺失"
+  },
+  "dataTypes": [
+    "email"
+  ],
+  "keep": [],
+  "title": {
+    "en": "Department of Health — HIV testing mailbox misused, no data loss found",
+    "zh-hant": "衞生署 — 愛滋病測試電郵被不當使用，未發現資料遺失"
+  },
+  "summary": {
+    "en": "On 24 October 2026 the Department of Health said the email account of its HIV testing website was suspected of being misused to send emails or texts that told people they were at risk and should seek testing. It said it had not found any data loss or leak, and that those messages were not from the department.",
+    "zh-hant": "2026年10月24日，衞生署說，其愛滋病病毒測試服務網站的電郵戶口懷疑被不正當使用，向市民發出電郵或短訊，聲稱有感染風險並須盡快檢測。它說暫時沒有發現資料遺失或外洩，那些訊息亦不是署方發出。"
+  },
+  "known": [
+    {
+      "en": "The department said it would not notify a person in that way. It paused the testing website until a security review is finished. People can still book a free, anonymous and confidential antibody test on the AIDS hotline 2780 2211. This page does not describe anyone's health.",
+      "zh-hant": "署方說不會用那種方式通知個別人士。測試網站會暫停，直至保安檢視完成。市民仍可致電愛滋熱線 2780 2211，預約免費、不記名及保密的抗體測試。本頁不會描述任何人的健康狀況。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Testing records",
+        "zh-hant": "檢測紀錄"
+      },
+      "detail": {
+        "en": "The department said it had not found data loss or a leak.",
+        "zh-hant": "署方說暫時沒有發現資料遺失或外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Department of Health and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及衞生署，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "Do not open a link in a message that claims you need an urgent test. To book a test, call 2780 2211.",
+        "zh-hant": "不要打開聲稱你需要緊急檢測的訊息裡的連結。如要預約檢測，致電 2780 2211。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not send health information or a one-time code to that message.",
+        "zh-hant": "不要向該訊息傳送健康資料或一次性驗證碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "If money moved, call your bank. If a message worries you, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。如果訊息令你擔心，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-10-24",
+      "text": {
+        "en": "The department published this notice.",
+        "zh-hant": "署方公布這則通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the department's notice. No person's health is described.",
+        "zh-hant": "本頁根據署方通知加入。沒有描述任何人的健康狀況。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Department of Health",
+      "publisherZh": "衞生署",
+      "title": "HIV testing website mailbox suspected of misuse; no data leak found",
+      "url": "https://www.info.gov.hk/gia/general/202610/24/P2026102400362.htm",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

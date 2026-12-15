@@ -1,0 +1,165 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "mathspace-2026",
+  "published": "2026-09-03",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Mathspace",
+  "category": "data-breach",
+  "line": {
+    "en": "1,079,819 students, families and staff",
+    "zh-hant": "1,079,819 名學生、家庭及員工"
+  },
+  "dataTypes": [
+    "name-address",
+    "email"
+  ],
+  "keep": [
+    "OAIC",
+    "ACSC"
+  ],
+  "title": {
+    "en": "Mathspace — 1,079,819 students, families and staff",
+    "zh-hant": "Mathspace — 1,079,819 名學生、家庭及員工"
+  },
+  "summary": {
+    "en": "Mathspace said that on 3 September 2026 it confirmed unauthorised parties had accessed an internal reporting system and downloaded information on students, parents or guardians, and school staff in Australia and New Zealand. It said 1,079,819 people were affected. Customer passwords and academic records were not exposed.",
+    "zh-hant": "Mathspace 說，它在2026年9月3日確認，未經授權的人進入一個內部報告系統，並下載了澳洲及新西蘭學生、家長或監護人，以及學校員工的資料。它說有 1,079,819 人受影響。顧客密碼及學業紀錄沒有外洩。"
+  },
+  "known": [
+    {
+      "en": "Mathspace said the exported fields included names, email addresses, usernames, user type, country, time zone, and dates such as last login and date joined. Not every field was present for every person. It said it had no evidence the data had been published or sold, and that the attacker's identity was unknown. It reported the incident on 4 September to the OAIC, the ACSC, New Zealand's privacy commissioner and New Zealand's National Cyber Security Centre. This page does not name any student or school.",
+      "zh-hant": "Mathspace 說匯出的欄位包括姓名、電郵、用戶名稱、用戶類型、國家、時區，以及最後登入及加入日期等。不是每人每項都有。它說沒有證據顯示資料被公開或出售，攻擊者身份不明。它在9月4日向 OAIC、ACSC、新西蘭私隱專員及新西蘭國家網絡安全中心通報。本頁不會點名任何學生或學校。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, emails and account details",
+        "zh-hant": "姓名、電郵及帳戶資料"
+      },
+      "detail": {
+        "en": "Mathspace said those details were downloaded for 1,079,819 people.",
+        "zh-hant": "Mathspace 說這些資料被下載，涉及 1,079,819 人。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Passwords and academic records",
+        "zh-hant": "密碼及學業紀錄"
+      },
+      "detail": {
+        "en": "Mathspace said passwords, sign-in tokens and academic records were not exposed.",
+        "zh-hant": "Mathspace 說密碼、登入憑證及學業紀錄沒有外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Mathspace and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及Mathspace，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "If you are a student and are unsure, ask a parent or a teacher. Do not follow a link in a message about this incident. Start a new email to the address on Mathspace's own website.",
+        "zh-hant": "如果你是學生並且不肯定，請問家長或老師。不要跟從關於這宗事件的訊息裡的連結。請新寫一封電郵，寄往 Mathspace 自己網站上的地址。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Mathspace said customer passwords were not exposed. If you reused a password elsewhere, change that other password.",
+        "zh-hant": "Mathspace 說顧客密碼沒有外洩。如果你在別處重用了密碼，請更改那個密碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber. IDCARE can give free guidance on identity misuse.",
+        "zh-hant": "把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。IDCARE 可就身份被濫用提供免費指導。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-08-10",
+      "text": {
+        "en": "Mathspace said unauthorised access dated back to this day.",
+        "zh-hant": "Mathspace 說未經授權存取可追溯到這一天。"
+      }
+    },
+    {
+      "date": "2026-08-27",
+      "text": {
+        "en": "Mathspace said information was downloaded from its Australian reporting database.",
+        "zh-hant": "Mathspace 說資料從其澳洲報告資料庫被下載。"
+      }
+    },
+    {
+      "date": "2026-09-03",
+      "text": {
+        "en": "Mathspace said it confirmed the breach.",
+        "zh-hant": "Mathspace 說確認了外洩。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from Mathspace's own account. Information Age reported the same headcount.",
+        "zh-hant": "本頁根據 Mathspace 自己的說明加入。Information Age 報道了同一個總人數。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Mathspace",
+      "publisherZh": "Mathspace",
+      "title": "What happened and what affected users should know",
+      "url": "https://blog.mathspace.co/mathspace-data-breach-what-happened-and-what-affected-users-should-know",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Information Age",
+      "publisherZh": "Information Age",
+      "title": "More than 1m caught in Mathspace data breach",
+      "url": "https://ia.acs.org.au/article/2026/more-than-1m-caught-in-mathspace-data-breach.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

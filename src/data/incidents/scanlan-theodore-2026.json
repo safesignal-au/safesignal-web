@@ -1,0 +1,159 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "scanlan-theodore-2026",
+  "published": "2026-12-07",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Scanlan Theodore",
+  "category": "data-breach",
+  "line": {
+    "en": "names and emails from a US analytics supplier",
+    "zh-hant": "美國分析供應商持有的姓名及電郵"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "OAIC",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "Scanlan Theodore — names and emails from a US analytics supplier",
+    "zh-hant": "Scanlan Theodore — 美國分析供應商持有的姓名及電郵"
+  },
+  "summary": {
+    "en": "On 7 December 2026 Scanlan Theodore said that on or about 30 October 2026 an unauthorised party copied Australian online-store customer records from Triple Whale, a US analytics supplier. Triple Whale notified Scanlan Theodore on 4 November 2026 and confirmed on 13 November 2026 that records had been copied. The supplier could not say which customers were included.",
+    "zh-hant": "2026年12月7日，Scanlan Theodore 說，在2026年10月30日或前後，有未經授權的人從美國分析供應商 Triple Whale 複製了澳洲網店的顧客紀錄。Triple Whale 在2026年11月4日通知 Scanlan Theodore，並在2026年11月13日確認紀錄已被複製。供應商未能說出包括哪些顧客。"
+  },
+  "known": [
+    {
+      "en": "Scanlan Theodore said the information is name and email and, for some people, phone and mailing address, plus the total spent and sometimes the number of orders. It said passwords, payment cards, bank details and identity documents were not involved. It notified the OAIC and emailed every Australian online-store customer. It gave IDCARE's number as 1800 595 160.",
+      "zh-hant": "Scanlan Theodore 說資料是姓名及電郵，部分人還有電話及郵寄地址，以及消費總額，有時還有訂單數目。它說沒有涉及密碼、付款卡、銀行資料或身份證件。它已通知 OAIC，並電郵了每一位澳洲網店顧客。它列出的 IDCARE 電話是 1800 595 160。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Name and email",
+        "zh-hant": "姓名及電郵"
+      },
+      "detail": {
+        "en": "Scanlan Theodore said every affected record included those, and some included phone and address.",
+        "zh-hant": "Scanlan Theodore 說每一項受影響紀錄都包括這些，部分還有電話及地址。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Passwords, cards and identity documents",
+        "zh-hant": "密碼、卡及身份證件"
+      },
+      "detail": {
+        "en": "Scanlan Theodore said those were not involved.",
+        "zh-hant": "Scanlan Theodore 說這些沒有涉及。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Scanlan Theodore and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及Scanlan Theodore，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "Be alert to messages that mention a purchase. Scanlan Theodore says it will not ask for a password or card details by email, text or phone.",
+        "zh-hant": "請留意提及購物的訊息。Scanlan Theodore 說不會用電郵、短訊或電話索取密碼或卡資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not open a link in an unexpected message. Report it to Scamwatch.",
+        "zh-hant": "不要打開突然收到的訊息裡的連結。請向 Scamwatch 報告。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "IDCARE's number in the notice is 1800 595 160. If money moved, call your bank first, then ReportCyber.",
+        "zh-hant": "通知中的 IDCARE 電話是 1800 595 160。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-10-30",
+      "text": {
+        "en": "Scanlan Theodore said the copying happened on or about this day.",
+        "zh-hant": "Scanlan Theodore 說複製發生在這一天或前後。"
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "text": {
+        "en": "Scanlan Theodore said Triple Whale confirmed records had been copied.",
+        "zh-hant": "Scanlan Theodore 說 Triple Whale 確認紀錄已被複製。"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "text": {
+        "en": "Scanlan Theodore published this notice.",
+        "zh-hant": "Scanlan Theodore 公布這則通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from Scanlan Theodore's customer notice.",
+        "zh-hant": "本頁根據 Scanlan Theodore 的顧客通知加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Scanlan Theodore",
+      "publisherZh": "Scanlan Theodore",
+      "title": "Customer notice: Triple Whale data incident",
+      "url": "https://www.scanlantheodore.com/au/customer-statement",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

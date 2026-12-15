@@ -1,0 +1,145 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "hkeaa-2026",
+  "published": "2026-10-30",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Hong Kong Examinations and Assessment Authority",
+  "organisationZh": "香港考試及評核局",
+  "category": "data-breach",
+  "line": {
+    "en": "about 16,900 international-exam applicants",
+    "zh-hant": "約 16,900 名國際考試申請人"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "dob"
+  ],
+  "keep": [
+    "PCPD"
+  ],
+  "title": {
+    "en": "Hong Kong Examinations and Assessment Authority — about 16,900 international-exam applicants",
+    "zh-hant": "香港考試及評核局 — 約 16,900 名國際考試申請人"
+  },
+  "summary": {
+    "en": "On 30 October 2026 the Hong Kong Examinations and Assessment Authority said personal data of about 16,900 people living in the mainland, who had applied for two international exams, had leaked. The fields were name, date of birth and email. It said there was no evidence that the Hong Kong Diploma of Secondary Education system was affected.",
+    "zh-hant": "2026年10月30日，香港考試及評核局說，約 16,900 名居於內地、申請兩項國際考試的人士的個人資料外洩。欄位是姓名、出生日期及電郵。它說沒有證據顯示香港中學文憑試系統受影響。"
+  },
+  "known": [
+    {
+      "en": "The authority said it reported the case to the police and the PCPD. It set up an enquiry line, 3628 8787, and the email ie@hkeaa.edu.hk. This page does not name any applicant.",
+      "zh-hant": "考評局說已向警方及 PCPD 通報。它設立查詢熱線 3628 8787，以及電郵 ie@hkeaa.edu.hk。本頁不會點名任何申請人。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Name, date of birth and email",
+        "zh-hant": "姓名、出生日期及電郵"
+      },
+      "detail": {
+        "en": "The authority said those fields were involved for about 16,900 applicants.",
+        "zh-hant": "考評局說約 16,900 名申請人涉及這些欄位。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Diploma exam records",
+        "zh-hant": "文憑試紀錄"
+      },
+      "detail": {
+        "en": "The authority said it had no evidence that the diploma exam system was affected.",
+        "zh-hant": "考評局說沒有證據顯示文憑試系統受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Hong Kong Examinations and Assessment Authority and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及香港考試及評核局，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "If a message claims to be about an exam application, do not open the link. Call 3628 8787 or use an address on the authority's own website.",
+        "zh-hant": "如果訊息聲稱與考試申請有關，不要打開連結。致電 3628 8787，或用考評局自己網站上的地址。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not send a date of birth, an identity number, or a one-time code.",
+        "zh-hant": "不要傳送出生日期、身份號碼或一次性驗證碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "If money moved, call your bank. If a message worries you, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。如果訊息令你擔心，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-10-30",
+      "text": {
+        "en": "The authority published this notice.",
+        "zh-hant": "考評局公布這則通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the authority's notice.",
+        "zh-hant": "本頁根據考評局通知加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Hong Kong Examinations and Assessment Authority",
+      "publisherZh": "香港考試及評核局",
+      "title": "Follow-up on a cybersecurity incident in an international examinations system",
+      "url": "https://www.hkeaa.edu.hk/DocLibrary/Media/PR/PR_20261030_sc.pdf",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

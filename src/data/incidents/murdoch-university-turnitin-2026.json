@@ -1,0 +1,142 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "murdoch-university-turnitin-2026",
+  "published": "2026-12-02",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Perth",
+  "organisation": "Murdoch University",
+  "category": "data-breach",
+  "line": {
+    "en": "some university data in Turnitin",
+    "zh-hant": "Turnitin 中的部分大學資料"
+  },
+  "dataTypes": [
+    "name-address"
+  ],
+  "keep": [
+    "Turnitin"
+  ],
+  "title": {
+    "en": "Murdoch University — some university data in Turnitin",
+    "zh-hant": "Murdoch University — Turnitin 中的部分大學資料"
+  },
+  "summary": {
+    "en": "On 2 December 2026 Murdoch University said Turnitin had reported unauthorised access to parts of Turnitin's systems. The university said there was no evidence its own networks were compromised. It said it understood some Murdoch data had been compromised and that account passwords had not been.",
+    "zh-hant": "2026年12月2日，Murdoch University 說 Turnitin 通報其部分系統遭未經授權存取。大學說沒有證據顯示大學自己的網絡被入侵。它說理解部分 Murdoch 資料已被入侵，帳戶密碼則沒有。"
+  },
+  "known": [
+    {
+      "en": "Murdoch said Turnitin advised that its environment was safe to use, so the university left Turnitin connected to its learning system. It asked students and staff to watch for phishing that mentions Turnitin. The IT service desk number is +61 8 9360 2000. The notice does not list the data fields. This page does not name any student.",
+      "zh-hant": "Murdoch 說 Turnitin 表示其環境可以安全使用，所以大學仍把 Turnitin 連接在學習系統上。它請學生及員工留意提及 Turnitin 的釣魚訊息。資訊服務台電話是 +61 8 9360 2000。公告沒有列出資料欄位。本頁不會點名任何學生。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Some Murdoch data",
+        "zh-hant": "部分 Murdoch 資料"
+      },
+      "detail": {
+        "en": "The university said some of its data was compromised. It was waiting for more detail from Turnitin.",
+        "zh-hant": "大學說部分資料被入侵。它仍在等待 Turnitin 提供更多細節。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Account passwords",
+        "zh-hant": "帳戶密碼"
+      },
+      "detail": {
+        "en": "The university said account passwords had not been compromised.",
+        "zh-hant": "大學說帳戶密碼沒有被入侵。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Murdoch University and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及Murdoch University，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "Do not open a link in a message about Turnitin. If you need the service desk, call +61 8 9360 2000.",
+        "zh-hant": "不要打開關於 Turnitin 的訊息裡的連結。如果需要資訊服務台，請致電 +61 8 9360 2000。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not send a password or a student number to that message.",
+        "zh-hant": "不要向該訊息傳送密碼或學生編號。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber. IDCARE can give free guidance on identity misuse.",
+        "zh-hant": "把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。IDCARE 可就身份被濫用提供免費指導。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "text": {
+        "en": "Murdoch published this announcement.",
+        "zh-hant": "Murdoch 公布這則通告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from Murdoch University's announcement.",
+        "zh-hant": "本頁根據 Murdoch University 的通告加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Murdoch University",
+      "publisherZh": "Murdoch University",
+      "title": "Cybersecurity incident: Turnitin",
+      "url": "https://www.murdoch.edu.au/mymurdoch/announcements/cybersecurity-incident--turnitin",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

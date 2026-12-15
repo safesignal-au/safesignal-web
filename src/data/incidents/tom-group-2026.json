@@ -1,0 +1,144 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "tom-group-2026",
+  "published": "2026-09-15",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "TOM Group",
+  "organisationZh": "TOM集團",
+  "category": "ransomware",
+  "line": {
+    "en": "servers in Taiwan and Hong Kong encrypted",
+    "zh-hant": "台灣及香港的伺服器被加密"
+  },
+  "dataTypes": [
+    "name-address"
+  ],
+  "keep": [],
+  "title": {
+    "en": "TOM Group — servers in Taiwan and Hong Kong encrypted",
+    "zh-hant": "TOM集團 — 台灣及香港的伺服器被加密"
+  },
+  "summary": {
+    "en": "On 15 September 2026 TOM Group said it detected a cyberattack on or about 8 September against servers in Taiwan that served its Business Weekly publishing business. It said the incident spread to its Hong Kong servers on 9 September and encrypted some data in both places.",
+    "zh-hant": "2026年9月15日，TOM集團說，它在9月8日或前後，偵測到服務其商業周刊業務的台灣伺服器遭網絡攻擊。它說事件在9月9日蔓延至香港伺服器，兩地部分資料被加密。"
+  },
+  "known": [
+    {
+      "en": "The company said it disconnected the affected systems and hired cybersecurity specialists. As of the announcement, it had not yet determined whether any data was leaked or lost. It said it had reported the incident to the relevant authorities in Taiwan and Hong Kong. This page does not name any customer.",
+      "zh-hant": "公司說已隔離受影響系統，並聘請網絡安全專家。截至公告日期，仍未確定有沒有資料外洩或遺失。它說已向台灣及香港的相關機構通報。本頁不會點名任何顧客。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Whether personal data left the servers",
+        "zh-hant": "個人資料有沒有離開伺服器"
+      },
+      "detail": {
+        "en": "The company said that question was still open.",
+        "zh-hant": "公司說這個問題仍未有定論。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names TOM Group and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及TOM集團，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "If a message claims to be about a subscription or a magazine account, do not open the link. Use a website address you type yourself.",
+        "zh-hant": "如果訊息聲稱與訂閱或雜誌帳戶有關，不要打開連結。請用你自己輸入的網址。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not pay a message that says it can unlock an account, and do not send a code.",
+        "zh-hant": "不要付款給聲稱可以解鎖帳戶的訊息，也不要傳送驗證碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "If money moved, call your bank. If a message worries you, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。如果訊息令你擔心，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-09-08",
+      "text": {
+        "en": "The company said it detected the attack on the Taiwan servers.",
+        "zh-hant": "公司說偵測到台灣伺服器的攻擊。"
+      }
+    },
+    {
+      "date": "2026-09-09",
+      "text": {
+        "en": "The company said Hong Kong servers were then affected.",
+        "zh-hant": "公司說香港伺服器其後受影響。"
+      }
+    },
+    {
+      "date": "2026-09-15",
+      "text": {
+        "en": "The company published this announcement.",
+        "zh-hant": "公司公布這則公告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the company's exchange announcement.",
+        "zh-hant": "本頁根據公司的交易所公告加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "TOM Group",
+      "publisherZh": "TOM集團",
+      "title": "Inside information: data security incident",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0915/2026091501325.pdf",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

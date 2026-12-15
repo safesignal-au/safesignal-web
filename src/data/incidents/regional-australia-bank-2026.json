@@ -1,0 +1,149 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "regional-australia-bank-2026",
+  "published": "2026-12-09",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Regional Australia Bank",
+  "category": "data-breach",
+  "line": {
+    "en": "contact, account and transaction details",
+    "zh-hant": "聯絡、帳戶及交易資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "financial-statement"
+  ],
+  "keep": [
+    "IDCARE"
+  ],
+  "title": {
+    "en": "Regional Australia Bank — contact, account and transaction details",
+    "zh-hant": "Regional Australia Bank — 聯絡、帳戶及交易資料"
+  },
+  "summary": {
+    "en": "Regional Australia Bank said it identified a cyber security incident on the morning of 9 December 2026, involving unauthorised access to some bank information. It said its core banking system, internet banking and mobile app were not compromised, and that it had no evidence that card numbers, PINs or passwords were compromised.",
+    "zh-hant": "Regional Australia Bank 說，它在2026年12月9日早上識別一宗網絡保安事件，涉及未經授權存取部分銀行資料。它說核心銀行系統、網上銀行及流動應用程式沒有被入侵，亦沒有證據顯示卡號、密碼或個人識別碼被入侵。"
+  },
+  "known": [
+    {
+      "en": "The bank said some contact details, account information and historical transaction details may be involved, and that it was still working out which members were affected. It informed regulators and government agencies. It said it will never ask for a password, PIN or one-time code. Members can call 132 067. The page was marked as last updated on 11 December 2026. Summerland Bank members are part of the same organisation after a merger on 1 July 2026.",
+      "zh-hant": "銀行說可能涉及部分聯絡資料、帳戶資料及過往交易紀錄，仍在確定哪些會員受影響。它已通知監管機構及政府部門。它說永遠不會索取密碼、個人識別碼或一次性驗證碼。會員可致電 132 067。頁面標明最後更新是2026年12月11日。Summerland Bank 的會員在2026年7月1日合併後屬於同一機構。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Contact, account and transactions",
+        "zh-hant": "聯絡、帳戶及交易"
+      },
+      "detail": {
+        "en": "The bank said those categories may be involved. It had not confirmed each member.",
+        "zh-hant": "銀行說這些類別可能涉及在內。它尚未確認每一名會員。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Card numbers, PINs and passwords",
+        "zh-hant": "卡號、個人識別碼及密碼"
+      },
+      "detail": {
+        "en": "The bank said it had no evidence those were compromised, and that core banking and the apps were not compromised.",
+        "zh-hant": "銀行說沒有證據顯示這些被入侵，核心銀行及應用程式亦沒有被入侵。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Regional Australia Bank and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及Regional Australia Bank，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "If a call claims to be the bank, hang up and call 132 067. Do not use a number from the message.",
+        "zh-hant": "如果來電聲稱來自銀行，請掛線，然後致電 132 067。不要用訊息裡的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Never share a password, PIN or one-time code. The bank says it will not ask for them.",
+        "zh-hant": "永遠不要交出密碼、個人識別碼或一次性驗證碼。銀行說它不會索取這些。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber. IDCARE can give free guidance on identity misuse.",
+        "zh-hant": "把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。IDCARE 可就身份被濫用提供免費指導。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-09",
+      "text": {
+        "en": "The bank said it identified the incident.",
+        "zh-hant": "銀行說識別到事件。"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "The bank marked this page as updated.",
+        "zh-hant": "銀行把這頁標為已更新。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the bank's notice.",
+        "zh-hant": "本頁根據銀行的通知加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Regional Australia Bank",
+      "publisherZh": "Regional Australia Bank",
+      "title": "Cyber security incident",
+      "url": "https://www.regionalaustraliabank.com.au/security-incident-information",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

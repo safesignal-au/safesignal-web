@@ -1,0 +1,152 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "hksyu-2026",
+  "published": "2026-12-01",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Hong Kong Shue Yan University",
+  "organisationZh": "香港樹仁大學",
+  "category": "data-breach",
+  "line": {
+    "en": "student system and admissions system",
+    "zh-hant": "學生系統及入學申請系統"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "id-document"
+  ],
+  "keep": [
+    "PCPD"
+  ],
+  "title": {
+    "en": "Hong Kong Shue Yan University — student system and admissions system",
+    "zh-hant": "香港樹仁大學 — 學生系統及入學申請系統"
+  },
+  "summary": {
+    "en": "On 1 December 2026 Hong Kong Shue Yan University said it found on 30 November that its student information system had been broken into and that passwords of 227 users had been changed. It said a postgraduate admissions system was attacked the same day, affecting 490 users.",
+    "zh-hant": "2026年12月1日，香港樹仁大學說，它在11月30日發現學生資訊系統被入侵，227 名用戶的密碼被更改。它說研究院入學申請系統同日亦被攻擊，影響 490 名用戶。"
+  },
+  "known": [
+    {
+      "en": "The university said the student-system information included names, partial Hong Kong identity-card numbers, correspondence addresses, phone numbers of students and emergency contacts, and departments of study. It said the admissions system included names and contact details, and no credit-card data. It reported the incident to the PCPD and the police. This page does not name any student.",
+      "zh-hant": "大學說學生系統的資料包括姓名、部分香港身份證號碼、通訊地址、學生及緊急聯絡人的電話，以及就讀學系。它說入學系統包括姓名及聯絡資料，沒有信用卡資料。它已向 PCPD 及警方通報。本頁不會點名任何學生。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Student contact and partial identity numbers",
+        "zh-hant": "學生聯絡資料及部分身份號碼"
+      },
+      "detail": {
+        "en": "The university listed those fields for the 227 student-system users.",
+        "zh-hant": "大學列出 227 名學生系統用戶的這些欄位。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Admissions contacts",
+        "zh-hant": "入學申請聯絡資料"
+      },
+      "detail": {
+        "en": "It said 490 admissions users had names and contact details exposed, and that credit cards were not involved.",
+        "zh-hant": "它說 490 名入學系統用戶的姓名及聯絡資料外洩，沒有涉及信用卡。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Hong Kong Shue Yan University and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及香港樹仁大學，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "If a message mentions a student account, do not open the link. Sign in only through an address you type yourself.",
+        "zh-hant": "如果訊息提及學生帳戶，不要打開連結。只透過你自己輸入的網址登入。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not send a partial identity number, a password, or a one-time code.",
+        "zh-hant": "不要傳送部分身份號碼、密碼或一次性驗證碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "If money moved, call your bank. If a message worries you, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，致電你的銀行。如果訊息令你擔心，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-30",
+      "text": {
+        "en": "The university said it discovered both attacks.",
+        "zh-hant": "大學說發現兩宗攻擊。"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "text": {
+        "en": "The university published this notice.",
+        "zh-hant": "大學公布這則通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the university's notice.",
+        "zh-hant": "本頁根據大學的通知加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Hong Kong Shue Yan University",
+      "publisherZh": "香港樹仁大學",
+      "title": "HKSYU handles a personal data breach under its established mechanism",
+      "url": "https://cpao.hksyu.edu/updates/52",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "opan-2026",
+  "published": "2026-09-11",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Older Persons Advocacy Network",
+  "category": "scam-impersonation",
+  "line": {
+    "en": "a donation email that was not from OPAN",
+    "zh-hant": "一封並非由 OPAN 發出的捐款電郵"
+  },
+  "dataTypes": [
+    "email"
+  ],
+  "keep": [],
+  "title": {
+    "en": "Older Persons Advocacy Network — a donation email that was not from OPAN",
+    "zh-hant": "Older Persons Advocacy Network — 一封並非由 OPAN 發出的捐款電郵"
+  },
+  "summary": {
+    "en": "OPAN said an unauthorised email titled as a special appeal was sent on 11 September 2026 to people on its mailing list through a third-party mailing system. The email asked for donations and did not come from OPAN. OPAN said its investigation is complete and that it is writing directly to a small number of people where privacy law requires it.",
+    "zh-hant": "OPAN 說，2026年9月11日，有人透過第三方電郵系統，向其通訊名單上的人發送一封標題為特別呼籲的未經授權電郵。該電郵要求捐款，並不是 OPAN 發出的。OPAN 說調查已經完成，並按私隱法的要求直接聯絡少數人。"
+  },
+  "known": [
+    {
+      "en": "OPAN said it stopped the email, contacted recipients, network members, and government and sector partners, including the National Anti-Scam Centre. It said people who are not contacted directly have nothing further they need to do. Its notice gives the Australian Cyber Security Hotline as 1300 292 371.",
+      "zh-hant": "OPAN 說已停止該電郵，並聯絡了收件人、網絡成員，以及政府和界別伙伴，包括國家反詐騙中心。它說沒有被直接聯絡的人，無需再做其他事情。通知列出的澳洲網絡安全熱線是 1300 292 371。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Mailing-list details beyond the unauthorised email",
+        "zh-hant": "未經授權電郵以外的名單資料"
+      },
+      "detail": {
+        "en": "The notice describes the fake donation email. It does not say a database of other personal records was published.",
+        "zh-hant": "公告描述的是假捐款電郵。它沒有說其他個人紀錄資料庫被公開。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names Older Persons Advocacy Network and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及Older Persons Advocacy Network，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "Do not donate through a link in an unexpected email. Call OPAN on a number you already have.",
+        "zh-hant": "不要透過突然收到的電郵裡的連結捐款。請用你已有的號碼致電 OPAN。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "If you think you were scammed, report it to Scamwatch. The notice also lists 1300 292 371 for cyber advice.",
+        "zh-hant": "如果你認為自己被騙，請向 Scamwatch 報告。通知亦列出 1300 292 371 作為網絡保安諮詢。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber. IDCARE can give free guidance on identity misuse.",
+        "zh-hant": "把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。IDCARE 可就身份被濫用提供免費指導。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-09-11",
+      "text": {
+        "en": "OPAN said the unauthorised email was sent.",
+        "zh-hant": "OPAN 說未經授權的電郵被發出。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from OPAN's update.",
+        "zh-hant": "本頁根據 OPAN 的更新加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Older Persons Advocacy Network",
+      "publisherZh": "Older Persons Advocacy Network",
+      "title": "Cyber incident update",
+      "url": "https://opan.org.au/2026/10/12/cyber-incident-update/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

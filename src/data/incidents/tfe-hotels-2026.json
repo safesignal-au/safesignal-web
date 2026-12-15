@@ -1,0 +1,166 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "tfe-hotels-2026",
+  "published": "2026-12-07",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "TFE Hotels",
+  "category": "data-breach",
+  "line": {
+    "en": "some guest names and booking details",
+    "zh-hant": "部分客人姓名及預訂資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [],
+  "title": {
+    "en": "TFE Hotels — some guest names and booking details",
+    "zh-hant": "TFE Hotels — 部分客人姓名及預訂資料"
+  },
+  "summary": {
+    "en": "TFE Hotels said that on 7 December 2026 an external party gained unauthorised access to a subset of guest reservation details on a third-party platform for its guest web app. It said the information may include names, contact details, stay dates and booking references. Credit cards, bank accounts and identity documents were not involved.",
+    "zh-hant": "TFE Hotels 說，2026年12月7日，有外部人士未經授權存取其客人應用程式所用第三方平台上的一部分預訂資料。它說資料可能包括姓名、聯絡資料、入住日期及預訂參考編號。沒有涉及信用卡、銀行帳戶或身份證件。"
+  },
+  "known": [
+    {
+      "en": "TFE said the breach was contained, its own systems were not affected, and hotels and core reservation systems kept working. It was notifying government agencies and contacting affected guests. A page note said the update was current as at 5pm on 9 December.",
+      "zh-hant": "TFE 說事件已受控制，其內部系統沒有受影響，酒店及核心預訂系統繼續運作。它正在通知政府部門並聯絡受影響客人。頁面註明更新截至12月9日下午5時。"
+    },
+    {
+      "en": "On 15 December 2026 TFE said all impacted guests had been notified directly at the email address used for their booking, and that access to the guest app had been temporarily restricted.",
+      "zh-hant": "2026年12月15日，TFE 說所有受影響的客人都已透過預訂所用電郵直接獲通知，客人應用程式的存取亦已暫時限制。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Name, contact and stay details",
+        "zh-hant": "姓名、聯絡及入住資料"
+      },
+      "detail": {
+        "en": "TFE said those fields may have been accessed.",
+        "zh-hant": "TFE 說這些欄位可能被存取。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Cards, bank accounts and identity documents",
+        "zh-hant": "信用卡、銀行帳戶及身份證件"
+      },
+      "detail": {
+        "en": "TFE said those were not involved.",
+        "zh-hant": "TFE 說這些沒有涉及在內。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "已經知道你姓名的訊息，並未證明發送者是誰。下面說的是假冒者。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "An unexpected account or payment message",
+        "zh-hant": "突然收到的帳戶或付款訊息"
+      },
+      "sign": {
+        "en": "A message names TFE Hotels and asks you to open a link, read out a code, or pay.",
+        "zh-hant": "訊息提及TFE Hotels，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the organisation yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該機構的渠道。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a channel you look up",
+        "zh-hant": "用你自己查到的途徑"
+      },
+      "body": {
+        "en": "If a message asks you to pay to change a booking, call the hotel on the number on TFE's own website.",
+        "zh-hant": "如果訊息要求你付款以更改預訂，請用 TFE 自己網站上的號碼致電酒店。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or payment details",
+        "zh-hant": "不要交出驗證碼或付款資料"
+      },
+      "body": {
+        "en": "Do not send card details because the message already has your name or a booking reference.",
+        "zh-hant": "不要因為訊息已有你的姓名或預訂編號，就交出卡資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask for help if something moved",
+        "zh-hant": "如果已經出事，就去求助"
+      },
+      "body": {
+        "en": "Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber. IDCARE can give free guidance on identity misuse.",
+        "zh-hant": "把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。IDCARE 可就身份被濫用提供免費指導。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-07",
+      "text": {
+        "en": "TFE said the access occurred.",
+        "zh-hant": "TFE 說發生存取。"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "text": {
+        "en": "TFE said this update was current that afternoon.",
+        "zh-hant": "TFE 說這次更新截至該日下午。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "TFE said all impacted guests had been notified, and that guest app access was temporarily restricted.",
+        "zh-hant": "TFE 說所有受影響客人已獲通知，客人應用程式的存取已暫時限制。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from TFE Hotels' notice.",
+        "zh-hant": "本頁根據 TFE Hotels 的通知加入。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Added TFE's 15 December 2026 update: all impacted guests have been notified, and guest app access is temporarily restricted.",
+        "zh-hant": "加入 TFE 2026年12月15日的更新：所有受影響客人已獲通知，客人應用程式的存取已暫時限制。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "TFE Hotels",
+      "publisherZh": "TFE Hotels",
+      "title": "Important security update, 15 December 2026",
+      "url": "https://www.tfehotels.com/en/important-notice/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}
