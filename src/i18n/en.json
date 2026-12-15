@@ -31,9 +31,9 @@
   },
   "home": {
     "kicker": "SafeSignal",
-    "title": "Cyber incidents, in plain language",
+    "title": "Cyber incidents and scam alerts",
     "shareTitle": "SafeSignal.au — Cyber incidents and scam alerts",
-    "lede": "SafeSignal tracks cyber incidents and scams worldwide, with a focus on Australia and Hong Kong, in plain language: what happened, what information was exposed, and what you should do now. Every entry links to official or reliable media sources and is clearly labelled as officially confirmed or unverified. Free, independent, no account needed.",
+    "lede": "SafeSignal reports on data breaches, cyber attacks and scams around the world, with a focus on Australia and Hong Kong. Each report explains what happened, what information was affected and the steps you can take now. Every report cites official or reputable media sources and shows whether the incident is officially confirmed. Free and independent, with no sign-up required.",
     "verify": "How we check",
     "latest": "Latest",
     "latest": "Latest high-risk alert",
