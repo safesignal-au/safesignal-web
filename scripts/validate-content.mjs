@@ -14,7 +14,15 @@ const TAGS = new Set([
 ]);
 const LEVELS = new Set(['exposed', 'partial', 'not-accessed', 'not-reported']);
 const TACTICS = new Set(['urgency', 'authority', 'fear', 'familiarity', 'reward']);
+const CATEGORIES = new Set([
+  'data-breach',
+  'network-intrusion',
+  'ransomware',
+  'service-outage',
+  'scam-impersonation',
+]);
 const LEAK_HOSTS = ['breachforums', 'raidforums', 'onion'];
+const places = readJson(join(root, 'src/data/places.json'));
 
 function readJson(path) {
   return JSON.parse(readFileSync(path, 'utf8'));
@@ -140,8 +148,35 @@ for (const { path, data } of incidents) {
   }
   if (!TAGS.has(data.tag)) fail(`${label}: invalid tag`);
   if (!['high', 'medium'].includes(data.risk)) fail(`${label}: invalid risk`);
-  if (!data.pin || typeof data.pin.lat !== 'number' || typeof data.pin.lon !== 'number') {
-    fail(`${label}: pin lat/lon required`);
+  if (!/^[A-Z]{2}$/.test(data.country ?? '') || !places.countries[data.country]) {
+    fail(`${label}: country must be an ISO code listed in src/data/places.json`);
+  }
+  if (data.country === 'AU' && data.region !== 'AU') fail(`${label}: Australian incidents use region AU`);
+  else if (data.country === 'HK' && data.region !== 'HK') fail(`${label}: Hong Kong incidents use region HK`);
+  else if (data.country !== 'AU' && data.country !== 'HK' && data.region !== data.country) {
+    fail(`${label}: region must be AU, HK, or the same ISO code as country`);
+  }
+  if (data.city !== undefined) {
+    const city = places.cities[data.city];
+    if (!city) fail(`${label}: city ${data.city} is not in src/data/places.json`);
+    else if (city.country !== data.country) {
+      fail(`${label}: city ${data.city} is in ${city.country}, not ${data.country}`);
+    }
+  }
+  if (!CATEGORIES.has(data.category)) fail(`${label}: invalid category`);
+  if (!data.organisation || typeof data.organisation !== 'string') fail(`${label}: organisation required`);
+  if (data.title?.en && data.organisation && !data.title.en.startsWith(`${data.organisation} — `)) {
+    fail(`${label}: English title must start with the organisation name`);
+  }
+  if (data.title?.['zh-hant'] && data.organisation && !data.title['zh-hant'].startsWith(`${data.organisation} — `)) {
+    fail(`${label}: Chinese title must start with the organisation name`);
+  }
+  bilingual(data.line, `${label} line`);
+  if (data.line?.en && (data.line.en.length > 180 || data.line.en.includes('\n'))) {
+    fail(`${label}: one-line summary must be a single line under 180 characters`);
+  }
+  if (data.line?.['zh-hant'] && (data.line['zh-hant'].length > 180 || data.line['zh-hant'].includes('\n'))) {
+    fail(`${label}: Chinese one-line summary must be a single line under 180 characters`);
   }
   if (!Array.isArray(data.dataTypes) || data.dataTypes.length === 0) {
     fail(`${label}: dataTypes required`);
@@ -190,6 +225,12 @@ for (const scam of scams) {
   const label = `scam ${scam.slug}`;
   bilingual(scam.title, `${label} title`);
   bilingual(scam.summary, `${label} summary`);
+  if (!Array.isArray(scam.whereCommon) || scam.whereCommon.length < 1) {
+    fail(`${label}: whereCommon must list at least one country or region code`);
+  }
+  for (const code of scam.whereCommon ?? []) {
+    if (!places.countries[code]) fail(`${label}: whereCommon code ${code} is not in src/data/places.json`);
+  }
   bilingual(scam.exampleFrom, `${label} example from`);
   bilingual(scam.exampleBody, `${label} example body`);
   if (!Array.isArray(scam.tactics) || scam.tactics.some((item) => !TACTICS.has(item))) {

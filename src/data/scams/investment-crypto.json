@@ -1,6 +1,9 @@
 {
   "order": 6,
   "slug": "investment-crypto",
+  "whereCommon": [
+    "AU"
+  ],
   "keep": [
     "Scamwatch",
     "ASIC",

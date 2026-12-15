@@ -1,0 +1,300 @@
+---
+import MapBubbles from './MapBubbles.astro';
+import map from '../generated/map.json';
+import {
+  badgeClass,
+  categories,
+  categoryCount,
+  cityName,
+  citySlug,
+  countSpans,
+  countryName,
+  formatDate,
+  formatDayHeading,
+  formatMonthName,
+  formatShortDate,
+  groupIncidents,
+  incidents,
+  noCityCount,
+  placeChips,
+  t,
+  tx,
+  type Category,
+  type Lang,
+} from '../lib/site';
+
+interface Props {
+  lang: Lang;
+  archive?: boolean;
+}
+const { lang, archive = false } = Astro.props;
+const chips = placeChips(incidents, lang);
+const placeIds = [
+  chips.all.id,
+  chips.world.id,
+  ...chips.groups.flatMap((group) => [group.chip.id, ...group.cities.map((city) => city.id)]),
+];
+const years = [...new Set(incidents.map((item) => item.published.slice(0, 4)))];
+const grouped = groupIncidents(incidents);
+const showing = countSpans(incidents, incidents, lang);
+const dates = incidents.map((item) => item.published).sort();
+const summaryParts = [
+  incidents.length === 1 ? t(lang, 'feed.countOne') : t(lang, 'feed.countMany').replace('{n}', String(incidents.length)),
+];
+for (const category of categories) {
+  const count = categoryCount(incidents, category);
+  if (count > 0) summaryParts.push(`${t(lang, `category.${category}`)} ${count}`);
+}
+if (dates.length) summaryParts.push(`${formatDate(dates[0], lang)} – ${formatDate(dates[dates.length - 1], lang)}`);
+const missingCity = noCityCount(incidents);
+const typeFilters = [
+  'name-address',
+  'email',
+  'phone',
+  'dob',
+  'id-document',
+  'health',
+  'employment',
+  'financial-statement',
+] as const;
+const views = map.views as { world: string; au: string; hk: string };
+const land = map.land as { code: string; d: string }[];
+const bubbles = map.bubbles as {
+  city: { slug: string; country: string; count: number; x: number; y: number; r: number; hit: number }[];
+  country: { code: string; count: number; x: number; y: number; r: number; hit: number }[];
+  hk: { slug?: string; code?: string; country?: string; count: number; x: number; y: number; r: number; hit: number }[];
+};
+
+function locationLabel(country: string, city?: string): string {
+  const countryLabel = countryName(country, lang);
+  if (!city) return countryLabel;
+  return `${cityName(city, lang)} · ${countryLabel}`;
+}
+---
+
+<div class="browser" id="incident-browser">
+  {placeIds.map((id) => <div id={id} class="anchor-target"></div>)}
+  <div class="browser-top stack">
+    <p class="summary-line">{summaryParts.join(t(lang, 'feed.summaryJoin'))}</p>
+    <section class="map-panel" aria-labelledby="map-heading">
+      <h2 id="map-heading">{t(lang, 'alerts.mapTitle')}</h2>
+      <div class="map-canvas map-slot">
+        <svg class="map-defs" aria-hidden="true" focusable="false">
+          <defs>
+            <g id="land-paths">
+              {
+                land.map((shape) => (
+                  <path class:list={['land', shape.code === 'AU' && 'land-au', shape.code === 'HK' && 'land-hk']} d={shape.d}></path>
+                ))
+              }
+            </g>
+          </defs>
+        </svg>
+        <svg
+          id="incident-map"
+          class="incident-map map-primary"
+          viewBox={views.au}
+          data-view="au"
+          data-view-au={views.au}
+          data-view-hk={views.hk}
+          data-view-world={views.world}
+          role="group"
+          aria-labelledby="map-heading"
+        >
+          <use href="#land-paths"></use>
+          <MapBubbles lang={lang} className="bubbles-city" bubbles={bubbles.city} />
+          <MapBubbles lang={lang} className="bubbles-country" bubbles={bubbles.country} />
+          <MapBubbles lang={lang} className="bubbles-hk" bubbles={bubbles.hk} />
+        </svg>
+        <svg class="incident-map map-fallback map-hk" viewBox={views.hk} role="group" aria-labelledby="map-heading">
+          <use href="#land-paths"></use>
+          <MapBubbles lang={lang} className="bubbles-hk" bubbles={bubbles.hk} />
+        </svg>
+        <svg class="incident-map map-fallback map-world" viewBox={views.world} role="group" aria-labelledby="map-heading">
+          <use href="#land-paths"></use>
+          <MapBubbles lang={lang} className="bubbles-country" bubbles={bubbles.country} />
+        </svg>
+      </div>
+      <p class="map-note">{t(lang, 'alerts.mapNote')}</p>
+      {
+        missingCity > 0 && (
+          <p class="map-note">
+            {missingCity === 1
+              ? t(lang, 'feed.noCityOne')
+              : t(lang, 'feed.noCityMany').replace('{n}', String(missingCity))}
+          </p>
+        )
+      }
+      <p class="dim">{t(lang, 'alerts.mapCredit')}</p>
+    </section>
+    <nav class="loc-nav" aria-label={t(lang, 'feed.places')}>
+      <div class="chip-row">
+        <a class="loc-chip" href={`#${chips.all.id}`} data-place-id={chips.all.id} data-map-view={chips.all.mapView} aria-label={chips.all.spoken}>
+          {chips.all.label}
+        </a>
+        <a class="loc-chip" href={`#${chips.world.id}`} data-place-id={chips.world.id} data-map-view={chips.world.mapView} aria-label={chips.world.spoken}>
+          {chips.world.label}
+        </a>
+      </div>
+      {
+        chips.groups.map((group) => (
+          <div class="place-group">
+            <a
+              class="loc-chip"
+              href={`#${group.chip.id}`}
+              data-place-id={group.chip.id}
+              data-map-view={group.chip.mapView}
+              aria-label={group.chip.spoken}
+            >
+              {group.chip.label}
+            </a>
+            {
+              group.cities.length > 0 && (
+                <div class="chip-row city-row">
+                  {group.cities.map((city) => (
+                    <a
+                      class="loc-chip"
+                      href={`#${city.id}`}
+                      data-place-id={city.id}
+                      data-map-view={city.mapView}
+                      aria-label={city.spoken}
+                    >
+                      {city.label}
+                    </a>
+                  ))}
+                </div>
+              )
+            }
+          </div>
+        ))
+      }
+    </nav>
+    <div class="filters">
+      <fieldset>
+        <legend>{t(lang, 'feed.category')}</legend>
+        <input class="visually-hidden" type="radio" name="category" id="cat-all" checked />
+        <label for="cat-all">{t(lang, 'feed.all')}</label>
+        {
+          categories.map((category) => (
+            <>
+              <input class="visually-hidden" type="radio" name="category" id={`cat-${category}`} />
+              <label for={`cat-${category}`}>
+                {t(lang, `category.${category}`)} {categoryCount(incidents, category)}
+              </label>
+            </>
+          ))
+        }
+      </fieldset>
+      {
+        archive && (
+          <>
+            <fieldset>
+              <legend>{t(lang, 'alerts.filterYear')}</legend>
+              <input class="visually-hidden" type="radio" name="year" id="year-all" checked />
+              <label for="year-all">{t(lang, 'alerts.filterAll')}</label>
+              {years.map((year) => (
+                <>
+                  <input class="visually-hidden" type="radio" name="year" id={`year-${year}`} />
+                  <label for={`year-${year}`}>{year}</label>
+                </>
+              ))}
+            </fieldset>
+            <fieldset>
+              <legend>{t(lang, 'alerts.filterType')}</legend>
+              <input class="visually-hidden" type="radio" name="dtype" id="type-any" checked />
+              <label for="type-any">{t(lang, 'alerts.filterAny')}</label>
+              {typeFilters.map((type) => (
+                <>
+                  <input class="visually-hidden" type="radio" name="dtype" id={`type-${type}`} />
+                  <label for={`type-${type}`}>{t(lang, `alerts.types.${type}`)}</label>
+                </>
+              ))}
+            </fieldset>
+          </>
+        )
+      }
+      <p class="dim">{t(lang, 'alerts.filterNote')}</p>
+    </div>
+  </div>
+  <div class="home-layout">
+    <div class="feed-column">
+      <h2>{t(lang, 'feed.list')}</h2>
+      <p class="showing">
+        {showing.map((span) => <span class:list={['mc', span.className]}>{span.showing}</span>)}
+      </p>
+      <p class="empty-hk">{t(lang, 'feed.emptyHk')}</p>
+      {
+        categories
+          .filter((category) => categoryCount(incidents, category) === 0)
+          .map((category) => <p class={`empty-cat empty-cat-${category}`}>{t(lang, 'feed.emptyCategory')}</p>)
+      }
+      <div class="feed-years">
+        {
+          grouped.map((year) => (
+            <section class="year-block" data-year={year.year}>
+              <h3>{year.year}</h3>
+              {
+                year.months.map((month) => {
+                  const monthSpans = countSpans(month.items, incidents, lang);
+                  return (
+                    <section class="month-block" data-month={month.key}>
+                      <h4 class="month-head">
+                        <span>{formatMonthName(`${month.key}-01`, lang)}</span>
+                        <span class="month-counts">
+                          {monthSpans.map((span) => (
+                            <span class:list={['mc', span.className]}>· {span.text}</span>
+                          ))}
+                        </span>
+                      </h4>
+                      {
+                        month.days.map((day) => (
+                          <section class="day-block">
+                            <h5 class="day-head">{formatDayHeading(day.iso, lang)}</h5>
+                            {
+                              day.items.map((item) => {
+                                const placeHref = item.city
+                                  ? `#filter-city-${citySlug(item.city)}`
+                                  : `#filter-country-${item.country.toLowerCase()}`;
+                                return (
+                                  <article
+                                    class:list={['feed-row', 'incident-card', ...item.dataTypes.map((type) => `type-${type}`)]}
+                                    data-country={item.country}
+                                    data-region={item.region}
+                                    data-city={item.city ? citySlug(item.city) : undefined}
+                                    data-category={item.category}
+                                  >
+                                    <a class="feed-link" href={`/${lang}/alerts/${item.slug}/`}>
+                                      <time datetime={item.published}>{formatShortDate(item.published, lang)}</time>
+                                      <span class="feed-org">{item.organisation}</span>
+                                      <span class="feed-line">{tx(item.line, lang)}</span>
+                                      <svg class="chevron" viewBox="0 0 12 20" aria-hidden="true">
+                                        <path d="M2 2 L10 10 L2 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                                      </svg>
+                                      <span class="visually-hidden">{t(lang, 'feed.read')}</span>
+                                    </a>
+                                    <span class={`badge ${badgeClass(item.tag)}`}>{t(lang, `tag.${item.tag}`)}</span>
+                                    <label class="chip" for={`cat-${item.category as Category}`}>
+                                      {t(lang, `category.${item.category}`)}
+                                    </label>
+                                    <a class="chip" href={placeHref}>{locationLabel(item.country, item.city)}</a>
+                                  </article>
+                                );
+                              })
+                            }
+                          </section>
+                        ))
+                      }
+                    </section>
+                  );
+                })
+              }
+            </section>
+          ))
+        }
+      </div>
+    </div>
+    <slot name="aside" />
+  </div>
+  <p id="filter-live" class="visually-hidden" aria-live="polite" data-one={t(lang, 'feed.showingOne')} data-many={t(lang, 'feed.showingMany')}></p>
+  <script is:inline src="/feed.js"></script>
+</div>

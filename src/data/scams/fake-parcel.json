@@ -1,6 +1,9 @@
 {
   "order": 2,
   "slug": "fake-parcel-sms",
+  "whereCommon": [
+    "AU"
+  ],
   "keep": [
     "Australia Post",
     "Scamwatch",

@@ -4,9 +4,25 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "medium",
-  "pin": { "lat": -33.86, "lon": 150.92 },
-  "dataTypes": ["name-address", "email", "dob"],
-  "keep": ["Ticketek", "ABC News", "Computer Weekly"],
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Ticketek Australia",
+  "category": "data-breach",
+  "line": {
+    "en": "names, emails and dates of birth",
+    "zh-hant": "姓名、電郵及出生日期"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "dob"
+  ],
+  "keep": [
+    "Ticketek",
+    "ABC News",
+    "Computer Weekly"
+  ],
   "title": {
     "en": "Ticketek Australia — names, emails and dates of birth",
     "zh-hant": "Ticketek Australia — 姓名、電郵及出生日期"
@@ -34,7 +50,10 @@
   "exposure": [
     {
       "level": "partial",
-      "title": { "en": "Name, email and date of birth", "zh-hant": "姓名、電郵及出生日期" },
+      "title": {
+        "en": "Name, email and date of birth",
+        "zh-hant": "姓名、電郵及出生日期"
+      },
       "detail": {
         "en": "Ticketek said these may have been accessed for some customers. ABC News and Computer Weekly both report that wording.",
         "zh-hant": "Ticketek 說，部分客戶的這些資料可能被存取。ABC News 及 Computer Weekly 都報道了這個說法。"
@@ -42,7 +61,10 @@
     },
     {
       "level": "not-accessed",
-      "title": { "en": "Passwords and payment details", "zh-hant": "密碼及付款資料" },
+      "title": {
+        "en": "Passwords and payment details",
+        "zh-hant": "密碼及付款資料"
+      },
       "detail": {
         "en": "Ticketek said passwords, customer accounts and payment details were not compromised.",
         "zh-hant": "Ticketek 說密碼、客戶帳戶及付款資料沒有被入侵。"
@@ -55,7 +77,10 @@
   },
   "forecast": [
     {
-      "title": { "en": "A ticket or refund message", "zh-hant": "門票或退款訊息" },
+      "title": {
+        "en": "A ticket or refund message",
+        "zh-hant": "門票或退款訊息"
+      },
       "sign": {
         "en": "An email uses your name and says a ticket or refund needs you to open a link.",
         "zh-hant": "電郵用了你的姓名，並說門票或退款需要你打開連結。"
@@ -68,21 +93,30 @@
   ],
   "steps": [
     {
-      "title": { "en": "Do not use a link in an unexpected email", "zh-hant": "不要使用突然收到的電郵裡的連結" },
+      "title": {
+        "en": "Do not use a link in an unexpected email",
+        "zh-hant": "不要使用突然收到的電郵裡的連結"
+      },
       "body": {
         "en": "Open the ticket site by typing the address or using the app you already have.",
         "zh-hant": "請輸入網址，或使用你已經有的應用程式，打開購票網站。"
       }
     },
     {
-      "title": { "en": "Treat a caller who knows your date of birth as unproven", "zh-hant": "把已經知道你出生日期的來電者視為未經證實" },
+      "title": {
+        "en": "Treat a caller who knows your date of birth as unproven",
+        "zh-hant": "把已經知道你出生日期的來電者視為未經證實"
+      },
       "body": {
         "en": "Do not give extra identity numbers to confirm who you are.",
         "zh-hant": "不要提供額外的身份號碼來證明你是誰。"
       }
     },
     {
-      "title": { "en": "Report a payment demand", "zh-hant": "報告付款要求" },
+      "title": {
+        "en": "Report a payment demand",
+        "zh-hant": "報告付款要求"
+      },
       "body": {
         "en": "Ticketek said payment details were not compromised. A demand for a fee is still a reason to call your bank if you paid, and to tell Scamwatch.",
         "zh-hant": "Ticketek 說付款資料沒有被入侵。如果有人索取費用而你已付款，仍然應該打給銀行，並告訴 Scamwatch。"
@@ -91,14 +125,20 @@
   ],
   "technical": [
     {
-      "label": { "en": "Where Ticketek said the data was stored", "zh-hant": "Ticketek 說資料存放的地方" },
+      "label": {
+        "en": "Where Ticketek said the data was stored",
+        "zh-hant": "Ticketek 說資料存放的地方"
+      },
       "value": {
         "en": "A cloud platform hosted by a third-party supplier. The reports do not name the supplier.",
         "zh-hant": "由第三方供應商託管的雲端平台。報道沒有寫出供應商的名稱。"
       }
     },
     {
-      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
       "value": {
         "en": "A CVE is a public catalogue number for a known software flaw. These reports do not give one.",
         "zh-hant": "CVE 是已知軟件漏洞的公開編號。這些報道沒有提供這個編號。"

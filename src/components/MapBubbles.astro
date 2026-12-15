@@ -1,0 +1,54 @@
+---
+import { cityName, citySlug, countryName, places, t, type Lang } from '../lib/site';
+
+interface Bubble {
+  slug?: string;
+  code?: string;
+  country?: string;
+  count: number;
+  x: number;
+  y: number;
+  r: number;
+  hit: number;
+}
+interface Props {
+  lang: Lang;
+  className: string;
+  bubbles: Bubble[];
+}
+const { lang, className, bubbles } = Astro.props;
+
+function label(bubble: Bubble): string {
+  const count =
+    bubble.count === 1 ? t(lang, 'feed.countOne') : t(lang, 'feed.countMany').replace('{n}', String(bubble.count));
+  if (bubble.slug) {
+    const found = Object.entries(places.cities).find(([name]) => citySlug(name) === bubble.slug);
+    const city = found ? cityName(found[0], lang) : bubble.slug;
+    const country = found ? countryName(found[1].country, lang) : '';
+    return `${city}, ${country}, ${count}`;
+  }
+  return `${countryName(bubble.code ?? '', lang)}, ${count}`;
+}
+---
+
+<g class={className}>
+  {
+    bubbles.map((bubble) => {
+      const href = bubble.slug
+        ? `#filter-city-${bubble.slug}`
+        : `#filter-country-${(bubble.code ?? '').toLowerCase()}`;
+      const id = bubble.slug ?? `country-${bubble.code}`;
+      const name = label(bubble);
+      return (
+        <a href={href} data-bubble={id} aria-label={name}>
+          <title>{name}</title>
+          <circle class="bubble-hit" cx={bubble.x} cy={bubble.y} r={bubble.hit}></circle>
+          <circle class="bubble" cx={bubble.x} cy={bubble.y} r={bubble.r}></circle>
+          <text class="bubble-count" x={bubble.x} y={bubble.y}>
+            {bubble.count}
+          </text>
+        </a>
+      );
+    })
+  }
+</g>

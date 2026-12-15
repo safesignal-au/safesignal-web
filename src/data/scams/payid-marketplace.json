@@ -1,6 +1,9 @@
 {
   "order": 5,
   "slug": "payid-marketplace",
+  "whereCommon": [
+    "AU"
+  ],
   "keep": [
     "Scamwatch",
     "PayID",

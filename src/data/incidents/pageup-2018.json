@@ -4,9 +4,25 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "medium",
-  "pin": { "lat": -37.86, "lon": 145.35 },
-  "dataTypes": ["name-address", "email"],
-  "keep": ["PageUp", "OAIC", "ACSC", "IDCARE"],
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "PageUp",
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised access reported to clients",
+    "zh-hant": "向客戶通報的未授權存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email"
+  ],
+  "keep": [
+    "PageUp",
+    "OAIC",
+    "ACSC",
+    "IDCARE"
+  ],
   "title": {
     "en": "PageUp — unauthorised access reported to clients",
     "zh-hant": "PageUp — 向客戶通報的未授權存取"
@@ -34,7 +50,10 @@
   "exposure": [
     {
       "level": "not-reported",
-      "title": { "en": "Which details", "zh-hant": "哪些資料" },
+      "title": {
+        "en": "Which details",
+        "zh-hant": "哪些資料"
+      },
       "detail": {
         "en": "The OAIC report confirms unauthorised access. It does not list names, contact details, or other fields.",
         "zh-hant": "OAIC 報告確認有未授權存取。它沒有列出姓名、聯絡資料或其他欄位。"
@@ -42,7 +61,10 @@
     },
     {
       "level": "not-reported",
-      "title": { "en": "How many people", "zh-hant": "多少人" },
+      "title": {
+        "en": "How many people",
+        "zh-hant": "多少人"
+      },
       "detail": {
         "en": "The report counts notifications from organisations. It does not give a number of affected people.",
         "zh-hant": "報告計算的是機構作出的通知次數。它沒有提供受影響人數。"
@@ -55,7 +77,10 @@
   },
   "forecast": [
     {
-      "title": { "en": "A job or employer message", "zh-hant": "求職或僱主訊息" },
+      "title": {
+        "en": "A job or employer message",
+        "zh-hant": "求職或僱主訊息"
+      },
       "sign": {
         "en": "A message uses your name and talks about an application or a payroll change.",
         "zh-hant": "訊息用了你的姓名，並談及申請或薪酬更改。"
@@ -66,7 +91,10 @@
       }
     },
     {
-      "title": { "en": "A call that already knows your name", "zh-hant": "已經知道你姓名的來電" },
+      "title": {
+        "en": "A call that already knows your name",
+        "zh-hant": "已經知道你姓名的來電"
+      },
       "sign": {
         "en": "The caller says they are from a job site or an employer and asks you to confirm more details.",
         "zh-hant": "來電者說自己來自招聘網站或僱主，並要你確認更多資料。"
@@ -79,21 +107,30 @@
   ],
   "steps": [
     {
-      "title": { "en": "Treat old job messages as unproven", "zh-hant": "把舊的求職訊息視為未經證實" },
+      "title": {
+        "en": "Treat old job messages as unproven",
+        "zh-hant": "把舊的求職訊息視為未經證實"
+      },
       "body": {
         "en": "Do not send identity documents or bank details because a message mentions an application.",
         "zh-hant": "不要因為訊息提到一份申請，就傳送身份證件或銀行資料。"
       }
     },
     {
-      "title": { "en": "Use a number you look up", "zh-hant": "使用你自己查到的號碼" },
+      "title": {
+        "en": "Use a number you look up",
+        "zh-hant": "使用你自己查到的號碼"
+      },
       "body": {
         "en": "If you need to check a message, contact the employer or recruiter on a number from their own website.",
         "zh-hant": "如果要核對一則訊息，請用僱主或招聘方自己網站上的號碼聯絡他們。"
       }
     },
     {
-      "title": { "en": "Report a scam approach", "zh-hant": "報告詐騙接觸" },
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "報告詐騙接觸"
+      },
       "body": {
         "en": "If someone asks for money or more personal details, report it to Scamwatch. This incident is years old. The useful step now is to ignore rushed links.",
         "zh-hant": "如果有人索取金錢或更多個人資料，請向 Scamwatch 報告。這宗事件已過了多年。現在有用的做法是不理會催促你的連結。"
@@ -102,11 +139,20 @@
   ],
   "technical": [
     {
-      "label": { "en": "Organisation name in the report", "zh-hant": "報告中的機構名稱" },
-      "value": { "en": "PageUp People Ltd.", "zh-hant": "PageUp People Ltd." }
+      "label": {
+        "en": "Organisation name in the report",
+        "zh-hant": "報告中的機構名稱"
+      },
+      "value": {
+        "en": "PageUp People Ltd.",
+        "zh-hant": "PageUp People Ltd."
+      }
     },
     {
-      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
       "value": {
         "en": "A CVE is a public catalogue number for a known software flaw. The OAIC case study does not give one.",
         "zh-hant": "CVE 是已知軟件漏洞的公開編號。OAIC 的個案說明沒有提供這個編號。"

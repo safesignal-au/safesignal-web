@@ -1,6 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
-import { isLang, languages, scams, t, tx } from '../../../lib/site';
+import { countryName, isLang, languages, scams, t, tx } from '../../../lib/site';
 
 export function getStaticPaths() {
   return languages.map((lang) => ({ params: { lang } }));
@@ -24,6 +24,9 @@ if (!isLang(lang)) throw new Error('Unsupported language');
             <a href={`/${lang}/scams/${item.slug}/`}>{tx(item.title, lang)}</a>
           </h2>
           <p>{tx(item.summary, lang)}</p>
+          <p class="where-line">
+            {t(lang, 'scams.where')}: {item.whereCommon.map((code) => countryName(code, lang)).join(lang === 'zh-hant' ? '、' : ', ')}
+          </p>
         </article>
       ))
     }

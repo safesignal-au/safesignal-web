@@ -4,9 +4,25 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "high",
-  "pin": { "lat": -33.89, "lon": 150.88 },
-  "dataTypes": ["name-address", "health", "id-document"],
-  "keep": ["Genea", "ABC News", "CHOICE"],
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Genea",
+  "category": "data-breach",
+  "line": {
+    "en": "fertility patient and donor information",
+    "zh-hant": "生育治療病人及捐贈者的資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "health",
+    "id-document"
+  ],
+  "keep": [
+    "Genea",
+    "ABC News",
+    "CHOICE"
+  ],
   "title": {
     "en": "Genea — fertility patient and donor information",
     "zh-hant": "Genea — 生育治療病人及捐贈者的資料"
@@ -34,7 +50,10 @@
   "exposure": [
     {
       "level": "exposed",
-      "title": { "en": "Medical histories", "zh-hant": "病歷" },
+      "title": {
+        "en": "Medical histories",
+        "zh-hant": "病歷"
+      },
       "detail": {
         "en": "ABC News reports Genea confirmed that medical histories of patients and donors were among the information posted online.",
         "zh-hant": "ABC News 報道，Genea 確認被放到網上的資料包括病人及捐贈者的病歷。"
@@ -42,7 +61,10 @@
     },
     {
       "level": "exposed",
-      "title": { "en": "Contact details and Medicare numbers", "zh-hant": "聯絡資料及 Medicare 號碼" },
+      "title": {
+        "en": "Contact details and Medicare numbers",
+        "zh-hant": "聯絡資料及 Medicare 號碼"
+      },
       "detail": {
         "en": "CHOICE reports contact details and Medicare card numbers were included.",
         "zh-hant": "CHOICE 報道，資料包括聯絡資料及 Medicare 卡號碼。"
@@ -50,7 +72,10 @@
     },
     {
       "level": "not-reported",
-      "title": { "en": "How many people", "zh-hant": "多少人" },
+      "title": {
+        "en": "How many people",
+        "zh-hant": "多少人"
+      },
       "detail": {
         "en": "ABC News reports Genea has not given a number of affected patients.",
         "zh-hant": "ABC News 報道，Genea 沒有提供受影響病人的人數。"
@@ -63,7 +88,10 @@
   },
   "forecast": [
     {
-      "title": { "en": "A call about treatment", "zh-hant": "關於治療的來電" },
+      "title": {
+        "en": "A call about treatment",
+        "zh-hant": "關於治療的來電"
+      },
       "sign": {
         "en": "The caller mentions a clinic visit and asks for payment or more medical details.",
         "zh-hant": "來電者提到一次診所就診，並索取付款或更多醫療細節。"
@@ -76,21 +104,30 @@
   ],
   "steps": [
     {
-      "title": { "en": "Do not discuss treatment with an unexpected caller", "zh-hant": "不要與突然打來的人討論治療" },
+      "title": {
+        "en": "Do not discuss treatment with an unexpected caller",
+        "zh-hant": "不要與突然打來的人討論治療"
+      },
       "body": {
         "en": "Call the clinic on a number from its own website.",
         "zh-hant": "請用診所自己網站上的號碼致電它。"
       }
     },
     {
-      "title": { "en": "Ask the Medicare card issuer if you are worried about that number", "zh-hant": "如果你擔心該號碼，向 Medicare 卡的發證機構查詢" },
+      "title": {
+        "en": "Ask the Medicare card issuer if you are worried about that number",
+        "zh-hant": "如果你擔心該號碼，向 Medicare 卡的發證機構查詢"
+      },
       "body": {
         "en": "CHOICE reports Medicare card numbers were included. Use a number you look up, not one from a text.",
         "zh-hant": "CHOICE 報道資料包括 Medicare 卡號碼。請用你自己查到的號碼，不要用短訊裡的號碼。"
       }
     },
     {
-      "title": { "en": "Contact IDCARE if you want support", "zh-hant": "如果你需要支援，聯絡 IDCARE" },
+      "title": {
+        "en": "Contact IDCARE if you want support",
+        "zh-hant": "如果你需要支援，聯絡 IDCARE"
+      },
       "body": {
         "en": "IDCARE is free. The Protect guide links to it. Do not search for copies of the posted information. Report scam approaches to Scamwatch.",
         "zh-hant": "IDCARE 是免費的。自保指南有它的連結。不要搜尋已公開資料的副本。請把詐騙接觸報告給 Scamwatch。"
@@ -99,14 +136,20 @@
   ],
   "technical": [
     {
-      "label": { "en": "Authorities ABC News says Genea named", "zh-hant": "ABC News 說 Genea 點名的機構" },
+      "label": {
+        "en": "Authorities ABC News says Genea named",
+        "zh-hant": "ABC News 說 Genea 點名的機構"
+      },
       "value": {
         "en": "The OAIC, the Australian Federal Police, the national cyber security coordinator and the ACSC.",
         "zh-hant": "OAIC、澳洲聯邦警察、國家網絡安全協調官及 ACSC。"
       }
     },
     {
-      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
       "value": {
         "en": "A CVE is a public catalogue number for a known software flaw. These reports do not give one.",
         "zh-hant": "CVE 是已知軟件漏洞的公開編號。這些報道沒有提供這個編號。"

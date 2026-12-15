@@ -4,9 +4,29 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "high",
-  "pin": { "lat": -33.75, "lon": 150.85 },
-  "dataTypes": ["name-address", "email", "id-document", "financial-statement", "employment"],
-  "keep": ["Service NSW", "IDCARE", "137788", "186,000", "104,000"],
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Service NSW",
+  "category": "data-breach",
+  "line": {
+    "en": "documents from staff email accounts",
+    "zh-hant": "員工電郵帳戶裡的文件"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "id-document",
+    "financial-statement",
+    "employment"
+  ],
+  "keep": [
+    "Service NSW",
+    "IDCARE",
+    "137788",
+    "186,000",
+    "104,000"
+  ],
   "title": {
     "en": "Service NSW — documents from staff email accounts",
     "zh-hant": "Service NSW — 員工電郵帳戶裡的文件"
@@ -38,7 +58,10 @@
   "exposure": [
     {
       "level": "exposed",
-      "title": { "en": "Identity documents", "zh-hant": "身份證件" },
+      "title": {
+        "en": "Identity documents",
+        "zh-hant": "身份證件"
+      },
       "detail": {
         "en": "Service NSW says driver licences, birth certificates and passports were among the information compromised.",
         "zh-hant": "Service NSW 說，被影響的資料包括駕駛執照、出生證明及護照。"
@@ -46,7 +69,10 @@
     },
     {
       "level": "exposed",
-      "title": { "en": "Names, email and bank details", "zh-hant": "姓名、電郵及銀行資料" },
+      "title": {
+        "en": "Names, email and bank details",
+        "zh-hant": "姓名、電郵及銀行資料"
+      },
       "detail": {
         "en": "Service NSW says names, email addresses and bank account details were included.",
         "zh-hant": "Service NSW 說，資料包括姓名、電郵地址及銀行帳戶資料。"
@@ -54,7 +80,10 @@
     },
     {
       "level": "partial",
-      "title": { "en": "Staff employment records", "zh-hant": "員工僱傭紀錄" },
+      "title": {
+        "en": "Staff employment records",
+        "zh-hant": "員工僱傭紀錄"
+      },
       "detail": {
         "en": "Service NSW says staff and former staff records could include tax file numbers and health or disciplinary information.",
         "zh-hant": "Service NSW 說，員工及前任員工的紀錄可能包括稅務檔案號碼，以及健康或紀律資料。"
@@ -62,7 +91,10 @@
     },
     {
       "level": "not-accessed",
-      "title": { "en": "The public apps and licence databases", "zh-hant": "公開應用程式及執照數據庫" },
+      "title": {
+        "en": "The public apps and licence databases",
+        "zh-hant": "公開應用程式及執照數據庫"
+      },
       "detail": {
         "en": "Service NSW says the app, MyServiceNSW Account and licence databases were not compromised.",
         "zh-hant": "Service NSW 說，應用程式、MyServiceNSW Account 及執照數據庫沒有被入侵。"
@@ -75,7 +107,10 @@
   },
   "forecast": [
     {
-      "title": { "en": "A Service NSW call or email", "zh-hant": "聲稱來自 Service NSW 的電話或電郵" },
+      "title": {
+        "en": "A Service NSW call or email",
+        "zh-hant": "聲稱來自 Service NSW 的電話或電郵"
+      },
       "sign": {
         "en": "The message already knows your name and asks for a licence number or a payment.",
         "zh-hant": "訊息已經知道你的姓名，並索取執照號碼或付款。"
@@ -86,7 +121,10 @@
       }
     },
     {
-      "title": { "en": "Credit in your name", "zh-hant": "用你的名義申請信貸" },
+      "title": {
+        "en": "Credit in your name",
+        "zh-hant": "用你的名義申請信貸"
+      },
       "sign": {
         "en": "A lender contacts you about an application you did not make.",
         "zh-hant": "貸款機構就一份不是你提出的申請聯絡你。"
@@ -99,21 +137,30 @@
   ],
   "steps": [
     {
-      "title": { "en": "Replace a document only through the issuer", "zh-hant": "只透過發證機構更換證件" },
+      "title": {
+        "en": "Replace a document only through the issuer",
+        "zh-hant": "只透過發證機構更換證件"
+      },
       "body": {
         "en": "If Service NSW told you a licence, birth certificate or passport was included, contact that agency on a number from its own website.",
         "zh-hant": "如果 Service NSW 告訴你駕駛執照、出生證明或護照被包括在內，請用該機構自己網站上的號碼聯絡它。"
       }
     },
     {
-      "title": { "en": "Ask about a free credit ban", "zh-hant": "查詢免費信貸凍結" },
+      "title": {
+        "en": "Ask about a free credit ban",
+        "zh-hant": "查詢免費信貸凍結"
+      },
       "body": {
         "en": "Equifax and Experian can place a free ban. IDCARE can also help with identity support. The Protect guide has the official pages.",
         "zh-hant": "Equifax 及 Experian 可以設定免費凍結。IDCARE 亦可以協助身份支援。官方頁面見自保指南。"
       }
     },
     {
-      "title": { "en": "Check Service NSW yourself", "zh-hant": "自己向 Service NSW 核對" },
+      "title": {
+        "en": "Check Service NSW yourself",
+        "zh-hant": "自己向 Service NSW 核對"
+      },
       "body": {
         "en": "Do not use a link or a number that arrived in a message. Call 137788.",
         "zh-hant": "不要使用訊息裡帶來的連結或號碼。請致電 137788。"
@@ -122,14 +169,20 @@
   ],
   "technical": [
     {
-      "label": { "en": "What was not affected", "zh-hant": "沒有受影響的部分" },
+      "label": {
+        "en": "What was not affected",
+        "zh-hant": "沒有受影響的部分"
+      },
       "value": {
         "en": "Service NSW says the attack was limited to the contents of 47 staff email accounts.",
         "zh-hant": "Service NSW 說，攻擊只限於 47 個員工電郵帳戶的內容。"
       }
     },
     {
-      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
       "value": {
         "en": "A CVE is a public catalogue number for a known software flaw. The Service NSW page does not give one.",
         "zh-hant": "CVE 是已知軟件漏洞的公開編號。Service NSW 的頁面沒有提供這個編號。"

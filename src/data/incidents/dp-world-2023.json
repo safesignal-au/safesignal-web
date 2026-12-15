@@ -4,9 +4,22 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "medium",
-  "pin": { "lat": -37.9, "lon": 145.45 },
-  "dataTypes": ["name-address"],
-  "keep": ["DP World", "ABC News", "Reuters"],
+  "region": "AU",
+  "country": "AU",
+  "organisation": "DP World Australia",
+  "category": "service-outage",
+  "line": {
+    "en": "port terminals paused",
+    "zh-hant": "碼頭暫停運作"
+  },
+  "dataTypes": [
+    "name-address"
+  ],
+  "keep": [
+    "DP World",
+    "ABC News",
+    "Reuters"
+  ],
   "title": {
     "en": "DP World Australia — port terminals paused",
     "zh-hant": "DP World Australia — 碼頭暫停運作"
@@ -34,7 +47,10 @@
   "exposure": [
     {
       "level": "not-reported",
-      "title": { "en": "Personal information", "zh-hant": "個人資料" },
+      "title": {
+        "en": "Personal information",
+        "zh-hant": "個人資料"
+      },
       "detail": {
         "en": "ABC News reports DP World was still assessing whether any personal information was affected.",
         "zh-hant": "ABC News 報道，DP World 仍在評估有沒有個人資料受影響。"
@@ -42,7 +58,10 @@
     },
     {
       "level": "exposed",
-      "title": { "en": "Terminal operations", "zh-hant": "碼頭運作" },
+      "title": {
+        "en": "Terminal operations",
+        "zh-hant": "碼頭運作"
+      },
       "detail": {
         "en": "ABC News and Reuters report that freight terminals in four cities were paused.",
         "zh-hant": "ABC News 及 Reuters 報道，四個城市的貨運碼頭暫停運作。"
@@ -55,7 +74,10 @@
   },
   "forecast": [
     {
-      "title": { "en": "A delivery or customs message", "zh-hant": "送遞或海關訊息" },
+      "title": {
+        "en": "A delivery or customs message",
+        "zh-hant": "送遞或海關訊息"
+      },
       "sign": {
         "en": "A text says a parcel is stuck because of the port incident and asks for a fee.",
         "zh-hant": "短訊說包裹因為碼頭事件被卡住，並索取費用。"
@@ -68,21 +90,30 @@
   ],
   "steps": [
     {
-      "title": { "en": "Do not pay a fee from a text", "zh-hant": "不要按短訊繳費" },
+      "title": {
+        "en": "Do not pay a fee from a text",
+        "zh-hant": "不要按短訊繳費"
+      },
       "body": {
         "en": "A message about a stuck parcel is a common scam pattern. Open the courier or retailer yourself.",
         "zh-hant": "關於包裹被卡的訊息是常見詐騙模式。請自己打開速遞或商店的網站。"
       }
     },
     {
-      "title": { "en": "Wait for a direct notice before you assume your data was included", "zh-hant": "在假設你的資料被包括之前，先等直接通知" },
+      "title": {
+        "en": "Wait for a direct notice before you assume your data was included",
+        "zh-hant": "在假設你的資料被包括之前，先等直接通知"
+      },
       "body": {
         "en": "DP World had not confirmed personal information was affected in the reports read for this page.",
         "zh-hant": "在本頁所讀的報道裡，DP World 尚未確認個人資料受影響。"
       }
     },
     {
-      "title": { "en": "Report a payment demand", "zh-hant": "報告付款要求" },
+      "title": {
+        "en": "Report a payment demand",
+        "zh-hant": "報告付款要求"
+      },
       "body": {
         "en": "Report it to Scamwatch. If you already paid, call your bank on the number on your card.",
         "zh-hant": "請向 Scamwatch 報告。如果你已經付款，請打你卡上的號碼給銀行。"
@@ -91,14 +122,20 @@
   ],
   "technical": [
     {
-      "label": { "en": "Places named", "zh-hant": "點名的地方" },
+      "label": {
+        "en": "Places named",
+        "zh-hant": "點名的地方"
+      },
       "value": {
         "en": "Melbourne, Sydney, Brisbane and Fremantle.",
         "zh-hant": "墨爾本、悉尼、布里斯本及費利曼圖。"
       }
     },
     {
-      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
       "value": {
         "en": "A CVE is a public catalogue number for a known software flaw. These reports do not give one.",
         "zh-hant": "CVE 是已知軟件漏洞的公開編號。這些報道沒有提供這個編號。"

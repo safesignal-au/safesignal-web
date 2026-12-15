@@ -4,9 +4,22 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "medium",
-  "pin": { "lat": -37.84, "lon": 145.55 },
-  "dataTypes": ["name-address"],
-  "keep": ["HWL Ebsworth", "OAIC", "The Guardian"],
+  "region": "AU",
+  "country": "AU",
+  "organisation": "HWL Ebsworth",
+  "category": "data-breach",
+  "line": {
+    "en": "a reported breach of client files",
+    "zh-hant": "已通報的客戶檔案外洩"
+  },
+  "dataTypes": [
+    "name-address"
+  ],
+  "keep": [
+    "HWL Ebsworth",
+    "OAIC",
+    "The Guardian"
+  ],
   "title": {
     "en": "HWL Ebsworth — a reported breach of client files",
     "zh-hant": "HWL Ebsworth — 已通報的客戶檔案外洩"
@@ -34,7 +47,10 @@
   "exposure": [
     {
       "level": "partial",
-      "title": { "en": "Some OAIC files", "zh-hant": "部分 OAIC 檔案" },
+      "title": {
+        "en": "Some OAIC files",
+        "zh-hant": "部分 OAIC 檔案"
+      },
       "detail": {
         "en": "The OAIC says documents relating to a limited number of its files were included. It was still checking whether they contained personal information.",
         "zh-hant": "OAIC 說，與少數檔案有關的文件被包括在內。它當時仍在檢查這些文件是否載有個人資料。"
@@ -42,7 +58,10 @@
     },
     {
       "level": "not-reported",
-      "title": { "en": "Other clients' information", "zh-hant": "其他客戶的資料" },
+      "title": {
+        "en": "Other clients' information",
+        "zh-hant": "其他客戶的資料"
+      },
       "detail": {
         "en": "This OAIC statement does not describe other clients' documents.",
         "zh-hant": "這份 OAIC 聲明沒有描述其他客戶的文件。"
@@ -50,7 +69,10 @@
     },
     {
       "level": "not-accessed",
-      "title": { "en": "OAIC systems", "zh-hant": "OAIC 的系統" },
+      "title": {
+        "en": "OAIC systems",
+        "zh-hant": "OAIC 的系統"
+      },
       "detail": {
         "en": "The OAIC says its systems were not compromised.",
         "zh-hant": "OAIC 說它的系統沒有被入侵。"
@@ -63,7 +85,10 @@
   },
   "forecast": [
     {
-      "title": { "en": "A message about a legal file", "zh-hant": "關於法律檔案的訊息" },
+      "title": {
+        "en": "A message about a legal file",
+        "zh-hant": "關於法律檔案的訊息"
+      },
       "sign": {
         "en": "Someone says they have your file and asks for money or more documents.",
         "zh-hant": "有人說持有你的檔案，並索取金錢或更多文件。"
@@ -76,21 +101,30 @@
   ],
   "steps": [
     {
-      "title": { "en": "Do not send documents to an unexpected sender", "zh-hant": "不要把文件發給突然出現的寄件人" },
+      "title": {
+        "en": "Do not send documents to an unexpected sender",
+        "zh-hant": "不要把文件發給突然出現的寄件人"
+      },
       "body": {
         "en": "A message that mentions HWL Ebsworth or a court file has not proved who sent it.",
         "zh-hant": "提到 HWL Ebsworth 或法庭檔案的訊息，並未證明寄件人是誰。"
       }
     },
     {
-      "title": { "en": "Use a number you look up", "zh-hant": "使用你自己查到的號碼" },
+      "title": {
+        "en": "Use a number you look up",
+        "zh-hant": "使用你自己查到的號碼"
+      },
       "body": {
         "en": "If you are a client and you need to ask what was included, call the firm or your agency on a published number.",
         "zh-hant": "如果你是客戶，並且需要詢問包括了什麼，請用已公布的號碼致電律師行或你的機構。"
       }
     },
     {
-      "title": { "en": "Consider a credit ban if identity documents were in a file", "zh-hant": "如果檔案裡有身份證件，考慮信貸凍結" },
+      "title": {
+        "en": "Consider a credit ban if identity documents were in a file",
+        "zh-hant": "如果檔案裡有身份證件，考慮信貸凍結"
+      },
       "body": {
         "en": "The OAIC statement does not say identity documents were included. If you later learn they were, ask Equifax and Experian about a free ban. See the Protect guide.",
         "zh-hant": "OAIC 的聲明沒有說包括了身份證件。如果你其後得知有，可以向 Equifax 及 Experian 查詢免費凍結。見自保指南。"
@@ -99,14 +133,20 @@
   ],
   "technical": [
     {
-      "label": { "en": "What this page leaves out", "zh-hant": "本頁略去的內容" },
+      "label": {
+        "en": "What this page leaves out",
+        "zh-hant": "本頁略去的內容"
+      },
       "value": {
         "en": "The claim section quotes The Guardian on a volume and a payment demand. HWL Ebsworth and the OAIC have not confirmed it. No number from the claim is repeated.",
         "zh-hant": "聲稱部分引述 The Guardian 關於大量資料及付款要求的報道。HWL Ebsworth 及 OAIC 尚未確認。聲稱裡的數字沒有重複。"
       }
     },
     {
-      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
       "value": {
         "en": "A CVE is a public catalogue number for a known software flaw. The OAIC statement does not give one.",
         "zh-hant": "CVE 是已知軟件漏洞的公開編號。OAIC 的聲明沒有提供這個編號。"

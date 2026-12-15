@@ -1,6 +1,9 @@
 {
   "order": 1,
   "slug": "fake-toll-sms",
+  "whereCommon": [
+    "AU"
+  ],
   "keep": [
     "Scamwatch",
     "Linkt"

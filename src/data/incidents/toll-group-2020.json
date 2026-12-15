@@ -4,9 +4,26 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "high",
-  "pin": { "lat": -37.72, "lon": 145.4 },
-  "dataTypes": ["name-address", "dob", "employment", "financial-statement"],
-  "keep": ["Toll", "ACSC", "AFP"],
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Toll Group",
+  "category": "ransomware",
+  "line": {
+    "en": "staff details on a corporate server",
+    "zh-hant": "企業伺服器上的員工資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "employment",
+    "financial-statement"
+  ],
+  "keep": [
+    "Toll",
+    "ACSC",
+    "AFP"
+  ],
   "title": {
     "en": "Toll Group — staff details on a corporate server",
     "zh-hant": "Toll Group — 企業伺服器上的員工資料"
@@ -34,7 +51,10 @@
   "exposure": [
     {
       "level": "exposed",
-      "title": { "en": "Staff name, address and date of birth", "zh-hant": "員工姓名、地址及出生日期" },
+      "title": {
+        "en": "Staff name, address and date of birth",
+        "zh-hant": "員工姓名、地址及出生日期"
+      },
       "detail": {
         "en": "Toll says the server files included name, residential address, and age or birthdate for some employees.",
         "zh-hant": "Toll 說，伺服器檔案包括部分員工的姓名、住址，以及年齡或出生日期。"
@@ -42,7 +62,10 @@
     },
     {
       "level": "exposed",
-      "title": { "en": "Pay, superannuation and tax file number", "zh-hant": "薪酬、退休金及稅務檔案號碼" },
+      "title": {
+        "en": "Pay, superannuation and tax file number",
+        "zh-hant": "薪酬、退休金及稅務檔案號碼"
+      },
       "detail": {
         "en": "Toll says payroll information included salary, superannuation and tax file number.",
         "zh-hant": "Toll 說，薪酬資料包括薪金、退休金及稅務檔案號碼。"
@@ -50,7 +73,10 @@
     },
     {
       "level": "not-reported",
-      "title": { "en": "Whether those staff details were taken", "zh-hant": "這些員工資料有沒有被取走" },
+      "title": {
+        "en": "Whether those staff details were taken",
+        "zh-hant": "這些員工資料有沒有被取走"
+      },
       "detail": {
         "en": "On 28 May 2020 Toll said there was no evidence at that stage that this personal information had been taken, after saying on 20 May 2020 that some stolen information had been published.",
         "zh-hant": "2020年5月28日，Toll 說在該階段沒有證據顯示這些個人資料已被取走。它在 2020年5月20日曾說部分被盜資料已被公開。"
@@ -58,7 +84,10 @@
     },
     {
       "level": "not-accessed",
-      "title": { "en": "Customer delivery records", "zh-hant": "客戶送遞紀錄" },
+      "title": {
+        "en": "Customer delivery records",
+        "zh-hant": "客戶送遞紀錄"
+      },
       "detail": {
         "en": "Toll says the server was not designed as a store for customer operational data.",
         "zh-hant": "Toll 說，該伺服器的設計不是用來存放客戶運作資料。"
@@ -71,7 +100,10 @@
   },
   "forecast": [
     {
-      "title": { "en": "A pay or superannuation change", "zh-hant": "薪酬或退休金更改" },
+      "title": {
+        "en": "A pay or superannuation change",
+        "zh-hant": "薪酬或退休金更改"
+      },
       "sign": {
         "en": "A message asks you to confirm bank details for pay or superannuation.",
         "zh-hant": "訊息要你確認薪酬或退休金的銀行資料。"
@@ -82,7 +114,10 @@
       }
     },
     {
-      "title": { "en": "A tax message", "zh-hant": "稅務訊息" },
+      "title": {
+        "en": "A tax message",
+        "zh-hant": "稅務訊息"
+      },
       "sign": {
         "en": "Someone quotes a tax file number and asks you to move money or send a code.",
         "zh-hant": "有人說出稅務檔案號碼，並要你轉帳或傳送驗證碼。"
@@ -95,21 +130,30 @@
   ],
   "steps": [
     {
-      "title": { "en": "Check pay questions on a number you look up", "zh-hant": "用你自己查到的號碼核對薪酬問題" },
+      "title": {
+        "en": "Check pay questions on a number you look up",
+        "zh-hant": "用你自己查到的號碼核對薪酬問題"
+      },
       "body": {
         "en": "If you worked at Toll around that time, do not confirm bank details by email or text.",
         "zh-hant": "如果你在那段時間任職 Toll，不要用電郵或短訊確認銀行資料。"
       }
     },
     {
-      "title": { "en": "Consider a free credit ban", "zh-hant": "考慮免費信貸凍結" },
+      "title": {
+        "en": "Consider a free credit ban",
+        "zh-hant": "考慮免費信貸凍結"
+      },
       "body": {
         "en": "A tax file number plus a date of birth can be misused. Equifax and Experian bans are free. See the Protect guide.",
         "zh-hant": "稅務檔案號碼加上出生日期可能被濫用。Equifax 及 Experian 的凍結是免費的。見自保指南。"
       }
     },
     {
-      "title": { "en": "Do not go looking for the published files", "zh-hant": "不要去找已公開的檔案" },
+      "title": {
+        "en": "Do not go looking for the published files",
+        "zh-hant": "不要去找已公開的檔案"
+      },
       "body": {
         "en": "Toll said some stolen information was published. This page does not link to it. Report scam approaches to Scamwatch.",
         "zh-hant": "Toll 說部分被盜資料已被公開。本頁不會連結到那些資料。請把詐騙接觸報告給 Scamwatch。"
@@ -118,14 +162,20 @@
   ],
   "technical": [
     {
-      "label": { "en": "Authorities Toll named", "zh-hant": "Toll 點名的機構" },
+      "label": {
+        "en": "Authorities Toll named",
+        "zh-hant": "Toll 點名的機構"
+      },
       "value": {
         "en": "Toll says it notified the ACSC and the AFP.",
         "zh-hant": "Toll 說它已通知 ACSC 及 AFP。"
       }
     },
     {
-      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
       "value": {
         "en": "A CVE is a public catalogue number for a known software flaw. Toll's updates do not give one.",
         "zh-hant": "CVE 是已知軟件漏洞的公開編號。Toll 的更新沒有提供這個編號。"

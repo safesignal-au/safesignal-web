@@ -4,9 +4,25 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "high",
-  "pin": { "lat": -33.9, "lon": 150.78 },
-  "dataTypes": ["health", "name-address"],
-  "keep": ["Medlab", "OAIC", "223,000", "5.8"],
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Medlab Pathology",
+  "category": "data-breach",
+  "line": {
+    "en": "personal information taken in February 2022",
+    "zh-hant": "2022年2月被取走的個人資料"
+  },
+  "dataTypes": [
+    "health",
+    "name-address"
+  ],
+  "keep": [
+    "Medlab",
+    "OAIC",
+    "223,000",
+    "5.8"
+  ],
   "title": {
     "en": "Medlab Pathology — personal information taken in February 2022",
     "zh-hant": "Medlab Pathology — 2022年2月被取走的個人資料"
@@ -34,7 +50,10 @@
   "exposure": [
     {
       "level": "exposed",
-      "title": { "en": "Personal information", "zh-hant": "個人資料" },
+      "title": {
+        "en": "Personal information",
+        "zh-hant": "個人資料"
+      },
       "detail": {
         "en": "The OAIC says personal information of more than 223,000 people was accessed and taken.",
         "zh-hant": "OAIC 說，超過 223,000 人的個人資料被存取及取走。"
@@ -42,7 +61,10 @@
     },
     {
       "level": "not-reported",
-      "title": { "en": "Which fields", "zh-hant": "哪些欄位" },
+      "title": {
+        "en": "Which fields",
+        "zh-hant": "哪些欄位"
+      },
       "detail": {
         "en": "The media release does not say whether the information included test results, Medicare numbers or card details.",
         "zh-hant": "新聞稿沒有說資料是否包括檢驗結果、Medicare 號碼或卡資料。"
@@ -55,7 +77,10 @@
   },
   "forecast": [
     {
-      "title": { "en": "A call about a test result", "zh-hant": "關於檢驗結果的來電" },
+      "title": {
+        "en": "A call about a test result",
+        "zh-hant": "關於檢驗結果的來電"
+      },
       "sign": {
         "en": "The caller mentions a pathology test and asks for a Medicare number or a payment.",
         "zh-hant": "來電者提到病理檢驗，並索取 Medicare 號碼或付款。"
@@ -68,21 +93,30 @@
   ],
   "steps": [
     {
-      "title": { "en": "Do not discuss a result with an unexpected caller", "zh-hant": "不要與突然打來的人討論檢驗結果" },
+      "title": {
+        "en": "Do not discuss a result with an unexpected caller",
+        "zh-hant": "不要與突然打來的人討論檢驗結果"
+      },
       "body": {
         "en": "Call the pathology provider or your doctor using a number from their own website.",
         "zh-hant": "請用病理服務或你的醫生自己網站上的號碼致電他們。"
       }
     },
     {
-      "title": { "en": "Ask about a free credit ban if you are worried about identity misuse", "zh-hant": "如果你擔心身份被濫用，查詢免費信貸凍結" },
+      "title": {
+        "en": "Ask about a free credit ban if you are worried about identity misuse",
+        "zh-hant": "如果你擔心身份被濫用，查詢免費信貸凍結"
+      },
       "body": {
         "en": "Equifax and Experian bans are free. See the Protect guide. The OAIC release does not say card numbers were included.",
         "zh-hant": "Equifax 及 Experian 的凍結是免費的。見自保指南。OAIC 的新聞稿沒有說包括了卡號。"
       }
     },
     {
-      "title": { "en": "Contact IDCARE if the information is causing distress", "zh-hant": "如果這些資料令你困擾，聯絡 IDCARE" },
+      "title": {
+        "en": "Contact IDCARE if the information is causing distress",
+        "zh-hant": "如果這些資料令你困擾，聯絡 IDCARE"
+      },
       "body": {
         "en": "IDCARE is a free identity and cyber support service. The Protect guide links to it. Report scam approaches to Scamwatch.",
         "zh-hant": "IDCARE 是免費的身份及網絡支援服務。自保指南有它的連結。請把詐騙接觸報告給 Scamwatch。"
@@ -91,14 +125,20 @@
   ],
   "technical": [
     {
-      "label": { "en": "Company name", "zh-hant": "公司名稱" },
+      "label": {
+        "en": "Company name",
+        "zh-hant": "公司名稱"
+      },
       "value": {
         "en": "Australian Clinical Labs, for its Medlab Pathology business.",
         "zh-hant": "Australian Clinical Labs，涉及其 Medlab Pathology 業務。"
       }
     },
     {
-      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
       "value": {
         "en": "A CVE is a public catalogue number for a known software flaw. The OAIC release does not give one.",
         "zh-hant": "CVE 是已知軟件漏洞的公開編號。OAIC 的新聞稿沒有提供這個編號。"

@@ -4,9 +4,14 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "high",
-  "pin": {
-    "lat": -27.4,
-    "lon": 152.6
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Medibank",
+  "category": "data-breach",
+  "line": {
+    "en": "customer and health claims information (2022)",
+    "zh-hant": "客戶及健康索償資料（2022）"
   },
   "dataTypes": [
     "name-address",

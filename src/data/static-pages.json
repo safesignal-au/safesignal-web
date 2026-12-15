@@ -9,8 +9,8 @@
       {
         "type": "p",
         "text": {
-          "en": "SafeSignal is a free website that explains Australian data breaches and common scams in plain language. It is for people who are not in IT, including older people and younger people using a phone.",
-          "zh-hant": "SafeSignal 是一個免費網站，用淺白的話說明澳洲的資料外洩和常見詐騙。它是給不從事資訊科技的人，包括用電話的長者和年輕人。"
+          "en": "SafeSignal is a free website that explains cyber incidents and common scams in plain language. It covers incidents worldwide, with a focus on Australia and Hong Kong. It is for people who are not in IT, including older people and younger people using a phone.",
+          "zh-hant": "SafeSignal 是一個免費網站，用淺白的話說明網絡事件和常見詐騙。它收錄世界各地的事件，以澳洲和香港為重點。它是給不從事資訊科技的人，包括用電話的長者和年輕人。"
         }
       },
       {
@@ -46,8 +46,8 @@
       {
         "type": "p",
         "text": {
-          "en": "Each factual sentence on an alert should trace to an official source, or to two independent news reports. Official sources include the organisation's own notice, the OAIC, Scamwatch, the ACSC and other government pages. News reports are used when they name their own source. We do not copy tracker websites, and we do not link to leak sites or stolen data.",
-          "zh-hant": "警示上的每一句事實，都應追溯到官方來源，或兩篇獨立新聞。官方來源包括機構自己的公告、OAIC、Scamwatch、ACSC 及其他政府頁面。新聞報道在它們寫明自己的來源時才使用。我們不抄錄追蹤網站，也不連結到外洩網站或被盜資料。"
+          "en": "SafeSignal covers cyber incidents worldwide. Australia and Hong Kong are the focus. Each factual sentence on an alert should trace to an official source, or to two independent news reports. Official sources include the organisation's own notice, the OAIC, Scamwatch, the ACSC and other government pages. For Hong Kong, they also include the Privacy Commissioner for Personal Data, HKCERT, and the Police Anti-Deception Coordination Centre. News reports are used when they name their own source. We do not copy tracker websites, and we do not link to leak sites or stolen data.",
+          "zh-hant": "SafeSignal 收錄世界各地的網絡事件，以澳洲和香港為重點。警示上的每一句事實，都應追溯到官方來源，或兩篇獨立新聞。官方來源包括機構自己的公告、OAIC、Scamwatch、ACSC 及其他政府頁面。香港方面，亦包括個人資料私隱專員公署、HKCERT，以及警方反詐騙協調中心。新聞報道在它們寫明自己的來源時才使用。我們不抄錄追蹤網站，也不連結到外洩網站或被盜資料。"
         }
       },
       {

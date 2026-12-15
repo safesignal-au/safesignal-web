@@ -12,7 +12,7 @@
 
 ## 1. Project overview
 
-SafeSignal is a **free public website** that explains cyber security incidents and scams in plain English. It is **Australia-first**, covers **Hong Kong** as a second focus market, and is written for a **global English-reading audience**. A Traditional Chinese version ships in the MVP.
+SafeSignal is a **free public website** that explains cyber security incidents and scams in plain language. It covers incidents **worldwide**, with a **focus on Australia and Hong Kong**, and is written for a global audience. A Traditional Chinese version ships in the MVP.
 
 SafeSignal is presented honestly as **an independent, AI-assisted community project**. It is not a company, not a government service and not professional security, legal or financial advice. AI tools help with research, drafting and translation; **a human maintainer approves what is published**.
 

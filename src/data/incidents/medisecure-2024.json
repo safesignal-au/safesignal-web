@@ -4,9 +4,29 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "high",
-  "pin": { "lat": -37.78, "lon": 145.5 },
-  "dataTypes": ["name-address", "phone", "dob", "id-document", "health"],
-  "keep": ["MediSecure", "ABC News", "The New Daily", "12.9", "6.5"],
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "MediSecure",
+  "category": "data-breach",
+  "line": {
+    "en": "prescription information for 12.9 million people",
+    "zh-hant": "12.9百萬人的處方資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "dob",
+    "id-document",
+    "health"
+  ],
+  "keep": [
+    "MediSecure",
+    "ABC News",
+    "The New Daily",
+    "12.9",
+    "6.5"
+  ],
   "title": {
     "en": "MediSecure — prescription information for 12.9 million people",
     "zh-hant": "MediSecure — 12.9百萬人的處方資料"
@@ -34,7 +54,10 @@
   "exposure": [
     {
       "level": "exposed",
-      "title": { "en": "Name, contact details and date of birth", "zh-hant": "姓名、聯絡資料及出生日期" },
+      "title": {
+        "en": "Name, contact details and date of birth",
+        "zh-hant": "姓名、聯絡資料及出生日期"
+      },
       "detail": {
         "en": "ABC News reports MediSecure listed full names, phone numbers, dates of birth and home addresses.",
         "zh-hant": "ABC News 報道，MediSecure 列出了全名、電話號碼、出生日期及住址。"
@@ -42,7 +65,10 @@
     },
     {
       "level": "exposed",
-      "title": { "en": "Medicare number and medication details", "zh-hant": "Medicare 號碼及藥物細節" },
+      "title": {
+        "en": "Medicare number and medication details",
+        "zh-hant": "Medicare 號碼及藥物細節"
+      },
       "detail": {
         "en": "ABC News reports Medicare numbers and expiry dates were included, and some information about prescribed medicines.",
         "zh-hant": "ABC News 報道，資料包括 Medicare 號碼及到期日，以及部分處方藥物資料。"
@@ -50,7 +76,10 @@
     },
     {
       "level": "not-accessed",
-      "title": { "en": "Credit card details", "zh-hant": "信用卡資料" },
+      "title": {
+        "en": "Credit card details",
+        "zh-hant": "信用卡資料"
+      },
       "detail": {
         "en": "ABC News reports credit card details were not included.",
         "zh-hant": "ABC News 報道，信用卡資料不包括在內。"
@@ -58,7 +87,10 @@
     },
     {
       "level": "not-accessed",
-      "title": { "en": "Current prescriptions", "zh-hant": "現行處方" },
+      "title": {
+        "en": "Current prescriptions",
+        "zh-hant": "現行處方"
+      },
       "detail": {
         "en": "ABC News reports the coordinator said the current national prescription service was not affected.",
         "zh-hant": "ABC News 報道，協調官說現行的全國處方服務沒有受影響。"
@@ -71,7 +103,10 @@
   },
   "forecast": [
     {
-      "title": { "en": "A call about a prescription", "zh-hant": "關於處方的來電" },
+      "title": {
+        "en": "A call about a prescription",
+        "zh-hant": "關於處方的來電"
+      },
       "sign": {
         "en": "The caller names a medicine and asks for a Medicare number or a payment.",
         "zh-hant": "來電者說出一種藥物，並索取 Medicare 號碼或付款。"
@@ -84,21 +119,30 @@
   ],
   "steps": [
     {
-      "title": { "en": "Keep filling prescriptions as usual", "zh-hant": "照常配藥" },
+      "title": {
+        "en": "Keep filling prescriptions as usual",
+        "zh-hant": "照常配藥"
+      },
       "body": {
         "en": "ABC News reports the current national service was not affected. Do not search for copies of the stolen information.",
         "zh-hant": "ABC News 報道現行的全國服務沒有受影響。不要搜尋被盜資料的副本。"
       }
     },
     {
-      "title": { "en": "Call your doctor or pharmacy yourself", "zh-hant": "自己致電醫生或藥房" },
+      "title": {
+        "en": "Call your doctor or pharmacy yourself",
+        "zh-hant": "自己致電醫生或藥房"
+      },
       "body": {
         "en": "Do not discuss a medicine with an unexpected caller, and do not read out a Medicare number.",
         "zh-hant": "不要與突然打來的人討論藥物，也不要讀出 Medicare 號碼。"
       }
     },
     {
-      "title": { "en": "Ask about a credit ban if you are worried about the Medicare number", "zh-hant": "如果你擔心 Medicare 號碼，查詢信貸凍結" },
+      "title": {
+        "en": "Ask about a credit ban if you are worried about the Medicare number",
+        "zh-hant": "如果你擔心 Medicare 號碼，查詢信貸凍結"
+      },
       "body": {
         "en": "A free ban with Equifax and Experian is described in the Protect guide. Report scam approaches to Scamwatch. IDCARE can help if you are distressed.",
         "zh-hant": "向 Equifax 及 Experian 申請免費凍結的做法見自保指南。請把詐騙接觸報告給 Scamwatch。如果你感到困擾，IDCARE 可以協助。"
@@ -107,14 +151,20 @@
   ],
   "technical": [
     {
-      "label": { "en": "Period named by MediSecure", "zh-hant": "MediSecure 點名的時期" },
+      "label": {
+        "en": "Period named by MediSecure",
+        "zh-hant": "MediSecure 點名的時期"
+      },
       "value": {
         "en": "About March 2019 to November 2023, as reported by ABC News.",
         "zh-hant": "約 2019年3月至2023年11月，按 ABC News 的報道。"
       }
     },
     {
-      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
       "value": {
         "en": "A CVE is a public catalogue number for a known software flaw. These reports do not give one.",
         "zh-hant": "CVE 是已知軟件漏洞的公開編號。這些報道沒有提供這個編號。"
