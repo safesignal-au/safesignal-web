@@ -178,6 +178,7 @@
       "other": "Other"
     },
     "where": "Often reported in",
+    "gap": "We have not collected scam patterns for {place} yet. Showing common patterns from other places.",
     "homeTitle": "Common scam patterns",
     "homeAll": "All scam patterns"
   },

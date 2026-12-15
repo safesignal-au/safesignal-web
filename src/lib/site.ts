@@ -217,13 +217,41 @@ export interface HelpChannel {
 export const helpChannels = helpDoc as HelpChannel[];
 export const helpRegionOrder = ['AU', 'HK', 'CA', 'IE', 'JP', 'NZ', 'NO', 'SG', 'KR', 'TW', 'GB', 'US'];
 
-/** Australia and Hong Kong first, then the other directory regions in the page language. */
+function incidentPlace(item: Incident): string | undefined {
+  if (item.country) return item.country;
+  return /^[A-Z]{2}$/.test(item.region) ? item.region : undefined;
+}
+
+/** Countries named in scam patterns, Australia and Hong Kong first. */
+export function scamPlaceCodes(): string[] {
+  const codes = new Set<string>();
+  for (const item of scams) {
+    for (const code of item.whereCommon) codes.add(code);
+  }
+  const rest = [...codes].filter((code) => code !== 'AU' && code !== 'HK').sort();
+  return [...['AU', 'HK'].filter((code) => codes.has(code)), ...rest];
+}
+
+/**
+ * Header regions: a help-directory entry, plus at least one incident or scam pattern.
+ * Australia and Hong Kong stay first. Worldwide is added in the header, not here.
+ */
 export function readerMenuRegions(lang: Lang): string[] {
+  const covered = new Set<string>(scamPlaceCodes());
+  for (const item of incidents) {
+    const code = incidentPlace(item);
+    if (code) covered.add(code);
+  }
+  const offered = helpRegionOrder.filter((code) => hasHelp(code) && covered.has(code));
   const locale = lang === 'zh-hant' ? 'zh-Hant' : 'en';
-  const rest = helpRegionOrder
+  const rest = offered
     .filter((code) => code !== 'AU' && code !== 'HK')
     .sort((a, b) => countryName(a, lang).localeCompare(countryName(b, lang), locale));
-  return ['AU', 'HK', ...rest];
+  return [...['AU', 'HK'].filter((code) => offered.includes(code)), ...rest];
+}
+
+export function primaryHelp(region: string): HelpChannel | undefined {
+  return helpFor(region)[0];
 }
 
 export function helpFor(region: string): HelpChannel[] {

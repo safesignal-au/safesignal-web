@@ -32,7 +32,7 @@
   }
 
   function buildUrl(region, category, q, zoom) {
-    var slug = token(region, 'au');
+    var slug = token(region, 'all');
     var cat = token(category, 'all');
     var parts = ['region=' + encodeURIComponent(slug)];
     if (cat !== 'all') parts.push('category=' + encodeURIComponent(cat));
@@ -530,6 +530,7 @@
     event.preventDefault();
     var picker = root.querySelector('.region-picker');
     if (picker) picker.open = false;
+    rememberReader(link.getAttribute('data-region'));
     go(link.getAttribute('data-region'), true);
   });
 
@@ -539,7 +540,7 @@
       apply(true);
       return;
     }
-    var region = token(hashRegion() || params().get('region'), 'au');
+    var region = token(hashRegion() || params().get('region'), 'all');
     var zoom = Boolean(hashRegion());
     history.replaceState(null, '', buildUrl(region, categoryValue(), queryValue(), zoom));
     apply(true);
@@ -547,7 +548,7 @@
 
   if (search) {
     search.addEventListener('input', function () {
-      var region = token(hashRegion() || params().get('region'), 'au');
+      var region = token(hashRegion() || params().get('region'), 'all');
       history.replaceState(null, '', buildUrl(region, categoryValue(), queryValue(), Boolean(hashRegion())));
       apply(true);
     });
@@ -557,11 +558,43 @@
     apply(true);
   });
 
+  function readSavedRegion() {
+    var code = '';
+    try {
+      code = localStorage.getItem('safesignal-region') || '';
+    } catch (error) {
+      code = '';
+    }
+    if (!code || code === 'all') return '';
+    var slug = token(code.toLowerCase(), '');
+    if (!slug || !root.querySelector('.region-menu [data-region="' + slug + '"]')) return '';
+    return slug;
+  }
+
+  function rememberReader(slug) {
+    if (!window.SafeSignalRegion) return;
+    if (slug === 'all') {
+      window.SafeSignalRegion.set('all');
+      return;
+    }
+    if (!/^[a-z]{2}$/.test(slug || '')) return;
+    window.SafeSignalRegion.set(slug.toUpperCase());
+  }
+
+  document.addEventListener('safesignal-region', function (event) {
+    var code = event.detail || 'all';
+    var slug = code === 'all' ? 'all' : token(String(code).toLowerCase(), '');
+    if (!slug) return;
+    if (slug !== 'all' && !root.querySelector('.region-menu [data-region="' + slug + '"]')) return;
+    history.replaceState(null, '', buildUrl(slug, categoryValue(), queryValue(), true));
+    apply(true);
+  });
+
   var initial = params();
   var region = token(initial.get('region'), '');
-  if (region && region !== 'au' && location.hash !== '#region-' + region) {
-    location.replace(buildUrl(region, initial.get('category') || 'all', initial.get('q') || '', true));
-    return;
+  if (!region && !hashRegion()) region = readSavedRegion();
+  if (region && location.hash !== '#region-' + region) {
+    history.replaceState(null, '', buildUrl(region, initial.get('category') || 'all', initial.get('q') || '', true));
   }
   var category = initial.get('category');
   if (category && category !== 'all') {
