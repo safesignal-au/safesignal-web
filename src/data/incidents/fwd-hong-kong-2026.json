@@ -24,6 +24,7 @@
   "keep": [
     "FWD",
     "RTHK",
+    "unwire",
     "PCPD",
     "1,600",
     "2,700",
@@ -34,8 +35,8 @@
     "zh-hant": "富衛香港 — 網上平台出現未經授權活動；私隱專員公署初步估計約 4,300 名客戶及代理可能受影響"
   },
   "summary": {
-    "en": "RTHK reported on 29 November 2026 that FWD Hong Kong said on its website it had detected unauthorised activity in some of its online platforms on 24 November 2026. Later reports said the Privacy Commissioner for Personal Data (PCPD) estimated that about 4,300 people may be affected, including about 1,600 customers and about 2,700 insurance agents.",
-    "zh-hant": "RTHK在 2026年11月29日 報道，富衛香港（FWD）在網站表示於 2026年11月24日 偵測到部分網上平台出現未經授權活動。其後的報道指，個人資料私隱專員公署（PCPD）初步估計約 4,300 人可能受影響，包括約 1,600 名客戶及約 2,700 名保險代理。"
+    "en": "RTHK reported on 29 November 2026 that FWD Hong Kong said on its website it had detected unauthorised activity in some of its online platforms on 24 November 2026. unwire reported that the Privacy Commissioner for Personal Data (PCPD) estimated that about 4,300 people may be affected, including about 1,600 customers and about 2,700 insurance agents.",
+    "zh-hant": "RTHK在 2026年11月29日 報道，富衛香港（FWD）在網站表示於 2026年11月24日 偵測到部分網上平台出現未經授權活動。unwire 報道，個人資料私隱專員公署（PCPD）初步估計約 4,300 人可能受影響，包括約 1,600 名客戶及約 2,700 名保險代理。"
   },
   "known": [
     {
@@ -43,8 +44,8 @@
       "zh-hant": "RTHK報道，富衛表示已關閉或隔離受影響的功能，以終止有關未經授權的存取，並加強監察及展開數碼鑑證調查。它表示會通知受影響的客戶及銷售人員，業務運作維持正常。"
     },
     {
-      "en": "Later reports quote the PCPD: some customers' data may include names and dates of birth, while some other customers' data may include names and bank account numbers. It said agents' data may include names, Hong Kong identity card numbers and addresses. It said the figures and data types were preliminary.",
-      "zh-hant": "其後的報道引述私隱專員公署表示，部分客戶涉及的資料可能包括姓名及出生日期，另一些客戶則可能涉及姓名及銀行戶口號碼。公署表示，代理涉及的資料可能包括姓名、香港身份證號碼及地址，而有關人數及資料種類屬初步估算。"
+      "en": "unwire reports that the PCPD said some customers' data may include names and dates of birth, while some other customers' data may include names and bank account numbers. It said agents' data may include names, Hong Kong identity card numbers and addresses. It said the figures and data types were preliminary.",
+      "zh-hant": "unwire 報道，私隱專員公署表示，部分客戶涉及的資料可能包括姓名及出生日期，另一些客戶則可能涉及姓名及銀行戶口號碼。公署表示，代理涉及的資料可能包括姓名、香港身份證號碼及地址，而有關人數及資料種類屬初步估算。"
     }
   ],
   "unknown": [],
@@ -56,8 +57,8 @@
         "zh-hant": "客戶的姓名、出生日期及銀行戶口號碼"
       },
       "detail": {
-        "en": "Reports quote the PCPD as saying the data involved differs between customers.",
-        "zh-hant": "報道引述私隱專員公署表示，不同客戶涉及的資料有所不同。"
+        "en": "unwire reports that the PCPD said the data involved differs between customers.",
+        "zh-hant": "unwire 報道，私隱專員公署表示，不同客戶涉及的資料有所不同。"
       }
     },
     {
@@ -67,8 +68,8 @@
         "zh-hant": "代理的姓名、身份證號碼及地址"
       },
       "detail": {
-        "en": "Reports quote the PCPD as saying about 2,700 insurance agents may be affected.",
-        "zh-hant": "報道引述私隱專員公署表示，約 2,700 名保險代理可能受影響。"
+        "en": "unwire reports that the PCPD said about 2,700 insurance agents may be affected.",
+        "zh-hant": "unwire 報道，私隱專員公署表示，約 2,700 名保險代理可能受影響。"
       }
     }
   ],
@@ -143,8 +144,8 @@
     {
       "date": "2026-11-30",
       "text": {
-        "en": "Reports gave the PCPD's preliminary estimate of about 4,300 people.",
-        "zh-hant": "報道引述私隱專員公署初步估計約 4,300 人。"
+        "en": "unwire reported the PCPD's preliminary estimate of about 4,300 people.",
+        "zh-hant": "unwire 報道私隱專員公署初步估計約 4,300 人。"
       }
     }
   ],
@@ -161,6 +162,13 @@
       "text": {
         "en": "Tagged media reported, because the official statements are cited through media reports.",
         "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "The Privacy Commissioner's preliminary figures are now cited from unwire.",
+        "zh-hant": "私隱專員公署的初步數字現改為引述 unwire。"
       }
     }
   ],
@@ -179,14 +187,6 @@
       "publisherZh": "unwire.hk",
       "title": "富衛香港資料外洩後續　私隱公署初估約 4,300 人或受影響",
       "url": "https://unwire.hk/2026/11/30/fwd-hong-kong-online-platform-data-breach/tech-secure/",
-      "accessed": "2026-12-15"
-    },
-    {
-      "tier": 2,
-      "publisher": "Hong Kong Economic Times",
-      "publisherZh": "《香港經濟日報》",
-      "title": "資訊安全｜保誠客戶平台及富衛網上平台　客戶資料未經授權被查閱",
-      "url": "https://news.hket.com/article/4232641/",
       "accessed": "2026-12-15"
     }
   ],
