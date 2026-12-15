@@ -1,6 +1,9 @@
 {
   "order": 8,
   "slug": "remote-access",
+  "whereCommon": [
+    "AU"
+  ],
   "keep": [
     "Scamwatch",
     "IDCARE"

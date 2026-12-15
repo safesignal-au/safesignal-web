@@ -1,6 +1,6 @@
 {
   "skip": "Skip to content",
-  "brand": { "sub": "Australia" },
+  "brand": { "sub": "Worldwide" },
   "nav": {
     "label": "Primary",
     "language": "Language",
@@ -22,8 +22,8 @@
   },
   "home": {
     "kicker": "SafeSignal",
-    "title": "Plain-language cyber safety for Australians.",
-    "lede": "Free guides on data breaches, common scams, and what to do next. No account. Nothing to install.",
+    "title": "Cyber incidents, in plain language",
+    "lede": "Worldwide coverage, with a focus on Australia and Hong Kong. Free to read. No account. Nothing to install.",
     "latest": "Latest high-risk alert",
     "read": "Read this alert",
     "scammedTitle": "Think you've been scammed?",
@@ -89,13 +89,13 @@
   },
   "alerts": {
     "kicker": "Alerts",
-    "title": "Australian incident alerts",
-    "lede": "Australian incidents from 2018 onward. Each card shows how it was checked. The newest year is first.",
+    "title": "Incident alerts",
+    "lede": "Cyber incidents worldwide, with a focus on Australia and Hong Kong. The newest month is first.",
     "filterYear": "Year",
     "filterAll": "All years",
     "filterType": "Information mentioned",
     "filterAny": "Any",
-    "filterNote": "Filters only hide rows. The full list is still in the page.",
+    "filterNote": "Filters hide rows. The full list stays in the page. A city is where the organisation is based, or where the incident happened. It is not where affected people live.",
     "types": {
       "name-address": "Name or address",
       "email": "Email",
@@ -106,14 +106,41 @@
       "employment": "Work details",
       "financial-statement": "Account statement"
     },
-    "mapTitle": "Australia",
-    "mapNote": "Pins mark Australian incidents so you can open them. They are not the address of the incident, and they are not a map of people affected.",
-    "mapCredit": "Map outline: Natural Earth, public domain."
+    "mapTitle": "Incident map",
+    "mapNote": "Each bubble is a count of listed incidents for that country or city. A city is where the organisation is based, or where the incident happened. It is not where affected people live.",
+    "mapCredit": "Map outline: Natural Earth, public domain. Web Mercator."
+  },
+  "feed": {
+    "all": "All",
+    "world": "World",
+    "places": "Places",
+    "category": "Category",
+    "list": "Incident list",
+    "countOne": "1 incident",
+    "countMany": "{n} incidents",
+    "showingOne": "Showing 1 incident",
+    "showingMany": "Showing {n} incidents",
+    "read": "Read this alert",
+    "emptyHk": "No Hong Kong incidents listed yet.",
+    "emptyCategory": "No incidents in this category yet.",
+    "noCityOne": "1 listed incident has no city, so it counts under the country and has no city bubble.",
+    "noCityMany": "{n} listed incidents have no city, so they count under the country and have no city bubble.",
+    "summaryJoin": " · "
+  },
+  "category": {
+    "data-breach": "Data breach",
+    "network-intrusion": "Network intrusion",
+    "ransomware": "Ransomware",
+    "service-outage": "Service outage",
+    "scam-impersonation": "Scam/impersonation"
   },
   "scams": {
     "kicker": "Scams",
     "title": "Common scam patterns",
-    "lede": "Eight patterns Scamwatch and other official sources describe. Each example is labelled. It is not a real message from that organisation."
+    "lede": "Eight patterns Scamwatch and other official sources describe. Each example is labelled. It is not a real message from that organisation.",
+    "where": "Often reported in",
+    "homeTitle": "Common scam patterns",
+    "homeAll": "All scam patterns"
   },
   "protect": {
     "kicker": "Protect",

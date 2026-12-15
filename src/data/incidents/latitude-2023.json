@@ -4,9 +4,14 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "high",
-  "pin": {
-    "lat": -34.4,
-    "lon": 139.4
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Latitude",
+  "category": "data-breach",
+  "line": {
+    "en": "driver licence and passport numbers (2023)",
+    "zh-hant": "駕駛執照及護照號碼（2023）"
   },
   "dataTypes": [
     "name-address",
@@ -47,8 +52,8 @@
   ],
   "unknown": [
     {
-    "en": "This page uses Latitude's 27 March 2023 update. It does not add later commentary that is not in the sources below. Latitude did not, in that update, publish a CVE (a public catalogue number for a known software flaw) or describe the break-in step by step.",
-    "zh-hant": "本頁使用 Latitude 在 2023年3月27日 的更新。它沒有加入下方來源以外的後來評論。在該次更新中，Latitude 沒有公布 CVE（已知軟件漏洞的公開編號），亦沒有逐步描述入侵過程。"
+      "en": "This page uses Latitude's 27 March 2023 update. It does not add later commentary that is not in the sources below. Latitude did not, in that update, publish a CVE (a public catalogue number for a known software flaw) or describe the break-in step by step.",
+      "zh-hant": "本頁使用 Latitude 在 2023年3月27日 的更新。它沒有加入下方來源以外的後來評論。在該次更新中，Latitude 沒有公布 CVE（已知軟件漏洞的公開編號），亦沒有逐步描述入侵過程。"
     }
   ],
   "exposure": [

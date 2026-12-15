@@ -1,6 +1,6 @@
 # SafeSignal.au
 
-Plain-language cyber safety for people in Australia who are not in IT. Phase 1 is a static site: alerts for documented Australian incidents, eight current scam patterns, and Before / During / After protection steps. English and Traditional Chinese (Hong Kong style) each have their own URLs.
+Plain-language cyber safety for people who are not in IT. The site lists cyber incidents worldwide, with a focus on Australia and Hong Kong: alerts, eight current scam patterns, and Before / During / After protection steps. English and Traditional Chinese (Hong Kong style) each have their own URLs.
 
 This repository does not deploy the site. Connect it to Cloudflare Pages yourself when you are ready.
 
@@ -13,19 +13,19 @@ npm ci
 npm run dev
 ```
 
-Open `http://localhost:4321/`. The root page is a language choice. English is `/en/` and Traditional Chinese is `/zh-hant/`.
+Open `http://localhost:4321/`. The root redirects to English (`/en/`). Traditional Chinese is `/zh-hant/`. The header still switches language. If the host does not apply `public/_redirects`, the root page refreshes to `/en/` and also has a plain link.
 
 ```bash
 npm run build
 npm run preview
 ```
 
-`npm run build` checks the content files, draws the map, writes the site to `dist/`, and fails if a page contains a script or an inline style.
+`npm run build` checks the content files, draws the map, writes the site to `dist/`, and fails if a page contains an inline script or an inline style. The map script is the external file `public/feed.js`.
 
 ## Add an incident
 
 1. Copy `src/data/incidents/australia-post-2026.json` to a new file.
-2. Set a new `slug`, dates, `tag`, `risk`, and a `pin` inside Australia (`lat` / `lon`). Pins are only a way to open the incident. The page says they are not a map of affected people. Leave `status` out, or set `"published"`. Set `"status": "draft"` to keep a file out of the site until it is approved. Drafts are not built into pages, the map, or the homepage. Do not commit an incident that rests only on a threat-actor or leak-site claim.
+2. Set a new `slug`, dates, `tag`, `risk`, `category`, `region`, and `country`. `region` is `AU`, `HK`, or the same ISO code as `country`. `country` is an ISO code listed in `src/data/places.json`. Set `organisation` to the name that starts the title in both languages, and `line` to the one-sentence description that follows it. `category` is one of `data-breach`, `network-intrusion`, `ransomware`, `service-outage`, or `scam-impersonation`. Set `city` to a city in that file when you know where the organisation is based or where the incident happened. Leave `city` out when that is unclear. The map counts incidents by city, or by country when there is no city. Bubbles are not a map of affected people. Add a new city to `src/data/places.json` with approximate city-centre coordinates before you use it. Leave `status` out, or set `"published"`. Set `"status": "draft"` to keep a file out of the site until it is approved. Drafts are not built into pages, the map, or the homepage. Do not commit an incident that rests only on a threat-actor or leak-site claim.
 3. Write every sentence in `en` and `zh-hant`. Keep company names, product names, and figures identical in both languages, and list those names in `keep`.
 4. Set `dataTypes` to types that already exist in `src/data/data-types.json`. Each type has a three-step template. If you add a type, give it exactly three steps or the build fails.
 5. Give the incident exactly three visible `steps`.
@@ -37,7 +37,7 @@ Use `officially-confirmed` when the organisation or an authority has confirmed t
 
 ## Add a scam pattern
 
-Add a JSON file in `src/data/scams/` with `order`, both languages, a labelled example message, at least three red-flag notes, and Tier 1 sources (usually Scamwatch or the organisation being impersonated). The example must be obviously fake: use an `.example` address, and do not copy a real brand's logo or colours. The build expects between 6 and 8 patterns.
+Add a JSON file in `src/data/scams/` with `order`, `whereCommon` (ISO codes from `src/data/places.json` for places the sources say the pattern is common), both languages, a labelled example message, at least three red-flag notes, and Tier 1 sources (usually Scamwatch or the organisation being impersonated). The example must be obviously fake: use an `.example` address, and do not copy a real brand's logo or colours. The build expects between 6 and 8 patterns.
 
 ## Languages
 
@@ -67,6 +67,10 @@ Do not add a form, an account system, or any analytics host other than Cloudflar
 GitHub Actions builds the site, validates HTML, and checks links. Official Australian government sites often answer bots with HTTP 403. URLs confirmed against the live page on 14 December 2026 are listed in `scripts/verified-external.json` so a 403 or a timeout on those URLs does not fail the build. A 404 still fails.
 
 Dependabot opens weekly update requests for npm and GitHub Actions.
+
+## Map data
+
+Country outlines are Natural Earth public-domain vectors. Australia, New Zealand, Hong Kong and the countries around them are 1:10m (`src/data/ne-10m-focus.json.gz`). The rest of the world is 1:50m. `scripts/generate-map.mjs` draws one Web Mercator map, clipped to 60°S–80°N, and crops it with a viewBox for Australia, Hong Kong, or the whole world. City positions in `src/data/places.json` are city-centre reference points for the organisation's base or the incident, not street addresses and not places where affected people live.
 
 ## Documents
 

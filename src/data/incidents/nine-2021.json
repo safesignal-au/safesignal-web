@@ -4,9 +4,23 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "medium",
-  "pin": { "lat": -33.82, "lon": 150.95 },
-  "dataTypes": ["email"],
-  "keep": ["Nine", "Mumbrella", "iTnews"],
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Nine",
+  "category": "ransomware",
+  "line": {
+    "en": "broadcast systems disrupted",
+    "zh-hant": "廣播系統受阻"
+  },
+  "dataTypes": [
+    "email"
+  ],
+  "keep": [
+    "Nine",
+    "Mumbrella",
+    "iTnews"
+  ],
   "title": {
     "en": "Nine — broadcast systems disrupted",
     "zh-hant": "Nine — 廣播系統受阻"
@@ -34,7 +48,10 @@
   "exposure": [
     {
       "level": "not-reported",
-      "title": { "en": "Personal information", "zh-hant": "個人資料" },
+      "title": {
+        "en": "Personal information",
+        "zh-hant": "個人資料"
+      },
       "detail": {
         "en": "Mumbrella and iTnews describe a disruption to broadcast systems. They do not report that names, emails or payment details were taken.",
         "zh-hant": "Mumbrella 及 iTnews 描述的是廣播系統受阻。它們沒有報道姓名、電郵或付款資料被取走。"
@@ -42,7 +59,10 @@
     },
     {
       "level": "exposed",
-      "title": { "en": "Some on-air systems", "zh-hant": "部分播出系統" },
+      "title": {
+        "en": "Some on-air systems",
+        "zh-hant": "部分播出系統"
+      },
       "detail": {
         "en": "Mumbrella reports that Weekend Today could not go to air, and that other bulletins were protected with backup plans.",
         "zh-hant": "Mumbrella 報道，Weekend Today 無法播出，其他新聞則有後備安排。"
@@ -55,7 +75,10 @@
   },
   "forecast": [
     {
-      "title": { "en": "An email about the outage", "zh-hant": "關於這次中斷的電郵" },
+      "title": {
+        "en": "An email about the outage",
+        "zh-hant": "關於這次中斷的電郵"
+      },
       "sign": {
         "en": "A message says your Nine account is locked and asks you to sign in through a link.",
         "zh-hant": "訊息說你的 Nine 帳戶被鎖，並要你經連結登入。"
@@ -68,21 +91,30 @@
   ],
   "steps": [
     {
-      "title": { "en": "Do not use a link about this incident", "zh-hant": "不要使用關於這宗事件的連結" },
+      "title": {
+        "en": "Do not use a link about this incident",
+        "zh-hant": "不要使用關於這宗事件的連結"
+      },
       "body": {
         "en": "A message that mentions Nine has not proved it is from Nine.",
         "zh-hant": "提到 Nine 的訊息，並未證明它來自 Nine。"
       }
     },
     {
-      "title": { "en": "Open Nine yourself if you need to check", "zh-hant": "如果要核對，請自己打開 Nine" },
+      "title": {
+        "en": "Open Nine yourself if you need to check",
+        "zh-hant": "如果要核對，請自己打開 Nine"
+      },
       "body": {
         "en": "Type the address or use the app you already installed. Do not call a number from a text.",
         "zh-hant": "輸入網址，或使用你已經安裝的應用程式。不要打短訊裡的號碼。"
       }
     },
     {
-      "title": { "en": "Report a request for money or passwords", "zh-hant": "報告索取金錢或密碼的要求" },
+      "title": {
+        "en": "Report a request for money or passwords",
+        "zh-hant": "報告索取金錢或密碼的要求"
+      },
       "body": {
         "en": "Report that approach to Scamwatch. Nine's statements quoted here do not ask the public for passwords.",
         "zh-hant": "請把這次接觸報告給 Scamwatch。這裡引述的 Nine 聲明沒有向公眾索取密碼。"
@@ -91,14 +123,20 @@
   ],
   "technical": [
     {
-      "label": { "en": "What is not in this page", "zh-hant": "本頁沒有寫的內容" },
+      "label": {
+        "en": "What is not in this page",
+        "zh-hant": "本頁沒有寫的內容"
+      },
       "value": {
         "en": "A software name was reported by one newspaper. iTnews reports that Nine had not confirmed it. This page does not repeat it.",
         "zh-hant": "有一份報紙報道了一個軟件名稱。iTnews 報道 Nine 沒有確認。本頁沒有重複該名稱。"
       }
     },
     {
-      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
       "value": {
         "en": "A CVE is a public catalogue number for a known software flaw. These reports do not give one.",
         "zh-hant": "CVE 是已知軟件漏洞的公開編號。這些報道沒有提供這個編號。"

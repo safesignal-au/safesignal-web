@@ -1,6 +1,9 @@
 {
   "order": 7,
   "slug": "bank-impersonation",
+  "whereCommon": [
+    "AU"
+  ],
   "keep": [
     "Scamwatch"
   ],

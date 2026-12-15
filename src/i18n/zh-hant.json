@@ -1,6 +1,6 @@
 {
   "skip": "跳到正文",
-  "brand": { "sub": "澳洲" },
+  "brand": { "sub": "全球" },
   "nav": {
     "label": "主要目錄",
     "language": "語言",
@@ -22,8 +22,8 @@
   },
   "home": {
     "kicker": "SafeSignal",
-    "title": "用淺白中文講澳洲網絡安全。",
-    "lede": "免費說明資料外洩、常見詐騙，以及下一步可以做什麼。不用開戶。不用安裝任何東西。",
+    "title": "用淺白的話講網絡事件",
+    "lede": "收錄世界各地的事件，以澳洲和香港為重點。免費閱讀。不用開戶。不用安裝任何東西。",
     "latest": "最新的高風險警示",
     "read": "閱讀這則警示",
     "scammedTitle": "你覺得自己可能被騙了？",
@@ -89,13 +89,13 @@
   },
   "alerts": {
     "kicker": "警示",
-    "title": "澳洲事件警示",
-    "lede": "2018年至今的澳洲事件。每張卡片都顯示核實標記。最新的年份排在最前。",
+    "title": "事件警示",
+    "lede": "收錄世界各地的網絡事件，以澳洲和香港為重點。最新的月份排在最前。",
     "filterYear": "年份",
     "filterAll": "全部年份",
     "filterType": "提及的資料",
     "filterAny": "全部",
-    "filterNote": "篩選只會隱藏部分項目。完整名單仍在這一頁。",
+    "filterNote": "篩選會隱藏其他項目。完整名單仍在這一頁。城市是指機構的所在地，或事件發生的地方，不是受影響人士居住的地方。",
     "types": {
       "name-address": "姓名或地址",
       "email": "電郵",
@@ -106,14 +106,41 @@
       "employment": "工作資料",
       "financial-statement": "帳戶結單"
     },
-    "mapTitle": "澳洲",
-    "mapNote": "圓點用來打開澳洲的事件。它們不是事發地址，也不是受影響人士的地圖。",
-    "mapCredit": "地圖輪廓來自公有領域的 Natural Earth 數據。"
+    "mapTitle": "事件地圖",
+    "mapNote": "圓點上的數字，是該國家或城市已列出的事件數目。城市是指機構的所在地，或事件發生的地方，不是受影響人士居住的地方。",
+    "mapCredit": "地圖輪廓來自公有領域的 Natural Earth 數據，採用 Web Mercator 投影。"
+  },
+  "feed": {
+    "all": "全部",
+    "world": "全球",
+    "places": "地方",
+    "category": "類別",
+    "list": "事件名單",
+    "countOne": "1 宗事件",
+    "countMany": "{n} 宗事件",
+    "showingOne": "顯示 1 宗事件",
+    "showingMany": "顯示 {n} 宗事件",
+    "read": "閱讀這則警示",
+    "emptyHk": "暫時未有列出香港的事件。",
+    "emptyCategory": "這個類別暫時未有事件。",
+    "noCityOne": "有 1 宗已列出的事件沒有城市，所以它會計入國家，地圖上不會有城市圓點。",
+    "noCityMany": "有 {n} 宗已列出的事件沒有城市，所以它們會計入國家，地圖上不會有城市圓點。",
+    "summaryJoin": " · "
+  },
+  "category": {
+    "data-breach": "資料外洩",
+    "network-intrusion": "網絡入侵",
+    "ransomware": "勒索軟件",
+    "service-outage": "服務中斷",
+    "scam-impersonation": "網絡詐騙"
   },
   "scams": {
     "kicker": "詐騙",
     "title": "常見詐騙手法",
-    "lede": "八種 Scamwatch 及其他官方來源描述過的手法。每個例子都有標示。它不是該機構發出的真訊息。"
+    "lede": "八種 Scamwatch 及其他官方來源描述過的手法。每個例子都有標示。它不是該機構發出的真訊息。",
+    "where": "常見於",
+    "homeTitle": "常見詐騙手法",
+    "homeAll": "全部詐騙手法"
   },
   "protect": {
     "kicker": "自保",

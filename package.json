@@ -4,9 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "predev": "node scripts/generate-map.mjs",
+    "predev": "node scripts/generate-map.mjs && node scripts/generate-filters.mjs",
     "dev": "astro dev --host 0.0.0.0",
-    "prebuild": "node scripts/generate-map.mjs && node scripts/validate-content.mjs",
+    "prebuild": "node scripts/generate-map.mjs && node scripts/generate-filters.mjs && node scripts/validate-content.mjs",
     "build": "astro build",
     "postbuild": "node scripts/check-dist.mjs",
     "preview": "astro preview --host 0.0.0.0",

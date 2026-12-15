@@ -11,7 +11,7 @@
 
 ## 1. Purpose
 
-This document defines how SafeSignal decides what is true enough to publish, how it labels uncertainty, and how AI is controlled. SafeSignal is an **independent, AI-assisted community project**: AI drafts and translates, but a human is accountable for every published statement.
+This document defines how SafeSignal decides what is true enough to publish, how it labels uncertainty, and how AI is controlled. SafeSignal is an **independent, AI-assisted community project**: AI drafts and translates, but a human is accountable for every published statement. Incidents can be listed from anywhere in the world. Australia and Hong Kong are the focus, and the same source rules apply everywhere.
 
 ## 2. Source hierarchy
 

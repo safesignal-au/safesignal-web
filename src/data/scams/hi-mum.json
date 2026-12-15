@@ -1,6 +1,9 @@
 {
   "order": 4,
   "slug": "hi-mum",
+  "whereCommon": [
+    "AU"
+  ],
   "keep": [
     "Scamwatch",
     "ACCC",

@@ -1,7 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Sources from '../../../components/Sources.astro';
-import { isLang, languages, scams, t, tx } from '../../../lib/site';
+import { countryName, isLang, languages, scams, t, tx } from '../../../lib/site';
 
 export function getStaticPaths() {
   return languages.flatMap((lang) => scams.map((item) => ({ params: { lang, slug: item.slug } })));
@@ -18,6 +18,9 @@ if (!item) throw new Error(`Missing scam ${slug}`);
     <p class="kicker">{t(lang, 'scams.kicker')}</p>
     <h1>{tx(item.title, lang)}</h1>
     <p class="lede">{tx(item.summary, lang)}</p>
+    <p class="where-line">
+      {t(lang, 'scams.where')}: {item.whereCommon.map((code) => countryName(code, lang)).join(lang === 'zh-hant' ? '、' : ', ')}
+    </p>
     <p class="notice">
       <a href={`/${lang}/ai/`}>{lang === 'zh-hant' ? t(lang, 'common.aiZh') : t(lang, 'common.aiEn')}</a>
     </p>

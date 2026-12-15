@@ -1,6 +1,9 @@
 {
   "order": 3,
   "slug": "fake-mygov-sms",
+  "whereCommon": [
+    "AU"
+  ],
   "keep": [
     "Scamwatch",
     "myGov",

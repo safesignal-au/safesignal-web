@@ -4,9 +4,30 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "high",
-  "pin": { "lat": -35.28, "lon": 149.12 },
-  "dataTypes": ["name-address", "email", "phone", "dob", "id-document", "employment", "financial-statement"],
-  "keep": ["ANU", "ABC News", "The Guardian", "200,000"],
+  "region": "AU",
+  "country": "AU",
+  "city": "Canberra",
+  "organisation": "Australian National University",
+  "category": "data-breach",
+  "line": {
+    "en": "staff and student records",
+    "zh-hant": "教職員及學生紀錄"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "id-document",
+    "employment",
+    "financial-statement"
+  ],
+  "keep": [
+    "ANU",
+    "ABC News",
+    "The Guardian",
+    "200,000"
+  ],
   "title": {
     "en": "Australian National University — staff and student records",
     "zh-hant": "Australian National University — 教職員及學生紀錄"
@@ -38,7 +59,10 @@
   "exposure": [
     {
       "level": "exposed",
-      "title": { "en": "Name, address and contact details", "zh-hant": "姓名、地址及聯絡資料" },
+      "title": {
+        "en": "Name, address and contact details",
+        "zh-hant": "姓名、地址及聯絡資料"
+      },
       "detail": {
         "en": "ABC News reports the vice-chancellor said names, addresses, phone numbers and personal email addresses could be included.",
         "zh-hant": "ABC News 報道，校長說可能包括姓名、地址、電話號碼及個人電郵地址。"
@@ -46,7 +70,10 @@
     },
     {
       "level": "exposed",
-      "title": { "en": "Identity and payroll details", "zh-hant": "身份及薪酬資料" },
+      "title": {
+        "en": "Identity and payroll details",
+        "zh-hant": "身份及薪酬資料"
+      },
       "detail": {
         "en": "ABC News reports he said tax file numbers, payroll information, bank account details and passport details could be included, and that academic records were accessed.",
         "zh-hant": "ABC News 報道，他說可能包括稅務檔案號碼、薪酬資料、銀行帳戶資料及護照資料，而且學業紀錄被存取。"
@@ -54,7 +81,10 @@
     },
     {
       "level": "not-accessed",
-      "title": { "en": "Cards and medical records", "zh-hant": "信用卡及醫療紀錄" },
+      "title": {
+        "en": "Cards and medical records",
+        "zh-hant": "信用卡及醫療紀錄"
+      },
       "detail": {
         "en": "ABC News reports he said credit card details and medical records were not accessed.",
         "zh-hant": "ABC News 報道，他說信用卡資料及醫療紀錄沒有被存取。"
@@ -67,7 +97,10 @@
   },
   "forecast": [
     {
-      "title": { "en": "A tax or payroll message", "zh-hant": "稅務或薪酬訊息" },
+      "title": {
+        "en": "A tax or payroll message",
+        "zh-hant": "稅務或薪酬訊息"
+      },
       "sign": {
         "en": "A message mentions your name and a tax file number or pay change.",
         "zh-hant": "訊息提到你的姓名，以及稅務檔案號碼或薪酬更改。"
@@ -78,7 +111,10 @@
       }
     },
     {
-      "title": { "en": "Someone applying for credit", "zh-hant": "有人申請信貸" },
+      "title": {
+        "en": "Someone applying for credit",
+        "zh-hant": "有人申請信貸"
+      },
       "sign": {
         "en": "You see a credit application you did not make.",
         "zh-hant": "你看到一份不是你提出的信貸申請。"
@@ -91,21 +127,30 @@
   ],
   "steps": [
     {
-      "title": { "en": "Ask about a document if you were told yours was included", "zh-hant": "如果有人告訴你證件被包括在內，向發證機構查詢" },
+      "title": {
+        "en": "Ask about a document if you were told yours was included",
+        "zh-hant": "如果有人告訴你證件被包括在內，向發證機構查詢"
+      },
       "body": {
         "en": "If you were a student or staff member in that period and you are worried about a passport, contact the agency that issued it, using its own website.",
         "zh-hant": "如果你在該段時間是學生或教職員，並且擔心護照，請用發證機構自己的網站聯絡它。"
       }
     },
     {
-      "title": { "en": "Consider a free credit ban", "zh-hant": "考慮免費信貸凍結" },
+      "title": {
+        "en": "Consider a free credit ban",
+        "zh-hant": "考慮免費信貸凍結"
+      },
       "body": {
         "en": "A credit ban is free. It can slow someone applying for credit in your name. See the Protect guide for Equifax and Experian.",
         "zh-hant": "信貸凍結是免費的。它可以拖慢有人用你的名義申請信貸。Equifax 及 Experian 的做法見自保指南。"
       }
     },
     {
-      "title": { "en": "Ignore rushed links", "zh-hant": "不要理催促你的連結" },
+      "title": {
+        "en": "Ignore rushed links",
+        "zh-hant": "不要理催促你的連結"
+      },
       "body": {
         "en": "Do not use a link in a message about this incident. Report approaches that ask for money or more identity details to Scamwatch.",
         "zh-hant": "不要使用關於這宗事件的訊息裡的連結。如果有人索取金錢或更多身份資料，請向 Scamwatch 報告。"
@@ -114,14 +159,20 @@
   ],
   "technical": [
     {
-      "label": { "en": "What these pages are", "zh-hant": "這些頁面是什麼" },
+      "label": {
+        "en": "What these pages are",
+        "zh-hant": "這些頁面是什麼"
+      },
       "value": {
         "en": "ABC News and The Guardian quoting the vice-chancellor. This page did not retrieve a university webpage.",
         "zh-hant": "ABC News 及 The Guardian 引述校長。本頁沒有取得大學自己的網頁。"
       }
     },
     {
-      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
       "value": {
         "en": "A CVE is a public catalogue number for a known software flaw. These reports do not give one.",
         "zh-hant": "CVE 是已知軟件漏洞的公開編號。這些報道沒有提供這個編號。"

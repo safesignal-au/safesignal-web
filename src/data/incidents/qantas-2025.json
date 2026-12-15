@@ -4,9 +4,23 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "high",
-  "pin": { "lat": -33.93, "lon": 150.82 },
-  "dataTypes": ["name-address"],
-  "keep": ["Qantas", "OAIC", "ACSC"],
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Qantas",
+  "category": "data-breach",
+  "line": {
+    "en": "customer data from a contact centre",
+    "zh-hant": "聯絡中心的客戶資料"
+  },
+  "dataTypes": [
+    "name-address"
+  ],
+  "keep": [
+    "Qantas",
+    "OAIC",
+    "ACSC"
+  ],
   "title": {
     "en": "Qantas — customer data from a contact centre",
     "zh-hant": "Qantas — 聯絡中心的客戶資料"
@@ -34,7 +48,10 @@
   "exposure": [
     {
       "level": "exposed",
-      "title": { "en": "Customer data", "zh-hant": "客戶資料" },
+      "title": {
+        "en": "Customer data",
+        "zh-hant": "客戶資料"
+      },
       "detail": {
         "en": "The OAIC says the incident impacted customer data. It does not list the fields in this statement.",
         "zh-hant": "OAIC 說事件影響了客戶資料。這份聲明沒有列出欄位。"
@@ -42,7 +59,10 @@
     },
     {
       "level": "not-reported",
-      "title": { "en": "Passwords, passports and card numbers", "zh-hant": "密碼、護照及卡號" },
+      "title": {
+        "en": "Passwords, passports and card numbers",
+        "zh-hant": "密碼、護照及卡號"
+      },
       "detail": {
         "en": "Those categories are not stated in the OAIC statement read for this page.",
         "zh-hant": "本頁所讀的 OAIC 聲明沒有寫出這些類別。"
@@ -55,7 +75,10 @@
   },
   "forecast": [
     {
-      "title": { "en": "A Qantas booking message", "zh-hant": "關於 Qantas 訂位的訊息" },
+      "title": {
+        "en": "A Qantas booking message",
+        "zh-hant": "關於 Qantas 訂位的訊息"
+      },
       "sign": {
         "en": "A text or email says a booking changed and asks you to open a link or pay a fee.",
         "zh-hant": "短訊或電郵說訂位有變，並要你打開連結或繳費。"
@@ -68,21 +91,30 @@
   ],
   "steps": [
     {
-      "title": { "en": "Check Qantas on its own site", "zh-hant": "在 Qantas 自己的網站上核對" },
+      "title": {
+        "en": "Check Qantas on its own site",
+        "zh-hant": "在 Qantas 自己的網站上核對"
+      },
       "body": {
         "en": "The OAIC says to use the Qantas website for support details. Do not use a number from an unexpected text.",
         "zh-hant": "OAIC 說支援資料以 Qantas 網站為準。不要使用突然收到的短訊裡的號碼。"
       }
     },
     {
-      "title": { "en": "Do not confirm extra identity details", "zh-hant": "不要確認額外的身份資料" },
+      "title": {
+        "en": "Do not confirm extra identity details",
+        "zh-hant": "不要確認額外的身份資料"
+      },
       "body": {
         "en": "A caller who knows your name has not proved they are from the airline.",
         "zh-hant": "知道你姓名的來電者，並未證明自己來自航空公司。"
       }
     },
     {
-      "title": { "en": "Report a payment demand", "zh-hant": "報告付款要求" },
+      "title": {
+        "en": "Report a payment demand",
+        "zh-hant": "報告付款要求"
+      },
       "body": {
         "en": "If money moved, call your bank first. Then report the approach to Scamwatch.",
         "zh-hant": "如果金錢已轉出，先打給你的銀行。然後把這次接觸報告給 Scamwatch。"
@@ -91,14 +123,20 @@
   ],
   "technical": [
     {
-      "label": { "en": "Where the OAIC says it happened", "zh-hant": "OAIC 說事件發生的地方" },
+      "label": {
+        "en": "Where the OAIC says it happened",
+        "zh-hant": "OAIC 說事件發生的地方"
+      },
       "value": {
         "en": "One of Qantas's contact centres. The statement does not name the centre.",
         "zh-hant": "Qantas 的其中一個聯絡中心。聲明沒有寫出中心的名稱。"
       }
     },
     {
-      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
       "value": {
         "en": "A CVE is a public catalogue number for a known software flaw. The OAIC statement does not give one.",
         "zh-hant": "CVE 是已知軟件漏洞的公開編號。OAIC 的聲明沒有提供這個編號。"

@@ -4,9 +4,25 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "high",
-  "pin": { "lat": -37.81, "lon": 145.22 },
-  "dataTypes": ["financial-statement", "email"],
-  "keep": ["AustralianSuper", "InvestorDaily", "Brisbane Times", "750,000"],
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "AustralianSuper",
+  "category": "data-breach",
+  "line": {
+    "en": "member accounts signed into with stolen passwords",
+    "zh-hant": "有人用盜來的密碼登入會員帳戶"
+  },
+  "dataTypes": [
+    "financial-statement",
+    "email"
+  ],
+  "keep": [
+    "AustralianSuper",
+    "InvestorDaily",
+    "Brisbane Times",
+    "750,000"
+  ],
   "title": {
     "en": "AustralianSuper — member accounts signed into with stolen passwords",
     "zh-hant": "AustralianSuper — 有人用盜來的密碼登入會員帳戶"
@@ -34,7 +50,10 @@
   "exposure": [
     {
       "level": "partial",
-      "title": { "en": "Member accounts", "zh-hant": "會員帳戶" },
+      "title": {
+        "en": "Member accounts",
+        "zh-hant": "會員帳戶"
+      },
       "detail": {
         "en": "InvestorDaily reports about 600 AustralianSuper accounts were locked, and that money was taken from 10.",
         "zh-hant": "InvestorDaily 報道，約 600 個 AustralianSuper 帳戶被鎖定，其中 10 個帳戶的金錢被取走。"
@@ -42,7 +61,10 @@
     },
     {
       "level": "exposed",
-      "title": { "en": "Money from 10 accounts", "zh-hant": "10 個帳戶的金錢" },
+      "title": {
+        "en": "Money from 10 accounts",
+        "zh-hant": "10 個帳戶的金錢"
+      },
       "detail": {
         "en": "Brisbane Times reports 750,000 dollars was taken and then reimbursed.",
         "zh-hant": "Brisbane Times 報道，750,000 元被取走，其後已發還。"
@@ -50,7 +72,10 @@
     },
     {
       "level": "not-accessed",
-      "title": { "en": "The fund's own systems", "zh-hant": "基金自己的系統" },
+      "title": {
+        "en": "The fund's own systems",
+        "zh-hant": "基金自己的系統"
+      },
       "detail": {
         "en": "InvestorDaily reports the chief executive said the fund's systems were not accessed. Criminals used passwords stolen from elsewhere.",
         "zh-hant": "InvestorDaily 報道，行政總裁說基金的系統沒有被存取。罪犯用的是從別處盜來的密碼。"
@@ -63,7 +88,10 @@
   },
   "forecast": [
     {
-      "title": { "en": "A superannuation withdrawal message", "zh-hant": "退休金提取訊息" },
+      "title": {
+        "en": "A superannuation withdrawal message",
+        "zh-hant": "退休金提取訊息"
+      },
       "sign": {
         "en": "A text asks you to approve a withdrawal or to send a sign-in code.",
         "zh-hant": "短訊要你批准一筆提取，或要你傳送登入驗證碼。"
@@ -76,21 +104,30 @@
   ],
   "steps": [
     {
-      "title": { "en": "Check the fund on a number you look up", "zh-hant": "用你自己查到的號碼向基金核對" },
+      "title": {
+        "en": "Check the fund on a number you look up",
+        "zh-hant": "用你自己查到的號碼向基金核對"
+      },
       "body": {
         "en": "Do not approve a withdrawal from a link in a text or email.",
         "zh-hant": "不要經短訊或電郵裡的連結批准提取。"
       }
     },
     {
-      "title": { "en": "Use a sign-in step the fund already offers", "zh-hant": "使用基金已經提供的登入步驟" },
+      "title": {
+        "en": "Use a sign-in step the fund already offers",
+        "zh-hant": "使用基金已經提供的登入步驟"
+      },
       "body": {
         "en": "If the fund offers a second sign-in step, turn it on from inside the real app. Do not do that from a link someone sent you.",
         "zh-hant": "如果基金提供第二步登入，請在真正的應用程式裡開啟。不要經別人發給你的連結來做。"
       }
     },
     {
-      "title": { "en": "Call the fund if you see a payment you do not recognise", "zh-hant": "如果你看到一筆不認得的付款，致電基金" },
+      "title": {
+        "en": "Call the fund if you see a payment you do not recognise",
+        "zh-hant": "如果你看到一筆不認得的付款，致電基金"
+      },
       "body": {
         "en": "Use the number on a statement or the fund's website. If money left your bank account, call the bank on the number on your card as well.",
         "zh-hant": "請用結單上或基金網站上的號碼。如果金錢已離開你的銀行帳戶，亦請打你卡上的號碼給銀行。"
@@ -99,14 +136,20 @@
   ],
   "technical": [
     {
-      "label": { "en": "What the chief executive said was not accessed", "zh-hant": "行政總裁說沒有被存取的部分" },
+      "label": {
+        "en": "What the chief executive said was not accessed",
+        "zh-hant": "行政總裁說沒有被存取的部分"
+      },
       "value": {
         "en": "InvestorDaily reports he said criminals did not access the fund's systems.",
         "zh-hant": "InvestorDaily 報道，他說罪犯沒有存取基金的系統。"
       }
     },
     {
-      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
       "value": {
         "en": "A CVE is a public catalogue number for a known software flaw. These reports do not give one.",
         "zh-hant": "CVE 是已知軟件漏洞的公開編號。這些報道沒有提供這個編號。"

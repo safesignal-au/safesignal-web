@@ -4,9 +4,14 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "high",
-  "pin": {
-    "lat": -33.6,
-    "lon": 150.4
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Optus",
+  "category": "data-breach",
+  "line": {
+    "en": "contact details and identity document numbers (2022)",
+    "zh-hant": "聯絡資料及身份證件號碼（2022）"
   },
   "dataTypes": [
     "name-address",

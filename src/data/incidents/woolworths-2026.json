@@ -4,9 +4,27 @@
   "updated": "2026-12-14",
   "tag": "officially-confirmed",
   "risk": "high",
-  "pin": { "lat": -33.85, "lon": 150.9 },
-  "dataTypes": ["name-address", "email", "phone", "dob"],
-  "keep": ["Woolworths", "Everyday Rewards", "ABC News", "Bloomberg"],
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Woolworths",
+  "category": "data-breach",
+  "line": {
+    "en": "Everyday Rewards customer details",
+    "zh-hant": "Everyday Rewards 客戶資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob"
+  ],
+  "keep": [
+    "Woolworths",
+    "Everyday Rewards",
+    "ABC News",
+    "Bloomberg"
+  ],
   "title": {
     "en": "Woolworths — Everyday Rewards customer details",
     "zh-hant": "Woolworths — Everyday Rewards 客戶資料"
@@ -38,7 +56,10 @@
   "exposure": [
     {
       "level": "exposed",
-      "title": { "en": "Name, address and contact details", "zh-hant": "姓名、地址及聯絡資料" },
+      "title": {
+        "en": "Name, address and contact details",
+        "zh-hant": "姓名、地址及聯絡資料"
+      },
       "detail": {
         "en": "Woolworths says the stolen data includes names, addresses, email addresses and phone numbers.",
         "zh-hant": "Woolworths 說，被盜資料包括姓名、地址、電郵地址及電話號碼。"
@@ -46,7 +67,10 @@
     },
     {
       "level": "exposed",
-      "title": { "en": "Date of birth and rewards card number", "zh-hant": "出生日期及積分卡號碼" },
+      "title": {
+        "en": "Date of birth and rewards card number",
+        "zh-hant": "出生日期及積分卡號碼"
+      },
       "detail": {
         "en": "Woolworths says dates of birth and Everyday Rewards card numbers were included.",
         "zh-hant": "Woolworths 說，資料包括出生日期及 Everyday Rewards 卡號碼。"
@@ -54,7 +78,10 @@
     },
     {
       "level": "not-accessed",
-      "title": { "en": "Cards, banking, passwords and identity documents", "zh-hant": "信用卡、銀行、密碼及身份證件" },
+      "title": {
+        "en": "Cards, banking, passwords and identity documents",
+        "zh-hant": "信用卡、銀行、密碼及身份證件"
+      },
       "detail": {
         "en": "Woolworths says credit cards, banking details, passwords, transaction histories, passports and driver licences were not included.",
         "zh-hant": "Woolworths 說，信用卡、銀行資料、密碼、交易紀錄、護照及駕駛執照不包括在內。"
@@ -67,7 +94,10 @@
   },
   "forecast": [
     {
-      "title": { "en": "A rewards or refund message", "zh-hant": "積分或退款訊息" },
+      "title": {
+        "en": "A rewards or refund message",
+        "zh-hant": "積分或退款訊息"
+      },
       "sign": {
         "en": "A text uses your name and asks for a password, a code, or a card number.",
         "zh-hant": "短訊用了你的姓名，並索取密碼、驗證碼或卡號。"
@@ -80,21 +110,30 @@
   ],
   "steps": [
     {
-      "title": { "en": "Do not use a link in an unexpected message", "zh-hant": "不要使用突然收到的訊息裡的連結" },
+      "title": {
+        "en": "Do not use a link in an unexpected message",
+        "zh-hant": "不要使用突然收到的訊息裡的連結"
+      },
       "body": {
         "en": "A message that knows your name has not proved it is from Woolworths.",
         "zh-hant": "知道你姓名的訊息，並未證明它來自 Woolworths。"
       }
     },
     {
-      "title": { "en": "Open Woolworths yourself", "zh-hant": "自己打開 Woolworths" },
+      "title": {
+        "en": "Open Woolworths yourself",
+        "zh-hant": "自己打開 Woolworths"
+      },
       "body": {
         "en": "Use the app you installed, or type the company's address. Do not call a number from a text.",
         "zh-hant": "使用你已安裝的應用程式，或輸入公司的網址。不要打短訊裡的號碼。"
       }
     },
     {
-      "title": { "en": "Report a request for a password or a payment", "zh-hant": "報告索取密碼或付款的要求" },
+      "title": {
+        "en": "Report a request for a password or a payment",
+        "zh-hant": "報告索取密碼或付款的要求"
+      },
       "body": {
         "en": "If money moved, call your bank on the number on your card. Report the approach to Scamwatch.",
         "zh-hant": "如果金錢已轉出，請打你卡上的號碼給銀行。把這次接觸報告給 Scamwatch。"
@@ -103,14 +142,20 @@
   ],
   "technical": [
     {
-      "label": { "en": "Who Woolworths says was not affected", "zh-hant": "Woolworths 說沒有受影響的人" },
+      "label": {
+        "en": "Who Woolworths says was not affected",
+        "zh-hant": "Woolworths 說沒有受影響的人"
+      },
       "value": {
         "en": "New Zealand customers and business customers.",
         "zh-hant": "新西蘭客戶及商業客戶。"
       }
     },
     {
-      "label": { "en": "Software flaw number", "zh-hant": "軟件漏洞編號" },
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
       "value": {
         "en": "A CVE is a public catalogue number for a known software flaw. The chief executive's message does not give one.",
         "zh-hant": "CVE 是已知軟件漏洞的公開編號。行政總裁的訊息沒有提供這個編號。"

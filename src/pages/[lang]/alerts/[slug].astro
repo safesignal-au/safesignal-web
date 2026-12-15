@@ -1,7 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Sources from '../../../components/Sources.astro';
-import { badgeClass, formatDate, incidents, isLang, languages, t, tx, type Lang } from '../../../lib/site';
+import { badgeClass, cityName, citySlug, countryName, formatDate, incidents, isLang, languages, t, tx, type Lang } from '../../../lib/site';
 
 export function getStaticPaths() {
   return languages.flatMap((lang) => incidents.map((item) => ({ params: { lang, slug: item.slug } })));
@@ -13,6 +13,10 @@ const item = incidents.find((entry) => entry.slug === slug);
 if (!item) throw new Error(`Missing incident ${slug}`);
 const pageLang = lang as Lang;
 
+const placeHash = item.city ? `filter-city-${citySlug(item.city)}` : `filter-country-${item.country.toLowerCase()}`;
+const placeLabel = item.city
+  ? `${cityName(item.city, pageLang)} · ${countryName(item.country, pageLang)}`
+  : countryName(item.country, pageLang);
 const levelClass: Record<string, string> = {
   exposed: 'exposed',
   partial: 'partial',
@@ -26,6 +30,8 @@ const levelClass: Record<string, string> = {
     <p class="kicker">{t(pageLang, 'common.summary')}</p>
     <div class="meta">
       <span class={`badge ${badgeClass(item.tag)}`}>{t(pageLang, `tag.${item.tag}`)}</span>
+      <a href={`/${pageLang}/alerts/#cat-${item.category}`}>{t(pageLang, `category.${item.category}`)}</a>
+      <a href={`/${pageLang}/alerts/#${placeHash}`}>{placeLabel}</a>
       <span>{t(pageLang, 'common.published')} {formatDate(item.published, pageLang)}</span>
       <span>{t(pageLang, 'common.updated')} {formatDate(item.updated, pageLang)}</span>
     </div>
