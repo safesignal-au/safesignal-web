@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
-import { isLang, languages, protectPhases, t } from '../../../lib/site';
+import HelpChannels from '../../../components/HelpChannels.astro';
+import { helpRegionOrder, isLang, languages, protectPhases, t } from '../../../lib/site';
 
 export function getStaticPaths() {
   return languages.map((lang) => ({ params: { lang } }));
@@ -17,6 +18,7 @@ if (!isLang(lang)) throw new Error('Unsupported language');
       <h1>{t(lang, 'protect.title')}</h1>
       <p class="lede">{t(lang, 'protect.lede')}</p>
     </div>
+    <HelpChannels lang={lang} mode="reader" regions={helpRegionOrder} heading={t(lang, 'help.where')} />
     {
       protectPhases.map((phase) => (
         <article class="card">

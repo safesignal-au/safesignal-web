@@ -23,6 +23,12 @@
     "privacy": "Privacy",
     "contact": "Contact"
   },
+  "help": {
+    "where": "Help where you are",
+    "there": "Help for this incident's country",
+    "scam": "Where to report this kind of scam",
+    "filter": "Where this scam is common"
+  },
   "home": {
     "kicker": "SafeSignal",
     "title": "Cyber incidents, in plain language",

@@ -18,14 +18,25 @@ for (const file of htmlFiles) {
   const html = readFileSync(file, 'utf8');
   const rel = file.slice(root.length);
   const scriptTags = html.match(/<script\b[^>]*>[\s\S]*?<\/script>/gi) ?? [];
-  const allowed = rel.endsWith('/404.html') ? '/404-lang.js' : '/feed.js';
-  const scriptOk =
-    scriptTags.length === 0 ||
-    (scriptTags.length === 1 && new RegExp(`^<script\\s+src="${allowed}"><\\/script>$`).test(scriptTags[0]));
-  if (!scriptOk) problems.push(`${rel} contains a script`);
-  if (rel.endsWith('/404.html') && scriptTags.length !== 1) problems.push(`${rel} is missing its language script`);
+  const srcs = scriptTags.map((tag) => {
+    const match = tag.match(/^<script src="([^"]+)"><\/script>$/);
+    return match ? match[1] : '';
+  });
+  const is404 = rel.endsWith('/404.html');
+  const usesSite = rel.startsWith('/en/') || rel.startsWith('/zh-hant/');
   const feedPage = /^\/(en|zh-hant)\/index\.html$/.test(rel) || /^\/(en|zh-hant)\/alerts\/index\.html$/.test(rel);
-  if (feedPage && !html.includes('<script src="/feed.js"></script>')) {
+  if (srcs.some((src) => !src)) problems.push(`${rel} contains a script`);
+  if (is404) {
+    if (srcs.length !== 1 || srcs[0] !== '/404-lang.js') problems.push(`${rel} is missing its language script`);
+  } else if (!usesSite) {
+    if (srcs.length) problems.push(`${rel} contains a script`);
+  } else {
+    if (!srcs.includes('/region.js')) problems.push(`${rel} is missing the region script`);
+    const extra = srcs.filter((src) => src !== '/region.js' && src !== '/feed.js');
+    if (extra.length) problems.push(`${rel} contains a script`);
+    if (!feedPage && srcs.includes('/feed.js')) problems.push(`${rel} contains a script`);
+  }
+  if (feedPage && !srcs.includes('/feed.js')) {
     problems.push(`${rel} is missing the map script`);
   }
   if (/\sstyle\s*=/i.test(html)) problems.push(`${rel} contains an inline style`);
@@ -57,6 +68,7 @@ const required = [
   '_headers',
   '_redirects',
   'feed.js',
+  'region.js',
 ];
 for (const rel of required) {
   try {

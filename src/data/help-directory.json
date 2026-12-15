@@ -1,0 +1,272 @@
+[
+  {
+    "id": "au-scamwatch",
+    "region": "AU",
+    "name": { "en": "Scamwatch", "zh-hant": "Scamwatch" },
+    "purpose": { "en": "Report a scam to the Australian Competition and Consumer Commission.", "zh-hant": "向澳洲競爭及消費者委員會報告騙案。" },
+    "phone": "",
+    "url": "https://www.scamwatch.gov.au/report-a-scam",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "au-reportcyber",
+    "region": "AU",
+    "name": { "en": "ReportCyber", "zh-hant": "ReportCyber" },
+    "purpose": { "en": "Report cybercrime to the Australian Cyber Security Centre.", "zh-hant": "向澳洲網絡安全中心報告網絡罪案。" },
+    "phone": "",
+    "url": "https://www.cyber.gov.au/report-and-recover/report",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "au-idcare",
+    "region": "AU",
+    "name": { "en": "IDCARE", "zh-hant": "IDCARE" },
+    "purpose": { "en": "Free help if your identity or accounts are caught up in a scam or a breach.", "zh-hant": "身份或帳戶牽涉騙案或資料外洩時，可尋求免費協助。" },
+    "phone": "1800 595 160",
+    "url": "https://www.idcare.org/",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "hk-18222",
+    "region": "HK",
+    "name": { "en": "Anti-Scam Helpline", "zh-hant": "「防騙易」熱線" },
+    "purpose": { "en": "Ask the Hong Kong Police Anti-Deception Coordination Centre whether a call or message looks like a scam. This line is for advice, not emergencies.", "zh-hant": "不肯定一通來電或一則訊息是否騙案，可向警方反詐騙協調中心查詢。這條熱線只提供諮詢，不是緊急電話。" },
+    "phone": "18222",
+    "url": "https://www.adcc.gov.hk/en-hk/contact-us.html",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "hk-ereport",
+    "region": "HK",
+    "name": { "en": "Hong Kong Police e-Report Centre", "zh-hant": "警務處網上報案中心" },
+    "purpose": { "en": "Report technology crime and deception online. This is not an instant emergency service.", "zh-hant": "在網上舉報科技罪案及騙案。這不是即時緊急服務。" },
+    "phone": "",
+    "url": "https://www.police.gov.hk/ppp_en/13_faqs/faq_erc.html",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "hk-hkcert",
+    "region": "HK",
+    "name": { "en": "HKCERT", "zh-hant": "香港網絡安全事故協調中心" },
+    "purpose": { "en": "Report a hacked account, malware or a phishing site.", "zh-hant": "報告被盜用的帳戶、惡意程式或釣魚網站。" },
+    "phone": "8105 6060",
+    "url": "https://www.hkcert.org/form/incident-report-end-user-sme/entry",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "hk-pcpd",
+    "region": "HK",
+    "name": { "en": "Privacy Commissioner for Personal Data", "zh-hant": "個人資料私隱專員公署" },
+    "purpose": { "en": "Ask about a personal-data scam, or complain after you have raised it with the organisation.", "zh-hant": "查問個人資料騙案，或已向涉事機構提出後仍想投訴。" },
+    "phone": "3423 6611",
+    "url": "https://www.pcpd.org.hk/english/contact_us/contact_us.html",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "us-ftc",
+    "region": "US",
+    "name": { "en": "ReportFraud.ftc.gov", "zh-hant": "美國聯邦貿易委員會 ReportFraud" },
+    "purpose": { "en": "Report a scam to the U.S. Federal Trade Commission.", "zh-hant": "向美國聯邦貿易委員會報告騙案。" },
+    "phone": "",
+    "url": "https://reportfraud.ftc.gov/",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "us-ic3",
+    "region": "US",
+    "name": { "en": "FBI Internet Crime Complaint Center", "zh-hant": "美國聯邦調查局網絡罪案投訴中心" },
+    "purpose": { "en": "File a complaint about internet crime with the FBI.", "zh-hant": "向美國聯邦調查局投訴網絡罪案。" },
+    "phone": "",
+    "url": "https://www.ic3.gov/",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "us-identity",
+    "region": "US",
+    "name": { "en": "IdentityTheft.gov", "zh-hant": "IdentityTheft.gov" },
+    "purpose": { "en": "Report identity theft and get a recovery plan from the Federal Trade Commission.", "zh-hant": "向聯邦貿易委員會報告身份被盜，並取得復原步驟。" },
+    "phone": "",
+    "url": "https://www.identitytheft.gov/",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "gb-ncsc",
+    "region": "GB",
+    "name": { "en": "NCSC: report a scam email", "zh-hant": "英國國家網絡安全中心：舉報詐騙電郵" },
+    "purpose": { "en": "The National Cyber Security Centre points people to Report Fraud. In Scotland, the same page says to call Police Scotland on 101.", "zh-hant": "英國國家網絡安全中心指引人向 Report Fraud 舉報。同一頁說明，身處蘇格蘭應致電蘇格蘭警方 101。" },
+    "phone": "0300 123 2040",
+    "url": "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "gb-ico",
+    "region": "GB",
+    "name": { "en": "Information Commissioner's Office", "zh-hant": "英國資訊專員辦公室" },
+    "purpose": { "en": "Make a data-protection complaint.", "zh-hant": "就個人資料保護提出投訴。" },
+    "phone": "",
+    "url": "https://ico.org.uk/make-a-complaint/",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "ca-antifraud",
+    "region": "CA",
+    "name": { "en": "Canadian Anti-Fraud Centre", "zh-hant": "加拿大反詐騙中心" },
+    "purpose": { "en": "Report fraud and cybercrime.", "zh-hant": "報告欺詐及網絡罪案。" },
+    "phone": "1-888-495-8501",
+    "url": "https://antifraudcentre-centreantifraude.ca/report-signalez-eng.htm",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "ca-cyber",
+    "region": "CA",
+    "name": { "en": "Canadian Centre for Cyber Security", "zh-hant": "加拿大網絡安全中心" },
+    "purpose": { "en": "Report a cyber incident.", "zh-hant": "報告網絡安全事故。" },
+    "phone": "",
+    "url": "https://www.cyber.gc.ca/en/incident-management",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "ca-opc",
+    "region": "CA",
+    "name": { "en": "Office of the Privacy Commissioner of Canada", "zh-hant": "加拿大私隱專員辦公室" },
+    "purpose": { "en": "Report a privacy concern or file a complaint.", "zh-hant": "提出私隱疑慮或正式投訴。" },
+    "phone": "",
+    "url": "https://www.priv.gc.ca/en/report-a-concern/",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "nz-ncsc",
+    "region": "NZ",
+    "name": { "en": "National Cyber Security Centre", "zh-hant": "新西蘭國家網絡安全中心" },
+    "purpose": { "en": "Report a cyber security issue.", "zh-hant": "報告網絡安全問題。" },
+    "phone": "",
+    "url": "https://www.ncsc.govt.nz/report/",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "nz-privacy",
+    "region": "NZ",
+    "name": { "en": "Privacy Commissioner", "zh-hant": "新西蘭私隱專員" },
+    "purpose": { "en": "Complain to the Privacy Commissioner.", "zh-hant": "向私隱專員投訴。" },
+    "phone": "",
+    "url": "https://www.privacy.org.nz/your-rights/making-a-complaint-to-the-privacy-commissioner/",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "sg-scamshield",
+    "region": "SG",
+    "name": { "en": "ScamShield Helpline", "zh-hant": "ScamShield 防騙熱線" },
+    "purpose": { "en": "Ask whether something is a scam. The site says this helpline is open 24 hours.", "zh-hant": "不肯定是否騙案時可查詢。網站說這條熱線 24 小時運作。" },
+    "phone": "1799",
+    "url": "https://www.scamshield.gov.sg/",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "sg-singcert",
+    "region": "SG",
+    "name": { "en": "SingCERT", "zh-hant": "新加坡網絡安全事故應對中心" },
+    "purpose": { "en": "The Cyber Security Agency of Singapore's incident team for cyber reports.", "zh-hant": "新加坡網絡安全署負責處理網絡事故報告的隊伍。" },
+    "phone": "",
+    "url": "https://www.csa.gov.sg/resources/singcert/",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "sg-pdpc",
+    "region": "SG",
+    "name": { "en": "Personal Data Protection Commission", "zh-hant": "新加坡個人資料保護委員會" },
+    "purpose": { "en": "Report a data-protection concern.", "zh-hant": "報告個人資料保護方面的疑慮。" },
+    "phone": "",
+    "url": "https://www.pdpc.gov.sg/individuals/e-services/report-a-data-protection-concern",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "jp-npa",
+    "region": "JP",
+    "name": { "en": "National Police Agency Cyber Police Bureau", "zh-hant": "日本警察廳網絡警察局" },
+    "purpose": { "en": "The National Police Agency's page for cybercrime.", "zh-hant": "日本警察廳關於網絡罪案的頁面。" },
+    "phone": "",
+    "url": "https://www.npa.go.jp/bureau/cyber/index.html",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "jp-ipa",
+    "region": "JP",
+    "name": { "en": "IPA information-security advice", "zh-hant": "日本 IPA 資訊保安諮詢" },
+    "purpose": { "en": "The Information-technology Promotion Agency's public advice desk for information security.", "zh-hant": "獨立行政法人資訊處理推進機構（IPA）給公眾的資訊保安諮詢。" },
+    "phone": "",
+    "url": "https://www.ipa.go.jp/security/anshin/index.html",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "jp-ppc",
+    "region": "JP",
+    "name": { "en": "Personal Information Protection Commission", "zh-hant": "日本個人資料保護委員會" },
+    "purpose": { "en": "The national regulator for personal information.", "zh-hant": "日本負責個人資料的國家機關。" },
+    "phone": "",
+    "url": "https://www.ppc.go.jp/en/",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "kr-ecrm",
+    "region": "KR",
+    "name": { "en": "Korean National Police cybercrime report", "zh-hant": "韓國警察廳網絡罪案舉報" },
+    "purpose": { "en": "Report cybercrime through the police ECRM system.", "zh-hant": "經警方網絡罪案舉報系統報告網絡罪案。" },
+    "phone": "",
+    "url": "https://ecrm.police.go.kr/minwon/main",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "kr-pipc",
+    "region": "KR",
+    "name": { "en": "Personal Information Protection Commission", "zh-hant": "韓國個人資料保護委員會" },
+    "purpose": { "en": "The national body for personal-information protection.", "zh-hant": "韓國負責個人資料保護的國家機關。" },
+    "phone": "",
+    "url": "https://pipc.go.kr/np/default/page.do?mCode=D050010000",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "tw-165",
+    "region": "TW",
+    "name": { "en": "165 anti-fraud hotline", "zh-hant": "165 全民防騙網" },
+    "purpose": { "en": "Taiwan's National Police Agency anti-fraud site.", "zh-hant": "台灣內政部警政署的防騙網站。" },
+    "phone": "",
+    "url": "https://165.npa.gov.tw/",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "tw-twcert",
+    "region": "TW",
+    "name": { "en": "TWCERT/CC", "zh-hant": "台灣電腦網路危機處理暨協調中心" },
+    "purpose": { "en": "Taiwan's computer emergency response team.", "zh-hant": "台灣的電腦網絡緊急應變中心。" },
+    "phone": "",
+    "url": "https://www.twcert.org.tw/tw/mp-1.html",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "ie-dpc",
+    "region": "IE",
+    "name": { "en": "Data Protection Commission", "zh-hant": "愛爾蘭資料保護委員會" },
+    "purpose": { "en": "Information for people about their data, from Ireland's data-protection regulator.", "zh-hant": "愛爾蘭資料保護監管機構給個人的說明。" },
+    "phone": "",
+    "url": "https://www.dataprotection.ie/en/individuals",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "no-police",
+    "region": "NO",
+    "name": { "en": "Norwegian Police tips", "zh-hant": "挪威警方線索" },
+    "purpose": { "en": "Send a tip to the Norwegian police.", "zh-hant": "向挪威警方提供線索。" },
+    "phone": "",
+    "url": "https://www.politiet.no/tjenester/tips",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "no-datatilsynet",
+    "region": "NO",
+    "name": { "en": "Datatilsynet", "zh-hant": "挪威資料保護局" },
+    "purpose": { "en": "Contact the Norwegian data-protection authority.", "zh-hant": "聯絡挪威的資料保護機關。" },
+    "phone": "",
+    "url": "https://www.datatilsynet.no/om-datatilsynet/kontakt-oss/",
+    "verified": "2026-12-15"
+  }
+]

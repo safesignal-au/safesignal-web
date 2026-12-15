@@ -1,5 +1,5 @@
 ---
-import { swapLang, t, type Lang } from '../lib/site';
+import { countryName, helpRegionOrder, swapLang, t, type Lang } from '../lib/site';
 
 interface Props {
   lang: Lang;
@@ -38,6 +38,19 @@ const items = [
         ))
       }
     </nav>
+    <div class="header-tools">
+    <details class="reader-picker">
+      <summary data-reader-label>{countryName(lang === 'zh-hant' ? 'HK' : 'AU', lang)}</summary>
+      <div class="reader-menu">
+        {
+          helpRegionOrder.map((code) => (
+            <a href={`#reader-${code}`} data-set-region={code}>
+              {countryName(code, lang)}
+            </a>
+          ))
+        }
+      </div>
+    </details>
     <div class="lang-switch" role="group" aria-label={t(lang, 'nav.language')}>
       {lang === 'en' ? <span lang="en">English</span> : <a href={swapLang(path, 'en')} hreflang="en" lang="en">English</a>}
       {lang === 'zh-hant' ? (
@@ -45,6 +58,7 @@ const items = [
       ) : (
         <a href={swapLang(path, other)} hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
       )}
+    </div>
     </div>
   </div>
 </header>

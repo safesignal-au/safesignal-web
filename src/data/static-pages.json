@@ -195,8 +195,8 @@
       {
         "type": "p",
         "text": {
-          "en": "The site does not set its own cookies and does not load advertising or third-party analytics. A placeholder exists in the page source for Cloudflare Web Analytics, which does not use cookies, but that beacon is not turned on.",
-          "zh-hant": "本站不自行設置 cookie，也不載入廣告或第三方分析。頁面原始碼裡有 Cloudflare Web Analytics 的預留位置。該服務不使用 cookie，但這個信標目前沒有開啟。"
+          "en": "The site does not set its own cookies and does not load advertising or third-party analytics. A placeholder exists in the page source for Cloudflare Web Analytics, which does not use cookies, but that beacon is not turned on. If you choose a region in the header, that choice stays in this browser only. It is not sent to SafeSignal.",
+          "zh-hant": "本站不自行設置 cookie，也不載入廣告或第三方分析。頁面原始碼裡有 Cloudflare Web Analytics 的預留位置。該服務不使用 cookie，但這個信標目前沒有開啟。如果你在頁首選了一個地區，這個選擇只留在這個瀏覽器，不會送到 SafeSignal。"
         }
       },
       {

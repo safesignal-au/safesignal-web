@@ -23,6 +23,12 @@
     "privacy": "私隱",
     "contact": "聯絡"
   },
+  "help": {
+    "where": "你所在地方的求助渠道",
+    "there": "這宗事件所在地的求助渠道",
+    "scam": "這種騙案可以到哪裡報告",
+    "filter": "這種騙案較常見的地方"
+  },
   "home": {
     "kicker": "SafeSignal",
     "title": "用淺白的話講網絡事件",

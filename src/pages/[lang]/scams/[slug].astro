@@ -2,7 +2,8 @@
 import Base from '../../../layouts/Base.astro';
 import LinkedText from '../../../components/LinkedText.astro';
 import Sources from '../../../components/Sources.astro';
-import { countryName, isLang, languages, scams, t, tx } from '../../../lib/site';
+import HelpChannels from '../../../components/HelpChannels.astro';
+import { countryName, hasHelp, isLang, languages, scams, t, tx } from '../../../lib/site';
 
 export function getStaticPaths() {
   return languages.flatMap((lang) => scams.map((item) => ({ params: { lang, slug: item.slug } })));
@@ -66,6 +67,12 @@ if (!item) throw new Error(`Missing scam ${slug}`);
       </section>
     ))}
 
+    <HelpChannels
+      lang={lang}
+      mode="fixed"
+      regions={item.whereCommon.filter((code) => hasHelp(code))}
+      heading={t(lang, 'help.scam')}
+    />
     <h2>{t(lang, 'common.actions')}</h2>
     <ol class="steps">
       {

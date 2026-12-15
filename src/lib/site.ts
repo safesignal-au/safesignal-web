@@ -4,6 +4,7 @@ import protectDoc from '../data/protect.json';
 import staticDoc from '../data/static-pages.json';
 import dataTypes from '../data/data-types.json';
 import placesDoc from '../data/places.json';
+import helpDoc from '../data/help-directory.json';
 
 export const languages = ['en', 'zh-hant'] as const;
 export type Lang = (typeof languages)[number];
@@ -201,6 +202,27 @@ export function countryName(code: string, lang: Lang): string {
   const country = places.countries[code];
   if (!country) return code;
   return lang === 'zh-hant' ? country['zh-hant'] : country.en;
+}
+
+export interface HelpChannel {
+  id: string;
+  region: string;
+  name: Bilingual;
+  purpose: Bilingual;
+  phone: string;
+  url: string;
+  verified: string;
+}
+
+export const helpChannels = helpDoc as HelpChannel[];
+export const helpRegionOrder = ['AU', 'HK', 'CA', 'IE', 'JP', 'NZ', 'NO', 'SG', 'KR', 'TW', 'GB', 'US'];
+
+export function helpFor(region: string): HelpChannel[] {
+  return helpChannels.filter((channel) => channel.region === region);
+}
+
+export function hasHelp(region: string | undefined): boolean {
+  return Boolean(region && helpFor(region).length);
 }
 
 export function organisationName(item: Incident, lang: Lang): string {

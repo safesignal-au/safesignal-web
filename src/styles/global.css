@@ -1144,6 +1144,122 @@ h4.month-head { margin: 0; font-size: 1.15rem; }
   .home-aside { position: sticky; top: 5.5rem; }
 }
 
+.header-tools { display: flex; align-items: center; justify-content: flex-end; gap: 0.5rem; flex-wrap: wrap; }
+.reader-picker { position: relative; }
+.reader-picker summary {
+  cursor: pointer;
+  list-style: none;
+  min-height: 2.75rem;
+  display: flex;
+  align-items: center;
+  padding: 0 0.7rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  background: #0f172a;
+}
+.reader-picker summary::-webkit-details-marker { display: none; }
+.reader-menu {
+  position: absolute;
+  right: 0;
+  z-index: 6;
+  min-width: 12rem;
+  max-height: 18rem;
+  overflow: auto;
+  display: grid;
+  gap: 0.15rem;
+  margin-top: 0.3rem;
+  padding: 0.4rem;
+  background: #0f172a;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.reader-menu a {
+  padding: 0.45rem 0.6rem;
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--text);
+}
+.reader-menu a[aria-current="true"] { background: #0e7490; color: #f8fafc; }
+
+.help-panel { display: grid; gap: 0.6rem; }
+.help-panel h2 { margin: 0; font-size: 1.15rem; }
+.help-set { display: flex; flex-direction: column; gap: 0.8rem; }
+.help-block h3 { margin: 0 0 0.3rem; font-size: 1rem; }
+.help-reader { display: none; }
+.help-reader.help-fallback,
+.help-incident,
+.help-fixed { display: block; }
+body:has(.reader-anchor:target) .help-reader { display: none; }
+#reader-AU:target ~ main .help-reader[data-region="AU"],
+#reader-AU:target ~ .site-footer .help-reader[data-region="AU"],
+#reader-HK:target ~ main .help-reader[data-region="HK"],
+#reader-HK:target ~ .site-footer .help-reader[data-region="HK"],
+#reader-CA:target ~ main .help-reader[data-region="CA"],
+#reader-CA:target ~ .site-footer .help-reader[data-region="CA"],
+#reader-IE:target ~ main .help-reader[data-region="IE"],
+#reader-IE:target ~ .site-footer .help-reader[data-region="IE"],
+#reader-JP:target ~ main .help-reader[data-region="JP"],
+#reader-JP:target ~ .site-footer .help-reader[data-region="JP"],
+#reader-NZ:target ~ main .help-reader[data-region="NZ"],
+#reader-NZ:target ~ .site-footer .help-reader[data-region="NZ"],
+#reader-NO:target ~ main .help-reader[data-region="NO"],
+#reader-NO:target ~ .site-footer .help-reader[data-region="NO"],
+#reader-SG:target ~ main .help-reader[data-region="SG"],
+#reader-SG:target ~ .site-footer .help-reader[data-region="SG"],
+#reader-KR:target ~ main .help-reader[data-region="KR"],
+#reader-KR:target ~ .site-footer .help-reader[data-region="KR"],
+#reader-TW:target ~ main .help-reader[data-region="TW"],
+#reader-TW:target ~ .site-footer .help-reader[data-region="TW"],
+#reader-GB:target ~ main .help-reader[data-region="GB"],
+#reader-GB:target ~ .site-footer .help-reader[data-region="GB"],
+#reader-US:target ~ main .help-reader[data-region="US"],
+#reader-US:target ~ .site-footer .help-reader[data-region="US"] { display: block; }
+#reader-AU:target ~ main .help-incident[data-region="AU"],
+#reader-HK:target ~ main .help-incident[data-region="HK"],
+#reader-CA:target ~ main .help-incident[data-region="CA"],
+#reader-IE:target ~ main .help-incident[data-region="IE"],
+#reader-JP:target ~ main .help-incident[data-region="JP"],
+#reader-NZ:target ~ main .help-incident[data-region="NZ"],
+#reader-NO:target ~ main .help-incident[data-region="NO"],
+#reader-SG:target ~ main .help-incident[data-region="SG"],
+#reader-KR:target ~ main .help-incident[data-region="KR"],
+#reader-TW:target ~ main .help-incident[data-region="TW"],
+#reader-GB:target ~ main .help-incident[data-region="GB"],
+#reader-US:target ~ main .help-incident[data-region="US"] { display: none; }
+html.js-region .help-reader { display: none !important; }
+html.js-region[data-reader="AU"] .help-reader[data-region="AU"],
+html.js-region[data-reader="HK"] .help-reader[data-region="HK"],
+html.js-region[data-reader="CA"] .help-reader[data-region="CA"],
+html.js-region[data-reader="IE"] .help-reader[data-region="IE"],
+html.js-region[data-reader="JP"] .help-reader[data-region="JP"],
+html.js-region[data-reader="NZ"] .help-reader[data-region="NZ"],
+html.js-region[data-reader="NO"] .help-reader[data-region="NO"],
+html.js-region[data-reader="SG"] .help-reader[data-region="SG"],
+html.js-region[data-reader="KR"] .help-reader[data-region="KR"],
+html.js-region[data-reader="TW"] .help-reader[data-region="TW"],
+html.js-region[data-reader="GB"] .help-reader[data-region="GB"],
+html.js-region[data-reader="US"] .help-reader[data-region="US"] { display: block !important; }
+html.js-region[data-reader="AU"] .help-incident[data-region="AU"],
+html.js-region[data-reader="HK"] .help-incident[data-region="HK"],
+html.js-region[data-reader="CA"] .help-incident[data-region="CA"],
+html.js-region[data-reader="IE"] .help-incident[data-region="IE"],
+html.js-region[data-reader="JP"] .help-incident[data-region="JP"],
+html.js-region[data-reader="NZ"] .help-incident[data-region="NZ"],
+html.js-region[data-reader="NO"] .help-incident[data-region="NO"],
+html.js-region[data-reader="SG"] .help-incident[data-region="SG"],
+html.js-region[data-reader="KR"] .help-incident[data-region="KR"],
+html.js-region[data-reader="TW"] .help-incident[data-region="TW"],
+html.js-region[data-reader="GB"] .help-incident[data-region="GB"],
+html.js-region[data-reader="US"] .help-incident[data-region="US"] { display: none !important; }
+html.js-region[data-reader="AU"] .help-fixed[data-region="AU"],
+html.js-region[data-reader="HK"] .help-fixed[data-region="HK"],
+html.js-region[data-reader="SG"] .help-fixed[data-region="SG"] { order: -1; }
+
+#scam-place-au:target ~ .scam-list .card:not([data-where~="AU"]),
+#scam-place-hk:target ~ .scam-list .card:not([data-where~="HK"]) { display: none; }
+#scam-place-au:target ~ .scam-list .scam-group:not(:has([data-where~="AU"])),
+#scam-place-hk:target ~ .scam-list .scam-group:not(:has([data-where~="HK"])) { display: none; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { animation: none !important; transition: none !important; }

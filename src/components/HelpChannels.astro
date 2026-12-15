@@ -1,0 +1,52 @@
+---
+import { countryName, helpFor, tx, type Lang } from '../lib/site';
+
+interface Props {
+  lang: Lang;
+  regions: string[];
+  mode: 'reader' | 'incident' | 'fixed';
+  heading: string;
+}
+const { lang, regions, mode, heading } = Astro.props;
+const blocks = regions
+  .map((region) => ({ region, channels: helpFor(region) }))
+  .filter((block) => block.channels.length > 0);
+---
+
+{
+  blocks.length > 0 && (
+    <section class="help-panel">
+      <h2>{heading}</h2>
+      <div class="help-set">
+        {blocks.map((block) => (
+          <div
+            class:list={[
+              'help-block',
+              mode === 'reader' && 'help-reader',
+              mode === 'incident' && 'help-incident',
+              mode === 'fixed' && 'help-fixed',
+              mode === 'reader' && (block.region === 'AU' || block.region === 'HK') && 'help-fallback',
+            ]}
+            data-region={block.region}
+          >
+            <h3>{countryName(block.region, lang)}</h3>
+            <ul class="plain">
+              {block.channels.map((channel) => (
+                <li>
+                  <a href={channel.url}>{tx(channel.name, lang)}</a>
+                  {channel.phone ? (
+                    <>
+                      {' '}
+                      <a href={`tel:${channel.phone.replace(/[^\d+]/g, '')}`}>{channel.phone}</a>
+                    </>
+                  ) : null}
+                  <span class="dim"> — {tx(channel.purpose, lang)}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
+  )
+}
