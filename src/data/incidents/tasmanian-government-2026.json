@@ -1,0 +1,177 @@
+{
+  "slug": "tasmanian-government-2026",
+  "published": "2026-12-12",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Hobart",
+  "organisation": "Tasmanian Government",
+  "organisationZh": "塔斯曼尼亞州政府",
+  "aliases": [],
+  "category": "network-intrusion",
+  "line": {
+    "en": "internal ICT system isolated after a cyber security incident",
+    "zh-hant": "內部資訊及通訊科技系統在網絡安全事故後被隔離"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Tasmanian Government",
+    "ABC News",
+    "Pulse Tasmania",
+    "Felix Ellis",
+    "Jeremy Rockliff"
+  ],
+  "title": {
+    "en": "Tasmanian Government — internal ICT system isolated after a cyber security incident",
+    "zh-hant": "塔斯曼尼亞州政府 — 內部資訊及通訊科技系統在網絡安全事故後被隔離"
+  },
+  "summary": {
+    "en": "On 12 December 2026, ABC News reported that the Tasmanian Government said it had identified a cyber security incident overnight on Friday 11 December that affected an internal ICT system. It reported that the system was isolated and that a government spokesperson said no personal data had been compromised.",
+    "zh-hant": "2026年12月12日，ABC News 報道，塔斯曼尼亞州政府（Tasmanian Government）表示，在 12月11日（星期五）晚間發現一宗網絡安全事故，影響一個內部資訊及通訊科技系統。報道指該系統已被隔離，政府發言人表示沒有個人資料被入侵。"
+  },
+  "known": [
+    {
+      "en": "ABC News quotes Minister Felix Ellis as saying the system supports routine technology functions and was promptly isolated under the government's established cyber security response arrangements. It reports that he said there was no disruption to government services and no action required from the public.",
+      "zh-hant": "ABC News 引述部長 Felix Ellis 表示，該系統支援日常科技運作，並已按政府既定的網絡安全應變安排迅速隔離。報道指他表示政府服務沒有受到干擾，公眾無須採取行動。"
+    },
+    {
+      "en": "Pulse Tasmania reported on 13 December 2026 that Premier Jeremy Rockliff said the government was still working to determine what, if any, data had been stolen, and that no personal information was contained where the breach occurred. It reports he called for a national cabinet meeting on cyber security.",
+      "zh-hant": "Pulse Tasmania 在 2026年12月13日 報道，州長 Jeremy Rockliff 表示政府仍在確定有沒有資料被竊取，而事故發生的位置沒有個人資料。報道指他呼籲召開有關網絡安全的全國內閣會議。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The government has not said which department or system was affected, how the system was accessed, or whether any data was taken.",
+      "zh-hant": "政府沒有說明受影響的是哪個部門或系統、系統如何被存取，亦沒有說明有沒有資料被取走。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Personal data",
+        "zh-hant": "個人資料"
+      },
+      "detail": {
+        "en": "A government spokesperson told ABC News no personal data had been compromised. The Premier said the investigation into what, if any, data was taken was continuing.",
+        "zh-hant": "政府發言人向 ABC News 表示沒有個人資料被入侵。州長表示，有關有沒有資料被取走的調查仍在進行。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "The government identified the incident overnight on Friday.",
+        "zh-hant": "政府在星期五晚間發現事故。"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "text": {
+        "en": "The government confirmed the incident and said the affected system had been isolated.",
+        "zh-hant": "政府確認事故，並表示受影響的系統已被隔離。"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "text": {
+        "en": "The Premier called for a national cabinet meeting.",
+        "zh-hant": "州長呼籲召開全國內閣會議。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司的新聞",
+      "title": "Tasmanian Government says no personal data has been compromised in hack of an 'internal IT system'",
+      "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Pulse Tasmania",
+      "publisherZh": "Pulse Tasmania（塔斯曼尼亞新聞網站）",
+      "title": "Premier calls for national cabinet after cyber attack on government system",
+      "url": "https://pulsetasmania.com.au/news/premier-calls-for-national-cabinet-after-cyber-attack-on-government-system/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Pulse Tasmania",
+      "publisherZh": "Pulse Tasmania（塔斯曼尼亞新聞網站）",
+      "title": "Tasmanian government isolates internal IT system after cyber security incident",
+      "url": "https://pulsetasmania.com.au/news/tasmanian-government-isolates-internal-it-system-after-cyber-security-incident/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

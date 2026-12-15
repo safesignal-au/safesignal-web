@@ -1,0 +1,156 @@
+{
+  "slug": "tasmania-legal-aid-2026",
+  "published": "2026-12-14",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Hobart",
+  "organisation": "Tasmania Legal Aid",
+  "organisationZh": "塔斯曼尼亞法律援助署",
+  "aliases": [
+    "Tasmanian Legal Aid"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "grant application system taken offline after attempted unauthorised access",
+    "zh-hant": "撥款申請系統在有人企圖未經授權存取後下線"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Tasmania Legal Aid",
+    "eLodge",
+    "ABC News",
+    "Kristen Wylie"
+  ],
+  "title": {
+    "en": "Tasmania Legal Aid — grant application system taken offline after attempted unauthorised access",
+    "zh-hant": "塔斯曼尼亞法律援助署 — 撥款申請系統在有人企圖未經授權存取後下線"
+  },
+  "summary": {
+    "en": "On 14 December 2026, ABC News reported that Tasmania Legal Aid had shut down its online lodgement system after it was the subject of a hacking attempt. It reported a statement from the body saying it had detected suspicious cyber activity involving attempts to gain unauthorised access to its IT systems. Tasmania Legal Aid said investigations had so far shown no evidence that the system had been compromised or that a data breach had occurred. No data is confirmed to have been exposed.",
+    "zh-hant": "2026年12月14日，ABC News 報道，塔斯曼尼亞法律援助署（Tasmania Legal Aid）在遭遇黑客入侵企圖後，關閉了其網上遞交系統。報道引述該機構的聲明，指發現可疑的網絡活動，涉及企圖未經授權存取其資訊科技系統。塔斯曼尼亞法律援助署表示，到目前為止的調查沒有證據顯示系統已被入侵或發生資料外洩。目前沒有確認有任何資料外洩。"
+  },
+  "known": [
+    {
+      "en": "ABC News reports that the target was eLodge, an online system used by legal practitioners to lodge grant applications to provide legal assistance to clients. It quotes Legal Aid director Kristen Wylie as saying investigations had so far shown no evidence that the system had been compromised or that a data breach had occurred.",
+      "zh-hant": "ABC News 報道，目標是 eLodge，一個供法律執業者遞交撥款申請、以便為當事人提供法律援助的網上系統。報道引述法律援助署總監 Kristen Wylie 表示，到目前為止的調查沒有證據顯示系統已被入侵或發生資料外洩。"
+    },
+    {
+      "en": "ABC News reports that eLodge was temporarily suspended as a precautionary measure while further investigations and security checks were undertaken, and that affected individuals would be contacted directly if investigations found any client information had been compromised.",
+      "zh-hant": "ABC News 報道，eLodge 已作為預防措施暫時停用，以便進行進一步調查及保安檢查；如調查發現任何當事人資料被入侵，受影響人士會被直接聯絡。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Tasmania Legal Aid has not said whether any data was accessed, or how the attempts were made.",
+      "zh-hant": "塔斯曼尼亞法律援助署沒有說明有沒有資料被存取，亦沒有說明有關企圖是怎樣進行的。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Client information",
+        "zh-hant": "當事人資料"
+      },
+      "detail": {
+        "en": "ABC News reports the director said investigations had so far shown no evidence that the system was compromised or that a data breach had occurred.",
+        "zh-hant": "ABC News 報道，總監表示到目前為止的調查沒有證據顯示系統被入侵或發生資料外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "ABC News reported that the online lodgement system had been shut down after a hacking attempt.",
+        "zh-hant": "ABC News 報道，網上遞交系統在遭遇入侵企圖後被關閉。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司的新聞",
+      "title": "Tasmania Legal Aid online service taken down amid 'suspicious activity'",
+      "url": "https://www.abc.net.au/news/2026-12-14/tas-legal-aid-online-service-taken-down-amid-suspicious-activity/107496862",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Pulse Tasmania",
+      "publisherZh": "Pulse Tasmania（塔斯曼尼亞新聞網站）",
+      "title": "Tasmania Legal Aid system offline after suspicious cyber activity",
+      "url": "https://pulsetasmania.com.au/news/tasmania-legal-aid-system-offline-after-suspicious-cyber-activity/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

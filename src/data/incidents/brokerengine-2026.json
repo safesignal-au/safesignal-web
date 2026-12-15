@@ -1,0 +1,159 @@
+{
+  "slug": "brokerengine-2026",
+  "published": "2026-12-14",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Perth",
+  "organisation": "BrokerEngine",
+  "organisationZh": "BrokerEngine",
+  "aliases": [],
+  "category": "network-intrusion",
+  "line": {
+    "en": "platform taken offline after suspicious activity, no evidence yet that data was accessed",
+    "zh-hant": "平台在可疑活動後下線，暫未發現資料被存取的證據"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "BrokerEngine",
+    "Australian Finance Group"
+  ],
+  "title": {
+    "en": "BrokerEngine — platform taken offline after suspicious activity, no evidence yet that data was accessed",
+    "zh-hant": "BrokerEngine — 平台在可疑活動後下線，暫未發現資料被存取的證據"
+  },
+  "summary": {
+    "en": "On 14 December 2026, BrokerEngine told subscribers it had identified suspicious activity affecting its platform. It said it became aware of the activity on 12 December 2026, contained it, and took BrokerEngine offline.",
+    "zh-hant": "2026年12月14日，BrokerEngine 通知訂閱者，指發現影響其平台的可疑活動。公司表示在 2026年12月12日 得知有關活動，已加以控制，並將 BrokerEngine 下線。"
+  },
+  "known": [
+    {
+      "en": "BrokerEngine said the platform remained offline while the investigation continued and was expected to stay offline that week. It said that, based on its investigation to date, it had not identified any evidence that broker or customer personal data was accessed, and that whether any information was affected remained under investigation.",
+      "zh-hant": "BrokerEngine 表示，調查期間平台仍然下線，預計該星期會維持下線。公司表示，根據目前的調查，沒有發現任何證據顯示經紀或客戶的個人資料被存取，而有沒有資料受影響仍在調查中。"
+    },
+    {
+      "en": "Australian Finance Group (AFG) said on 14 December 2026 that it had identified suspicious activity affecting the BrokerEngine platform, used by mortgage brokers who subscribe to it to manage loan applications. AFG said that, based on its investigation so far, it had not identified any evidence that broker or customer personal data was accessed or removed by an unauthorised party.",
+      "zh-hant": "Australian Finance Group（AFG）在 2026年12月14日 表示，發現影響 BrokerEngine 平台的可疑活動，該平台供訂閱的按揭經紀管理貸款申請。AFG 表示，根據目前的調查，沒有發現任何證據顯示經紀或客戶的個人資料被未經授權的一方存取或取走。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "BrokerEngine has not said how the activity happened or how long the platform will be offline.",
+      "zh-hant": "BrokerEngine 沒有說明有關活動是怎樣發生的，亦沒有說明平台會下線多久。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Broker and customer personal data",
+        "zh-hant": "經紀及客戶的個人資料"
+      },
+      "detail": {
+        "en": "BrokerEngine said it had not identified evidence of access. The investigation was continuing.",
+        "zh-hant": "BrokerEngine 表示沒有發現被存取的證據。調查仍在進行。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-12",
+      "text": {
+        "en": "BrokerEngine became aware of the activity and took the platform offline.",
+        "zh-hant": "BrokerEngine 得知有關活動，並將平台下線。"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "BrokerEngine published an update for subscribers.",
+        "zh-hant": "BrokerEngine 向訂閱者發布最新消息。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "BrokerEngine",
+      "publisherZh": "BrokerEngine（澳洲貸款經紀平台）",
+      "title": "Update on the recent BrokerEngine cyber incident",
+      "url": "https://brokerengine.com.au/update-on-the-recent-brokerengine-cyber-incident/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Australian Finance Group",
+      "publisherZh": "Australian Finance Group（ASX 公告）",
+      "title": "Update on the recent AFG cyber incident",
+      "url": "https://afgonline.com.au/update-on-the-recent-afg-cyber-incident/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}
