@@ -1,0 +1,185 @@
+{
+  "slug": "ryanair-apexx-2026",
+  "published": "2026-12-11",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "IE",
+  "country": "IE",
+  "organisation": "Ryanair",
+  "organisationZh": "Ryanair",
+  "aliases": [
+    "瑞安航空"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "names, contact details and booking references of about 500,000 passengers; Jet2 about 75,000 customers",
+    "zh-hant": "約 500,000 名乘客的姓名、聯絡資料及預訂編號；Jet2 約 75,000 名客戶"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "email"
+  ],
+  "keep": [
+    "Ryanair",
+    "Apexx",
+    "Jet2",
+    "SecurityWeek",
+    "BBC"
+  ],
+  "title": {
+    "en": "Ryanair — names, contact details and booking references of about 500,000 passengers; Jet2 about 75,000 customers",
+    "zh-hant": "Ryanair — 約 500,000 名乘客的姓名、聯絡資料及預訂編號；Jet2 約 75,000 名客戶"
+  },
+  "summary": {
+    "en": "On 11 December 2026, the BBC and other media reported that Ryanair had confirmed a data breach at a third-party payment service provider, Apexx, had affected the personal data of about 500,000 Ryanair passengers: names, contact details and booking reference numbers, but no payment information.",
+    "zh-hant": "2026年12月11日，BBC 及其他傳媒報道，Ryanair 確認第三方付款服務供應商 Apexx 遭受的資料外洩，影響了約 500,000 名 Ryanair 乘客的個人資料：姓名、聯絡資料及預訂編號，但不包括付款資料。"
+  },
+  "known": [
+    {
+      "en": "Ryanair said the incident occurred within Apexx's systems and did not affect Ryanair's own IT systems. It said it was notifying all affected customers and putting measures in place to protect these bookings from unauthorised interference.",
+      "zh-hant": "Ryanair 表示，事件發生在 Apexx 的系統內，沒有影響 Ryanair 本身的資訊科技系統。它說正通知所有受影響客戶，並採取措施保護這些預訂，防止被未經授權干擾。"
+    },
+    {
+      "en": "Ryanair said Apexx was not processing any of its payments pending a full resolution of the incident, and that it had notified the data protection authorities.",
+      "zh-hant": "Ryanair 表示，在事件完全解決之前，Apexx 不會處理任何 Ryanair 的付款，並說已通知資料保護機關。"
+    },
+    {
+      "en": "SecurityWeek reports that Apexx acknowledged the incident and said it affected Ryanair and Jet2 customers.",
+      "zh-hant": "SecurityWeek 報道，Apexx 承認事件，並表示事件影響 Ryanair 及 Jet2 的客戶。"
+    },
+    {
+      "en": "The BBC reports that Jet2 said the Apexx breach involved limited personal data relating to approximately 75,000 of its customers, that 23 customers had their payment details accessed, and that it had contacted all of them. SecurityWeek reports that Apexx acknowledged the incident, said it affected Ryanair and Jet2 customers, and said it was quickly contained.",
+      "zh-hant": "BBC 報道，Jet2 表示 Apexx 的外洩事件涉及約 75,000 名客戶的有限個人資料，其中 23 名客戶的付款資料被存取，而該公司已聯絡所有這些客戶。SecurityWeek 報道，Apexx 承認事件，表示事件影響 Ryanair 及 Jet2 的客戶，並說事件很快受到控制。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "It is not known how attackers got into Apexx's systems.",
+      "zh-hant": "目前不知道攻擊者如何進入 Apexx 的系統。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, contact details and booking reference numbers",
+        "zh-hant": "姓名、聯絡資料及預訂編號"
+      },
+      "detail": {
+        "en": "Ryanair said these were affected for approximately 500,000 passengers.",
+        "zh-hant": "Ryanair 表示約 500,000 名乘客的這些資料受影響。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Payment information",
+        "zh-hant": "付款資料"
+      },
+      "detail": {
+        "en": "Ryanair said no payment information was affected. The BBC reports that Jet2 said 23 of its customers had their payment details accessed.",
+        "zh-hant": "Ryanair 表示沒有付款資料受影響。BBC 報道，Jet2 表示其 23 名客戶的付款資料被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your booking, membership or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的預訂、會員或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, booking or membership details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、預訂或會員資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give passwords or card details",
+        "zh-hant": "不要提供密碼或卡資料"
+      },
+      "body": {
+        "en": "Do not give anyone your password or card details because of an unexpected message. If money moved, call your bank on the number on your card.",
+        "zh-hant": "不要因為突然收到的訊息而向任何人提供密碼或卡資料。如果金錢已轉出，請用卡上的號碼致電銀行。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "Ryanair confirmed the breach.",
+        "zh-hant": "Ryanair 確認外洩事件。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Deutsche Welle (AFP, Reuters, dpa)",
+      "publisherZh": "德國之聲（法新社、路透社、德新社）",
+      "title": "Ryanair data breach exposes personal details of 500,000 passengers",
+      "url": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500000-passengers/a-80206375",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "SecurityWeek",
+      "publisherZh": "SecurityWeek",
+      "title": "Five European Airlines Disclose Customer Data Breaches",
+      "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "BBC News",
+      "publisherZh": "BBC 新聞",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "url": "https://www.bbc.com/news/articles/cwgkl47djn35o",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

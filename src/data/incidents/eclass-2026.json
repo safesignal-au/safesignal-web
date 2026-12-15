@@ -1,0 +1,177 @@
+{
+  "slug": "eclass-2026",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "eClass",
+  "organisationZh": "eClass",
+  "aliases": [],
+  "category": "network-intrusion",
+  "line": {
+    "en": "cloud service suspended after a malicious attack, schools advised to take systems offline",
+    "zh-hant": "雲端服務在惡意攻擊後暫停，學校獲建議將系統下線"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "eClass"
+  ],
+  "title": {
+    "en": "eClass — cloud service suspended after a malicious attack, schools advised to take systems offline",
+    "zh-hant": "eClass — 雲端服務在惡意攻擊後暫停，學校獲建議將系統下線"
+  },
+  "summary": {
+    "en": "On 15 December 2026, RTHK reported that the online learning and school administration platform eClass had suffered abnormal connectivity problems, and that a school notice said a malicious attack had been found on Monday 14 December. HK01 reported that eClass said its cloud service would be suspended for the whole of 15 December.",
+    "zh-hant": "2026年12月15日，香港電台報道，網上學習及學校行政平台 eClass 出現異常連接問題，而一間學校的通告指在 12月14日（星期一）發現惡意攻擊。香港01報道，eClass 表示其雲端服務在 12月15日 全日暫停。"
+  },
+  "known": [
+    {
+      "en": "HK01 reports that eClass said it needed more time for security checks and related work to protect school systems and data, and that it strongly advised schools using school-based servers to take their systems offline until further notice.",
+      "zh-hant": "香港01報道，eClass 表示為保障學校系統及資料安全，需要更多時間進行保安檢查及相關處理工作，並強烈建議使用校本伺服器的學校暫時將系統下線，直至另行通知。"
+    },
+    {
+      "en": "RTHK reports that the Education Bureau said it was highly concerned, had contacted the software developer, and urged the supplier to investigate the security loopholes thoroughly.",
+      "zh-hant": "香港電台報道，教育局表示非常關注事件，已聯絡軟件開發商，並敦促供應商徹底排查保安漏洞。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "eClass has not said whether any personal data of students, parents or staff was accessed.",
+      "zh-hant": "eClass 沒有說明學生、家長或教職員的個人資料有沒有被存取。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Types of personal data",
+        "zh-hant": "個人資料類別"
+      },
+      "detail": {
+        "en": "The reports do not say whether personal data was accessed.",
+        "zh-hant": "報道沒有說明個人資料有沒有被存取。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Online service availability",
+        "zh-hant": "網上服務可用性"
+      },
+      "detail": {
+        "en": "The cloud service was suspended for the whole of 15 December 2026.",
+        "zh-hant": "雲端服務在 2026年12月15日 全日暫停。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "報告詐騙接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. If in doubt, call the Hong Kong Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "A malicious attack was found, according to a school notice reported by RTHK.",
+        "zh-hant": "據香港電台報道的學校通告，當天發現惡意攻擊。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "eClass suspended its cloud service for the whole day.",
+        "zh-hant": "eClass 全日暫停雲端服務。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "eClass system goes offline after 'malicious attack'",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1881586-20261215.htm",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "HK01",
+      "publisherZh": "香港01",
+      "title": "eClass證實遭惡意攻擊雲端今全日暫停　強烈建議學校暫將系統下線",
+      "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421858/eclass%E8%AD%89%E5%AF%A6%E9%81%AD%E6%83%A1%E6%84%8F%E6%94%BB%E6%93%8A%E9%9B%B2%E7%AB%AF%E4%BB%8A%E5%85%A8%E6%97%A5%E6%9A%AB%E5%81%9C-%E5%BC%B7%E7%83%88%E5%BB%BA%E8%AD%B0%E5%AD%B8%E6%A0%A1%E6%9A%AB%E5%B0%87%E7%B3%BB%E7%B5%B1%E4%B8%8B%E7%B7%9A",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "教育局非常關注eClass受惡意攻擊 已敦促供應商徹底排查",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881597-20261215.htm",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

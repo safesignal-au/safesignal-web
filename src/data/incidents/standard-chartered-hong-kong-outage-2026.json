@@ -1,0 +1,190 @@
+{
+  "slug": "standard-chartered-hong-kong-outage-2026",
+  "published": "2026-12-06",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Standard Chartered",
+  "organisationZh": "渣打銀行",
+  "aliases": [
+    "渣打",
+    "Standard Chartered Bank",
+    "渣打銀行（香港）"
+  ],
+  "category": "service-outage",
+  "line": {
+    "en": "online and mobile banking suspended as a precaution after unusual activity",
+    "zh-hant": "發現異常活動後，作為預防措施暫停網上及流動銀行服務"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "HKMA",
+    "CNA",
+    "The Standard"
+  ],
+  "title": {
+    "en": "Standard Chartered — online and mobile banking suspended as a precaution after unusual activity",
+    "zh-hant": "渣打銀行 — 發現異常活動後，作為預防措施暫停網上及流動銀行服務"
+  },
+  "summary": {
+    "en": "On 6 December 2026, media reported that Standard Chartered Bank Hong Kong had temporarily suspended its online banking services to implement additional security measures. Standard Chartered later said it had detected unusual but limited activity on its retail internet and online banking services and had temporarily suspended internet and mobile banking in a number of markets as a precaution. The Standard later reported that the Hong Kong Monetary Authority (HKMA) chief executive said the incident was not a cyberattack or a data breach.",
+    "zh-hant": "2026年12月6日，傳媒報道，渣打銀行（香港）為實施額外保安措施，暫時暫停網上銀行服務。渣打其後表示，發現其零售網上銀行服務有異常但有限的活動，並作為預防措施，在多個市場暫時暫停網上及流動銀行服務。《英文虎報》（The Standard）其後報道，香港金融管理局總裁表示，這宗事故並非網絡攻擊或資料外洩。"
+  },
+  "known": [
+    {
+      "en": "Standard Chartered said it was progressively restoring services. CNA, citing Reuters, reported on 7 December 2026 that mobile banking was back online in most markets, including Hong Kong, and that Singapore and Hong Kong were the first to go live again.",
+      "zh-hant": "渣打表示正逐步恢復服務。CNA 引述路透社在 2026年12月7日 報道，大部分市場的流動銀行服務已恢復，包括香港，而新加坡及香港是最先恢復的市場。"
+    },
+    {
+      "en": "The Standard reported on 10 December 2026 that the Hong Kong Monetary Authority (HKMA) chief executive, Eddie Yue, said the incidents at Standard Chartered and HSBC were not cyberattacks or data breaches. It reported that he said the precautionary measures were not triggered by any loss of customer funds or data breaches, and that mobile banking resumed on Sunday and online banking on Tuesday.",
+      "zh-hant": "《英文虎報》（The Standard）在 2026年12月10日 報道，香港金融管理局（HKMA）總裁余偉文表示，渣打及滙豐近期的事故並非網絡攻擊或資料外洩。報道指他表示，有關預防措施並非由任何客戶資金損失或資料外洩引起，流動銀行服務在星期日恢復，網上銀行服務在星期二恢復。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Standard Chartered has not given details of the unusual activity or of the security measures.",
+      "zh-hant": "渣打沒有交代異常活動或保安措施的詳情。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Customer funds and data",
+        "zh-hant": "客戶資金及資料"
+      },
+      "detail": {
+        "en": "The HKMA chief executive said the measures were not triggered by any loss of customer funds or data breaches, according to The Standard.",
+        "zh-hant": "據《英文虎報》報道，金管局總裁表示有關措施並非由任何客戶資金損失或資料外洩引起。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Online service availability",
+        "zh-hant": "網上服務可用性"
+      },
+      "detail": {
+        "en": "Online and mobile banking were temporarily suspended.",
+        "zh-hant": "網上及流動銀行服務曾暫時暫停。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "報告詐騙接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. If in doubt, call the Hong Kong Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-06",
+      "text": {
+        "en": "Standard Chartered Hong Kong suspended online banking services.",
+        "zh-hant": "渣打銀行（香港）暫停網上銀行服務。"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "text": {
+        "en": "Standard Chartered said it was progressively restoring services.",
+        "zh-hant": "渣打表示正逐步恢復服務。"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "The HKMA chief executive said the measures were not triggered by loss of funds or data breaches.",
+        "zh-hant": "金管局總裁表示有關措施並非由資金損失或資料外洩引起。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Standard Chartered",
+      "publisherZh": "渣打銀行",
+      "title": "An update on recent disruption to mobile and online banking",
+      "url": "https://www.sc.com/en/press-release/retail-online-mobile-banking-service-update/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "CNA (Reuters)",
+      "publisherZh": "CNA（路透社）",
+      "title": "Standard Chartered restores digital banking services in some countries after outage",
+      "url": "https://www.channelnewsasia.com/business/standard-chartered-bank-restores-digital-services-outage-some-countries-6607971",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Standard",
+      "publisherZh": "《英文虎報》",
+      "title": "Standard Chartered's and HSBC's recent incidents not cyberattacks or data breaches, said HKMA chief executive",
+      "url": "https://www.thestandard.com.hk/finance/article/351012/Standard-Chartereds-and-HSBCs-recent-incidents-not-cyberattacks-or-data-breaches-said-HKMA-chief-executive",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

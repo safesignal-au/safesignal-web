@@ -1,0 +1,168 @@
+{
+  "slug": "boost-juice-2026",
+  "published": "2026-12-10",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Boost Juice",
+  "organisationZh": "Boost Juice",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "loyalty program contact and profile details of about 15,000 customers",
+    "zh-hant": "約 15,000 名客戶的會員計劃聯絡及個人資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "phone",
+    "email"
+  ],
+  "keep": [
+    "Boost Juice",
+    "Retail Zoo",
+    "Vibe Rewards",
+    "The Financial Register"
+  ],
+  "title": {
+    "en": "Boost Juice — loyalty program contact and profile details of about 15,000 customers",
+    "zh-hant": "Boost Juice — 約 15,000 名客戶的會員計劃聯絡及個人資料"
+  },
+  "summary": {
+    "en": "On 10 December 2026, The Financial Register reported that Retail Zoo, the company behind Boost Juice, had confirmed that a third-party service provider supporting the Vibe Rewards loyalty program had been caught in a cyber incident. A spokesperson said about 15,000 Boost Juice customers were affected.",
+    "zh-hant": "2026年12月10日，The Financial Register 報道，Boost Juice 的母公司 Retail Zoo 確認，支援 Vibe Rewards 會員計劃的第三方服務供應商遇到網絡事故。發言人表示約 15,000 名 Boost Juice 客戶受影響。"
+  },
+  "known": [
+    {
+      "en": "The spokesperson said the information accessed was limited to customer contact and profile details: names, dates of birth, gender, mobile numbers, email addresses, postcodes and states.",
+      "zh-hant": "發言人表示，被存取的資料限於客戶的聯絡及個人資料：姓名、出生日期、性別、手提電話號碼、電郵地址、郵政編號及州份。"
+    },
+    {
+      "en": "Retail Zoo said no financial information or passwords were accessed, and that there was currently no evidence customer information had been misused. It said Vibe Rewards continues to operate as normal. The spokesperson said Boost Juice had notified affected customers.",
+      "zh-hant": "Retail Zoo 表示沒有財務資料或密碼被存取，目前沒有證據顯示客戶資料被濫用。它說 Vibe Rewards 繼續正常運作。發言人表示 Boost Juice 已通知受影響客戶。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The provider has not been named in the reports read for this page.",
+      "zh-hant": "本頁所讀的報道沒有說出服務供應商的名稱。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Contact and profile details",
+        "zh-hant": "聯絡及個人資料"
+      },
+      "detail": {
+        "en": "The company listed names, dates of birth, gender, mobile numbers, email addresses, postcodes and states.",
+        "zh-hant": "公司列出姓名、出生日期、性別、手提電話號碼、電郵地址、郵政編號及州份。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Financial information and passwords",
+        "zh-hant": "財務資料及密碼"
+      },
+      "detail": {
+        "en": "Retail Zoo said these were not accessed.",
+        "zh-hant": "Retail Zoo 表示這些資料沒有被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "Retail Zoo confirmed the incident.",
+        "zh-hant": "Retail Zoo 確認事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "The Financial Register",
+      "publisherZh": "The Financial Register",
+      "title": "Crown and Boost Juice confirm customer data was accessed in cyber incidents",
+      "url": "https://financialregister.com.au/news/crown-and-boost-juice-confirm-customer-data-was-accessed-in-cyber-incidents",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "SBS News",
+      "publisherZh": "SBS News（澳洲特別廣播服務）",
+      "title": "Cyber attacks cause mass disruption worldwide as more Australian companies breached",
+      "url": "https://www.sbs.com.au/news/article/cyber-attacks-cause-mass-disruption-worldwide-as-more-australian-companies-breached/aqxajbe94",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

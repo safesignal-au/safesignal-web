@@ -1,0 +1,174 @@
+{
+  "slug": "virgin-australia-2026",
+  "published": "2026-12-11",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Brisbane",
+  "organisation": "Virgin Australia",
+  "organisationZh": "Virgin Australia",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "current and former staff and contractor details accessed at a third-party provider",
+    "zh-hant": "第三方服務商持有的現任及前任員工和承辦商資料被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "employment"
+  ],
+  "keep": [
+    "Virgin Australia",
+    "SBS News",
+    "Grafa"
+  ],
+  "title": {
+    "en": "Virgin Australia — current and former staff and contractor details accessed at a third-party provider",
+    "zh-hant": "Virgin Australia — 第三方服務商持有的現任及前任員工和承辦商資料被存取"
+  },
+  "summary": {
+    "en": "On 11 December 2026, Virgin Australia confirmed a cyber incident involving a third-party system that held staff details, according to reports by the Australian Financial Review and Grafa. SBS News, citing Reuters and AAP, reported that the airline said an unauthorised party had accessed information about current and former Virgin Australia employees and contractors, including their names, work email addresses and job titles.",
+    "zh-hant": "據《澳洲金融評論報》及 Grafa 報道，2026年12月11日，Virgin Australia 確認一宗涉及第三方系統的網絡事故，該系統存有現任及前任員工的資料。SBS News 引述路透社及 AAP 報道，航空公司表示有未經授權的一方存取了 Virgin Australia 現任及前任員工和承辦商的資料，包括姓名、工作電郵地址及職銜。"
+  },
+  "known": [
+    {
+      "en": "A spokesperson said Virgin Australia's own systems remain secure, and that there had been no impact on its operations or customers. The Australian Financial Review reported that the airline said its own systems remained intact and no customer details were accessed.",
+      "zh-hant": "發言人表示，Virgin Australia 本身的系統仍然安全，運作及客戶均沒有受到影響。《澳洲金融評論報》報道，航空公司表示本身的系統保持完整，沒有客戶資料被存取。"
+    },
+    {
+      "en": "Grafa reported that the airline said it had notified its current team members and given advice on staying vigilant for suspicious activity.",
+      "zh-hant": "Grafa 報道，航空公司表示已通知現任員工，並提供建議，提醒他們提防可疑活動。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The airline has not said how many people were affected, or named the provider.",
+      "zh-hant": "航空公司沒有說明有多少人受影響，也沒有說出服務商的名稱。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Staff and contractor names, work email addresses and job titles",
+        "zh-hant": "員工及承辦商的姓名、工作電郵地址及職銜"
+      },
+      "detail": {
+        "en": "SBS News reports that the airline listed these.",
+        "zh-hant": "SBS News 報道航空公司列出這些資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Customer data",
+        "zh-hant": "客戶資料"
+      },
+      "detail": {
+        "en": "The airline said there had been no impact on customers.",
+        "zh-hant": "航空公司表示客戶沒有受到影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your account, booking or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的帳戶、預訂或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app or a number you look up.",
+        "zh-hant": "掛線，並透過機構自己的應用程式或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "Virgin Australia confirmed the incident.",
+        "zh-hant": "Virgin Australia 確認事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "SBS News",
+      "publisherZh": "SBS News（澳洲特別廣播服務）",
+      "title": "Cyber attacks cause mass disruption worldwide as more Australian companies breached",
+      "url": "https://www.sbs.com.au/news/article/cyber-attacks-cause-mass-disruption-worldwide-as-more-australian-companies-breached/aqxajbe94",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Grafa",
+      "publisherZh": "Grafa",
+      "title": "Virgin Australia hit by third-party staff breach",
+      "url": "https://grafa.com/en/news/australia/virgin-australia-hit-by-third-party-staff-breach",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Australian Financial Review",
+      "publisherZh": "《澳洲金融評論報》",
+      "title": "Australian businesses scramble to patch AI-driven security threats",
+      "url": "https://www.afr.com/companies/financial-services/corporate-australia-scrambles-to-defend-itself-amid-cyberattacks-20261211-p61lnp",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

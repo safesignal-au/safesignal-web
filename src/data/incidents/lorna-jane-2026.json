@@ -1,0 +1,165 @@
+{
+  "slug": "lorna-jane-2026",
+  "published": "2026-11-30",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Lorna Jane",
+  "organisationZh": "Lorna Jane",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "customer names, contact details and purchase history held by a third-party provider accessed",
+    "zh-hant": "第三方服務商持有的客戶姓名、聯絡資料及購買紀錄被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "Lorna Jane",
+    "news.com.au",
+    "SmartCompany"
+  ],
+  "title": {
+    "en": "Lorna Jane — customer names, contact details and purchase history held by a third-party provider accessed",
+    "zh-hant": "Lorna Jane — 第三方服務商持有的客戶姓名、聯絡資料及購買紀錄被存取"
+  },
+  "summary": {
+    "en": "On 30 November 2026, news.com.au reported that Lorna Jane had emailed customers to say an unauthorised party had accessed customer information held by a third-party provider. It reported that the information included names, contact details and online purchasing history, and that bank details were not affected.",
+    "zh-hant": "2026年11月30日，news.com.au 報道，Lorna Jane 以電郵通知客戶，指有未經授權的一方存取第三方服務商持有的客戶資料。報道指有關資料包括姓名、聯絡資料及網購紀錄，銀行資料沒有受影響。"
+  },
+  "known": [
+    {
+      "en": "news.com.au reports that, in its email, the company urged customers to “please be cautious” of any unexpected call, text or email about an order, delivery, refund or the incident, even if the person knows their name or address, and said it was sorry for the concern this may cause.",
+      "zh-hant": "news.com.au 報道，公司在電郵中促請客戶對任何突然收到、有關訂單、送貨、退款或這宗事故的來電、短訊或電郵「請提高警覺」（please be cautious），即使對方知道他們的姓名或地址，並表示對可能引起的關注感到抱歉。"
+    },
+    {
+      "en": "SmartCompany lists the incident among the biggest Australian business data breaches of 2026 and reports that the provider storing the customer information was affected.",
+      "zh-hant": "SmartCompany 把這宗事故列入 2026 年澳洲最大的企業資料外洩之中，並報道儲存客戶資料的服務商受到影響。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The company has not named the provider, said how many customers were affected, or said whether the data was copied.",
+      "zh-hant": "公司沒有說出服務商的名稱、有多少客戶受影響，亦沒有說明資料有沒有被複製。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, contact details and purchase history",
+        "zh-hant": "姓名、聯絡資料及購買紀錄"
+      },
+      "detail": {
+        "en": "News reports of the company's email say these were in the affected records.",
+        "zh-hant": "傳媒對公司電郵的報道指這些資料屬於受影響的紀錄。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Bank details",
+        "zh-hant": "銀行資料"
+      },
+      "detail": {
+        "en": "The company's email, as reported, says bank details were not affected.",
+        "zh-hant": "據報道，公司電郵表示銀行資料沒有受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-30",
+      "text": {
+        "en": "Lorna Jane emailed customers about the incident, according to news.com.au.",
+        "zh-hant": "據 news.com.au 報道，Lorna Jane 以電郵通知客戶有關事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "news.com.au",
+      "publisherZh": "news.com.au（澳洲新聞網站）",
+      "title": "Lorna Jane hacked, warns customers to 'please be cautious'",
+      "url": "https://www.news.com.au/finance/business/retail/lorna-jane-hacked-warns-customers-to-please-be-cautious/news-story/5e1e895692cbc61c68df62cf7f922abc",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "SmartCompany",
+      "publisherZh": "SmartCompany（澳洲中小企業新聞網站）",
+      "title": "The biggest Australian business data breaches of 2026",
+      "url": "https://www.smartcompany.com.au/information-technology/biggest-australian-business-data-breaches-of-2026/",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

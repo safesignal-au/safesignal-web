@@ -1,0 +1,171 @@
+{
+  "slug": "nsw-police-force-website-provider-2026",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "NSW Police Force",
+  "organisationZh": "新南威爾士州警隊",
+  "aliases": [
+    "NSW Police"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "data of a third-party service provider accessible on its website breached, details relate to insurance matters",
+    "zh-hant": "可經其網站進入的第三方服務供應商資料被入侵，涉及保險事宜"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "NSW Police Force",
+    "NSW Police",
+    "ABC News",
+    "7NEWS"
+  ],
+  "title": {
+    "en": "NSW Police Force — data of a third-party service provider accessible on its website breached, details relate to insurance matters",
+    "zh-hant": "新南威爾士州警隊 — 可經其網站進入的第三方服務供應商資料被入侵，涉及保險事宜"
+  },
+  "summary": {
+    "en": "On 15 December 2026, ABC News reported that data from a NSW Police website had been accessed after a third-party software system was breached. It quoted a NSW Police spokesperson saying the Cybercrime Squad was alerted on Sunday to a data breach of a third-party service provider accessible on the NSW Police Force website.",
+    "zh-hant": "2026年12月15日，ABC News 報道，在一個第三方軟件系統被入侵後，新南威爾士州警隊（NSW Police Force）一個網站的資料被存取。報道引述警隊發言人表示，網絡罪案小組在星期日接獲通報，指可經警隊網站進入的第三方服務供應商發生資料外洩。"
+  },
+  "known": [
+    {
+      "en": "ABC News, The Sydney Morning Herald and 7NEWS quote the spokesperson as saying that, while inquiries were ongoing, initial investigations indicated the details accessed related to insurance matters. The Herald reports that detectives launched Strike Force Civic and were working with the service provider.",
+      "zh-hant": "ABC News、《悉尼先驅晨報》及 7NEWS 引述發言人表示，調查仍在進行，初步調查顯示被存取的資料涉及保險事宜。該報報道，探員成立 Civic 行動小組，並與服務供應商合作。"
+    },
+    {
+      "en": "The Sydney Morning Herald reports that NSW Police maintains a portal for people involved in car crashes to request information about the incidents, usually as part of insurance claims.",
+      "zh-hant": "《悉尼先驅晨報》報道，警隊設有一個平台，供涉及車禍的人士索取事故資料，通常用於保險索償。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "NSW Police has not named the provider or said how many people were affected or what details were accessed.",
+      "zh-hant": "警隊沒有說出供應商的名稱，亦沒有說明有多少人受影響或哪些資料被存取。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Details relating to insurance matters",
+        "zh-hant": "涉及保險事宜的資料"
+      },
+      "detail": {
+        "en": "NSW Police said initial investigations indicated the details accessed related to insurance matters.",
+        "zh-hant": "警隊表示，初步調查顯示被存取的資料涉及保險事宜。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-13",
+      "text": {
+        "en": "The Cybercrime Squad was alerted to the breach on Sunday, according to NSW Police.",
+        "zh-hant": "據警隊表示，網絡罪案小組在星期日接獲入侵通報。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "NSW Police confirmed the breach to media.",
+        "zh-hant": "警隊向傳媒確認入侵事件。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司的新聞",
+      "title": "Cyber security incidents hit Legal Aid NSW, TAFE and a NSW Police website",
+      "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Sydney Morning Herald",
+      "publisherZh": "《悉尼先驅晨報》",
+      "title": "NSW Legal Aid, NSW Police and TAFE latest victims of cyberattacks",
+      "url": "https://www.smh.com.au/national/nsw/nsw-legal-aid-nsw-police-and-tafe-latest-victims-of-cyberattacks-20261215-p61mod.html",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "7NEWS",
+      "publisherZh": "7NEWS（澳洲電視台）",
+      "title": "NSW Police and TAFE NSW caught up in cyberattack crisis as websites hacked",
+      "url": "https://7news.com.au/news/cyber-attack/nsw-police-and-tafe-nsw-caught-up-in-cyberattack-crisis-as-websites-hacked--c-23302592",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

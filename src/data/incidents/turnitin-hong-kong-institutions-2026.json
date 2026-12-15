@@ -1,0 +1,182 @@
+{
+  "slug": "turnitin-hong-kong-institutions-2026",
+  "published": "2026-12-09",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Turnitin",
+  "organisationZh": "Turnitin",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "names and email addresses of users at Hong Kong tertiary institutions affected",
+    "zh-hant": "香港專上院校用戶的姓名及電郵地址受影響"
+  },
+  "dataTypes": [
+    "name-address",
+    "email"
+  ],
+  "keep": [
+    "Turnitin",
+    "SCMP"
+  ],
+  "title": {
+    "en": "Turnitin — names and email addresses of users at Hong Kong tertiary institutions affected",
+    "zh-hant": "Turnitin — 香港專上院校用戶的姓名及電郵地址受影響"
+  },
+  "summary": {
+    "en": "On 9 December 2026, the South China Morning Post reported that a data breach at the plagiarism-detection platform Turnitin, a US-based company, had affected at least 16,000 users at six tertiary institutions in Hong Kong. Turnitin had said earlier that there was unauthorised access to certain systems supporting its integrity products between 1 October and 23 November 2026.",
+    "zh-hant": "2026年12月9日，《南華早報》（SCMP）報道，美國公司、抄襲檢測平台 Turnitin 的資料外洩事故，影響香港六間專上院校至少 16,000 名用戶。Turnitin 較早前表示，2026年10月1日 至 11月23日 期間，支援其誠信產品的部分系統遭未經授權存取。"
+  },
+  "known": [
+    {
+      "en": "RTHK reports that the Privacy Commissioner for Personal Data (PCPD) said it had received data breach notifications about Turnitin from institutions including the Technological and Higher Education Institute of Hong Kong, the Hong Kong University of Science and Technology, City University of Hong Kong and Hong Kong Baptist University, and later from the Education University of Hong Kong. It reports that preliminary information indicated the data mainly involved names and email addresses.",
+      "zh-hant": "香港電台報道，個人資料私隱專員公署表示，接獲香港高等教育科技學院、香港科技大學、香港城市大學及香港浸會大學就 Turnitin 提交的資料外洩事故通報，其後再接獲香港教育大學的通報。報道指，初步資料顯示涉及的資料主要是姓名及電郵地址。"
+    },
+    {
+      "en": "RTHK reports that the PCPD's preliminary figures showed 3,267 people affected at the Technological and Higher Education Institute of Hong Kong and more than 12,600 at City University, and that the numbers for the other institutions were still to be confirmed.",
+      "zh-hant": "香港電台報道，私隱專員公署的初步數字顯示，香港高等教育科技學院有 3,267 人受影響，城大有超過 12,600 人受影響，其他院校的受影響人數仍有待確認。"
+    },
+    {
+      "en": "Turnitin said the information involved may include names and email addresses for a subset of users, that it had no indication that student submissions were accessed, and that its systems do not collect government identification credentials or institutional financial information.",
+      "zh-hant": "Turnitin 表示，涉及的資料可能包括部分用戶的姓名及電郵地址，沒有跡象顯示學生提交的文件被存取，而其系統不會收集政府身份證明文件或院校的財務資料。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The total number of affected users in Hong Kong has not been confirmed for every institution.",
+      "zh-hant": "並非每間院校的受影響人數都已確認。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names and email addresses",
+        "zh-hant": "姓名及電郵地址"
+      },
+      "detail": {
+        "en": "The PCPD's preliminary information, as reported by RTHK, indicated the data mainly involved names and email addresses.",
+        "zh-hant": "據香港電台報道，私隱專員公署的初步資料顯示，涉及的資料主要是姓名及電郵地址。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Student submissions",
+        "zh-hant": "學生提交的文件"
+      },
+      "detail": {
+        "en": "Turnitin said it had no indication that student submissions were accessed.",
+        "zh-hant": "Turnitin 表示沒有跡象顯示學生提交的文件被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam approach",
+        "zh-hant": "報告詐騙接觸"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. If in doubt, call the Hong Kong Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-23",
+      "text": {
+        "en": "Turnitin told customers it had identified unauthorised activity.",
+        "zh-hant": "Turnitin 通知客戶發現未經授權的活動。"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "text": {
+        "en": "Hong Kong media reported the PCPD's figures for affected institutions.",
+        "zh-hant": "香港傳媒報道私隱專員公署就受影響院校公布的數字。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "South China Morning Post",
+      "publisherZh": "《南華早報》",
+      "title": "16,000 hit by plagiarism checker Turnitin data breach at universities, colleges",
+      "url": "https://www.scmp.com/news/hong-kong/article/3377425/16000-affected-plagiarism-checker-turnitin-breach-across-4-hong-kong-schools",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "抄襲檢測網上平台疑遭非法入侵 本港五間院校通報用戶資料外洩",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1880941-20261209.htm",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

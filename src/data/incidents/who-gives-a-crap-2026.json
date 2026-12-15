@@ -1,0 +1,201 @@
+{
+  "slug": "who-gives-a-crap-2026",
+  "published": "2026-11-07",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Who Gives A Crap",
+  "organisationZh": "Who Gives A Crap",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "customer names, contact details and total spend accessed at a marketing software provider",
+    "zh-hant": "客戶姓名、聯絡資料及總消費額在營銷軟件供應商處被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "Who Gives A Crap",
+    "ABC News"
+  ],
+  "title": {
+    "en": "Who Gives A Crap — customer names, contact details and total spend accessed at a marketing software provider",
+    "zh-hant": "Who Gives A Crap — 客戶姓名、聯絡資料及總消費額在營銷軟件供應商處被存取"
+  },
+  "summary": {
+    "en": "On 7 November 2026, Who Gives A Crap told customers that a US-based provider had informed it that an unauthorised party had accessed the provider's systems, including information from its Australian, UK and US stores. The company said the access occurred on 30 October 2026 and was secured on 1 November 2026.",
+    "zh-hant": "2026年11月7日，Who Gives A Crap 通知客戶，一家設於美國的服務供應商告知它有未經授權人士存取該供應商的系統，包括來自其澳洲、英國及美國店舖的資料。公司表示存取發生在 2026年10月30日，並於 11月1日 被封堵。"
+  },
+  "known": [
+    {
+      "en": "ABC News reports that the company's chief executive said the data included customers' first and last names, email addresses, phone numbers, mailing addresses and the total amount spent with the company. He said payment details, order details and passwords were not involved and that customers' Who Gives A Crap accounts were not directly accessed.",
+      "zh-hant": "ABC News 報道，公司行政總裁表示，資料包括客戶的姓名、電郵地址、電話號碼、郵寄地址及在公司的總消費額。他表示沒有付款資料、訂單資料或密碼涉及其中，客戶的 Who Gives A Crap 帳戶亦沒有被直接存取。"
+    },
+    {
+      "en": "The company said it did not know whether the information was copied or downloaded, that it had disconnected the provider and changed access credentials, and that Canadian customers' data was not accessed.",
+      "zh-hant": "公司表示不知道資料有沒有被複製或下載，已與該供應商完全斷開連接並更改存取憑證，加拿大客戶的資料亦沒有被存取。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The company has not named the provider and has not said how many customers were affected.",
+      "zh-hant": "公司沒有說出供應商的名稱，亦沒有說明有多少客戶受影響。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, contact details and total spend",
+        "zh-hant": "姓名、聯絡資料及總消費額"
+      },
+      "detail": {
+        "en": "The company said these were included in the affected data.",
+        "zh-hant": "公司表示這些資料屬於受影響的資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Payment details and passwords",
+        "zh-hant": "付款資料及密碼"
+      },
+      "detail": {
+        "en": "The company said these were not involved.",
+        "zh-hant": "公司表示這些資料沒有涉及在內。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-10-30",
+      "text": {
+        "en": "The company says the unauthorised access began.",
+        "zh-hant": "公司表示未經授權的存取開始。"
+      }
+    },
+    {
+      "date": "2026-11-01",
+      "text": {
+        "en": "The company says the provider secured the access.",
+        "zh-hant": "公司表示供應商已封堵存取。"
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "text": {
+        "en": "The provider told the company.",
+        "zh-hant": "供應商通知公司。"
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "text": {
+        "en": "The company told customers.",
+        "zh-hant": "公司通知客戶。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Tagged media reported, because the official statements are cited through media reports.",
+        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司的新聞",
+      "title": "Who Gives A Crap confirms customer data exposed in software breach",
+      "url": "https://www.abc.net.au/news/2026-11-08/who-gives-a-crap-hack/107359858",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Cyber Daily",
+      "publisherZh": "Cyber Daily",
+      "title": "Aussie recycled toilet paper brand Who Gives a Crap discloses data breach",
+      "url": "https://www.cyberdaily.au/security/14416-aussie-recycled-toilet-paper-brand-who-gives-a-crap-discloses-data-breach",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Register",
+      "publisherZh": "The Register",
+      "title": "Who Gives A Crap? Hackers, apparently, after toilet paper maker's customer data exposed",
+      "url": "https://www.theregister.com/security/2026/11/09/who-gives-a-crap-hackers-apparently-after-toilet-paper-makers-customer-data-exposed/5308419",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

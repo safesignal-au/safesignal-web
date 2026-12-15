@@ -1,0 +1,159 @@
+{
+  "slug": "1bill-origin-energy-2026",
+  "published": "2026-12-14",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "1Bill",
+  "organisationZh": "1Bill",
+  "aliases": [],
+  "category": "network-intrusion",
+  "line": {
+    "en": "unauthorised access to customer systems under investigation",
+    "zh-hant": "客戶系統遭未經授權存取，調查進行中"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "1Bill",
+    "Origin Energy",
+    "Origin",
+    "ACSC",
+    "OAIC"
+  ],
+  "title": {
+    "en": "1Bill — unauthorised access to customer systems under investigation",
+    "zh-hant": "1Bill — 客戶系統遭未經授權存取，調查進行中"
+  },
+  "summary": {
+    "en": "On 14 December 2026, Origin Energy said a cyber security incident was being investigated by 1Bill, one of its wholly owned subsidiaries. It said unauthorised access to 1Bill's customer systems was identified through security testing conducted by Origin, and that 1Bill's systems were taken offline as a precaution.",
+    "zh-hant": "2026年12月14日，Origin Energy 表示，其全資附屬公司 1Bill 正在調查一宗網絡安全事故。公司表示，Origin 進行的保安測試發現 1Bill 的客戶系統有未經授權存取，而 1Bill 的系統已作為預防措施下線。"
+  },
+  "known": [
+    {
+      "en": "Origin said 1Bill is a household bill management and utility connection and comparison business that runs its own standalone customer app and systems. It said investigations were continuing as a matter of urgency to determine the extent of the access and the scope of the data affected.",
+      "zh-hant": "Origin 表示，1Bill 是家居賬單管理及公用事業接駁與比較業務，營運自己獨立的客戶應用程式及系統。公司表示正緊急調查，以確定存取的範圍及受影響資料的範疇。"
+    },
+    {
+      "en": "Origin said it had notified the Australian Cyber Security Centre (ACSC) and would engage with the Office of the Australian Information Commissioner (OAIC). It encouraged customers who have used 1Bill's services to stay alert to scams and unusual emails, text messages and calls.",
+      "zh-hant": "Origin 表示已通知澳洲網絡安全中心（ACSC），並會與澳洲資訊專員辦公室（OAIC）聯繫。公司鼓勵使用過 1Bill 服務的客戶提防詐騙及異常的電郵、短訊和來電。"
+    },
+    {
+      "en": "Reuters, in a factbox of Australian incidents, reports that Origin said on Monday 14 December that 1Bill was investigating a cyber security incident.",
+      "zh-hant": "路透社在澳洲事故資料中報道，Origin 在 12月14日（星期一）表示 1Bill 正在調查一宗網絡安全事故。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Origin has not yet said how many customers were affected or what types of data were involved.",
+      "zh-hant": "Origin 尚未說明有多少客戶受影響，或涉及哪些資料類別。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Types of personal data",
+        "zh-hant": "個人資料類別"
+      },
+      "detail": {
+        "en": "Origin said the extent of the access and the scope of the data affected were still being determined.",
+        "zh-hant": "Origin 表示仍在確定存取的範圍及受影響資料的範疇。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Origin announced that 1Bill was investigating the incident and had taken its systems offline.",
+        "zh-hant": "Origin 公布 1Bill 正調查事故，並已將系統下線。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Origin Energy",
+      "publisherZh": "Origin Energy（澳洲能源公司）",
+      "title": "1Bill investigating cyber security incident",
+      "url": "https://www.originenergy.com.au/about/investors-media/1bill-investigating-cyber-security-incident/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Reuters (via The Star)",
+      "publisherZh": "路透社（轉載自《The Star》）",
+      "title": "Factbox-Australian cyber breaches mount in 2026",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/factbox-australian-cyber-breaches-mount-in-2026",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

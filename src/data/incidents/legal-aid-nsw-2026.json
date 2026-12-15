@@ -1,0 +1,154 @@
+{
+  "slug": "legal-aid-nsw-2026",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Legal Aid NSW",
+  "organisationZh": "新南威爾士州法律援助署",
+  "aliases": [],
+  "category": "network-intrusion",
+  "line": {
+    "en": "cyber security incident under police investigation, extent of any data taken unclear",
+    "zh-hant": "網絡安全事故由警方調查，有沒有資料被取走仍不清楚"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Legal Aid NSW",
+    "Cyber Security NSW",
+    "ABC News",
+    "The Sydney Morning Herald"
+  ],
+  "title": {
+    "en": "Legal Aid NSW — cyber security incident under police investigation, extent of any data taken unclear",
+    "zh-hant": "新南威爾士州法律援助署 — 網絡安全事故由警方調查，有沒有資料被取走仍不清楚"
+  },
+  "summary": {
+    "en": "On 15 December 2026, ABC News reported that Legal Aid NSW had been breached in a cyber attack. It reported a banner on the Legal Aid NSW website saying the agency was responding to a cyber security incident that had become a police investigation.",
+    "zh-hant": "2026年12月15日，ABC News 報道，新南威爾士州法律援助署（Legal Aid NSW）在一宗網絡攻擊中被入侵。報道引述法律援助署網站上的橫額，指該機構正處理一宗已成為警方調查的網絡安全事故。"
+  },
+  "known": [
+    {
+      "en": "ABC News quotes a NSW government spokesperson as saying the breach had been declared a major incident by the NSW Chief Cyber Security Officer. The Sydney Morning Herald reports that Legal Aid NSW said it was working with Cyber Security NSW and the Department of Communities and Justice.",
+      "zh-hant": "ABC News 引述新南威爾士州政府發言人表示，新州首席網絡安全主任已把這宗入侵列為重大事故。《悉尼先驅晨報》（The Sydney Morning Herald）報道，法律援助署表示正與 Cyber Security NSW 及社區及司法部合作。"
+    },
+    {
+      "en": "The Sydney Morning Herald reports that Legal Aid NSW said it would contact people whose data had been compromised, and that its banner said protecting clients' privacy and confidentiality were among its highest priorities. The Herald said it was unclear how much information had been taken.",
+      "zh-hant": "《悉尼先驅晨報》報道，法律援助署表示會聯絡資料被入侵的人士，並指其橫額表示保護當事人的私隱及保密是其首要任務之一。該報表示，有多少資料被取走仍不清楚。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Legal Aid NSW has not said what information was involved or how many people were affected.",
+      "zh-hant": "法律援助署沒有說明涉及哪些資料，或有多少人受影響。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Types of personal data",
+        "zh-hant": "個人資料類別"
+      },
+      "detail": {
+        "en": "The reports do not say what information was involved. The investigation was continuing.",
+        "zh-hant": "報道沒有說明涉及哪些資料。調查仍在進行。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Legal Aid NSW posted a banner saying it was responding to a cyber security incident that had become a police investigation.",
+        "zh-hant": "法律援助署張貼橫額，表示正處理一宗已成為警方調查的網絡安全事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司的新聞",
+      "title": "Cyber security incidents hit Legal Aid NSW, TAFE and a NSW Police website",
+      "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Sydney Morning Herald",
+      "publisherZh": "《悉尼先驅晨報》",
+      "title": "NSW Legal Aid, NSW Police and TAFE latest victims of cyberattacks",
+      "url": "https://www.smh.com.au/national/nsw/nsw-legal-aid-nsw-police-and-tafe-latest-victims-of-cyberattacks-20261215-p61mod.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

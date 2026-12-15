@@ -1,0 +1,179 @@
+{
+  "slug": "dan-murphys-2026",
+  "published": "2026-12-03",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Dan Murphy's",
+  "organisationZh": "Dan Murphy's",
+  "aliases": [
+    "Dan Murphys",
+    "Dan Murphy’s"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "personal information of some My Dan's members accessed without authorisation",
+    "zh-hant": "部分 My Dan's 會員的個人資料被未經授權存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob"
+  ],
+  "keep": [
+    "Dan Murphy's",
+    "My Dan's",
+    "ABC News",
+    "Cyber Daily",
+    "OAIC"
+  ],
+  "title": {
+    "en": "Dan Murphy's — personal information of some My Dan's members accessed without authorisation",
+    "zh-hant": "Dan Murphy's — 部分 My Dan's 會員的個人資料被未經授權存取"
+  },
+  "summary": {
+    "en": "On 3 December 2026, ABC News reported that Dan Murphy's had confirmed an unauthorised access of the brand's membership platform that breached customers' personal information. A spokesperson said the company identified the access on 2 December 2026 and acted immediately to secure the affected system.",
+    "zh-hant": "2026年12月3日，ABC News 報道，Dan Murphy's 確認其會員平台遭未經授權存取，客戶的個人資料外洩。發言人表示，公司在 2026年12月2日 發現有關存取，並立即保護受影響的系統。"
+  },
+  "known": [
+    {
+      "en": "ABC News reports that it understands affected My Dan's membership customers were told by email that their full names, email addresses, phone numbers and dates of birth had been breached. It quotes the spokesperson as saying no payment details or passwords were compromised and that affected customers had been contacted directly.",
+      "zh-hant": "ABC News 報道，據了解，受影響的 My Dan's 會員客戶收到電郵，指其全名、電郵地址、電話號碼及出生日期外洩。報道引述發言人表示，沒有付款資料或密碼受損，受影響的客戶已獲直接聯絡。"
+    },
+    {
+      "en": "The spokesperson said internal investigations showed less than 0.5 per cent of My Dan's members may have had their personal information accessed. Cyber Daily, on 4 December 2026, reports that it understands the number of customers impacted is less than 20,000, and that the Office of the Australian Information Commissioner (OAIC) had been informed.",
+      "zh-hant": "發言人表示，內部調查顯示少於 0.5% 的 My Dan's 會員的個人資料可能被存取。Cyber Daily 在 2026年12月4日 報道，據了解受影響的客戶少於 20,000 人，而澳洲資訊專員辦公室（OAIC）已獲通知。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Dan Murphy's has not said how the access happened.",
+      "zh-hant": "Dan Murphy's 沒有說明存取是怎樣發生的。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, email addresses, phone numbers and dates of birth",
+        "zh-hant": "姓名、電郵地址、電話號碼及出生日期"
+      },
+      "detail": {
+        "en": "ABC News reports affected customers were told these had been breached.",
+        "zh-hant": "ABC News 報道，受影響的客戶獲告知這些資料外洩。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Payment details and passwords",
+        "zh-hant": "付款資料及密碼"
+      },
+      "detail": {
+        "en": "The spokesperson said these were not compromised.",
+        "zh-hant": "發言人表示這些資料沒有受損。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "text": {
+        "en": "Dan Murphy's identified the unauthorised access.",
+        "zh-hant": "Dan Murphy's 發現未經授權的存取。"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "text": {
+        "en": "ABC News reported the company's confirmation.",
+        "zh-hant": "ABC News 報道公司的確認。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司的新聞",
+      "title": "Dan Murphy's customer information accessed in breach of membership platform",
+      "url": "https://www.abc.net.au/news/2026-12-03/dan-murphys-my-dans-customer-information-data-breach/107459406",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Cyber Daily",
+      "publisherZh": "Cyber Daily（澳洲網絡安全新聞網站）",
+      "title": "Teetotalled: Dan Murphy's confirms data breach impacting thousands of customers",
+      "url": "https://www.cyberdaily.au/security/14535-teetotalled-dan-murphy-s-confirms-data-breach-impacting-thousands-of-customers",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "slug": "mcphersons-2026",
+  "published": "2026-12-10",
+  "updated": "2026-12-15",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "McPherson's",
+  "organisationZh": "McPherson's",
+  "aliases": [
+    "McPhersons",
+    "McPherson’s"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "IT systems accessed without authorisation, order fulfilment disrupted",
+    "zh-hant": "資訊科技系統被未經授權存取，訂單履行受阻"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "McPherson's",
+    "ASX"
+  ],
+  "title": {
+    "en": "McPherson's — IT systems accessed without authorisation, order fulfilment disrupted",
+    "zh-hant": "McPherson's — 資訊科技系統被未經授權存取，訂單履行受阻"
+  },
+  "summary": {
+    "en": "On 10 December 2026, McPherson's Limited told the ASX that it had been subject to a cyber security incident involving unauthorised access to its IT systems, detected on Wednesday 9 December 2026. It said the incident had affected its systems and prevented it from fulfilling orders placed from that date.",
+    "zh-hant": "2026年12月10日，McPherson's Limited 向 ASX 表示，公司遭遇一宗網絡安全事故，涉及未經授權存取其資訊科技系統，事故在 2026年12月9日（星期三）被發現。公司表示事故影響了其系統，令公司無法履行由該日起的訂單。"
+  },
+  "known": [
+    {
+      "en": "McPherson's said it activated its cyber incident response plan, engaged external cyber security and forensic specialists, and, as at the morning of 10 December, had contained the incident and was restoring the affected systems.",
+      "zh-hant": "McPherson's 表示已啟動網絡事故應變計劃，聘請外部網絡安全及鑑證專家，並在 12月10日 早上已控制事故，正恢復受影響的系統。"
+    },
+    {
+      "en": "The company said the investigation was ongoing and it had not yet determined the financial impact, if any.",
+      "zh-hant": "公司表示調查仍在進行，尚未確定財務影響（如有）。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "McPherson's has not said whether any personal information was accessed.",
+      "zh-hant": "McPherson's 沒有說明有沒有個人資料被存取。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Types of personal data",
+        "zh-hant": "個人資料類別"
+      },
+      "detail": {
+        "en": "The announcement does not say whether personal data was involved.",
+        "zh-hant": "公告沒有說明有沒有涉及個人資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-09",
+      "text": {
+        "en": "McPherson's detected the incident.",
+        "zh-hant": "McPherson's 發現事故。"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "McPherson's announced the incident to the ASX and said it was contained.",
+        "zh-hant": "McPherson's 向 ASX 公布事故，並表示已受控。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page published on 15 December 2026.",
+        "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "McPherson's Limited (ASX announcement)",
+      "publisherZh": "McPherson's Limited（ASX 公告）",
+      "title": "Cyber Security Incident",
+      "url": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077pjg7zpnkhzy.pdf",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Financial Register",
+      "publisherZh": "The Financial Register（澳洲財經新聞網站）",
+      "title": "McPherson's reports cyber incident that has stopped it filling orders",
+      "url": "https://financialregister.com.au/news/mcphersons-reports-cyber-incident-that-has-stopped-it-filling-orders",
+      "accessed": "2026-12-15"
+    }
+  ]
+}
