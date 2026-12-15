@@ -3,8 +3,8 @@
   "technical": [],
   "unknown": [],
   "slug": "telstra-directory-2022",
-  "published": "2022-12-11",
-  "tag": "officially-confirmed",
+  "published": "2022-12-12",
+  "tag": "media-reported",
   "risk": "medium",
   "region": "AU",
   "country": "AU",
@@ -28,13 +28,13 @@
     "zh-hant": "Telstra — 未列名客戶的姓名及號碼被刊登在名冊"
   },
   "summary": {
-    "en": "In December 2022 Telstra said a database misalignment listed some unlisted customers in Directory Assistance or the White Pages. Yahoo Finance reports the release covered up to 130,000 customers and was not a cyber attack. Information Age reports Telstra said about 16,000 customers were on the White Pages and about 130,000 were available through Directory Assistance.",
-    "zh-hant": "2022年12月，Telstra 說資料庫錯配令部分選擇不列名的客戶出現在查號服務或 White Pages。Yahoo Finance 報道，這次公開涉及最多 130,000 名客戶，而且不是網絡攻擊。Information Age 報道，Telstra 說約 16,000 名客戶出現在 White Pages，約 130,000 名可經查號服務查到。"
+    "en": "In December 2022 Telstra said a database error listed some unlisted customers in Directory Assistance or the White Pages. ABC News reported its chief financial officer saying about 130,000 customers were on Directory Assistance and about 16,000 were on the White Pages, and that this was not a cyber attack. Information Age reported the same two figures.",
+    "zh-hant": "2022年12月，Telstra 說資料庫出錯，令部分選擇不列名的客戶出現在查號服務或 White Pages。ABC News 報道其首席財務官說，約 130,000 名客戶出現在查號服務，約 16,000 名出現在 White Pages，而且這不是網絡攻擊。Information Age 報道了同樣的兩個數字。"
   },
   "known": [
     {
-      "en": "Telstra said the details were names, numbers and addresses, and that no cyber activity was involved. It said it was removing the listings and contacting affected customers, and offering support through IDCARE.",
-      "zh-hant": "Telstra 說資料是姓名、號碼及地址，而且沒有網絡攻擊活動。它說正在移除這些列名並聯絡受影響客戶，並透過 IDCARE 提供支援。"
+      "en": "Both reports say the details were names, numbers and addresses. ABC News reported that Telstra had removed the White Pages listings, was reloading Directory Assistance, and had offered the affected customers access to IDCARE.",
+      "zh-hant": "兩篇報道都說資料是姓名、號碼及地址。ABC News 報道，Telstra 已移除 White Pages 上的列名，正在重新載入查號服務，並向受影響客戶提供 IDCARE。"
     }
   ],
   "exposure": [
@@ -68,16 +68,16 @@
   "forecast": [
     {
       "title": {
-        "en": "A refund, points or account message",
-        "zh-hant": "退款、積分或帳戶訊息"
+        "en": "A message about your listing",
+        "zh-hant": "關於你列名的訊息"
       },
       "sign": {
-        "en": "A message names Telstra, your account or an order, and asks you to open a link or read out a code.",
-        "zh-hant": "訊息提及Telstra、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+        "en": "A message names Telstra and asks you to open a link or read out a code to fix an unlisted number.",
+        "zh-hant": "訊息提及 Telstra，並要你打開連結或讀出驗證碼，以處理未列名的號碼。"
       },
       "detail": {
-        "en": "Do not use the link. Open the service yourself.",
-        "zh-hant": "不要使用該連結。請自己打開該服務。"
+        "en": "Do not use the link. Open Telstra yourself.",
+        "zh-hant": "不要使用該連結。請自己打開 Telstra 的服務。"
       }
     }
   ],
@@ -88,8 +88,8 @@
         "zh-hant": "用你自己查到的號碼"
       },
       "body": {
-        "en": "If a call or text is about this incident, hang up. Open Telstra yourself through its app or a website address you type, or call the number on your bill or card.",
-        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。自己打開Telstra的應用程式，或輸入你查到的網址，或打帳單或卡上的號碼。"
+        "en": "If a call or text is about this incident, hang up. Open Telstra yourself through its app or a website address you type, or call the number on your bill.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。自己打開 Telstra 的應用程式，或輸入你查到的網址，或打帳單上的號碼。"
       }
     },
     {
@@ -98,27 +98,27 @@
         "zh-hant": "留意後續詐騙"
       },
       "body": {
-        "en": "Do not give a one-time code, password or bank details to someone who already knows your name. Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber.",
-        "zh-hant": "不要把一次性驗證碼、密碼或銀行資料交給一個已經知道你姓名的人。把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
+        "en": "Do not give a one-time code, password or bank details to someone who already knows your name or address. Report the approach to Scamwatch.",
+        "zh-hant": "不要把一次性驗證碼、密碼或銀行資料交給一個已經知道你姓名或地址的人。把這次接觸報告給 Scamwatch。"
       }
     },
     {
       "title": {
-        "en": "Ask IDCARE if identity details were involved",
-        "zh-hant": "如果身份資料涉及在內，可以問 IDCARE"
+        "en": "Use the IDCARE offer if you were contacted",
+        "zh-hant": "如果你已獲聯絡，可以使用 IDCARE"
       },
       "body": {
-        "en": "IDCARE gives free guidance on identity misuse. If a notice told you a document number was involved, contact the agency that issued it, using a number on that agency's own website.",
-        "zh-hant": "IDCARE 就身份被濫用提供免費指導。如果通知說證件號碼涉及在內，請用該機構自己網站上的號碼聯絡它。"
+        "en": "ABC News reported that Telstra offered affected customers access to IDCARE. Use a contact on IDCARE's own website, not a number from an unexpected message.",
+        "zh-hant": "ABC News 報道 Telstra 向受影響客戶提供 IDCARE。請用 IDCARE 自己網站上的聯絡方法，不要用突然收到的訊息裡的號碼。"
       }
     }
   ],
   "timeline": [
     {
-      "date": "2022-12-11",
+      "date": "2022-12-12",
       "text": {
-        "en": "Yahoo Finance reported Telstra's apology.",
-        "zh-hant": "Yahoo Finance 報道 Telstra 的道歉。"
+        "en": "ABC News reported Telstra's account of the directory listings.",
+        "zh-hant": "ABC News 報道 Telstra 對名冊列名的說明。"
       }
     }
   ],
@@ -126,18 +126,18 @@
     {
       "date": "2026-12-15",
       "text": {
-        "en": "Page added from Yahoo Finance and Information Age. This is separate from the Telstra staff-records incident reported in October 2022.",
-        "zh-hant": "本頁根據 Yahoo Finance 及 Information Age 加入。這與 2022年10月 報道的 Telstra 員工紀錄事件是不同事件。"
+        "en": "Page added from ABC News and Information Age. Tagged media reported. This is separate from the Telstra staff-records incident reported in October 2022. The page uses the 130,000 and 16,000 figures both reports attribute to Telstra.",
+        "zh-hant": "本頁根據 ABC News 及 Information Age 加入。標為媒體報道。這與 2022年10月 報道的 Telstra 員工紀錄事件是不同事件。本頁採用兩篇報道都歸因於 Telstra 的 130,000 及 16,000 這兩個數字。"
       }
     }
   ],
   "sources": [
     {
       "tier": 2,
-      "publisher": "Yahoo Finance",
-      "publisherZh": "雅虎財經",
-      "title": "130,000 Telstra customers' details leaked",
-      "url": "https://au.finance.yahoo.com/news/130000-telstra-customers-details-leaked-unacceptable-breach-222319651.html",
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司",
+      "title": "Telstra error made customer data available on White Pages and directory assistance",
+      "url": "https://www.abc.net.au/news/2022-12-12/telstra-error-customer-data-white-pages-directory-assistance/101760792",
       "accessed": "2026-12-15"
     },
     {

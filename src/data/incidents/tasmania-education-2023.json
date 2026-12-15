@@ -4,7 +4,7 @@
   "unknown": [],
   "slug": "tasmania-education-2023",
   "published": "2023-04-07",
-  "tag": "officially-confirmed",
+  "tag": "media-reported",
   "risk": "high",
   "region": "AU",
   "country": "AU",
@@ -32,8 +32,8 @@
   },
   "known": [
     {
-      "en": "Information Age said the released documents included invoices, bank statements, student-assistance information, and names and addresses. iTnews had earlier reported the minister saying data that might have been accessed included names, addresses, invoices and bank account numbers, before theft was confirmed.",
-      "zh-hant": "Information Age 說，被公開的文件包括發票、銀行結單、學生援助資料，以及姓名及地址。iTnews 較早報道部長說可能被存取的資料包括姓名、地址、發票及銀行帳戶號碼，當時尚未確認被盜。"
+    "en": "Information Age said the released documents included invoices, bank statements, student-assistance information, and names and addresses. iTnews had earlier reported the minister saying data that might have been accessed included names, addresses, invoices and bank account numbers, before theft was confirmed. This page does not name any student, family or school.",
+    "zh-hant": "Information Age 說，被公開的文件包括發票、銀行結單、學生援助資料，以及姓名及地址。iTnews 較早報道部長說可能被存取的資料包括姓名、地址、發票及銀行帳戶號碼，當時尚未確認被盜。本頁不會點名任何學生、家庭或學校。"
     }
   ],
   "exposure": [
@@ -87,8 +87,8 @@
         "zh-hant": "用你自己查到的號碼"
       },
       "body": {
-        "en": "If a call or text is about this incident, hang up. Open the Tasmanian Department for Education, Children and Young People yourself through its app or a website address you type, or call the number on your bill or card.",
-        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。自己打開the Tasmanian Department for Education, Children and Young People的應用程式，或輸入你查到的網址，或打帳單或卡上的號碼。"
+        "en": "If a call or text is about this incident, hang up. Contact the education department through a website address you type. Do not give a student's name, a school, or bank details to the caller.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。輸入你查到的網址聯絡教育部門。不要向來電者提供學生姓名、學校或銀行資料。"
       }
     },
     {
@@ -125,8 +125,8 @@
     {
       "date": "2026-12-15",
       "text": {
-        "en": "Page added from Information Age and iTnews. This is the Tasmanian agency impact, separate from the global MOVEit and GoAnywhere software pages.",
-        "zh-hant": "本頁根據 Information Age 及 iTnews 加入。這是塔斯曼尼亞部門所受的影響，與全球 MOVEit 及 GoAnywhere 軟件頁面分開。"
+        "en": "Page added from Information Age and iTnews. Tagged media reported. This is the Tasmanian agency impact, separate from the global MOVEit and GoAnywhere software pages. No student or school is named.",
+        "zh-hant": "本頁根據 Information Age 及 iTnews 加入。標為媒體報道。這是塔斯曼尼亞部門所受的影響，與全球 MOVEit 及 GoAnywhere 軟件頁面分開。沒有點名學生或學校。"
       }
     }
   ],

@@ -4,7 +4,7 @@
   "unknown": [],
   "slug": "australian-human-rights-commission-2025",
   "published": "2025-05-13",
-  "tag": "officially-confirmed",
+  "tag": "media-reported",
   "risk": "high",
   "region": "AU",
   "country": "AU",
@@ -32,13 +32,13 @@
     "zh-hant": "Australian Human Rights Commission — 投訴附件可在網上讀取"
   },
   "summary": {
-    "en": "On 13 May 2025 the Australian Human Rights Commission said attachments uploaded through website forms had been disclosed without authorisation. It became aware on 10 April 2025. Complaint attachments uploaded between 24 March 2025 and 10 April 2025 were publicly available and accessed between 3 April 2025 and 10 April 2025. The commission said this was not a malicious or criminal attack.",
-    "zh-hant": "2025年5月13日，Australian Human Rights Commission 說，經網站表格上載的附件遭未經授權披露。它在 2025年4月10日 得悉。2025年3月24日 至 4月10日 上載的投訴附件，在 2025年4月3日 至 4月10日 可被公眾讀取並被存取。委員會說這不是惡意或刑事攻擊。"
+    "en": "Cyber Daily and SecurityWeek reported that the Australian Human Rights Commission said complaint attachments uploaded between 24 March 2025 and 10 April 2025 were publicly available and accessed between 3 April 2025 and 10 April 2025. Cyber Daily reported that the commission became aware on 10 April 2025 and said this was not a malicious or criminal attack. This page does not describe any complaint.",
+    "zh-hant": "Cyber Daily 及 SecurityWeek 報道，Australian Human Rights Commission 說，2025年3月24日 至 2025年4月10日 上載的投訴附件，在 2025年4月3日 至 2025年4月10日 可被公眾讀取並被存取。Cyber Daily 報道，委員會在 2025年4月10日 得悉，並說這不是惡意或刑事攻擊。本頁不會描述任何一宗投訴。"
   },
   "known": [
     {
-      "en": "The commission said around 670 documents were made potentially accessible, and around 100 of those were accessed online, including by search engines. Documents may include names, email addresses, home addresses, mobile numbers, employers, health information, schooling, religion and photographs. It notified the OAIC and set up a helpline, 1800 512 254. It also said some attachments from other webforms, including Human Rights Awards 2023 nominations, were affected.",
-      "zh-hant": "委員會說約 670 份文件可能可被讀取，其中約 100 份曾在網上被存取，包括被搜尋引擎存取。文件可能包括姓名、電郵地址、住址、手提電話號碼、僱主、健康資料、學業、宗教及照片。它已通知 OAIC，並設立熱線 1800 512 254。它亦說其他表格的一些附件受影響，包括 2023 年人權獎提名。"
+      "en": "Both reports quote the commission saying around 670 documents were made potentially accessible, and around 100 of those were accessed online, including by search engines. They say documents may include names, email addresses, home addresses, mobile numbers, employers, health information, schooling, religion and photographs. They also say attachments from other forms were affected, including Speaking from Experience, Human Rights Awards 2023 and the National Anti-Racism Framework. Cyber Daily reported that the OAIC was informed. This page does not name any person.",
+      "zh-hant": "兩篇報道都引述委員會說，約 670 份文件可能可被讀取，其中約 100 份曾在網上被存取，包括被搜尋引擎存取。它們說文件可能包括姓名、電郵地址、住址、手提電話號碼、僱主、健康資料、學業、宗教及照片。它們亦說其他表格的附件受影響，包括 Speaking from Experience、2023 年人權獎及 National Anti-Racism Framework。Cyber Daily 報道 OAIC 已獲告知。本頁不會點名任何人。"
     }
   ],
   "exposure": [
@@ -49,8 +49,8 @@
         "zh-hant": "上載的附件"
       },
       "detail": {
-        "en": "The commission said around 100 documents were accessed online. They may contain contact details and, in some files, health information.",
-        "zh-hant": "委員會說約 100 份文件曾在網上被存取。它們可能包含聯絡資料，部分檔案亦可能有健康資料。"
+        "en": "The reports quote the commission saying around 100 documents were accessed online. Some may contain contact details and, in some files, health information. No file is described here.",
+        "zh-hant": "報道引述委員會說，約 100 份文件曾在網上被存取。部分可能包含聯絡資料，部分檔案亦可能有健康資料。這裡不會描述任何檔案。"
       }
     },
     {
@@ -60,60 +60,60 @@
         "zh-hant": "其他可被讀到的文件"
       },
       "detail": {
-        "en": "Around 670 documents were potentially accessible. The commission said some contained no personal information, or information that was already public.",
-        "zh-hant": "約 670 份文件可能可被讀取。委員會說部分沒有個人資料，或部分資料本來已是公開的。"
+        "en": "Around 670 documents were potentially accessible. SecurityWeek reported the commission saying some contained no personal information, or information that was already public.",
+        "zh-hant": "約 670 份文件可能可被讀取。SecurityWeek 報道，委員會說部分沒有個人資料，或部分資料本來已是公開的。"
       }
     }
   ],
   "forecastIntro": {
-    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
-    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+    "en": "A message that mentions a complaint has not proved who sent it. The notes below are about impostors.",
+    "zh-hant": "提及投訴的訊息，並未證明發送者是誰。下面說的是假冒者。"
   },
   "forecast": [
     {
       "title": {
-        "en": "A refund, points or account message",
-        "zh-hant": "退款、積分或帳戶訊息"
+        "en": "A message about a complaint",
+        "zh-hant": "關於投訴的訊息"
       },
       "sign": {
-        "en": "A message names the Australian Human Rights Commission, your account or an order, and asks you to open a link or read out a code.",
-        "zh-hant": "訊息提及Australian Human Rights Commission、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+        "en": "A message names the Australian Human Rights Commission and asks you to open a link, send a document, or read out a code.",
+        "zh-hant": "訊息提及 Australian Human Rights Commission，並要你打開連結、傳送文件或讀出驗證碼。"
       },
       "detail": {
-        "en": "Do not use the link. Open the service yourself.",
-        "zh-hant": "不要使用該連結。請自己打開該服務。"
+        "en": "Do not use the link or send a document. Open the commission's website yourself.",
+        "zh-hant": "不要使用該連結，也不要傳送文件。請自己打開委員會的網站。"
       }
     }
   ],
   "steps": [
     {
       "title": {
-        "en": "Use a number you look up",
-        "zh-hant": "用你自己查到的號碼"
+        "en": "Contact the commission yourself",
+        "zh-hant": "自己聯絡委員會"
       },
       "body": {
-        "en": "If a call or text is about this incident, hang up. Open the Australian Human Rights Commission yourself through its app or a website address you type, or call the number on your bill or card.",
-        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。自己打開the Australian Human Rights Commission的應用程式，或輸入你查到的網址，或打帳單或卡上的號碼。"
+        "en": "If a call or text is about this incident, hang up. Open the Australian Human Rights Commission through a website address you type. Do not send a complaint attachment to an unexpected message.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。輸入你查到的網址，打開 Australian Human Rights Commission。不要把投訴附件傳給突然收到的訊息。"
       }
     },
     {
       "title": {
-        "en": "Watch for follow-up scams",
-        "zh-hant": "留意後續詐騙"
+        "en": "Do not share health or identity details",
+        "zh-hant": "不要交出健康或身份資料"
       },
       "body": {
-        "en": "Do not give a one-time code, password or bank details to someone who already knows your name. Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber.",
-        "zh-hant": "不要把一次性驗證碼、密碼或銀行資料交給一個已經知道你姓名的人。把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
+        "en": "Do not tell a caller about a complaint, a health condition, or a document number. Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber.",
+        "zh-hant": "不要向來電者講述投訴、健康狀況或證件號碼。把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
       }
     },
     {
       "title": {
-        "en": "Ask IDCARE if identity details were involved",
-        "zh-hant": "如果身份資料涉及在內，可以問 IDCARE"
+        "en": "Ask IDCARE if you are worried",
+        "zh-hant": "如果你擔心，可以問 IDCARE"
       },
       "body": {
-        "en": "IDCARE gives free guidance on identity misuse. If a notice told you a document number was involved, contact the agency that issued it, using a number on that agency's own website.",
-        "zh-hant": "IDCARE 就身份被濫用提供免費指導。如果通知說證件號碼涉及在內，請用該機構自己網站上的號碼聯絡它。"
+        "en": "IDCARE gives free guidance on identity misuse. Use a contact on IDCARE's own website. Cyber Daily reported that the commission informed the OAIC.",
+        "zh-hant": "IDCARE 就身份被濫用提供免費指導。請用 IDCARE 自己網站上的聯絡方法。Cyber Daily 報道委員會已通知 OAIC。"
       }
     }
   ],
@@ -121,15 +121,15 @@
     {
       "date": "2025-04-10",
       "text": {
-        "en": "The commission said it became aware of the complaint-form disclosure.",
-        "zh-hant": "委員會說它得悉投訴表格的披露。"
+        "en": "Cyber Daily reported that the commission became aware of the complaint-form disclosure.",
+        "zh-hant": "Cyber Daily 報道委員會得悉投訴表格的披露。"
       }
     },
     {
       "date": "2025-05-13",
       "text": {
-        "en": "The commission published this notice.",
-        "zh-hant": "委員會公布這則通知。"
+        "en": "Cyber Daily reported the commission's 13 May 2025 notice. SecurityWeek reported the same notice.",
+        "zh-hant": "Cyber Daily 報道委員會 2025年5月13日 的通知。SecurityWeek 報道同一則通知。"
       }
     }
   ],
@@ -137,18 +137,26 @@
     {
       "date": "2026-12-15",
       "text": {
-        "en": "Page added from the commission's own notice.",
-        "zh-hant": "本頁根據委員會自己的通知加入。"
+        "en": "Page added from Cyber Daily and SecurityWeek, which quote the commission's notice. Tagged media reported. The commission's own web page blocked the link checker, so it is not cited. No person is named.",
+        "zh-hant": "本頁根據引述委員會通知的 Cyber Daily 及 SecurityWeek 加入。標為媒體報道。委員會自己的網頁阻擋了連結檢查，所以沒有引用。沒有點名任何人。"
       }
     }
   ],
   "sources": [
     {
-      "tier": 1,
-      "publisher": "Australian Human Rights Commission",
-      "publisherZh": "澳洲人權委員會",
-      "title": "Data breach notification, 13 May 2025",
-      "url": "https://humanrights.gov.au/about-us/media-centre/data-breach-notification",
+      "tier": 2,
+      "publisher": "Cyber Daily",
+      "publisherZh": "Cyber Daily",
+      "title": "Personal information exposed by Australian Human Rights Commission data breach",
+      "url": "https://www.cyberdaily.au/security/12090-breaking-personal-information-exposed-by-australian-human-rights-commission-data-breach",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "SecurityWeek",
+      "publisherZh": "SecurityWeek",
+      "title": "Australian Human Rights Commission Discloses Data Breach",
+      "url": "https://www.securityweek.com/australian-human-rights-commission-discloses-data-breach/",
       "accessed": "2026-12-15"
     }
   ]

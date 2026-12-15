@@ -4,7 +4,7 @@
   "unknown": [],
   "slug": "clubs-nsw-outabox-2024",
   "published": "2024-05-02",
-  "tag": "officially-confirmed",
+  "tag": "media-reported",
   "risk": "high",
   "region": "AU",
   "country": "AU",
@@ -29,13 +29,13 @@
     "zh-hant": "ClubsNSW venues — 會所簽到資料，包括駕駛執照的部分內容"
   },
   "summary": {
-    "en": "In early May 2024 NSW Police investigated a website that published sign-in information from licensed clubs that used the supplier Outabox. The ABC reported police saying the breach could relate to up to a million patrons, and that licence details possibly gathered were specific portions of a licence, not the whole card. A man was arrested and was expected to be charged with blackmail.",
-    "zh-hant": "2024年5月初，新州警方調查一個網站，該網站公開了使用供應商 Outabox 的持牌會所的簽到資料。ABC 報道，警方說外洩可能涉及最多一百萬名顧客，而可能被收集的執照資料只是執照的特定部分，不是整張卡。一名男子被拘捕，預計會被控勒索。"
+    "en": "In early May 2024 NSW Police investigated a website that published sign-in information from licensed clubs that used the supplier Outabox. The ABC reported that members and patrons of at least 17 licensed clubs in New South Wales and the ACT could be affected, and that licence details possibly gathered were specific portions of a licence, not the whole card. A man was arrested and was expected to be charged with blackmail. The website made further claims about scale. Those claims are not repeated here.",
+    "zh-hant": "2024年5月初，新州警方調查一個網站，該網站公開了使用供應商 Outabox 的持牌會所的簽到資料。ABC 報道，新州及首都領地至少 17 間持牌會所的會員及顧客可能受影響，而可能被收集的執照資料只是執照的特定部分，不是整張卡。一名男子被拘捕，預計會被控勒索。該網站另有關於規模的說法。那些說法不會在這裡複述。"
   },
   "known": [
     {
-      "en": "Outabox said it was aware of a potential breach of a sign-in system used by its clients and that it had notified authorities. ClubsNSW said fewer than 20 clubs used the provider and that those clubs were working to notify patrons. The Sydney Morning Herald reported Outabox warning people not to repeat claims on a malicious website.",
-      "zh-hant": "Outabox 說它知悉客戶使用的簽到系統可能外洩，並已通知有關當局。ClubsNSW 說少於 20 間會所使用該供應商，那些會所正在通知顧客。悉尼晨鋒報報道，Outabox 警告人們不要複述一個惡意網站上的說法。"
+    "en": "Outabox said it was aware of a breach of a sign-in system used by its clients and that it had notified authorities. The ABC reported that ID Support NSW confirmed at least 17 clubs were implicated. The Sydney Morning Herald reported Outabox warning people not to repeat claims on a malicious website. This page does not name any patron.",
+    "zh-hant": "Outabox 說它知悉客戶使用的簽到系統外洩，並已通知有關當局。ABC 報道，ID Support NSW 確認至少 17 間會所涉及在內。悉尼晨鋒報報道，Outabox 警告人們不要複述一個惡意網站上的說法。本頁不會點名任何顧客。"
     }
   ],
   "exposure": [
@@ -116,8 +116,8 @@
     {
       "date": "2026-12-15",
       "text": {
-        "en": "Page added from ABC News and the Sydney Morning Herald. Attacker claims that those outlets did not confirm are not repeated as fact.",
-        "zh-hant": "本頁根據 ABC News 及悉尼晨鋒報加入。那些媒體沒有確認的攻擊者說法，不會當成事實複述。"
+        "en": "Page added from ABC News and the Sydney Morning Herald. Tagged media reported. The club count is the ABC's 'at least 17'. Unconfirmed claims about scale are not repeated.",
+        "zh-hant": "本頁根據 ABC News 及悉尼晨鋒報加入。標為媒體報道。會所數目採用 ABC 的「至少 17」。未經確認的規模說法不會複述。"
       }
     }
   ],

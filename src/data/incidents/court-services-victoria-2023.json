@@ -4,7 +4,7 @@
   "unknown": [],
   "slug": "court-services-victoria-2023",
   "published": "2024-01-02",
-  "tag": "officially-confirmed",
+  "tag": "media-reported",
   "risk": "high",
   "region": "AU",
   "country": "AU",
@@ -31,8 +31,8 @@
   },
   "known": [
     {
-      "en": "The ABC reported that recordings from the Supreme Court, the County Court, the Magistrates' Court and the Coroners Court were accessed, and potentially one Children's Court hearing. Court Services Victoria said January hearings would proceed. It had not confirmed a ransom demand.",
-      "zh-hant": "ABC 報道，最高法院、郡法院、裁判法院及死因裁判法院的錄音被存取，以及可能有一宗兒童法院聆訊。Court Services Victoria 說一月的聆訊會照常進行。它沒有確認有人提出贖金要求。"
+      "en": "The ABC reported that recordings from the Supreme Court, the County Court, the Magistrates' Court and the Coroners Court were accessed, and potentially one Children's Court hearing. This page does not describe any hearing or name any person. Court Services Victoria said January hearings would proceed. It had not confirmed a ransom demand.",
+      "zh-hant": "ABC 報道，最高法院、郡法院、裁判法院及死因裁判法院的錄音被存取，以及可能有一宗兒童法院聆訊。本頁不會描述任何聆訊，也不會點名任何人。Court Services Victoria 說一月的聆訊會照常進行。它沒有確認有人提出贖金要求。"
     }
   ],
   "exposure": [
@@ -82,12 +82,12 @@
   "steps": [
     {
       "title": {
-        "en": "Use a number you look up",
-        "zh-hant": "用你自己查到的號碼"
+        "en": "Contact the court yourself",
+        "zh-hant": "自己聯絡法院"
       },
       "body": {
-        "en": "If a call or text is about this incident, hang up. Open Court Services Victoria yourself through its app or a website address you type, or call the number on your bill or card.",
-        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。自己打開Court Services Victoria的應用程式，或輸入你查到的網址，或打帳單或卡上的號碼。"
+        "en": "If a call or text mentions a hearing, hang up. Open Court Services Victoria through a website address you type. Do not discuss what was said in court with an unexpected caller.",
+        "zh-hant": "如果來電或短訊提及聆訊，請掛線。輸入你查到的網址，打開 Court Services Victoria。不要與突然打來的人討論法庭上說過的話。"
       }
     },
     {
@@ -124,8 +124,8 @@
     {
       "date": "2026-12-15",
       "text": {
-        "en": "Page added from ABC News and RNZ reports of Court Services Victoria's statement.",
-        "zh-hant": "本頁根據 ABC News 及 RNZ 對 Court Services Victoria 聲明的報道加入。"
+        "en": "Page added from ABC News and RNZ reports of Court Services Victoria's statement. Tagged media reported. No hearing is described.",
+        "zh-hant": "本頁根據 ABC News 及 RNZ 對 Court Services Victoria 聲明的報道加入。標為媒體報道。沒有描述任何聆訊。"
       }
     }
   ],

@@ -1,10 +1,15 @@
 {
   "updated": "2026-12-15",
   "technical": [],
-  "unknown": [],
+  "unknown": [
+    {
+      "en": "ABC News reported that Hostplus was still investigating. This page does not say whether any member lost money.",
+      "zh-hant": "ABC News 報道 Hostplus 當時仍在調查。本頁沒有說是否有會員損失金錢。"
+    }
+  ],
   "slug": "hostplus-2025",
   "published": "2025-04-04",
-  "tag": "officially-confirmed",
+  "tag": "media-reported",
   "risk": "high",
   "region": "AU",
   "country": "AU",
@@ -12,40 +17,39 @@
   "organisation": "Hostplus",
   "category": "data-breach",
   "line": {
-    "en": "member portal targeted in a credential-stuffing wave",
-    "zh-hant": "會員入口在撞庫浪潮中成為目標"
+    "en": "named among funds hit, and still investigating",
+    "zh-hant": "被點名受影響，當時仍在調查"
   },
   "dataTypes": [
-    "financial-statement",
-    "email"
+    "financial-statement"
   ],
   "keep": [
     "Hostplus"
   ],
   "title": {
-    "en": "Hostplus — member portal targeted in a credential-stuffing wave",
-    "zh-hant": "Hostplus — 會員入口在撞庫浪潮中成為目標"
+    "en": "Hostplus — named among funds hit, and still investigating",
+    "zh-hant": "Hostplus — 被點名受影響，當時仍在調查"
   },
   "summary": {
-    "en": "On 4 April 2025 The Guardian and Reuters reported that Hostplus was among Australian superannuation funds that confirmed unusual access to member accounts over the previous weekend. The national cyber security coordinator told The Guardian that Hostplus was one of the funds hit.",
-    "zh-hant": "2025年4月4日，衛報及路透社報道，Hostplus 是確認在之前的週末有異常存取會員帳戶的澳洲退休金基金之一。國家網絡安全協調員告訴衛報，Hostplus 是受影響的基金之一。"
+    "en": "On 4 April 2025 ABC News reported that Hostplus was among the superannuation funds impacted in a wave of attacks, and that Hostplus was still investigating. Nine reported the same day's attacks on other large funds, using stolen passwords. Nine's article does not name Hostplus.",
+    "zh-hant": "2025年4月4日，ABC News 報道 Hostplus 是一波攻擊中受影響的退休金基金之一，而且 Hostplus 仍在調查。Nine 報道同日有其他大型基金遭攻擊，用的是盜來的密碼。Nine 的文章沒有點名 Hostplus。"
   },
   "known": [
     {
-      "en": "The Guardian reported a Hostplus spokesperson saying that, as of that Friday, the fund was still investigating and no losses from members had been discovered. This page does not repeat a headcount, because the reports used here do not agree on one.",
-      "zh-hant": "衛報報道，Hostplus 發言人說截至該星期五，基金仍在調查，未發現會員有損失。本頁不寫人數，因為這裡採用的報道沒有一個一致的數字。"
+      "en": "ABC News grouped Hostplus with Rest, Insignia and Australian Retirement Trust as funds that were impacted. It said Hostplus was still investigating. This page does not repeat a headcount.",
+      "zh-hant": "ABC News 把 Hostplus 與 Rest、Insignia 及 Australian Retirement Trust 一併列為受影響的基金。它說 Hostplus 仍在調查。本頁不寫人數。"
     }
   ],
   "exposure": [
     {
-      "level": "partial",
+      "level": "not-reported",
       "title": {
-        "en": "Member accounts",
-        "zh-hant": "會員帳戶"
+        "en": "Whether money moved",
+        "zh-hant": "金錢有沒有被轉走"
       },
       "detail": {
-        "en": "Hostplus confirmed it was affected. The Guardian's report of its spokesperson said no member losses had been found at that point.",
-        "zh-hant": "Hostplus 確認受影響。衛報對其發言人的報道說，當時未發現會員有損失。"
+        "en": "ABC News said Hostplus was still investigating. It did not publish a Hostplus result.",
+        "zh-hant": "ABC News 說 Hostplus 仍在調查。它沒有公布 Hostplus 的結果。"
       }
     }
   ],
@@ -56,28 +60,28 @@
   "forecast": [
     {
       "title": {
-        "en": "A refund, points or account message",
-        "zh-hant": "退款、積分或帳戶訊息"
+        "en": "A message about your super account",
+        "zh-hant": "關於你退休金帳戶的訊息"
       },
       "sign": {
-        "en": "A message names Hostplus, your account or an order, and asks you to open a link or read out a code.",
-        "zh-hant": "訊息提及Hostplus、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+        "en": "A message names Hostplus and asks you to open a link, read out a code, or change bank details.",
+        "zh-hant": "訊息提及 Hostplus，並要你打開連結、讀出驗證碼或更改銀行資料。"
       },
       "detail": {
-        "en": "Do not use the link. Open the service yourself.",
-        "zh-hant": "不要使用該連結。請自己打開該服務。"
+        "en": "Do not use the link. Open the fund yourself.",
+        "zh-hant": "不要使用該連結。請自己打開基金的服務。"
       }
     }
   ],
   "steps": [
     {
       "title": {
-        "en": "Use a number you look up",
-        "zh-hant": "用你自己查到的號碼"
+        "en": "Open the fund yourself",
+        "zh-hant": "自己打開基金的服務"
       },
       "body": {
-        "en": "If a call or text is about this incident, hang up. Open Hostplus yourself through its app or a website address you type, or call the number on your bill or card.",
-        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。自己打開Hostplus的應用程式，或輸入你查到的網址，或打帳單或卡上的號碼。"
+        "en": "If a call or text is about this incident, hang up. Sign in to Hostplus through its app or a website address you type, and check that your contact and bank details are unchanged.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。透過應用程式或你輸入的網址登入 Hostplus，核對聯絡及銀行資料沒有被改。"
       }
     },
     {
@@ -105,8 +109,8 @@
     {
       "date": "2025-04-04",
       "text": {
-        "en": "The Guardian and Reuters reported Hostplus's confirmation.",
-        "zh-hant": "衛報及路透社報道 Hostplus 的確認。"
+        "en": "ABC News named Hostplus among the funds impacted and said it was still investigating.",
+        "zh-hant": "ABC News 把 Hostplus 列為受影響的基金，並說它仍在調查。"
       }
     }
   ],
@@ -114,26 +118,26 @@
     {
       "date": "2026-12-15",
       "text": {
-        "en": "Page added from The Guardian and Reuters. AustralianSuper is covered on its own page.",
-        "zh-hant": "本頁根據衛報及路透社加入。AustralianSuper 有自己的頁面。"
+        "en": "Page added from ABC News, with Nine as a report of the same day's attacks on other funds. Tagged media reported. AustralianSuper is covered on its own page.",
+        "zh-hant": "本頁根據 ABC News 加入，Nine 報道同日其他基金的攻擊。標為媒體報道。AustralianSuper 有自己的頁面。"
       }
     }
   ],
   "sources": [
     {
       "tier": 2,
-      "publisher": "The Guardian",
-      "publisherZh": "衛報",
-      "title": "Hackers target Australian super funds, with money taken from some accounts",
-      "url": "https://www.theguardian.com/australia-news/2025/apr/04/australian-super-funds-compromised-cybersecurity-data-breach-hack",
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司",
+      "title": "Australian superannuation funds hit by cyber attacks, with members' money stolen",
+      "url": "https://www.abc.net.au/news/2025-04-04/superannuation-cyber-attack-rest-afsa/105137820",
       "accessed": "2026-12-15"
     },
     {
       "tier": 2,
-      "publisher": "Reuters",
-      "publisherZh": "路透社",
-      "title": "Hackers strike Australia's largest pension funds in coordinated attacks",
-      "url": "https://www.reuters.com/technology/cybersecurity/multiple-australian-pension-funds-hit-by-coordinated-hacking-media-reports-say-2025-04-04/",
+      "publisher": "Nine",
+      "publisherZh": "Nine",
+      "title": "At least $500,000 stolen from Australian super fund cyberattack",
+      "url": "https://www.nine.com.au/australia-news/super-funds-hit-in-apparent-cyber-attack-20250404-p5zcm6.html",
       "accessed": "2026-12-15"
     }
   ]

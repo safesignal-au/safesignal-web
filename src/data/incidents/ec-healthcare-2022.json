@@ -35,8 +35,8 @@
   },
   "known": [
     {
-      "en": "The finding came from two complaints. In one, a child's clinic details were later available to another brand. In the other, staff of a different brand could see a caller's full name and a past visit date. The Privacy Commissioner found the sharing was not the original purpose of collection and served an enforcement notice. This page does not say the records were posted on the internet.",
-      "zh-hant": "裁斷來自兩宗投訴。其中一宗，一名兒童的診所資料其後可被另一品牌取得。另一宗，不同品牌的職員能看到來電者的全名及一次過往求診日期。私隱專員裁斷這種共用並非收集資料的原來目的，並送達執行通知。本頁沒有說這些紀錄被放上互聯網。"
+      "en": "The finding came from two complaints. Staff of another brand could see client details collected by a different clinic. In one complaint, staff could see a name and a past visit date. The Privacy Commissioner found the sharing was not the original purpose of collection and served an enforcement notice. This page does not name any patient, and it does not say the records were posted on the internet.",
+      "zh-hant": "裁斷來自兩宗投訴。另一品牌的職員可以看到不同診所收集的客戶資料。其中一宗投訴包括姓名及一次過往求診日期。私隱專員裁斷這種共用並非收集資料的原來目的，並送達執行通知。本頁不會點名任何病人，也沒有說這些紀錄被放上互聯網。"
     }
   ],
   "exposure": [
@@ -90,8 +90,8 @@
         "zh-hant": "知道你資料的訊息，不等於證明了身份"
       },
       "body": {
-        "en": "A caller who knows your name, membership or order has not proved they are EC Healthcare. Hang up and check through a channel you look up yourself.",
-        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是醫思健康。請掛線，再用你自己查到的途徑核實。"
+        "en": "A caller who knows your name or a visit date has not proved they are EC Healthcare. Hang up. Do not describe a treatment or name a patient to the caller.",
+        "zh-hant": "知道你姓名或求診日期的來電者，並未證明自己是醫思健康。請掛線。不要向來電者描述治療，也不要說出病人姓名。"
       }
     },
     {
@@ -100,8 +100,8 @@
         "zh-hant": "自己聯絡有關機構"
       },
       "body": {
-        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
-        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+        "en": "If you are a patient, call the clinic you visited on a number you look up. You can also ask the PCPD through its own website. Do not use a link or number from an unexpected message.",
+        "zh-hant": "如果你是病人，用你自己查到的號碼致電你去過的診所。你也可以經 PCPD 自己的網站查詢。不要使用突然收到的訊息裡的連結或號碼。"
       }
     },
     {

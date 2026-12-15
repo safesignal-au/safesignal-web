@@ -77,8 +77,8 @@
         "zh-hant": "知道你資料的訊息，不等於證明了身份"
       },
       "body": {
-        "en": "A caller who knows your name, membership or order has not proved they are Town Health. Hang up and check through a channel you look up yourself.",
-        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是Town Health。請掛線，再用你自己查到的途徑核實。"
+        "en": "A caller who knows your name has not proved they are Town Health. Hang up. Do not describe a symptom, a test or a diagnosis.",
+        "zh-hant": "知道你姓名的來電者，並未證明自己是 Town Health。請掛線。不要描述症狀、化驗或診斷。"
       }
     },
     {
@@ -87,8 +87,8 @@
         "zh-hant": "自己聯絡有關機構"
       },
       "body": {
-        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
-        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+        "en": "If you were a patient and are worried, call the clinic on a number you look up. You can also ask the PCPD through its own website. Do not use a number from an unexpected message.",
+        "zh-hant": "如果你曾是病人並感到擔心，用你自己查到的號碼致電診所。你也可以經 PCPD 自己的網站查詢。不要用突然收到的訊息裡的號碼。"
       }
     },
     {

@@ -4,7 +4,7 @@
   "unknown": [],
   "slug": "insignia-financial-2025",
   "published": "2025-04-04",
-  "tag": "officially-confirmed",
+  "tag": "media-reported",
   "risk": "high",
   "region": "AU",
   "country": "AU",
@@ -12,8 +12,8 @@
   "organisation": "Insignia Financial",
   "category": "data-breach",
   "line": {
-    "en": "about 100 Expand accounts targeted, no money taken",
-    "zh-hant": "約 100 個 Expand 帳戶成為目標，沒有金錢被取走"
+    "en": "credential-stuffing attempts on the Expand platform",
+    "zh-hant": "Expand 平台出現撞庫登入嘗試"
   },
   "dataTypes": [
     "financial-statement"
@@ -23,40 +23,40 @@
     "Expand"
   ],
   "title": {
-    "en": "Insignia Financial — about 100 Expand accounts targeted, no money taken",
-    "zh-hant": "Insignia Financial — 約 100 個 Expand 帳戶成為目標，沒有金錢被取走"
+    "en": "Insignia Financial — credential-stuffing attempts on the Expand platform",
+    "zh-hant": "Insignia Financial — Expand 平台出現撞庫登入嘗試"
   },
   "summary": {
-    "en": "On 4 April 2025 The Guardian reported that Insignia Financial, which oversees brands including MLC and IOOF, said about 100 accounts on its Expand platform had been targeted and that no financial impact on customers had been detected. Reuters reported that Insignia was among the funds that confirmed they were affected that day.",
-    "zh-hant": "2025年4月4日，衛報報道，管理包括 MLC 及 IOOF 等品牌的 Insignia Financial 說，其 Expand 平台約 100 個帳戶成為目標，未發現對客戶有財務影響。路透社報道，Insignia 是當天確認受影響的基金之一。"
+    "en": "On 4 April 2025 Nine reported that Insignia Financial said a malicious third party had made an unusual number of login attempts on its Expand platform, a kind of attack it called credential stuffing. ABC News reported that Insignia was among the funds impacted, and that it understood Insignia members had not lost retirement savings.",
+    "zh-hant": "2025年4月4日，Nine 報道 Insignia Financial 說，有惡意第三方對其 Expand 平台作出異常數量的登入嘗試，它稱這類攻擊為撞庫。ABC News 報道 Insignia 是受影響的基金之一，並理解 Insignia 會員沒有損失退休金。"
   },
   "known": [
     {
-      "en": "The reports describe reused passwords from elsewhere, not a break-in of the fund's own systems. This page does not say every Insignia member was affected.",
-      "zh-hant": "報道描述的是使用從別處盜來的密碼，不是攻破基金自己的系統。本頁沒有說每一名 Insignia 會員都受影響。"
+      "en": "Nine described credential stuffing as using stolen passwords and email addresses to try to log in. Neither report states how many Expand accounts were reached. This page does not say every Insignia member was affected.",
+      "zh-hant": "Nine 把撞庫描述為用盜來的密碼及電郵地址嘗試登入。兩篇報道都沒有說有多少個 Expand 帳戶被登入。本頁沒有說每一名 Insignia 會員都受影響。"
     }
   ],
   "exposure": [
     {
       "level": "partial",
       "title": {
-        "en": "Expand accounts",
-        "zh-hant": "Expand 帳戶"
+        "en": "Expand login attempts",
+        "zh-hant": "Expand 登入嘗試"
       },
       "detail": {
-        "en": "The Guardian reported Insignia saying about 100 Expand accounts were targeted.",
-        "zh-hant": "衛報報道 Insignia 說約 100 個 Expand 帳戶成為目標。"
+        "en": "Nine reported Insignia saying the attempts targeted the Expand platform.",
+        "zh-hant": "Nine 報道 Insignia 說這些嘗試針對 Expand 平台。"
       }
     },
     {
-      "level": "not-accessed",
+      "level": "not-reported",
       "title": {
-        "en": "Money moved",
-        "zh-hant": "金錢被轉走"
+        "en": "A count of accounts",
+        "zh-hant": "帳戶人數"
       },
       "detail": {
-        "en": "The Guardian reported that no financial impact on customers had been detected.",
-        "zh-hant": "衛報報道未發現對客戶有財務影響。"
+        "en": "The reports used here do not give a number of Insignia accounts.",
+        "zh-hant": "這裡採用的報道沒有給出 Insignia 帳戶的數字。"
       }
     }
   ],
@@ -67,12 +67,12 @@
   "forecast": [
     {
       "title": {
-        "en": "A refund, points or account message",
-        "zh-hant": "退款、積分或帳戶訊息"
+        "en": "A message about your super account",
+        "zh-hant": "關於你退休金帳戶的訊息"
       },
       "sign": {
-        "en": "A message names Insignia, your account or an order, and asks you to open a link or read out a code.",
-        "zh-hant": "訊息提及Insignia、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+        "en": "A message names Insignia Financial or Expand and asks you to open a link, read out a code, or change bank details.",
+        "zh-hant": "訊息提及 Insignia Financial 或 Expand，並要你打開連結、讀出驗證碼或更改銀行資料。"
       },
       "detail": {
         "en": "Do not use the link. Open the service yourself.",
@@ -83,12 +83,12 @@
   "steps": [
     {
       "title": {
-        "en": "Use a number you look up",
-        "zh-hant": "用你自己查到的號碼"
+        "en": "Open the service yourself",
+        "zh-hant": "自己打開服務"
       },
       "body": {
-        "en": "If a call or text is about this incident, hang up. Open Insignia yourself through its app or a website address you type, or call the number on your bill or card.",
-        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。自己打開Insignia的應用程式，或輸入你查到的網址，或打帳單或卡上的號碼。"
+        "en": "If a call or text is about this incident, hang up. Sign in to Insignia Financial through its app or a website address you type, and check that your contact and bank details are unchanged.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。透過應用程式或你輸入的網址登入 Insignia Financial，核對聯絡及銀行資料沒有被改。"
       }
     },
     {
@@ -116,8 +116,8 @@
     {
       "date": "2025-04-04",
       "text": {
-        "en": "The Guardian and Reuters reported Insignia's confirmation.",
-        "zh-hant": "衛報及路透社報道 Insignia 的確認。"
+        "en": "Nine and ABC News reported Insignia's confirmation that it was targeted.",
+        "zh-hant": "Nine 及 ABC News 報道 Insignia 確認成為目標。"
       }
     }
   ],
@@ -125,26 +125,26 @@
     {
       "date": "2026-12-15",
       "text": {
-        "en": "Page added from The Guardian and Reuters.",
-        "zh-hant": "本頁根據衛報及路透社加入。"
+        "en": "Page added from Nine and ABC News. Tagged media reported. No account count is stated, because these reports do not give one.",
+        "zh-hant": "本頁根據 Nine 及 ABC News 加入。標為媒體報道。沒有寫帳戶人數，因為這些報道沒有提供。"
       }
     }
   ],
   "sources": [
     {
       "tier": 2,
-      "publisher": "The Guardian",
-      "publisherZh": "衛報",
-      "title": "Hackers target Australian super funds, with money taken from some accounts",
-      "url": "https://www.theguardian.com/australia-news/2025/apr/04/australian-super-funds-compromised-cybersecurity-data-breach-hack",
+      "publisher": "Nine",
+      "publisherZh": "Nine",
+      "title": "At least $500,000 stolen from Australian super fund cyberattack",
+      "url": "https://www.nine.com.au/australia-news/super-funds-hit-in-apparent-cyber-attack-20250404-p5zcm6.html",
       "accessed": "2026-12-15"
     },
     {
       "tier": 2,
-      "publisher": "Reuters",
-      "publisherZh": "路透社",
-      "title": "Hackers strike Australia's largest pension funds in coordinated attacks",
-      "url": "https://www.reuters.com/technology/cybersecurity/multiple-australian-pension-funds-hit-by-coordinated-hacking-media-reports-say-2025-04-04/",
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司",
+      "title": "Australian superannuation funds hit by cyber attacks, with members' money stolen",
+      "url": "https://www.abc.net.au/news/2025-04-04/superannuation-cyber-attack-rest-afsa/105137820",
       "accessed": "2026-12-15"
     }
   ]

@@ -4,7 +4,7 @@
   "unknown": [],
   "slug": "mydeal-2022",
   "published": "2022-10-14",
-  "tag": "officially-confirmed",
+  "tag": "media-reported",
   "risk": "high",
   "region": "AU",
   "country": "AU",
@@ -128,7 +128,7 @@
     {
       "date": "2026-12-15",
       "text": {
-        "en": "Page added from Nine and Inside Retail reports of the company's announcement.",
+        "en": "Page added from Nine and Inside Retail reports of the company's announcement. Tagged media reported, because the sources are news reports.",
         "zh-hant": "本頁根據 Nine 及 Inside Retail 對公司公布的報道加入。"
       }
     }

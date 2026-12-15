@@ -91,8 +91,8 @@
         "zh-hant": "知道你資料的訊息，不等於證明了身份"
       },
       "body": {
-        "en": "A caller who knows your name, membership or order has not proved they are the Electrical and Mechanical Services Department. Hang up and check through a channel you look up yourself.",
-        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是機電工程署。請掛線，再用你自己查到的途徑核實。"
+        "en": "A caller who mentions a COVID test has not proved they are the Electrical and Mechanical Services Department. Hang up. Do not read out an identity-card number or a test result.",
+        "zh-hant": "提及新冠檢測的來電者，並未證明自己是機電工程署。請掛線。不要讀出身份證號碼或檢測結果。"
       }
     },
     {
@@ -101,8 +101,8 @@
         "zh-hant": "自己聯絡有關機構"
       },
       "body": {
-        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
-        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+        "en": "If you were part of a 2022 restriction-testing operation and are worried, contact the department through a website address you type. You can also ask the PCPD through its own website.",
+        "zh-hant": "如果你曾參與 2022 年的限制檢測行動並感到擔心，請輸入你查到的網址聯絡署方。你也可以經 PCPD 自己的網站查詢。"
       }
     },
     {

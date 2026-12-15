@@ -35,8 +35,8 @@
   },
   "known": [
     {
-      "en": "The Privacy Commissioner found a contravention of the security principle. This page does not repeat anyone's health condition, and the statement does not say diagnoses were in the form.",
-      "zh-hant": "私隱專員裁斷違反保安原則。本頁不會複述任何人的健康狀況，公告也沒有說表格內有診斷。"
+      "en": "The Privacy Commissioner found a contravention of the security principle. The statement does not name the institution and does not say diagnoses were in the form. This page does not name any registrant or describe a health condition.",
+      "zh-hant": "私隱專員裁斷違反保安原則。公告沒有點名該機構，也沒有說表格內有診斷。本頁不會點名任何登記者，也不會描述健康狀況。"
     }
   ],
   "exposure": [
@@ -79,8 +79,8 @@
         "zh-hant": "知道你資料的訊息，不等於證明了身份"
       },
       "body": {
-        "en": "A caller who knows your name, membership or order has not proved they are the clinic. Hang up and check through a channel you look up yourself.",
-        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是該診所。請掛線，再用你自己查到的途徑核實。"
+        "en": "A caller who knows your name or date of birth has not proved they are a clinic. Hang up. Do not confirm those details, and do not try to guess which institution this was.",
+        "zh-hant": "知道你姓名或出生日期的來電者，並未證明自己是診所。請掛線。不要確認這些資料，也不要猜測是哪一間機構。"
       }
     },
     {

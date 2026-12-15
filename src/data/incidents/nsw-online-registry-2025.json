@@ -9,7 +9,7 @@
   ],
   "slug": "nsw-online-registry-2025",
   "published": "2025-03-26",
-  "tag": "officially-confirmed",
+  "tag": "media-reported",
   "risk": "high",
   "region": "AU",
   "country": "AU",
@@ -31,8 +31,8 @@
     "zh-hant": "NSW Department of Communities and Justice — 網上登記處約 9,000 份法庭檔案被下載"
   },
   "summary": {
-    "en": "On 26 March 2025 the ABC reported that NSW Police said approximately 9,000 sensitive court files, including apprehended violence orders and affidavits, had been downloaded from the NSW Online Registry, which the Department of Communities and Justice oversees.",
-    "zh-hant": "2025年3月26日，ABC 報道新州警方說，約 9,000 份敏感法庭檔案被從新州網上登記處下載，包括人身保護令及誓章。該登記處由 Department of Communities and Justice 管理。"
+    "en": "On 26 March 2025 the ABC reported that NSW Police said approximately 9,000 court files, including apprehended violence orders and affidavits, had been downloaded from the NSW Online Registry, which the Department of Communities and Justice oversees. This page does not name any person or describe any file.",
+    "zh-hant": "2025年3月26日，ABC 報道新州警方說，約 9,000 份法庭檔案被從新州網上登記處下載，包括人身保護令及誓章。該登記處由 Department of Communities and Justice 管理。本頁不會點名任何人，也不會描述任何檔案。"
   },
   "known": [
     {
@@ -136,8 +136,8 @@
     {
       "date": "2026-12-15",
       "text": {
-        "en": "Page added from ABC News and the Sydney Morning Herald.",
-        "zh-hant": "本頁根據 ABC News 及悉尼晨鋒報加入。"
+        "en": "Page added from ABC News and the Sydney Morning Herald. Tagged media reported. No person or file is described.",
+        "zh-hant": "本頁根據 ABC News 及悉尼晨鋒報加入。標為媒體報道。沒有描述任何人或檔案。"
       }
     }
   ],

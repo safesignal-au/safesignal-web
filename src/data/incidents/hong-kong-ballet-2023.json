@@ -69,8 +69,8 @@
         "zh-hant": "健康資料"
       },
       "detail": {
-        "en": "The PCPD said health information was among the types Hong Kong Ballet listed. No person's medical details are repeated here.",
-        "zh-hant": "PCPD 說，健康資料是香港芭蕾舞團列出的種類之一。這裡不會複述任何人的醫療細節。"
+        "en": "The PCPD said health information was among the types Hong Kong Ballet listed. No person's medical details are repeated here, and no person is named.",
+        "zh-hant": "PCPD 說，健康資料是香港芭蕾舞團列出的種類之一。這裡不會複述任何人的醫療細節，也不會點名任何人。"
       }
     }
   ],
@@ -101,8 +101,8 @@
         "zh-hant": "知道你資料的訊息，不等於證明了身份"
       },
       "body": {
-        "en": "A caller who knows your name, membership or order has not proved they are Hong Kong Ballet. Hang up and check through a channel you look up yourself.",
-        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是香港芭蕾舞團。請掛線，再用你自己查到的途徑核實。"
+        "en": "A caller who knows your name has not proved they are Hong Kong Ballet. Hang up. Do not pay a message that mentions the company, and do not describe anyone's health information.",
+        "zh-hant": "知道你姓名的來電者，並未證明自己是香港芭蕾舞團。請掛線。不要付款給提及該團的訊息，也不要描述任何人的健康資料。"
       }
     },
     {
