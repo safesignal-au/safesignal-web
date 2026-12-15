@@ -1,0 +1,132 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "cheong-sun-property-2022",
+  "published": "2022-06-13",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Cheong Sun Property Agent and Management",
+  "category": "data-breach",
+  "line": {
+    "en": "owners' names and addresses posted on a notice board",
+    "zh-hant": "業主姓名及地址被貼在告示板"
+  },
+  "dataTypes": [
+    "name-address",
+    "financial-statement"
+  ],
+  "keep": [
+    "PCPD"
+  ],
+  "title": {
+    "en": "Cheong Sun Property Agent and Management — owners' names and addresses posted on a notice board",
+    "zh-hant": "Cheong Sun Property Agent and Management — 業主姓名及地址被貼在告示板"
+  },
+  "summary": {
+    "en": "On 13 June 2022 the PCPD said Cheong Sun, which managed Scenic Garden in Cheung Chau, posted an overdue-payment notice that included the full English names, full addresses and amounts owed by 48 owners on a notice board in a public area.",
+    "zh-hant": "2022年6月13日，PCPD 說管理長洲 Scenic Garden 的 Cheong Sun，在公眾地方的告示板張貼欠款通知，當中包括 48 名業主的完整英文姓名、完整地址及欠款金額。"
+  },
+  "known": [
+    {
+      "en": "The Privacy Commissioner found the company could have put separate notices in the owners' mailboxes, and that posting the personal data in public contravened the use principle. An enforcement notice was served.",
+      "zh-hant": "私隱專員裁斷，公司可以把分開的通知放進業主信箱，在公眾地方張貼個人資料違反使用原則。專員已送達執行通知。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, addresses and amounts owed",
+        "zh-hant": "姓名、地址及欠款"
+      },
+      "detail": {
+        "en": "The PCPD said those details of 48 owners were on the public notice.",
+        "zh-hant": "PCPD 說 48 名業主的這些資料在公開告示上。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names the management office, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及管理處、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, membership or order has not proved they are the management company. Hang up and check through a channel you look up yourself.",
+        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是管理公司。請掛線，再用你自己查到的途徑核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2022-06-13",
+      "text": {
+        "en": "The PCPD published the findings.",
+        "zh-hant": "PCPD 公布調查結果。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "Improper handling of residents' data by property managers, including Cheong Sun",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20220613.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

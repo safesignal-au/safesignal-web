@@ -1,0 +1,159 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [
+    {
+      "en": "The PCPD recorded Fotomax's statement that there was not enough evidence of a leak. This page does not say the records were published.",
+      "zh-hant": "PCPD 記錄了快圖美所說沒有足夠證據顯示外洩。本頁沒有說這些紀錄已被公開。"
+    }
+  ],
+  "slug": "fotomax-2021",
+  "published": "2021-10-26",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Fotomax",
+  "organisationZh": "快圖美",
+  "category": "ransomware",
+  "line": {
+    "en": "online-store member and visitor records encrypted",
+    "zh-hant": "網店會員及訪客紀錄被加密"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob"
+  ],
+  "keep": [
+    "PCPD",
+    "Fotomax"
+  ],
+  "title": {
+    "en": "Fotomax — online-store member and visitor records encrypted",
+    "zh-hant": "快圖美 — 網店會員及訪客紀錄被加密"
+  },
+  "summary": {
+    "en": "On 26 October 2021, ransomware encrypted the database of the Fotomax online store. Fotomax notified the PCPD on 1 November 2021. On 14 November 2022 the PCPD said the database held data of 544,862 members and 73,957 visitors who ordered or used the store between 16 November 2020 and 26 October 2021.",
+    "zh-hant": "2021年10月26日，勒索軟件加密了快圖美（Fotomax）網店的資料庫。快圖美在 2021年11月1日 通知 PCPD。2022年11月14日，PCPD 說該資料庫載有 544,862 名會員，以及在 2020年11月16日 至 2021年10月26日 期間下單或使用網店的 73,957 名訪客的資料。"
+  },
+  "known": [
+    {
+      "en": "The PCPD said member data in the database included name, gender, month and day of birth, phone number, email address, contact address and delivery address. Visitor data included name, phone number, email address and, for some people, a delivery address. Fotomax told the PCPD there was not enough evidence to show the data had leaked. The Commissioner still found unauthorised access to the database and served an enforcement notice. Payment was handled by a separate online payment system.",
+      "zh-hant": "PCPD 說，資料庫內的會員資料包括姓名、性別、出生月份及日子、電話號碼、電郵地址、聯絡地址及送貨地址。訪客資料包括姓名、電話號碼、電郵地址，以及部分人的送貨地址。快圖美告知 PCPD，沒有足夠證據顯示資料已外洩。專員仍然裁斷資料庫遭未經授權存取，並送達執行通知。付款由另一個網上付款系統處理。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names and contact details in the database",
+        "zh-hant": "資料庫內的姓名及聯絡資料"
+      },
+      "detail": {
+        "en": "The PCPD listed the fields above for the members and visitors whose records were in the encrypted database.",
+        "zh-hant": "PCPD 為被加密資料庫內的會員及訪客列出上述欄位。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Card payments",
+        "zh-hant": "卡付款"
+      },
+      "detail": {
+        "en": "The PCPD said payment was handled by a third-party online payment system, not stored as part of this database description.",
+        "zh-hant": "PCPD 說付款由第三方網上付款系統處理，不屬於這份資料庫描述的一部分。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names Fotomax, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及快圖美、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, membership or order has not proved they are Fotomax. Hang up and check through a channel you look up yourself.",
+        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是快圖美。請掛線，再用你自己查到的途徑核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2021-10-26",
+      "text": {
+        "en": "The PCPD said the database was encrypted.",
+        "zh-hant": "PCPD 說資料庫在這一天被加密。"
+      }
+    },
+    {
+      "date": "2022-11-14",
+      "text": {
+        "en": "The PCPD published the investigation report.",
+        "zh-hant": "PCPD 公布調查報告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement and investigation report. Fotomax's statement that a leak was not proved is kept.",
+        "zh-hant": "本頁根據 PCPD 新聞稿及調查報告加入。快圖美所說未能證明外洩的說法予以保留。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "Ransomware attack on the database of Fotomax",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20221114.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

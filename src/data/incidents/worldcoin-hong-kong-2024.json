@@ -1,0 +1,140 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "worldcoin-hong-kong-2024",
+  "published": "2024-05-22",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Worldcoin",
+  "category": "data-breach",
+  "line": {
+    "en": "face and iris images collected in Hong Kong",
+    "zh-hant": "在香港收集面孔及虹膜影像"
+  },
+  "dataTypes": [
+    "id-document"
+  ],
+  "keep": [
+    "PCPD",
+    "Worldcoin",
+    "World ID"
+  ],
+  "title": {
+    "en": "Worldcoin — face and iris images collected in Hong Kong",
+    "zh-hant": "Worldcoin — 在香港收集面孔及虹膜影像"
+  },
+  "summary": {
+    "en": "On 22 May 2024 the PCPD said Worldcoin had scanned the faces and irises of 8,302 people in Hong Kong to create a World ID and give Worldcoin tokens. The Privacy Commissioner found the face and iris images were excessive and ordered Worldcoin to stop scanning in Hong Kong.",
+    "zh-hant": "2024年5月22日，PCPD 說 Worldcoin 在香港掃描了 8,302 人的面孔及虹膜，以建立 World ID 並發放 Worldcoin 代幣。私隱專員裁斷面孔及虹膜影像屬超乎適度，並命令 Worldcoin 停止在香港掃描。"
+  },
+  "known": [
+    {
+      "en": "The PCPD said the privacy notice and biometric consent form were not available in Chinese at the time, operators did not explain the risks, and no age check was described. Worldcoin said it could keep the data for up to 10 years to train verification models. The Commissioner found that period was too long. This was a collection practice, not a report that the images were stolen by a hacker.",
+      "zh-hant": "PCPD 說，當時私隱通知及生物辨識同意表格沒有中文版本，操作員沒有解釋風險，公告亦沒有描述年齡核對。Worldcoin 說可把資料保留最多 10 年，用以訓練核對模型。專員裁斷該期限過長。這是收集方式的問題，不是一份指影像被黑客盜走的報告。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Face and iris images",
+        "zh-hant": "面孔及虹膜影像"
+      },
+      "detail": {
+        "en": "The PCPD said 8,302 people in Hong Kong had their faces and irises scanned.",
+        "zh-hant": "PCPD 說，香港有 8,302 人的面孔及虹膜被掃描。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message about Worldcoin tokens or a World ID is a reason to slow down.",
+    "zh-hant": "關於 Worldcoin 代幣或 World ID 的訊息，是要你慢下來的理由。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message about verifying your iris",
+        "zh-hant": "關於核實虹膜的訊息"
+      },
+      "sign": {
+        "en": "Someone offers tokens and asks you to scan your eye or open a link.",
+        "zh-hant": "有人提供代幣，並要你掃描眼睛或打開連結。"
+      },
+      "detail": {
+        "en": "Do not scan anything because of a message. The PCPD directed Worldcoin to stop iris and face scanning in Hong Kong.",
+        "zh-hant": "不要因為一則訊息而去掃描任何東西。PCPD 已指示 Worldcoin 停止在香港進行虹膜及面孔掃描。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Do not attend a scan because of a message",
+        "zh-hant": "不要因為訊息而去接受掃描"
+      },
+      "body": {
+        "en": "The PCPD directed Worldcoin to stop collecting iris and face images in Hong Kong. If you see a scanning device, you can report it to the PCPD.",
+        "zh-hant": "PCPD 已指示 Worldcoin 停止在香港收集虹膜及面孔影像。如果你見到掃描裝置，可以向 PCPD 舉報。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask how to deal with a World ID you already made",
+        "zh-hant": "如果你已建立 World ID，查問如何處理"
+      },
+      "body": {
+        "en": "If you already had your iris scanned, contact the PCPD on a number from its own website, and ask the organisation through an address you look up.",
+        "zh-hant": "如果你已經掃描過虹膜，請用 PCPD 自己網站上的號碼聯絡它，並用你自己查到的地址向有關機構查問。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ignore token offers that need a code",
+        "zh-hant": "不要理需要驗證碼的代幣優惠"
+      },
+      "body": {
+        "en": "Do not give a one-time code or a wallet recovery phrase. If money moved, call your bank and the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要提供一次性驗證碼或錢包復原短語。如果金錢已轉出，致電你的銀行及警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2024-01-31",
+      "text": {
+        "en": "The PCPD entered six premises with court warrants.",
+        "zh-hant": "PCPD 持法庭手令進入六個處所。"
+      }
+    },
+    {
+      "date": "2024-05-22",
+      "text": {
+        "en": "The PCPD published its findings and an enforcement notice.",
+        "zh-hant": "PCPD 公布調查結果及執行通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement. This is about collection of biometric images, not a hacker theft.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。這是關於收集生物辨識影像，不是黑客盜取。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "The operation of the Worldcoin project in Hong Kong",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20240522.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "town-health-2021",
+  "published": "2021-06-02",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Town Health",
+  "category": "data-breach",
+  "line": {
+    "en": "patient medical records thrown away",
+    "zh-hant": "病人醫療紀錄被丟棄"
+  },
+  "dataTypes": [
+    "health",
+    "name-address"
+  ],
+  "keep": [
+    "PCPD",
+    "Town Health"
+  ],
+  "title": {
+    "en": "Town Health — patient medical records thrown away",
+    "zh-hant": "Town Health — 病人醫療紀錄被丟棄"
+  },
+  "summary": {
+    "en": "Town Health notified the PCPD on 2 June 2021 that a clinic in Fortress Hill had thrown away a carton of patients' medical records in mid-March 2021. On 13 June 2022 the PCPD said 294 patients were affected.",
+    "zh-hant": "Town Health 在 2021年6月2日 通知 PCPD，炮台山一間診所在 2021年3月中丟棄了一箱病人醫療紀錄。2022年6月13日，PCPD 說有 294 名病人受影響。"
+  },
+  "known": [
+    {
+      "en": "The Privacy Commissioner found Town Health had not protected the records from accidental loss and served an enforcement notice. The PCPD also said the notification came nearly three months after the disposal. This page does not repeat any patient's medical details.",
+      "zh-hant": "私隱專員裁斷 Town Health 沒有保護這些紀錄免被意外遺失，並送達執行通知。PCPD 亦說，通知是在丟棄近三個月後才作出。本頁不會複述任何病人的醫療細節。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Medical records",
+        "zh-hant": "醫療紀錄"
+      },
+      "detail": {
+        "en": "The PCPD said a carton of medical records for 294 patients was disposed of. The public statement does not list each field.",
+        "zh-hant": "PCPD 說，294 名病人的一箱醫療紀錄被丟棄。公開公告沒有逐項列出欄位。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A caller who mentions a clinic visit has not proved who they are.",
+    "zh-hant": "提及你曾到診所的來電者，並未證明自己是誰。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call about a medical record",
+        "zh-hant": "關於醫療紀錄的來電"
+      },
+      "sign": {
+        "en": "Someone talks about a clinic, a test or a refund and asks for a code.",
+        "zh-hant": "有人談及診所、化驗或退款，並索取驗證碼。"
+      },
+      "detail": {
+        "en": "Hang up. Call the clinic on a number you look up.",
+        "zh-hant": "掛線。用你自己查到的號碼致電診所。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name has not proved they are Town Health. Hang up. Do not describe a symptom, a test or a diagnosis.",
+        "zh-hant": "知道你姓名的來電者，並未證明自己是 Town Health。請掛線。不要描述症狀、化驗或診斷。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "If you were a patient and are worried, call the clinic on a number you look up. You can also ask the PCPD through its own website. Do not use a number from an unexpected message.",
+        "zh-hant": "如果你曾是病人並感到擔心，用你自己查到的號碼致電診所。你也可以經 PCPD 自己的網站查詢。不要用突然收到的訊息裡的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2021-06-02",
+      "text": {
+        "en": "Town Health notified the PCPD. The PCPD said the records had been thrown away in mid-March 2021.",
+        "zh-hant": "Town Health 通知 PCPD。PCPD 說紀錄在 2021年3月中被丟棄。"
+      }
+    },
+    {
+      "date": "2022-06-13",
+      "text": {
+        "en": "The PCPD published the investigation report.",
+        "zh-hant": "PCPD 公布調查報告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement. The mid-March date is as the PCPD described it.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。三月中的日期按 PCPD 的描述。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "Accidental disposal of medical records by Town Health",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20220613.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

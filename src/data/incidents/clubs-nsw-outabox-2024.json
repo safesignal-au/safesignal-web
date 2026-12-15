@@ -1,0 +1,142 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "clubs-nsw-outabox-2024",
+  "published": "2024-05-02",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "ClubsNSW venues",
+  "category": "data-breach",
+  "line": {
+    "en": "club sign-in details, including parts of driver licences",
+    "zh-hant": "會所簽到資料，包括駕駛執照的部分內容"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "id-document"
+  ],
+  "keep": [
+    "ClubsNSW",
+    "Outabox"
+  ],
+  "title": {
+    "en": "ClubsNSW venues — club sign-in details, including parts of driver licences",
+    "zh-hant": "ClubsNSW venues — 會所簽到資料，包括駕駛執照的部分內容"
+  },
+  "summary": {
+    "en": "In early May 2024 NSW Police investigated a website that published sign-in information from licensed clubs that used the supplier Outabox. The ABC reported that members and patrons of at least 17 licensed clubs in New South Wales and the ACT could be affected, and that licence details possibly gathered were specific portions of a licence, not the whole card. A man was arrested and was expected to be charged with blackmail. The website made further claims about scale. Those claims are not repeated here.",
+    "zh-hant": "2024年5月初，新州警方調查一個網站，該網站公開了使用供應商 Outabox 的持牌會所的簽到資料。ABC 報道，新州及首都領地至少 17 間持牌會所的會員及顧客可能受影響，而可能被收集的執照資料只是執照的特定部分，不是整張卡。一名男子被拘捕，預計會被控勒索。該網站另有關於規模的說法。那些說法不會在這裡複述。"
+  },
+  "known": [
+    {
+    "en": "Outabox said it was aware of a breach of a sign-in system used by its clients and that it had notified authorities. The ABC reported that ID Support NSW confirmed at least 17 clubs were implicated. The Sydney Morning Herald reported Outabox warning people not to repeat claims on a malicious website. This page does not name any patron.",
+    "zh-hant": "Outabox 說它知悉客戶使用的簽到系統外洩，並已通知有關當局。ABC 報道，ID Support NSW 確認至少 17 間會所涉及在內。悉尼晨鋒報報道，Outabox 警告人們不要複述一個惡意網站上的說法。本頁不會點名任何顧客。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Sign-in and licence portions",
+        "zh-hant": "簽到資料及執照的部分"
+      },
+      "detail": {
+        "en": "Police told the ABC that club membership details and portions of driver licences might have been released. They did not say every field of every licence was taken.",
+        "zh-hant": "警方告訴 ABC，會所會員資料及駕駛執照的部分內容可能被公開。他們沒有說每張執照的每一欄都被取走。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names a club, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及會所、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a number you look up",
+        "zh-hant": "用你自己查到的號碼"
+      },
+      "body": {
+        "en": "If a call or text is about this incident, hang up. Open the club yourself through its app or a website address you type, or call the number on your bill or card.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。自己打開會所的應用程式，或輸入你查到的網址，或打帳單或卡上的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for follow-up scams",
+        "zh-hant": "留意後續詐騙"
+      },
+      "body": {
+        "en": "Do not give a one-time code, password or bank details to someone who already knows your name. Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber.",
+        "zh-hant": "不要把一次性驗證碼、密碼或銀行資料交給一個已經知道你姓名的人。把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask IDCARE if identity details were involved",
+        "zh-hant": "如果身份資料涉及在內，可以問 IDCARE"
+      },
+      "body": {
+        "en": "IDCARE gives free guidance on identity misuse. If a notice told you a document number was involved, contact the agency that issued it, using a number on that agency's own website.",
+        "zh-hant": "IDCARE 就身份被濫用提供免費指導。如果通知說證件號碼涉及在內，請用該機構自己網站上的號碼聯絡它。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2024-05-02",
+      "text": {
+        "en": "The ABC reported the police investigation and an arrest.",
+        "zh-hant": "ABC 報道警方調查及一次拘捕。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from ABC News and the Sydney Morning Herald. Tagged media reported. The club count is the ABC's 'at least 17'. Unconfirmed claims about scale are not repeated.",
+        "zh-hant": "本頁根據 ABC News 及悉尼晨鋒報加入。標為媒體報道。會所數目採用 ABC 的「至少 17」。未經確認的規模說法不會複述。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司",
+      "title": "Man arrested after alleged NSW clubs data breach",
+      "url": "https://www.abc.net.au/news/2024-05-02/clubs-nsw-cybersecurity-potential-data-breach-venues/103793584",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Sydney Morning Herald",
+      "publisherZh": "悉尼晨鋒報",
+      "title": "Clubs NSW data breach leaves patrons at risk of identity theft",
+      "url": "https://www.smh.com.au/national/nsw/clubs-nsw-patrons-at-risk-of-identity-theft-after-third-party-data-leak-20240502-p5fo95.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

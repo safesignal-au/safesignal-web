@@ -1,0 +1,154 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "mydeal-2022",
+  "published": "2022-10-14",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "MyDeal",
+  "category": "data-breach",
+  "line": {
+    "en": "contact details of 2.2 million customers",
+    "zh-hant": "2.2 百萬名客戶的聯絡資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob"
+  ],
+  "keep": [
+    "MyDeal",
+    "Woolworths"
+  ],
+  "title": {
+    "en": "MyDeal — contact details of 2.2 million customers",
+    "zh-hant": "MyDeal — 2.2 百萬名客戶的聯絡資料"
+  },
+  "summary": {
+    "en": "On 14 October 2022 Woolworths Group told the market that a compromised user credential was used to access the customer system of MyDeal, its majority-owned online retailer. Nine and Inside Retail report that data of 2.2 million customers was exposed. For 1.2 million of them, only an email address was exposed.",
+    "zh-hant": "2022年10月14日，Woolworths Group 向市場表示，有人用被入侵的登入資料存取了其持有多數股權的網上零售商 MyDeal 的客戶系統。Nine 及 Inside Retail 報道，2.2 百萬名客戶的資料被曝光。其中 1.2 百萬人只曝光了電郵地址。"
+  },
+  "known": [
+    {
+      "en": "The company said the exposed data included names, email addresses, phone numbers, delivery addresses and, in some cases, dates of birth. It said MyDeal does not store payment details, driver licences or passports, and that no account passwords were compromised. It said the MyDeal website and app, and other Woolworths Group platforms, were not affected. Affected people were being emailed.",
+      "zh-hant": "公司說，被曝光的資料包括姓名、電郵地址、電話號碼、送貨地址，以及部分人的出生日期。它說 MyDeal 不儲存付款資料、駕駛執照或護照，帳戶密碼也沒有被入侵。它說 MyDeal 網站及應用程式，以及其他 Woolworths Group 平台沒有受影響。受影響的人會收到電郵。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names and contact details",
+        "zh-hant": "姓名及聯絡資料"
+      },
+      "detail": {
+        "en": "The company listed names, email addresses, phone numbers, delivery addresses and some dates of birth.",
+        "zh-hant": "公司列出姓名、電郵地址、電話號碼、送貨地址及部分出生日期。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Passwords, cards and identity documents",
+        "zh-hant": "密碼、卡及身份證件"
+      },
+      "detail": {
+        "en": "The company said passwords, payment details, driver licences and passports were not part of this breach.",
+        "zh-hant": "公司說密碼、付款資料、駕駛執照及護照不屬於這次外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names MyDeal, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及MyDeal、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a number you look up",
+        "zh-hant": "用你自己查到的號碼"
+      },
+      "body": {
+        "en": "If a call or text is about this incident, hang up. Open MyDeal yourself through its app or a website address you type, or call the number on your bill or card.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。自己打開MyDeal的應用程式，或輸入你查到的網址，或打帳單或卡上的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for follow-up scams",
+        "zh-hant": "留意後續詐騙"
+      },
+      "body": {
+        "en": "Do not give a one-time code, password or bank details to someone who already knows your name. Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber.",
+        "zh-hant": "不要把一次性驗證碼、密碼或銀行資料交給一個已經知道你姓名的人。把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask IDCARE if identity details were involved",
+        "zh-hant": "如果身份資料涉及在內，可以問 IDCARE"
+      },
+      "body": {
+        "en": "IDCARE gives free guidance on identity misuse. If a notice told you a document number was involved, contact the agency that issued it, using a number on that agency's own website.",
+        "zh-hant": "IDCARE 就身份被濫用提供免費指導。如果通知說證件號碼涉及在內，請用該機構自己網站上的號碼聯絡它。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2022-10-14",
+      "text": {
+        "en": "Woolworths Group announced the MyDeal breach.",
+        "zh-hant": "Woolworths Group 公布 MyDeal 外洩。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from Nine and Inside Retail reports of the company's announcement. Tagged media reported, because the sources are news reports.",
+        "zh-hant": "本頁根據 Nine 及 Inside Retail 對公司公布的報道加入。標為媒體報道，因為資料來源是新聞報道。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Nine",
+      "publisherZh": "Nine",
+      "title": "Woolworths says data of 2.2 million MyDeal customers has been exposed",
+      "url": "https://www.nine.com.au/australia-news/data-breach-woolworths-announce-massive-data-breach-impacting-over-two-million-mydeal-customers-20221015-p5yliw.html",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Inside Retail",
+      "publisherZh": "Inside Retail",
+      "title": "Woolworths says MyDeal data breach impacted 2.2 million customers",
+      "url": "https://insideretail.com.au/business/woolworths-says-mydeal-data-breach-impacted-2-2-million-customers-202210",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

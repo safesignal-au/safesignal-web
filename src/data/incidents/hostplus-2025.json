@@ -1,0 +1,144 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [
+    {
+      "en": "ABC News reported that Hostplus was still investigating. This page does not say whether any member lost money.",
+      "zh-hant": "ABC News 報道 Hostplus 當時仍在調查。本頁沒有說是否有會員損失金錢。"
+    }
+  ],
+  "slug": "hostplus-2025",
+  "published": "2025-04-04",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Hostplus",
+  "category": "data-breach",
+  "line": {
+    "en": "named among funds hit, and still investigating",
+    "zh-hant": "被點名受影響，當時仍在調查"
+  },
+  "dataTypes": [
+    "financial-statement"
+  ],
+  "keep": [
+    "Hostplus"
+  ],
+  "title": {
+    "en": "Hostplus — named among funds hit, and still investigating",
+    "zh-hant": "Hostplus — 被點名受影響，當時仍在調查"
+  },
+  "summary": {
+    "en": "On 4 April 2025 ABC News reported that Hostplus was among the superannuation funds impacted in a wave of attacks, and that Hostplus was still investigating. InvestorDaily reported the Association of Superannuation Funds of Australia saying the same incident also impacted Hostplus.",
+    "zh-hant": "2025年4月4日，ABC News 報道 Hostplus 是一波攻擊中受影響的退休金基金之一，而且 Hostplus 仍在調查。InvestorDaily 報道，澳洲退休金基金協會說同一事件亦影響 Hostplus。"
+  },
+  "known": [
+    {
+      "en": "ABC News grouped Hostplus with Rest, Insignia and Australian Retirement Trust as funds that were impacted. It said Hostplus was still investigating. This page does not repeat a headcount.",
+      "zh-hant": "ABC News 把 Hostplus 與 Rest、Insignia 及 Australian Retirement Trust 一併列為受影響的基金。它說 Hostplus 仍在調查。本頁不寫人數。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Whether money moved",
+        "zh-hant": "金錢有沒有被轉走"
+      },
+      "detail": {
+        "en": "ABC News said Hostplus was still investigating. It did not publish a Hostplus result.",
+        "zh-hant": "ABC News 說 Hostplus 仍在調查。它沒有公布 Hostplus 的結果。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message about your super account",
+        "zh-hant": "關於你退休金帳戶的訊息"
+      },
+      "sign": {
+        "en": "A message names Hostplus and asks you to open a link, read out a code, or change bank details.",
+        "zh-hant": "訊息提及 Hostplus，並要你打開連結、讀出驗證碼或更改銀行資料。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the fund yourself.",
+        "zh-hant": "不要使用該連結。請自己打開基金的服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Open the fund yourself",
+        "zh-hant": "自己打開基金的服務"
+      },
+      "body": {
+        "en": "If a call or text is about this incident, hang up. Sign in to Hostplus through its app or a website address you type, and check that your contact and bank details are unchanged.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。透過應用程式或你輸入的網址登入 Hostplus，核對聯絡及銀行資料沒有被改。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for follow-up scams",
+        "zh-hant": "留意後續詐騙"
+      },
+      "body": {
+        "en": "Do not give a one-time code, password or bank details to someone who already knows your name. Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber.",
+        "zh-hant": "不要把一次性驗證碼、密碼或銀行資料交給一個已經知道你姓名的人。把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask IDCARE if identity details were involved",
+        "zh-hant": "如果身份資料涉及在內，可以問 IDCARE"
+      },
+      "body": {
+        "en": "IDCARE gives free guidance on identity misuse. If a notice told you a document number was involved, contact the agency that issued it, using a number on that agency's own website.",
+        "zh-hant": "IDCARE 就身份被濫用提供免費指導。如果通知說證件號碼涉及在內，請用該機構自己網站上的號碼聯絡它。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-04-04",
+      "text": {
+        "en": "ABC News named Hostplus among the funds impacted and said it was still investigating.",
+        "zh-hant": "ABC News 把 Hostplus 列為受影響的基金，並說它仍在調查。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from ABC News and InvestorDaily. Tagged media reported. AustralianSuper is covered on its own page.",
+        "zh-hant": "本頁根據 ABC News 及 InvestorDaily 加入。標為媒體報道。AustralianSuper 有自己的頁面。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司",
+      "title": "Australian superannuation funds hit by cyber attacks, with members' money stolen",
+      "url": "https://www.abc.net.au/news/2025-04-04/superannuation-cyber-attack-rest-afsa/105137820",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "InvestorDaily",
+      "publisherZh": "InvestorDaily",
+      "title": "Cyber criminals targeted members, not systems, says AustralianSuper",
+      "url": "https://www.investordaily.com.au/superannuation/56994-cyber-criminals-targeted-members-not-systems-says-australiansuper",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

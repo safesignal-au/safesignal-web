@@ -1,0 +1,155 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "south-china-athletic-association-2024",
+  "published": "2024-03-18",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "South China Athletic Association",
+  "organisationZh": "南華體育會",
+  "category": "ransomware",
+  "line": {
+    "en": "member identity and contact records encrypted",
+    "zh-hant": "會員身份及聯絡紀錄被加密"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "id-document"
+  ],
+  "keep": [
+    "PCPD",
+    "South China Athletic Association"
+  ],
+  "title": {
+    "en": "South China Athletic Association — member identity and contact records encrypted",
+    "zh-hant": "南華體育會 — 會員身份及聯絡紀錄被加密"
+  },
+  "summary": {
+    "en": "The South China Athletic Association notified the PCPD on 18 March 2024 that ransomware had encrypted its servers. On 22 October 2024 the PCPD said personal data of 72,315 members was affected.",
+    "zh-hant": "南華體育會（South China Athletic Association）在 2024年3月18日 通知 PCPD，勒索軟件加密了其伺服器。2024年10月22日，PCPD 說 72,315 名會員的個人資料受影響。"
+  },
+  "known": [
+    {
+      "en": "The PCPD said the data included names, Hong Kong Identity Card numbers, passport numbers, photos, dates of birth, addresses, email addresses, telephone numbers, and emergency-contact names and telephone numbers. The association notified members. The ransomware was described as a variant of Trigona. An enforcement notice was served.",
+      "zh-hant": "PCPD 說，資料包括姓名、香港身份證號碼、護照號碼、照片、出生日期、地址、電郵地址、電話號碼，以及緊急聯絡人的姓名及電話。體育會已通知會員。該勒索軟件被描述為 Trigona 的變種。專員已送達執行通知。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Identity document numbers",
+        "zh-hant": "身份證件號碼"
+      },
+      "detail": {
+        "en": "The PCPD listed Hong Kong Identity Card numbers and passport numbers.",
+        "zh-hant": "PCPD 列出香港身份證號碼及護照號碼。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Contact details and photos",
+        "zh-hant": "聯絡資料及照片"
+      },
+      "detail": {
+        "en": "The PCPD listed names, photos, dates of birth, addresses, email addresses and telephone numbers.",
+        "zh-hant": "PCPD 列出姓名、照片、出生日期、地址、電郵地址及電話號碼。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names the South China Athletic Association, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及南華體育會、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, membership or order has not proved they are the South China Athletic Association. Hang up and check through a channel you look up yourself.",
+        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是南華體育會。請掛線，再用你自己查到的途徑核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2024-03-18",
+      "text": {
+        "en": "The association notified the PCPD.",
+        "zh-hant": "體育會通知 PCPD。"
+      }
+    },
+    {
+      "date": "2024-10-22",
+      "text": {
+        "en": "The PCPD published its findings.",
+        "zh-hant": "PCPD 公布調查結果。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "Investigation findings on the South China Athletic Association",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20241022.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

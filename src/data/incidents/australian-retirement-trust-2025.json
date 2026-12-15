@@ -1,0 +1,150 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "australian-retirement-trust-2025",
+  "published": "2025-04-04",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Brisbane",
+  "organisation": "Australian Retirement Trust",
+  "category": "data-breach",
+  "line": {
+    "en": "unusual logins locked, no suspicious transactions found",
+    "zh-hant": "異常登入已鎖定，未發現可疑交易"
+  },
+  "dataTypes": [
+    "financial-statement"
+  ],
+  "keep": [
+    "Australian Retirement Trust"
+  ],
+  "title": {
+    "en": "Australian Retirement Trust — unusual logins locked, no suspicious transactions found",
+    "zh-hant": "Australian Retirement Trust — 異常登入已鎖定，未發現可疑交易"
+  },
+  "summary": {
+    "en": "On 4 April 2025 Nine reported that an Australian Retirement Trust spokesperson said the fund had detected unusual login activity, locked the affected accounts, notified members and regulators, and found no suspicious transactions. The spokesperson said no funds had been taken from the fund's 2.49 million members. ABC News reported that Australian Retirement Trust was among the funds impacted that day.",
+    "zh-hant": "2025年4月4日，Nine 報道 Australian Retirement Trust 發言人說，基金偵測到異常登入，已鎖定受影響帳戶，通知了會員及監管機構，並且沒有發現可疑交易。發言人說，基金的 2.49 百萬名會員沒有資金被取走。ABC News 報道，Australian Retirement Trust 是當天受影響的基金之一。"
+  },
+  "known": [
+    {
+      "en": "Nine described the wider incident as stolen passwords used against member accounts. ABC News reported that it understood members of Australian Retirement Trust had not lost retirement savings. This page does not give a count of affected accounts, because neither report states one.",
+      "zh-hant": "Nine 把同日的較大事件描述為用盜來的密碼對付會員帳戶。ABC News 報道，它理解 Australian Retirement Trust 的會員沒有損失退休金。本頁不寫受影響帳戶的人數，因為兩篇報道都沒有這個數字。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Member logins",
+        "zh-hant": "會員登入"
+      },
+      "detail": {
+        "en": "Nine reported unusual login activity and said the fund locked the affected accounts.",
+        "zh-hant": "Nine 報道有異常登入，並說基金已鎖定受影響帳戶。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Transfers",
+        "zh-hant": "轉帳"
+      },
+      "detail": {
+        "en": "Nine reported that the fund found no suspicious transactions, and that no funds had been taken.",
+        "zh-hant": "Nine 報道基金沒有發現可疑交易，也沒有資金被取走。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message about your super account",
+        "zh-hant": "關於你退休金帳戶的訊息"
+      },
+      "sign": {
+        "en": "A message names Australian Retirement Trust and asks you to open a link, read out a code, or change bank details.",
+        "zh-hant": "訊息提及 Australian Retirement Trust，並要你打開連結、讀出驗證碼或更改銀行資料。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the fund yourself.",
+        "zh-hant": "不要使用該連結。請自己打開基金的服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Open the fund yourself",
+        "zh-hant": "自己打開基金的服務"
+      },
+      "body": {
+        "en": "If a call or text is about this incident, hang up. Sign in to Australian Retirement Trust through its app or a website address you type, and check that your contact and bank details are unchanged.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。透過應用程式或你輸入的網址登入 Australian Retirement Trust，核對聯絡及銀行資料沒有被改。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for follow-up scams",
+        "zh-hant": "留意後續詐騙"
+      },
+      "body": {
+        "en": "Do not give a one-time code, password or bank details to someone who already knows your name. Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber.",
+        "zh-hant": "不要把一次性驗證碼、密碼或銀行資料交給一個已經知道你姓名的人。把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask IDCARE if identity details were involved",
+        "zh-hant": "如果身份資料涉及在內，可以問 IDCARE"
+      },
+      "body": {
+        "en": "IDCARE gives free guidance on identity misuse. If a notice told you a document number was involved, contact the agency that issued it, using a number on that agency's own website.",
+        "zh-hant": "IDCARE 就身份被濫用提供免費指導。如果通知說證件號碼涉及在內，請用該機構自己網站上的號碼聯絡它。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-04-04",
+      "text": {
+        "en": "Nine and ABC News reported the fund's statement.",
+        "zh-hant": "Nine 及 ABC News 報道該基金的聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from Nine and ABC News. Tagged media reported. No account count is stated, because these reports do not give one. AustralianSuper is covered on its own page.",
+        "zh-hant": "本頁根據 Nine 及 ABC News 加入。標為媒體報道。沒有寫帳戶人數，因為這些報道沒有提供。AustralianSuper 有自己的頁面。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Nine",
+      "publisherZh": "Nine",
+      "title": "At least $500,000 stolen from Australian super fund cyberattack",
+      "url": "https://www.nine.com.au/australia-news/super-funds-hit-in-apparent-cyber-attack-20250404-p5zcm6.html",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司",
+      "title": "Australian superannuation funds hit by cyber attacks, with members' money stolen",
+      "url": "https://www.abc.net.au/news/2025-04-04/superannuation-cyber-attack-rest-afsa/105137820",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

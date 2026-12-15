@@ -1,0 +1,151 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "insignia-financial-2025",
+  "published": "2025-04-04",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Insignia Financial",
+  "category": "data-breach",
+  "line": {
+    "en": "credential-stuffing attempts on the Expand platform",
+    "zh-hant": "Expand 平台出現撞庫登入嘗試"
+  },
+  "dataTypes": [
+    "financial-statement"
+  ],
+  "keep": [
+    "Insignia Financial",
+    "Expand"
+  ],
+  "title": {
+    "en": "Insignia Financial — credential-stuffing attempts on the Expand platform",
+    "zh-hant": "Insignia Financial — Expand 平台出現撞庫登入嘗試"
+  },
+  "summary": {
+    "en": "On 4 April 2025 Nine reported that Insignia Financial said a malicious third party had made an unusual number of login attempts on its Expand platform, a kind of attack it called credential stuffing. ABC News reported that Insignia was among the funds impacted, and that it understood Insignia members had not lost retirement savings.",
+    "zh-hant": "2025年4月4日，Nine 報道 Insignia Financial 說，有惡意第三方對其 Expand 平台作出異常數量的登入嘗試，它稱這類攻擊為撞庫。ABC News 報道 Insignia 是受影響的基金之一，並理解 Insignia 會員沒有損失退休金。"
+  },
+  "known": [
+    {
+      "en": "Nine described credential stuffing as using stolen passwords and email addresses to try to log in. Neither report states how many Expand accounts were reached. This page does not say every Insignia member was affected.",
+      "zh-hant": "Nine 把撞庫描述為用盜來的密碼及電郵地址嘗試登入。兩篇報道都沒有說有多少個 Expand 帳戶被登入。本頁沒有說每一名 Insignia 會員都受影響。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Expand login attempts",
+        "zh-hant": "Expand 登入嘗試"
+      },
+      "detail": {
+        "en": "Nine reported Insignia saying the attempts targeted the Expand platform.",
+        "zh-hant": "Nine 報道 Insignia 說這些嘗試針對 Expand 平台。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "A count of accounts",
+        "zh-hant": "帳戶人數"
+      },
+      "detail": {
+        "en": "The reports used here do not give a number of Insignia accounts.",
+        "zh-hant": "這裡採用的報道沒有給出 Insignia 帳戶的數字。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A message about your super account",
+        "zh-hant": "關於你退休金帳戶的訊息"
+      },
+      "sign": {
+        "en": "A message names Insignia Financial or Expand and asks you to open a link, read out a code, or change bank details.",
+        "zh-hant": "訊息提及 Insignia Financial 或 Expand，並要你打開連結、讀出驗證碼或更改銀行資料。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Open the service yourself",
+        "zh-hant": "自己打開服務"
+      },
+      "body": {
+        "en": "If a call or text is about this incident, hang up. Sign in to Insignia Financial through its app or a website address you type, and check that your contact and bank details are unchanged.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。透過應用程式或你輸入的網址登入 Insignia Financial，核對聯絡及銀行資料沒有被改。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for follow-up scams",
+        "zh-hant": "留意後續詐騙"
+      },
+      "body": {
+        "en": "Do not give a one-time code, password or bank details to someone who already knows your name. Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber.",
+        "zh-hant": "不要把一次性驗證碼、密碼或銀行資料交給一個已經知道你姓名的人。把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask IDCARE if identity details were involved",
+        "zh-hant": "如果身份資料涉及在內，可以問 IDCARE"
+      },
+      "body": {
+        "en": "IDCARE gives free guidance on identity misuse. If a notice told you a document number was involved, contact the agency that issued it, using a number on that agency's own website.",
+        "zh-hant": "IDCARE 就身份被濫用提供免費指導。如果通知說證件號碼涉及在內，請用該機構自己網站上的號碼聯絡它。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-04-04",
+      "text": {
+        "en": "Nine and ABC News reported Insignia's confirmation that it was targeted.",
+        "zh-hant": "Nine 及 ABC News 報道 Insignia 確認成為目標。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from Nine and ABC News. Tagged media reported. No account count is stated, because these reports do not give one.",
+        "zh-hant": "本頁根據 Nine 及 ABC News 加入。標為媒體報道。沒有寫帳戶人數，因為這些報道沒有提供。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Nine",
+      "publisherZh": "Nine",
+      "title": "At least $500,000 stolen from Australian super fund cyberattack",
+      "url": "https://www.nine.com.au/australia-news/super-funds-hit-in-apparent-cyber-attack-20250404-p5zcm6.html",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司",
+      "title": "Australian superannuation funds hit by cyber attacks, with members' money stolen",
+      "url": "https://www.abc.net.au/news/2025-04-04/superannuation-cyber-attack-rest-afsa/105137820",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

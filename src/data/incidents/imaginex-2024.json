@@ -1,0 +1,164 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "imaginex-2024",
+  "published": "2024-05-15",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "ImagineX",
+  "category": "data-breach",
+  "line": {
+    "en": "loyalty-programme member and employee records",
+    "zh-hant": "會員計劃及僱員紀錄"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "id-document",
+    "employment"
+  ],
+  "keep": [
+    "PCPD",
+    "ImagineX",
+    "ICARD",
+    "Brooks Brothers"
+  ],
+  "title": {
+    "en": "ImagineX — loyalty-programme member and employee records",
+    "zh-hant": "ImagineX — 會員計劃及僱員紀錄"
+  },
+  "summary": {
+    "en": "ImagineX told the PCPD that it received a ransom note on 15 May 2024. On 31 March 2025 the PCPD said about 68GB of data was taken and that 127,268 people were affected, including 100,185 ICARD members, 27,069 Brooks Brothers members and 14 current and former employees.",
+    "zh-hant": "ImagineX 告知 PCPD，它在 2024年5月15日 收到勒索字條。2025年3月31日，PCPD 說約 68GB 資料被取走，127,268 人受影響，包括 100,185 名 ICARD 會員、27,069 名 Brooks Brothers 會員，以及 14 名現任及前任僱員。"
+  },
+  "known": [
+    {
+      "en": "The PCPD said a temporary vendor account created on 24 April 2024 was compromised on 4 May 2024. Member data included names, email addresses, telephone numbers, birth months, genders and nationalities. Employee data included passport copies. ImagineX notified affected people. An enforcement notice was served.",
+      "zh-hant": "PCPD 說，2024年4月24日 開設的臨時供應商帳戶在 2024年5月4日 被入侵。會員資料包括姓名、電郵地址、電話號碼、出生月份、性別及國籍。僱員資料包括護照副本。ImagineX 已通知受影響的人，並獲送達執行通知。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Member contact details",
+        "zh-hant": "會員聯絡資料"
+      },
+      "detail": {
+        "en": "The PCPD listed names, email addresses, telephone numbers, birth months, genders and nationalities for the membership programmes.",
+        "zh-hant": "PCPD 為會員計劃列出姓名、電郵地址、電話號碼、出生月份、性別及國籍。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Employee passport copies",
+        "zh-hant": "僱員護照副本"
+      },
+      "detail": {
+        "en": "The PCPD said passport copies of employees were among the affected data. It named 14 current and former employees in the total.",
+        "zh-hant": "PCPD 說僱員的護照副本屬於受影響資料。總數中點名 14 名現任及前任僱員。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names ImagineX, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及ImagineX、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name, membership or order has not proved they are ImagineX. Hang up and check through a channel you look up yourself.",
+        "zh-hant": "知道你姓名、會員或訂單的來電者，並未證明自己是ImagineX。請掛線，再用你自己查到的途徑核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2024-05-04",
+      "text": {
+        "en": "The PCPD said the temporary account was compromised.",
+        "zh-hant": "PCPD 說臨時帳戶在這一天被入侵。"
+      }
+    },
+    {
+      "date": "2024-05-15",
+      "text": {
+        "en": "ImagineX received a ransom note.",
+        "zh-hant": "ImagineX 收到勒索字條。"
+      }
+    },
+    {
+      "date": "2025-03-31",
+      "text": {
+        "en": "The PCPD published its findings.",
+        "zh-hant": "PCPD 公布調查結果。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "Investigation findings on the data breach incident of ImagineX",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20250331.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

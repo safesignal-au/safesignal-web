@@ -1,0 +1,152 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "telstra-staff-rewards-2022",
+  "published": "2022-10-04",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Telstra",
+  "category": "data-breach",
+  "line": {
+    "en": "former staff names and email addresses from a rewards program",
+    "zh-hant": "獎勵計劃中的前員工姓名及電郵"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "employment"
+  ],
+  "keep": [
+    "Telstra"
+  ],
+  "title": {
+    "en": "Telstra — former staff names and email addresses from a rewards program",
+    "zh-hant": "Telstra — 獎勵計劃中的前員工姓名及電郵"
+  },
+  "summary": {
+    "en": "On 4 October 2022 the ABC reported that Telstra said up to 30,000 current and former staff had their names and email addresses uploaded online. Telstra said it was not itself hacked. A third party that had run a staff rewards program had a breach in 2017. Telstra said no customer account information was included.",
+    "zh-hant": "2022年10月4日，ABC 報道 Telstra 說最多 30,000 名現任及前任員工的姓名及電郵地址被上載到網上。Telstra 說本身沒有被入侵。一間曾營運員工獎勵計劃的第三方在 2017 年發生外洩。Telstra 說沒有包括客戶帳戶資料。"
+  },
+  "known": [
+    {
+      "en": "Information Age, writing about a later Telstra incident, also described a collection of approximately 30,000 Telstra staff records dating back to 2017 that had been posted on a hacker forum. This page uses the ABC's account of what Telstra said at the time: names and email addresses, and no customer data.",
+      "zh-hant": "Information Age 在記述後來另一宗 Telstra 事件時，亦描述約 30,000 項可追溯至 2017 年的 Telstra 員工紀錄曾被放上黑客論壇。本頁採用 ABC 當時對 Telstra 說法的記述：姓名及電郵地址，以及沒有客戶資料。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Staff names and emails",
+        "zh-hant": "員工姓名及電郵"
+      },
+      "detail": {
+        "en": "Telstra told the ABC those were the fields, for up to 30,000 people.",
+        "zh-hant": "Telstra 告訴 ABC，欄位是這些，涉及最多 30,000 人。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Customer accounts",
+        "zh-hant": "客戶帳戶"
+      },
+      "detail": {
+        "en": "Telstra said no customer account information was included.",
+        "zh-hant": "Telstra 說沒有包括客戶帳戶資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names Telstra, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及Telstra、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a number you look up",
+        "zh-hant": "用你自己查到的號碼"
+      },
+      "body": {
+        "en": "If a call or text is about this incident, hang up. Open Telstra yourself through its app or a website address you type, or call the number on your bill or card.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。自己打開Telstra的應用程式，或輸入你查到的網址，或打帳單或卡上的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for follow-up scams",
+        "zh-hant": "留意後續詐騙"
+      },
+      "body": {
+        "en": "Do not give a one-time code, password or bank details to someone who already knows your name. Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber.",
+        "zh-hant": "不要把一次性驗證碼、密碼或銀行資料交給一個已經知道你姓名的人。把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask IDCARE if identity details were involved",
+        "zh-hant": "如果身份資料涉及在內，可以問 IDCARE"
+      },
+      "body": {
+        "en": "IDCARE gives free guidance on identity misuse. If a notice told you a document number was involved, contact the agency that issued it, using a number on that agency's own website.",
+        "zh-hant": "IDCARE 就身份被濫用提供免費指導。如果通知說證件號碼涉及在內，請用該機構自己網站上的號碼聯絡它。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2022-10-04",
+      "text": {
+        "en": "The ABC reported Telstra's statement.",
+        "zh-hant": "ABC 報道 Telstra 的聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from ABC News, with Information Age as a second report of the same staff-record incident. Tagged media reported, because the sources are news reports.",
+        "zh-hant": "本頁根據 ABC News 加入，並以 Information Age 作為同一宗員工紀錄事件的第二份報道。標為媒體報道，因為資料來源是新聞報道。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司",
+      "title": "Telstra data breach sees names and email addresses of staff uploaded online",
+      "url": "https://www.abc.net.au/news/2022-10-04/telstra-staff-have-details-hacked/101499920",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Information Age",
+      "publisherZh": "Information Age",
+      "title": "Telstra mistakenly leaks 130,000+ customers' details",
+      "url": "https://ia.acs.org.au/article/2022/telstra-mistakenly-leaks-130-000--customers--details.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

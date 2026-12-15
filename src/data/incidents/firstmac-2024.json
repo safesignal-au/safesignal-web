@@ -1,0 +1,156 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "firstmac-2024",
+  "published": "2024-05-14",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Brisbane",
+  "organisation": "Firstmac",
+  "category": "data-breach",
+  "line": {
+    "en": "some customer information accessed in a cyber incident",
+    "zh-hant": "網絡事件中有部分客戶資料被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "id-document",
+    "financial-statement"
+  ],
+  "keep": [
+    "Firstmac",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "Firstmac — some customer information accessed in a cyber incident",
+    "zh-hant": "Firstmac — 網絡事件中有部分客戶資料被存取"
+  },
+  "summary": {
+    "en": "Firstmac said an unauthorised third party accessed a limited part of its IT system, and that its investigation found some personal information of some customers had been accessed. It said customer accounts were not affected and customers' funds were safe. People who have not been contacted have not, at that stage, been found to be affected.",
+    "zh-hant": "Firstmac 說，未經授權的第三方存取了其資訊系統的有限部分，調查發現部分客戶的一些個人資料被存取。它說客戶帳戶沒有受影響，客戶的資金是安全的。在該階段沒有被聯絡的人，調查未發現他們受影響。"
+  },
+  "known": [
+    {
+      "en": "Firstmac said it was writing to affected people and had engaged IDCARE at no cost to them. The ABC, reporting on 14 May 2024, said the exposed details included names, contact information, dates of birth, bank account information and driver licence numbers, and that some customers were emailed the day before the company posted its notice.",
+      "zh-hant": "Firstmac 說正在寫信給受影響的人，並已免費為他們安排 IDCARE。ABC 在 2024年5月14日 報道，被曝光的資料包括姓名、聯絡資料、出生日期、銀行帳戶資料及駕駛執照號碼，部分客戶在公司貼出通知的前一天收到電郵。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Personal information of some customers",
+        "zh-hant": "部分客戶的個人資料"
+      },
+      "detail": {
+        "en": "Firstmac confirmed some customers' personal information was accessed. The ABC reported the fields named in notices to affected people.",
+        "zh-hant": "Firstmac 確認部分客戶的個人資料被存取。ABC 報道了通知受影響人士時列出的欄位。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Loan balances moving",
+        "zh-hant": "貸款結餘被轉走"
+      },
+      "detail": {
+        "en": "Firstmac said there was no evidence of any impact to customers' accounts and that funds were safe.",
+        "zh-hant": "Firstmac 說沒有證據顯示客戶帳戶受影響，資金是安全的。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names Firstmac, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及Firstmac、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use a number you look up",
+        "zh-hant": "用你自己查到的號碼"
+      },
+      "body": {
+        "en": "If a call or text is about this incident, hang up. Open Firstmac yourself through its app or a website address you type, or call the number on your bill or card.",
+        "zh-hant": "如果來電或短訊是關於這宗事件，請掛線。自己打開Firstmac的應用程式，或輸入你查到的網址，或打帳單或卡上的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for follow-up scams",
+        "zh-hant": "留意後續詐騙"
+      },
+      "body": {
+        "en": "Do not give a one-time code, password or bank details to someone who already knows your name. Report the approach to Scamwatch. If money moved, call your bank first, then ReportCyber.",
+        "zh-hant": "不要把一次性驗證碼、密碼或銀行資料交給一個已經知道你姓名的人。把這次接觸報告給 Scamwatch。如果金錢已轉出，先打給你的銀行，然後向 ReportCyber 舉報。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask IDCARE if identity details were involved",
+        "zh-hant": "如果身份資料涉及在內，可以問 IDCARE"
+      },
+      "body": {
+        "en": "IDCARE gives free guidance on identity misuse. If a notice told you a document number was involved, contact the agency that issued it, using a number on that agency's own website.",
+        "zh-hant": "IDCARE 就身份被濫用提供免費指導。如果通知說證件號碼涉及在內，請用該機構自己網站上的號碼聯絡它。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2024-05-14",
+      "text": {
+        "en": "The ABC reported Firstmac's notice and customer emails.",
+        "zh-hant": "ABC 報道 Firstmac 的通知及客戶電郵。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from Firstmac's notice and ABC News. The field list is as the ABC reported it.",
+        "zh-hant": "本頁根據 Firstmac 的通知及 ABC News 加入。欄位清單按 ABC 的報道。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Firstmac",
+      "publisherZh": "Firstmac",
+      "title": "A message to our customers and brokers regarding a recent cyber incident",
+      "url": "https://www.firstmac.com.au/about-us/news-room/a-message-to-our-customers-and-brokers-regarding-a-recent-cyber-incident",
+      "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司",
+      "title": "Mortgage lender Firstmac suffers cyber attack",
+      "url": "https://www.abc.net.au/news/2024-05-14/firstmac-cyber-attack-customer-data-breach/103809170",
+      "accessed": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "updated": "2026-12-15",
+  "technical": [],
+  "unknown": [],
+  "slug": "hk-medical-form-2025",
+  "published": "2025-07-07",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "A Hong Kong medical institution",
+  "organisationZh": "一間香港醫療機構",
+  "category": "data-breach",
+  "line": {
+    "en": "registration-form answers readable by other people",
+    "zh-hant": "登記表格的答案可被其他人讀取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob"
+  ],
+  "keep": [
+    "PCPD"
+  ],
+  "title": {
+    "en": "A Hong Kong medical institution — registration-form answers readable by other people",
+    "zh-hant": "一間香港醫療機構 — 登記表格的答案可被其他人讀取"
+  },
+  "summary": {
+    "en": "On 7 July 2025 the PCPD said a medical institution had left the summary of an online registration form open, so other people who opened that summary could read the personal data of over 100 registrants. The data included Chinese and English names, phone numbers, email addresses and dates of birth. The institution was not named.",
+    "zh-hant": "2025年7月7日，PCPD 說一間醫療機構沒有把網上登記表格的回應摘要設好，其他打開該摘要的人可以讀到超過 100 名登記者的個人資料。資料包括中英文姓名、電話號碼、電郵地址及出生日期。該機構沒有被點名。"
+  },
+  "known": [
+    {
+      "en": "The Privacy Commissioner found a contravention of the security principle. The statement does not name the institution and does not say diagnoses were in the form. This page does not name any registrant or describe a health condition.",
+      "zh-hant": "私隱專員裁斷違反保安原則。公告沒有點名該機構，也沒有說表格內有診斷。本頁不會點名任何登記者，也不會描述健康狀況。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names and contact details",
+        "zh-hant": "姓名及聯絡資料"
+      },
+      "detail": {
+        "en": "The PCPD listed Chinese and English names, phone numbers, email addresses and dates of birth for over 100 people.",
+        "zh-hant": "PCPD 為超過 100 人列出中英文姓名、電話號碼、電郵地址及出生日期。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Contact details can make a scam message sound real. The notes below are about impostors, not about messages from the organisation.",
+    "zh-hant": "聯絡資料可以令騙案訊息聽起來像真的。下面說的是假冒者，不是說訊息由該機構發出。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A refund, points or account message",
+        "zh-hant": "退款、積分或帳戶訊息"
+      },
+      "sign": {
+        "en": "A message names a clinic, your account or an order, and asks you to open a link or read out a code.",
+        "zh-hant": "訊息提及診所、你的帳戶或訂單，並要你打開連結或讀出驗證碼。"
+      },
+      "detail": {
+        "en": "Do not use the link. Open the service yourself.",
+        "zh-hant": "不要使用該連結。請自己打開該服務。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller who knows your name or date of birth has not proved they are a clinic. Hang up. Do not confirm those details, and do not try to guess which institution this was.",
+        "zh-hant": "知道你姓名或出生日期的來電者，並未證明自己是診所。請掛線。不要確認這些資料，也不要猜測是哪一間機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number printed on your card or bill. Do not use a link or number from an unexpected message.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打卡上或帳單上印的號碼。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not give codes or bank details",
+        "zh-hant": "不要提供驗證碼或銀行資料"
+      },
+      "body": {
+        "en": "Do not tell anyone a one-time code, password or bank details. If money moved, call your bank. If in doubt, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "不要向任何人提供一次性驗證碼、密碼或銀行資料。如果金錢已轉出，致電你的銀行。如有懷疑，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-07-07",
+      "text": {
+        "en": "The PCPD published the case summary.",
+        "zh-hant": "PCPD 公布個案摘要。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Page added from the PCPD media statement. The institution is not named because the statement does not name it.",
+        "zh-hant": "本頁根據 PCPD 新聞稿加入。機構沒有寫出名稱，因為公告沒有點名。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "PCPD",
+      "publisherZh": "香港個人資料私隱專員公署",
+      "title": "Eight personal data security incidents",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20250707.html",
+      "accessed": "2026-12-15"
+    }
+  ]
+}
