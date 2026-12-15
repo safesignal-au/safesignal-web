@@ -2,11 +2,30 @@ import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
 const root = join(process.cwd(), 'dist');
-const verified = new Set(
-  JSON.parse(readFileSync(join(process.cwd(), 'scripts/verified-external.json'), 'utf8')).map((item) =>
-    item.url.split('#')[0],
-  ),
-);
+const allowlist = JSON.parse(readFileSync(join(process.cwd(), 'scripts/verified-external.json'), 'utf8'));
+const verified = new Set();
+const allowedDomains = [];
+
+for (const item of allowlist) {
+  const url = item && typeof item.url === 'string' ? item.url : '';
+  const domain = item && typeof item.domain === 'string' ? item.domain.trim().toLowerCase() : '';
+  if (!url && !domain) {
+    console.error(`verified-external.json entry has neither url nor domain: ${JSON.stringify(item)}`);
+    process.exit(1);
+  }
+  if (url) verified.add(url.split('#')[0]);
+  if (domain) allowedDomains.push(domain);
+}
+
+function onAllowedDomain(url) {
+  let hostname;
+  try {
+    hostname = new URL(url).hostname.toLowerCase();
+  } catch {
+    return false;
+  }
+  return allowedDomains.some((domain) => hostname === domain || hostname.endsWith(`.${domain}`));
+}
 
 function walk(dir, files = []) {
   for (const name of readdirSync(dir)) {
@@ -86,6 +105,10 @@ async function worker() {
   while (cursor < queue.length) {
     const url = queue[cursor];
     cursor += 1;
+    if (onAllowedDomain(url)) {
+      console.log(`VERIFIED (domain allowlist) ${url}`);
+      continue;
+    }
     const status = await statusOf(url);
     const ok = status >= 200 && status < 400;
     if (ok) {
