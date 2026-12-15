@@ -230,7 +230,7 @@
 
   },
   "during": {
-    "title": { "en": "Just been hit", "zh-hant": "剛剛遇上" },
+    "title": { "en": "If it has just happened", "zh-hant": "剛剛發生" },
     "description": {
       "en": "What to record and who to tell after a scam or a suspicious payment. Nothing is uploaded.",
       "zh-hant": "遇上詐騙或可疑付款後，要記錄什麼、告訴誰。沒有任何東西會被上載。"

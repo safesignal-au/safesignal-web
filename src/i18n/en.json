@@ -35,19 +35,18 @@
     "shareTitle": "SafeSignal.au — Cyber incidents and scam alerts",
     "lede": "SafeSignal reports on data breaches, cyber attacks and scams around the world, with a focus on Australia and Hong Kong. Each report explains what happened, what information was affected and the steps you can take now. Every report cites official or reputable media sources and shows whether the incident is officially confirmed. Free and independent, with no sign-up required.",
     "verify": "How we check",
-    "latest": "Latest",
     "latest": "Latest high-risk alert",
     "read": "Read this alert",
     "scammedTitle": "Think you've been scammed?",
     "scammedBody": "Start with what to write down, who to call, and what not to send. This site stores nothing you type.",
-    "scammedCta": "Steps for right now",
+    "scammedCta": "What to do now",
     "afterLink": "Aftercare and credit bans"
   },
   "tag": {
     "officially-confirmed": "Officially confirmed",
-    "media-reported": "Media reported",
+    "media-reported": "Reported in the media",
     "hacker-claim-unverified": "Hacker claim, unverified",
-    "clarified-false": "Clarified / false"
+    "clarified-false": "Clarified or false"
   },
   "tagDef": {
     "officially-confirmed": "The organisation or a government authority has confirmed this incident.",
@@ -59,7 +58,7 @@
     "exposed": "Exposed",
     "partial": "Some people",
     "not-accessed": "Not accessed",
-    "not-reported": "Not reported"
+    "not-reported": "Not mentioned"
   },
   "common": {
     "summary": "30-second summary",
@@ -86,7 +85,7 @@
     "sources": "Sources",
     "tier1": "Official source",
     "tier2": "News report",
-    "accessed": "Accessed",
+    "accessed": "Date accessed",
     "correction": "Report a correction",
     "example": "Example message",
     "exampleBadge": "Example only",
@@ -163,7 +162,7 @@
     "network-intrusion": "Network intrusion",
     "ransomware": "Ransomware",
     "service-outage": "Service outage",
-    "scam-impersonation": "Scam/impersonation"
+    "scam-impersonation": "Scam or impersonation"
   },
   "scams": {
     "kicker": "Scams",
@@ -192,11 +191,11 @@
     "before": {
       "kicker": "Before",
       "title": "Before anything happens",
-      "summary": "A second login step, a family word, and how to check a caller without using the number they give you."
+      "summary": "A second login step, a family code word, and how to check a caller without using the number they give you."
     },
     "during": {
       "kicker": "During",
-      "title": "Just been hit",
+      "title": "If it has just happened",
       "summary": "What to write down, and who to tell, while it is still fresh. Keep it on your own phone."
     },
     "after": {

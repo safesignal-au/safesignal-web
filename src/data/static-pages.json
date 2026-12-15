@@ -9,15 +9,15 @@
       {
         "type": "p",
         "text": {
-          "en": "SafeSignal is a free website that explains cyber incidents and common scams in plain language. It covers incidents worldwide, with a focus on Australia and Hong Kong. It is for people who are not in IT, including older people and younger people using a phone.",
-          "zh-hant": "SafeSignal 是一個免費網站，用淺白的話說明網絡事件和常見詐騙。它收錄世界各地的事件，以澳洲和香港為重點。它是給不從事資訊科技的人，包括用電話的長者和年輕人。"
+          "en": "SafeSignal is a free website that explains cyber incidents and common scams clearly and simply. It covers incidents worldwide, with a focus on Australia and Hong Kong. It is for people who are not in IT, including older people and younger people using a phone.",
+          "zh-hant": "SafeSignal 是一個免費網站，以清晰淺白的文字說明網絡安全事件和常見詐騙。它收錄世界各地的事件，以澳洲和香港為重點。對象是不從事資訊科技的人，包括使用電話的長者和年輕人。"
         }
       },
       {
         "type": "p",
         "text": {
-          "en": "It is an independent, AI-assisted community project. It is not a government service. It is not affiliated with any government agency, bank, or company named on the site. Naming an organisation in an alert is not an accusation of character.",
-          "zh-hant": "它是一個獨立、由 AI 協助的社區項目。它不是政府服務。它與本站提及的任何政府機構、銀行或公司沒有關係。在警示中寫出一個機構的名字，不是對其品格的指控。"
+          "en": "It is an independent, AI-assisted community project. It is not a government service. It is not affiliated with any government agency, bank, or company named on the site. Naming an organisation in an alert is not an accusation.",
+          "zh-hant": "它是一個獨立、由 AI 協助的社區項目。它不是政府服務。它與本站提及的任何政府機構、銀行或公司沒有關係。在警示中寫出機構名稱，並非指控該機構。"
         }
       },
       {
@@ -114,7 +114,7 @@
     }
   },
   "ai": {
-    "title": { "en": "How AI is used", "zh-hant": "AI 怎樣被使用" },
+    "title": { "en": "How this site uses AI", "zh-hant": "本站怎樣使用人工智能" },
     "description": {
       "en": "What is drafted with AI, and what a person still has to check.",
       "zh-hant": "什麼由 AI 起草，以及什麼仍要由人核對。"
@@ -124,7 +124,7 @@
         "type": "p",
         "text": {
           "en": "AI tools helped draft the English pages and translate them into Traditional Chinese for Hong Kong readers. AI does not choose what is true. A person has to compare each factual sentence with the linked source before treating the page as finished.",
-          "zh-hant": "AI 工具協助起草英文頁，並翻譯成給香港讀者的繁體中文。AI 不決定什麼是真的。在把頁面視為完成之前，人必須把每一句事實跟連結的來源比較。"
+          "zh-hant": "AI 工具協助起草英文頁，並翻譯成給香港讀者的繁體中文。AI 不決定什麼是真的。在把頁面視為完成之前，負責核對的人必須把每一句事實與所連結的來源核對。"
         }
       },
       {
@@ -165,8 +165,8 @@
       {
         "type": "p",
         "text": {
-          "en": "We aim to send a first reply within 5 business days. If the maintainer is away, it can take longer. If you believe a page is seriously wrong, or names an organisation unfairly, put that in the subject line so it is seen first.",
-          "zh-hant": "我們目標是在 5 個工作天內發出第一封回覆。如果維護的人不在，可能需要更久。如果你認為某一頁嚴重錯誤，或不公平地點名一個機構，請寫在主題，以便先被看到。"
+          "en": "We aim to send a first reply within 5 business days. If the person who maintains the site is away, it can take longer. If you believe a page is seriously wrong, or names an organisation unfairly, put that in the subject line so it is seen first.",
+          "zh-hant": "我們目標是在 5 個工作天內發出第一封回覆。如果負責人暫時未能處理，可能需要更久。如果你認為某一頁嚴重錯誤，或不公平地點名一個機構，請寫在主題，以便先被看到。"
         }
       },
       {
