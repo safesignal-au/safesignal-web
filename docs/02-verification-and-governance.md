@@ -60,7 +60,7 @@ Every incident page carries exactly one tag. The tag is set by the human approve
 |---|---|---|---|
 | **Officially Confirmed** | The affected organisation or a competent authority has confirmed the incident. | Tier 1 source (organisation's notice, regulator, ACSC/OAIC/PCPD/HKCERT or similar). | State confirmed facts as facts; state clearly what is not yet known. |
 | **Media Reported** | Credible media report the incident; the organisation has not (yet) confirmed details. | At least one Tier 2 report that cites its own sources (two independent reports preferred). | Attribute each statement ("X reports that…"). Do not present as established fact. |
-| **Hacker Claim – Unverified** | A threat actor or leak-site claims responsibility; no confirmation from the organisation or an authority. | A lead only. | **Always requires the maintainer's manual approval.** Describe as "claimed"; say the organisation has not confirmed; do not repeat the actor's numbers as fact; do not link to the claim. |
+| **Hacker claim, unverified** | A threat actor or leak-site claims responsibility; no confirmation from the organisation or an authority. | A lead only. | **Always requires the maintainer's manual approval.** Describe as "claimed"; say the organisation has not confirmed; do not repeat the actor's numbers as fact; do not link to the claim. |
 | **Clarified / False** | The organisation or an authority has denied, corrected or shown the claim to be wrong, or the incident was different from first reported. | Tier 1 statement or strong Tier 2 reporting. | Keep the page (do not silently delete); show what was claimed, what was found, and the date of the clarification. |
 
 **Tag changes** are logged on the page with a date. A tag may move up (e.g. Media Reported → Officially Confirmed) or to Clarified / False as new evidence appears.
@@ -92,7 +92,7 @@ Every incident page carries exactly one tag. The tag is set by the human approve
 **Phase B — score-based auto-publish (from Phase 2, January 2027 at the earliest).** An automated score may allow low-risk items to publish without a manual read-through. The scoring rules are drafted in `safesignal-ops` and reviewed by the maintainer before activation. Suggested inputs: source tier, number of independent sources, whether the organisation confirmed, template completeness and link checks. No numeric threshold is fixed until it has been tested against real, previously approved items.
 
 **Hard rules that override any score (always in force):**
-1. **Any unverified incident that names a company ALWAYS requires the maintainer's manual approval.** This includes every item tagged *Hacker Claim – Unverified*, and any *Media Reported* item with a single Tier 2 source.
+1. **Any unverified incident that names a company ALWAYS requires the maintainer's manual approval.** This includes every item tagged *Hacker claim, unverified*, and any *Media Reported* item with a single Tier 2 source.
 2. Auto-publish is never allowed for corrections, takedown responses or tag changes to *Clarified / False*.
 3. Auto-publish is never allowed for a page that has changed since it was last approved.
 4. If any check fails or is missing, the item falls back to manual approval.

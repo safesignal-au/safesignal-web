@@ -97,8 +97,8 @@ The site publishes one page per incident using a fixed template.
 - **AC-04.3** Given any checklist, when it names an external service, then it links only to an official source (e.g. Australian: ReportCyber, Scamwatch, IDCARE; Hong Kong: Police Anti-Deception Coordination Centre, HKCERT).
 
 ### FR-05 Verification tags (Must)
-- **AC-05.1** Given any incident page, when it renders, then exactly one of the four tags (Officially Confirmed, Media Reported, Hacker Claim – Unverified, Clarified / False) appears near the title with a one-line definition.
-- **AC-05.2** Given an incident tagged Hacker Claim – Unverified, when it renders, then the company is described as the subject of a claim, the page states that the organisation has not confirmed it, and no claim is written as fact.
+- **AC-05.1** Given any incident page, when it renders, then exactly one of the four tags (Officially Confirmed, Media Reported, *Hacker claim, unverified*, Clarified / False) appears near the title with a one-line definition.
+- **AC-05.2** Given an incident tagged *Hacker claim, unverified*, when it renders, then the company is described as the subject of a claim, the page states that the organisation has not confirmed it, and no claim is written as fact.
 - **AC-05.3** Given a tag change, when the page is rebuilt, then a dated entry appears in the page's change log.
 
 ### FR-06 Bilingual content (Must)

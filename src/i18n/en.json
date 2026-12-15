@@ -36,7 +36,7 @@
   "tag": {
     "officially-confirmed": "Officially confirmed",
     "media-reported": "Media reported",
-    "hacker-claim-unverified": "Hacker claim – unverified",
+    "hacker-claim-unverified": "Hacker claim, unverified",
     "clarified-false": "Clarified / false"
   },
   "tagDef": {

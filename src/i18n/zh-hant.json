@@ -36,7 +36,7 @@
   "tag": {
     "officially-confirmed": "官方已確認",
     "media-reported": "傳媒報道",
-    "hacker-claim-unverified": "黑客聲稱 · 未核實",
+    "hacker-claim-unverified": "黑客聲稱，未經核實",
     "clarified-false": "已澄清／不成立"
   },
   "tagDef": {
