@@ -1,0 +1,169 @@
+{
+  "slug": "alliance-aviation-2026",
+  "published": "2026-12-16",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Brisbane",
+  "organisation": "Alliance Aviation Services",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "a small amount of employee and contractor information affected",
+    "zh-hant": "少量員工及承辦商資料受影響"
+  },
+  "dataTypes": [
+    "employment"
+  ],
+  "keep": [
+    "Alliance",
+    "Alliance Aviation Services"
+  ],
+  "title": {
+    "en": "Alliance Aviation Services — a small amount of employee and contractor information affected",
+    "zh-hant": "Alliance Aviation Services — 少量員工及承辦商資料受影響"
+  },
+  "summary": {
+    "en": "On 16 December 2026, Alliance Aviation Services told the ASX that it is investigating a cyber security incident. It said it became aware of the incident on 14 December 2026 and took urgent steps to respond, including engaging specialist cyber security and forensic experts.",
+    "zh-hant": "2026年12月16日，Alliance Aviation Services 向澳洲證券交易所表示，正在調查一宗網絡安全事故。它說在 2026年12月14日 得知事故，並立即採取應對措施，包括聘請專業網絡安全及鑑證專家。"
+  },
+  "known": [
+    {
+      "en": "Alliance said investigations to date indicate that affected data is limited to a small amount of employee, former employee and contractor personal information, and commercial data. It said it has not identified any impact to customer personal information, and that no passenger or client data has been identified as having been accessed or taken.",
+      "zh-hant": "Alliance 表示，目前的調查顯示受影響的資料只限於少量現職員工、前員工及承辦商的個人資料，以及商業資料。它說未發現客戶個人資料受到影響，亦未發現有乘客或客戶資料被存取或帶走。"
+    },
+    {
+      "en": "Alliance said its aircraft operations, flight safety systems and operational capabilities remain secure and unaffected. It said it has notified the Australian Cyber Security Centre.",
+      "zh-hant": "Alliance 表示，其飛機運作、飛行安全系統及營運能力仍然安全，沒有受到影響。它說已通知澳洲網絡安全中心。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Alliance has not said how the incident happened, or exactly what employee and contractor information was involved.",
+      "zh-hant": "Alliance 沒有說明事故如何發生，或具體涉及哪些員工及承辦商資料。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Employee, former employee and contractor personal information",
+        "zh-hant": "現職員工、前員工及承辦商的個人資料"
+      },
+      "detail": {
+        "en": "Alliance said the affected data is limited to a small amount of this information, and commercial data.",
+        "zh-hant": "Alliance 表示受影響的資料只限於少量這類資料及商業資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Passenger and client data",
+        "zh-hant": "乘客及客戶資料"
+      },
+      "detail": {
+        "en": "Alliance said no passenger or client data has been identified as accessed or taken.",
+        "zh-hant": "Alliance 表示未發現乘客或客戶資料被存取或帶走。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Alliance became aware of the incident.",
+        "zh-hant": "Alliance 得知事故。"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Alliance announced the incident to the ASX.",
+        "zh-hant": "Alliance 向澳洲證券交易所公布事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from Alliance Aviation Services' ASX release of 16 December 2026, as published by Listcorp, and Kalkine Media's report.",
+        "zh-hant": "本頁根據 Listcorp 發布的 Alliance Aviation Services 2026年12月16日 澳洲證券交易所公告，以及 Kalkine Media 的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Alliance Aviation Services (ASX release, via Listcorp)",
+      "publisherZh": "Alliance Aviation Services（經 Listcorp 發布的澳洲證券交易所公告）",
+      "title": "Alliance investigating cyber security incident (16 December 2026)",
+      "url": "https://www.listcorp.com/asx/aqz/alliance-aviation-services-limited/news/alliance-investigating-cyber-security-incident-3452678.html",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "Kalkine Media",
+      "publisherZh": "Kalkine Media",
+      "title": "Alliance Aviation Services Investigates Cybersecurity Breach Detected on December 14, 2026",
+      "url": "https://kalkinemedia.com/au/news/announcements/alliance-aviation-services-investigates-cybersecurity-breach-detected-on-december-14-2026",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

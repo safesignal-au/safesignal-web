@@ -1,0 +1,194 @@
+{
+  "slug": "universal-store-2026",
+  "published": "2026-12-16",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Brisbane",
+  "organisation": "Universal Store",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "customer and team member personal information accessed in a database",
+    "zh-hant": "數據庫中的客戶及員工個人資料被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "employment"
+  ],
+  "keep": [
+    "Universal Store",
+    "OAIC"
+  ],
+  "title": {
+    "en": "Universal Store — customer and team member personal information accessed in a database",
+    "zh-hant": "Universal Store — 數據庫中的客戶及員工個人資料被存取"
+  },
+  "summary": {
+    "en": "Universal Store said it is investigating a cyber incident after an unauthorised external party gained access to a database containing customer and team member personal information. SmartCompany and Inside Retail report that the company said in an ASX statement on 16 December 2026 that it became aware of the incident on 11 December.",
+    "zh-hant": "Universal Store 表示，在一名未經授權的外部人士取得一個載有客戶及員工個人資料的數據庫後，正在調查一宗網絡事故。SmartCompany 及 Inside Retail 報道，公司在 2026年12月16日 的澳洲證券交易所聲明中表示，於 12月11日 得知這宗事故。"
+  },
+  "known": [
+    {
+      "en": "Universal Store said that, at this stage of its investigation, it understands the customer information involved is limited to names and addresses, items ordered, and the phone number provided for delivery. It said that, on its own, that information cannot be used to access a Universal Store account, make a purchase or access bank accounts.",
+      "zh-hant": "Universal Store 表示，根據現階段的調查，了解涉及的客戶資料只限於姓名及地址、訂購的貨品，以及送貨時提供的電話號碼。它說單憑這些資料，不能用來登入 Universal Store 帳戶、購物或進入銀行帳戶。"
+    },
+    {
+      "en": "Universal Store said it does not store customer payment card or bank account details. It said it is contacting customers as a precaution, and has contacted current and former team members whose information was impacted.",
+      "zh-hant": "Universal Store 表示不會儲存客戶的付款卡或銀行帳戶資料。它說正作為預防措施聯絡客戶，並已聯絡資料受影響的現職及前任員工。"
+    },
+    {
+      "en": "Universal Store said it engaged specialist cyber security experts, and has notified the Office of the Australian Information Commissioner and the Australian Cyber Security Centre. It said its stores and website are trading as normal. Customers with questions can email privacy@universalstore.com.au.",
+      "zh-hant": "Universal Store 表示已聘請專業網絡安全專家，並已通知澳洲資訊專員辦公室（OAIC）及澳洲網絡安全中心。它說門市及網站運作正常。有疑問的客戶可電郵至 privacy@universalstore.com.au。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Universal Store has not said how many customers or team members were affected, or what team member information was involved.",
+      "zh-hant": "Universal Store 沒有說明有多少客戶或員工受影響，或涉及哪些員工資料。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Customer names, addresses, items ordered and delivery phone numbers",
+        "zh-hant": "客戶姓名、地址、訂購貨品及送貨電話號碼"
+      },
+      "detail": {
+        "en": "Universal Store said the customer information involved is limited to these details.",
+        "zh-hant": "Universal Store 表示涉及的客戶資料只限於這些資料。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "Team member personal information",
+        "zh-hant": "員工個人資料"
+      },
+      "detail": {
+        "en": "Universal Store said the database contained team member personal information and that it contacted affected current and former team members. It did not list the fields.",
+        "zh-hant": "Universal Store 表示數據庫載有員工個人資料，並已聯絡受影響的現職及前任員工。它沒有列出資料欄位。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Payment card and bank details",
+        "zh-hant": "付款卡及銀行資料"
+      },
+      "detail": {
+        "en": "Universal Store said it does not store customer payment card or bank account details.",
+        "zh-hant": "Universal Store 表示不會儲存客戶的付款卡或銀行帳戶資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "Universal Store became aware of the incident, according to its ASX statement as reported by SmartCompany and Inside Retail.",
+        "zh-hant": "據 SmartCompany 及 Inside Retail 報道的澳洲證券交易所聲明，Universal Store 在當天得知事故。"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Universal Store published its notice and ASX statement.",
+        "zh-hant": "Universal Store 發布通知及澳洲證券交易所聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from Universal Store's cyber security notice and reports by SmartCompany and Inside Retail of 16 December 2026.",
+        "zh-hant": "本頁根據 Universal Store 的網絡安全通知，以及 SmartCompany 及 Inside Retail 2026年12月16日 的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Universal Store",
+      "publisherZh": "Universal Store",
+      "title": "Important update about a cyber incident (Cyber Security Notice)",
+      "url": "https://www.universalstore.com/pages/cyber-security-notice",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "SmartCompany",
+      "publisherZh": "SmartCompany",
+      "title": "Universal Store confirms data breach involving customers and employees",
+      "url": "https://www.smartcompany.com.au/retail/universal-store-confirms-data-breach-involving-customers-and-employees/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "Inside Retail",
+      "publisherZh": "Inside Retail",
+      "title": "Universal Store among the growing list of retailers hit by data breaches",
+      "url": "https://insideretail.com.au/digital/security/universal-store-among-the-growing-list-of-retailers-hit-by-data-breaches-202612",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

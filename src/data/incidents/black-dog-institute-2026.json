@@ -1,0 +1,169 @@
+{
+  "slug": "black-dog-institute-2026",
+  "published": "2026-12-10",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Black Dog Institute",
+  "organisationZh": "Black Dog Institute",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "about 150 donors' card and contact details may have been exposed at a fundraising platform",
+    "zh-hant": "約 150 名捐款人的信用卡及聯絡資料可能在籌款平台外洩"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "financial-statement"
+  ],
+  "keep": [
+    "Black Dog Institute",
+    "Funraisin"
+  ],
+  "title": {
+    "en": "Black Dog Institute — about 150 donors' card and contact details may have been exposed at a fundraising platform",
+    "zh-hant": "Black Dog Institute — 約 150 名捐款人的信用卡及聯絡資料可能在籌款平台外洩"
+  },
+  "summary": {
+    "en": "Black Dog Institute, a mental health research organisation, told donors on 10 December 2026 that Funraisin, a third-party platform that hosts its community fundraising pages, had experienced a cyber incident that may have exposed their payment card details and other personal details. The institute urged affected donors to cancel their bank cards.",
+    "zh-hant": "精神健康研究機構 Black Dog Institute 在2026年12月10日通知捐款人，託管其社區籌款頁面的第三方平台 Funraisin 發生網絡事故，可能令他們的付款卡資料及其他個人資料外洩。該機構促請受影響的捐款人取消相關信用卡。"
+  },
+  "known": [
+    {
+      "en": "In a statement reported on 11 December 2026, Black Dog Institute said around 150 donors who gave through its Meaningful Moments community fundraising platform may be affected, and that it had written to each of them. It said no other Black Dog Institute fundraising or donation platforms were impacted, and that its own systems, network or databases were not affected.",
+      "zh-hant": "根據 2026 年 12 月 11 日報道的聲明，Black Dog Institute 表示，透過其 Meaningful Moments 社區籌款平台捐款的約150名捐款人可能受影響，並已逐一致函他們。機構表示，Black Dog Institute 其他籌款或捐款平台沒有受影響，其本身的系統、網絡或數據庫亦沒有受影響。"
+    },
+    {
+      "en": "The notice to donors covered gifts made by card between 20 and 29 November and between 3 and 5 December 2026, and said the personal details potentially exposed included first name, surname, phone number and email address.",
+      "zh-hant": "給捐款人的通知涵蓋2026年11月20日至29日及12月3日至5日期間以信用卡作出的捐款，並表示可能外洩的個人資料包括名字、姓氏、電話號碼及電郵地址。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Neither Black Dog Institute nor Funraisin has said publicly how the incident happened.",
+      "zh-hant": "Black Dog Institute 及 Funraisin 均沒有公開說明事故如何發生。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Payment card and contact details",
+        "zh-hant": "付款卡及聯絡資料"
+      },
+      "detail": {
+        "en": "The donor notice said card details, names, phone numbers and email addresses may have been exposed.",
+        "zh-hant": "捐款人通知表示，信用卡資料、姓名、電話號碼及電郵地址可能外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "Black Dog Institute emailed affected donors.",
+        "zh-hant": "Black Dog Institute 向受影響捐款人發電郵。"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "Black Dog Institute's statement was reported.",
+        "zh-hant": "Black Dog Institute 的聲明被報道。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from 7NEWS reports of Black Dog Institute's email to donors and its later statement, and techAU.",
+        "zh-hant": "本頁根據 7NEWS 對 Black Dog Institute 給捐款人的電郵及其後聲明的報道，以及 techAU 擬備。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "7NEWS",
+      "publisherZh": "7NEWS",
+      "title": "Cyberattack crisis live: Major Australian companies targeted in hacks as data stolen from millions of customers",
+      "url": "https://7news.com.au/news/cyber-attack/cyberattack-crisis-live-major-australian-companies-targeted-in-hacks-as-data-stolen-from-millions-of-customers-c-23279771",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "techAU",
+      "publisherZh": "techAU",
+      "title": "Australia's worst cyber month on record: more than 25 organisations hit in just 10 days",
+      "url": "https://techau.com.au/australias-worst-cyber-month-on-record-more-than-25-organisations-hit-in-just-10-days/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "7NEWS",
+      "publisherZh": "7NEWS",
+      "title": "Cyberattack crisis live: Fresh blow for embattled David Jones as cyberattack exposes customer data",
+      "url": "https://7news.com.au/news/cyber-attack/cyberattack-crisis-live-bunnings-confirms-70000-customers-and-suppliers-impacted-by-data-breach-c-23283093",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

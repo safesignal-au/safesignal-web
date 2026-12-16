@@ -1,0 +1,151 @@
+{
+  "slug": "qrida-2026",
+  "published": "2026-12-12",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Brisbane",
+  "organisation": "Queensland Rural and Industry Development Authority (QRIDA)",
+  "organisationZh": "昆士蘭鄉郊及工業發展局（QRIDA）",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "personal information linked to 12 application profiles may have been accessed",
+    "zh-hant": "與 12 個申請檔案相關的個人資料可能被存取"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "QRIDA"
+  ],
+  "title": {
+    "en": "Queensland Rural and Industry Development Authority (QRIDA) — personal information linked to 12 application profiles may have been accessed",
+    "zh-hant": "昆士蘭鄉郊及工業發展局（QRIDA） — 與 12 個申請檔案相關的個人資料可能被存取"
+  },
+  "summary": {
+    "en": "The Queensland Government said a cyber security incident affected a very small number of profiles in the Apply Online Portal of the Queensland Rural and Industry Development Authority (QRIDA), which takes applications for grants and loans from individuals, primary producers, businesses and organisations. It said there is no evidence of any broader compromise of QRIDA systems and information.",
+    "zh-hant": "昆士蘭州政府表示，昆士蘭鄉郊及工業發展局（QRIDA）網上申請平台（Apply Online Portal）有極少數檔案受網絡安全事故影響。該平台供個人、第一產業生產者、企業及機構申請資助及貸款。州政府表示，沒有證據顯示 QRIDA 的系統及資料受到更廣泛的入侵。"
+  },
+  "known": [
+    {
+      "en": "WAtoday reported on 12 December 2026 that Customer Services and Open Data Minister Steve Minnikin said the personal information of 12 individuals may have been accessed without authorisation through the portal, that the portal was taken offline within an hour, and that those potentially affected had been contacted.",
+      "zh-hant": "WAtoday 在2026年12月12日報道，客戶服務及開放數據部長 Steve Minnikin 表示，12人的個人資料可能透過該平台被未經授權存取，平台在一小時內下線，可能受影響的人已獲聯絡。"
+    },
+    {
+      "en": "The Queensland Government said on 13 December 2026 that the portal remained temporarily offline following the incident, and that most programs provide the option of a paper application form. It said QRIDA had contacted those impacted.",
+      "zh-hant": "昆士蘭州政府在2026年12月13日表示，事故後該平台仍然暫時下線，而大部分計劃可選擇使用紙本申請表。州政府表示 QRIDA 已聯絡受影響人士。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The government has not said which types of personal information were involved.",
+      "zh-hant": "州政府沒有說明涉及哪些類別的個人資料。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Application profile information",
+        "zh-hant": "申請檔案資料"
+      },
+      "detail": {
+        "en": "The minister said the personal information of 12 individuals may have been accessed.",
+        "zh-hant": "部長表示，12人的個人資料可能被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-12",
+      "text": {
+        "en": "The minister confirmed the incident.",
+        "zh-hant": "部長確認事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from the Queensland Government's cyber response page and WAtoday's report of 12 December 2026 quoting the minister.",
+        "zh-hant": "本頁根據昆士蘭州政府的網絡事故應變頁面，以及 WAtoday 2026 年 12 月 12 日引述部長的報道擬備。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Queensland Government (Department of Customer Services, Open Data and Small and Family Business)",
+      "publisherZh": "昆士蘭州政府（客戶服務、開放數據及小型及家族企業部）",
+      "title": "Cyber response",
+      "url": "https://www.cdsb.qld.gov.au/news/cyber-response",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "WAtoday",
+      "publisherZh": "WAtoday",
+      "title": "More victims exposed in Queensland cyberattack as fresh breach emerges",
+      "url": "https://www.watoday.com.au/national/queensland/more-victims-exposed-in-queensland-cyberattack-as-fresh-breach-emerges-20261212-p61ly7.html",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

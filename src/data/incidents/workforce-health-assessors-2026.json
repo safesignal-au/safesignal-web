@@ -1,0 +1,167 @@
+{
+  "slug": "workforce-health-assessors-2026",
+  "published": "2026-12-13",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Workforce Health Assessors",
+  "organisationZh": "Workforce Health Assessors",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "client data copied through a third-party analytics platform",
+    "zh-hant": "客戶資料經第三方分析平台被複製"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "dob",
+    "health",
+    "id-document"
+  ],
+  "keep": [],
+  "title": {
+    "en": "Workforce Health Assessors — client data copied through a third-party analytics platform",
+    "zh-hant": "Workforce Health Assessors — 客戶資料經第三方分析平台被複製"
+  },
+  "summary": {
+    "en": "Nine.com.au reported on 13 December 2026 that Workforce Health Assessors (WHA), a national service that carries out workplace health checks, told clients by email that it had become aware of unauthorised access to parts of its systems. It reported that WHA said an unknown person had exploited a vulnerability in Metabase, a third-party data analytics platform it used, accessed a database connected to it and copied data from that database.",
+    "zh-hant": "Nine.com.au 在2026年12月13日報道，提供職場健康檢查的全國性服務機構 Workforce Health Assessors（WHA）以電郵通知客戶，指發現其部分系統遭未經授權存取。報道指 WHA 表示，一名不明人士利用其使用的第三方數據分析平台 Metabase 的漏洞，存取與該平台連接的數據庫，並從中複製資料。"
+  },
+  "known": [
+    {
+      "en": "Nine.com.au reported that WHA said its CoreAssess application itself was not compromised, and that it had taken action to stop the access and engaged forensic investigators.",
+      "zh-hant": "Nine.com.au 報道，WHA 表示其 CoreAssess 應用程式本身沒有被入侵，並已採取行動阻止存取，以及聘請鑑證調查人員。"
+    },
+    {
+      "en": "According to the report, the affected information varies between individuals and includes names, dates of birth, addresses, email addresses and photo numbers. For clients who had a health assessment, it may also include details and results of assessments and answers to questionnaires, but not referral documents or pathology results.",
+      "zh-hant": "根據報道，受影響的資料因人而異，包括姓名、出生日期、地址、電郵地址及相片編號。曾接受健康評估的客戶，資料亦可能包括評估詳情及結果和問卷答案，但不包括轉介文件或病理檢驗結果。"
+    },
+    {
+      "en": "The report said that for workers who had drug and alcohol testing, passport and driver's licence numbers collected for identification may also have been compromised, and that signatures and Medicare card numbers were accessed for some individuals.",
+      "zh-hant": "報道指，曾接受毒品及酒精測試的員工，為核實身份而收集的護照及駕駛執照號碼亦可能受影響，部分人士的簽名及 Medicare 卡號碼亦被存取。"
+    },
+    {
+      "en": "Nine.com.au reported that WHA said it had reported the breach to the Office of the Australian Information Commissioner and the Office of the Privacy Commissioner in New Zealand.",
+      "zh-hant": "Nine.com.au 報道，WHA 表示已向澳洲資訊專員辦公室及紐西蘭私隱專員辦公室通報事故。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "WHA has not said how many people were affected.",
+      "zh-hant": "WHA 沒有說明有多少人受影響。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Contact, identity and some health assessment details",
+        "zh-hant": "聯絡、身份及部分健康評估資料"
+      },
+      "detail": {
+        "en": "WHA's email, as reported by Nine.com.au, listed names, dates of birth, addresses, emails, and for some people assessment results, passport or licence numbers and Medicare numbers.",
+        "zh-hant": "據 Nine.com.au 報道，WHA 的電郵列出姓名、出生日期、地址、電郵，以及部分人士的評估結果、護照或執照號碼和 Medicare 號碼。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "Nine.com.au said clients received WHA's email on Friday 11 December 2026.",
+        "zh-hant": "Nine.com.au 表示，客戶在2026年12月11日（星期五）收到 WHA 的電郵。"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "text": {
+        "en": "Nine.com.au reported the incident.",
+        "zh-hant": "Nine.com.au 報道事件。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from Nine.com.au's report of 13 December 2026 on WHA's email to clients, and YourLifeChoices.",
+        "zh-hant": "本頁根據 Nine.com.au 2026 年 12 月 13 日對 WHA 客戶電郵的報道及 YourLifeChoices 擬備。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Nine.com.au",
+      "publisherZh": "Nine.com.au",
+      "title": "National health service hit by cyberattack - with passport and driver's licence details accessed",
+      "url": "https://www.nine.com.au/australia-news/workforce-health-assessors-national-health-service-cyberattack-20261214-p61mas.html",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "YourLifeChoices",
+      "publisherZh": "YourLifeChoices",
+      "title": "Medicare details exposed in another Australian cyberattack",
+      "url": "https://www.yourlifechoices.com.au/health/medicare-details-exposed-in-another-australian-cyberattack/",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

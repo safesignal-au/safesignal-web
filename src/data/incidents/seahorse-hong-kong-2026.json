@@ -1,0 +1,162 @@
+{
+  "slug": "seahorse-hong-kong-2026",
+  "published": "2026-12-09",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Seahorse",
+  "organisationZh": "海馬牌",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "about 18,000 orders affected, and scam calls posing as its staff",
+    "zh-hant": "約 18,000 張訂單受影響，並有騙徒冒充其職員"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [],
+  "title": {
+    "en": "Seahorse — about 18,000 orders affected, and scam calls posing as its staff",
+    "zh-hant": "海馬牌 — 約 18,000 張訂單受影響，並有騙徒冒充其職員"
+  },
+  "summary": {
+    "en": "Seahorse, a Hong Kong furniture chain, said it had received enquiries from customers who were contacted by phone or WhatsApp by people posing as Seahorse staff and trying to obtain sensitive personal data. Sing Tao reported that the company checked its website system records and found the system was suspected to have been hacked, with customer data suspected to have leaked, and that it had reported the matter to the police and the Office of the Privacy Commissioner for Personal Data (PCPD).",
+    "zh-hant": "香港連鎖傢俬品牌海馬牌（Seahorse）表示，近日接獲客戶查詢，有不法分子冒充海馬職員，透過電話及 WhatsApp 聯絡客戶，企圖套取個人敏感資料。《星島頭條》報道，公司翻查網站系統紀錄，發現系統懷疑被入侵，疑有客戶資料外洩，並已報警及向個人資料私隱專員公署通報。"
+  },
+  "known": [
+    {
+      "en": "Sing Tao reported that the PCPD said it had received a data breach notification from the organisation, which said it had found unusual logins to a staff account. The PCPD said preliminary information showed the incident affected the data of about 18,000 orders, including customer names, addresses, email addresses and phone numbers.",
+      "zh-hant": "《星島頭條》報道，私隱專員公署表示接獲相關機構的資料外洩事故通報，機構表示發現有員工帳戶出現異常登入。公署表示，初步資料顯示事故影響約18,000張訂單資料，當中的個人資料包括客戶姓名、地址、電郵地址及電話號碼。"
+    },
+    {
+      "en": "Sing Tao reported that the organisation said the number of people affected was still to be confirmed, and that it had frozen the account and updated the website system. The PCPD started a compliance check.",
+      "zh-hant": "《星島頭條》報道，相關機構表示受影響人數仍有待確認，並已凍結該帳戶及更新網站系統。公署已展開循規審查。"
+    },
+    {
+      "en": "Seahorse said it will never ask customers for one-time passwords, verification codes or bank account details by phone, SMS, WhatsApp, email or any other channel, and that it will never arrange refunds through links.",
+      "zh-hant": "海馬牌表示，絕不會透過電話、短訊、WhatsApp、電郵或其他渠道向客戶索取一次性密碼、驗證碼、銀行帳戶等敏感個人資料，亦絕不會以連結方式安排退款。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The number of customers affected had not been confirmed.",
+      "zh-hant": "受影響的客戶人數仍未確認。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Order contact details",
+        "zh-hant": "訂單聯絡資料"
+      },
+      "detail": {
+        "en": "The PCPD said the data included customer names, addresses, email addresses and phone numbers in about 18,000 orders.",
+        "zh-hant": "公署表示，資料包括約18,000張訂單中的客戶姓名、地址、電郵地址及電話號碼。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. If you suspect a scam, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。如懷疑遇到騙案，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-07",
+      "text": {
+        "en": "Sing Tao reported that customer service began receiving enquiries about suspicious calls and messages from this day.",
+        "zh-hant": "《星島頭條》報道，客服由這天開始陸續接獲有關可疑來電及訊息的查詢。"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "text": {
+        "en": "Sing Tao and HK01 reported the incident and Seahorse's statement.",
+        "zh-hant": "《星島頭條》及香港01報道事件及海馬牌的聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from Sing Tao and HK01 reports of 9 December 2026 on Seahorse's statement and the Privacy Commissioner's information.",
+        "zh-hant": "本頁根據《星島頭條》及香港01 2026 年 12 月 9 日對海馬牌聲明及私隱專員公署資料的報道擬備。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Sing Tao Headline",
+      "publisherZh": "《星島頭條》",
+      "title": "海馬牌客戶資料疑外洩 騙徒扮職員發釣魚連結短訊 公司報警籲慎防",
+      "url": "https://www.stheadline.com/breaking-news/3646141/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "HK01",
+      "publisherZh": "香港01",
+      "title": "海馬牌被駭客入侵2萬客戶受影響 翁嘉穗：已報警及加強網絡安全",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60420050/",
+      "accessed": "2026-12-16"
+    }
+  ]
+}
