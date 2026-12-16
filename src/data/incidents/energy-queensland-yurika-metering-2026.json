@@ -1,0 +1,165 @@
+{
+  "slug": "energy-queensland-yurika-metering-2026",
+  "published": "2026-12-12",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Brisbane",
+  "organisation": "Energy Queensland (Yurika Metering)",
+  "aliases": [
+    "Yurika",
+    "Yurika Metering",
+    "InfoDynamics"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "unauthorised access to an externally hosted metering platform under investigation",
+    "zh-hant": "正在調查一個由外部託管的抄錶平台遭未經授權存取"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Energy Queensland",
+    "Yurika",
+    "Yurika Metering",
+    "InfoDynamics"
+  ],
+  "title": {
+    "en": "Energy Queensland (Yurika Metering) — unauthorised access to an externally hosted metering platform under investigation",
+    "zh-hant": "Energy Queensland（Yurika Metering） — 正在調查一個由外部託管的抄錶平台遭未經授權存取"
+  },
+  "summary": {
+    "en": "The Queensland Government's cyber response updates of 12 and 13 December 2026 said Energy Queensland is investigating a cyber security incident involving unauthorised access to an externally hosted platform used by Yurika Metering, its metering business. The government said access to the externally hosted online application had been temporarily suspended while the investigation continued.",
+    "zh-hant": "昆士蘭州政府 2026年12月12日 及 13日 的網絡事故應變更新表示，Energy Queensland 正在調查一宗網絡安全事故，涉及該公司旗下抄錶業務 Yurika Metering 使用的一個由外部託管的平台遭未經授權存取。州政府表示，在調查期間，該外部託管的網上應用程式已暫時停止存取。"
+  },
+  "known": [
+    {
+      "en": "The 12 December update named the suspended application as the InfoDynamics application. The Brisbane Times reported on 12 December 2026 that Customer Services and Open Data Minister Steve Minnikin said authorities were investigating another potential cyber issue involving Energy Queensland, and that the Energy Queensland and QRIDA incidents were separate from the phishing attack on the Department of Justice.",
+      "zh-hant": "12月12日 的更新指明暫停的應用程式是 InfoDynamics 應用程式。《布里斯班時報》在 2026年12月12日 報道，客戶服務及開放數據部長 Steve Minnikin 表示，當局正在調查另一宗涉及 Energy Queensland 的潛在網絡問題，而 Energy Queensland 及 QRIDA 的事故與司法部的釣魚攻擊無關。"
+    },
+    {
+      "en": "The government's update of 14 December 2026 no longer mentions Energy Queensland or Yurika.",
+      "zh-hant": "州政府 2026年12月14日 的更新已沒有提及 Energy Queensland 或 Yurika。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The government has not said whether any personal or customer data was involved, how the access happened, or whether the investigation has finished.",
+      "zh-hant": "州政府沒有說明是否涉及任何個人或客戶資料、存取是如何發生，或調查是否已經完成。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Personal data",
+        "zh-hant": "個人資料"
+      },
+      "detail": {
+        "en": "The government's updates do not say whether any personal data was involved.",
+        "zh-hant": "州政府的更新沒有說明是否涉及任何個人資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-12",
+      "text": {
+        "en": "The Queensland Government said Energy Queensland was investigating the incident and that access to the application had been temporarily suspended.",
+        "zh-hant": "昆士蘭州政府表示 Energy Queensland 正在調查事故，該應用程式已暫時停止存取。"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "text": {
+        "en": "The government repeated the update while investigations continued.",
+        "zh-hant": "州政府在調查繼續期間重申這項更新。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from the Queensland Government's cyber response updates of 12 and 13 December 2026 and the Brisbane Times report of 12 December 2026.",
+        "zh-hant": "本頁根據昆士蘭州政府 2026年12月12日 及 13日 的網絡事故應變更新，以及《布里斯班時報》2026年12月12日 的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Queensland Government (Department of Customer Services, Open Data and Small and Family Business)",
+      "publisherZh": "昆士蘭州政府（客戶服務、開放數據及小型及家族企業部）",
+      "title": "Cyber response",
+      "url": "https://www.cdsb.qld.gov.au/news/cyber-response",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "Brisbane Times",
+      "publisherZh": "《布里斯班時報》",
+      "title": "More victims exposed in Queensland cyberattack as fresh breach emerges",
+      "url": "https://www.brisbanetimes.com.au/national/queensland/more-victims-exposed-in-queensland-cyberattack-as-fresh-breach-emerges-20261212-p61ly7.html",
+      "accessed": "2026-12-16"
+    }
+  ],
+  "organisationZh": "Energy Queensland（Yurika Metering）"
+}

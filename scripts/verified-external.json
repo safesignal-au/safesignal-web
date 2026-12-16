@@ -91,5 +91,7 @@
   { "url": "https://www.news.com.au/technology/online/hacking/personal-details-of-sea-life-melbourne-aquarium-pass-holders-exposed-in-data-breach/news-story/39a4d032875082a1b4edcce203fac9d8", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 16 Dec 2026" },
   { "url": "https://www.yourlifechoices.com.au/technology/melbourne-aquarium-pass-holders-warned-after-personal-data-breach/", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 16 Dec 2026" },
   { "url": "https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 16 Dec 2026" },
+  { "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 16 Dec 2026" },
+  { "url": "https://www.yourlifechoices.com.au/health/medicare-details-exposed-in-another-australian-cyberattack/", "note": "the source loads for readers but blocks automated link checkers, approved by the site owner on 16 Dec 2026" },
   { "domain": "thestandard.com.hk", "note": "The Standard blocks automated link checkers; each link is opened manually when drafted. Approved in principle by the site owner on 15 Dec 2026." }
 ]

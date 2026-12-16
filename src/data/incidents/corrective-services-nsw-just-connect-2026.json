@@ -1,0 +1,170 @@
+{
+  "slug": "corrective-services-nsw-just-connect-2026",
+  "published": "2026-12-16",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Corrective Services NSW",
+  "aliases": [
+    "Just Connect"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "offender information accessed in the Just Connect system",
+    "zh-hant": "Just Connect 系統中的罪犯資料被存取"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Corrective Services NSW",
+    "Just Connect",
+    "Cyber Security NSW"
+  ],
+  "title": {
+    "en": "Corrective Services NSW — offender information accessed in the Just Connect system",
+    "zh-hant": "新南威爾士州懲教署（Corrective Services NSW） — Just Connect 系統中的罪犯資料被存取"
+  },
+  "summary": {
+    "en": "ABC News reported on 16 December 2026 that the NSW Corrections Minister, Anoulack Chanthivong, said that afternoon that a Corrective Services NSW system, the Just Connect system where people can book online training and visitations, had been breached.",
+    "zh-hant": "ABC News 在 2026年12月16日 報道，新南威爾士州懲教部長 Anoulack Chanthivong 當天下午表示，新南威爾士州懲教署（Corrective Services NSW）的一個系統，即供人網上預約培訓及探訪的 Just Connect 系統，已被入侵。"
+  },
+  "known": [
+    {
+      "en": "ABC News reports that the minister said no visitor or victim information had been accessed, no staff information had been accessed, and there was no identified risk to community safety. He said some of the information accessed detailed where prisoners were in the corrections system, although some of it was out of date and included people who had died.",
+      "zh-hant": "ABC News 報道，部長表示沒有訪客或受害人的資料被存取，沒有職員資料被存取，亦沒有發現對社區安全構成風險。他說部分被存取的資料詳述囚犯在懲教系統中的位置，但部分資料已經過時，並包括已去世的人。"
+    },
+    {
+      "en": "The Canberra Times, publishing an AAP report on 16 December 2026, reports that hackers accessed data related to offenders, including names and locations, both historical and current, on the Just Connect system.",
+      "zh-hant": "《坎培拉時報》在 2026年12月16日 刊登澳洲聯合新聞社（AAP）的報道，指黑客在 Just Connect 系統存取了與罪犯有關的資料，包括過去及現時的姓名及所在地。"
+    },
+    {
+      "en": "ABC News reports that the minister said the government and Cyber Security NSW were investigating, and that it was believed the access was made possible by an unsecured API. The ABC's live coverage of the press conference said the minister could not say whether the people affected had been contacted, and that Corrections was analysing the data.",
+      "zh-hant": "ABC News 報道，部長表示政府及 Cyber Security NSW 正在調查，並相信入侵是透過一個未有妥善保護的 API 進行。ABC 對記者會的直播報道表示，部長未能說明受影響人士是否已獲聯絡，而懲教署正在分析資料。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Corrective Services NSW has not said how many people were affected or whether they will be contacted.",
+      "zh-hant": "懲教署沒有說明有多少人受影響，或他們會否獲聯絡。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Offender information, including names and locations",
+        "zh-hant": "罪犯資料，包括姓名及所在地"
+      },
+      "detail": {
+        "en": "The minister said some accessed information detailed where prisoners were, and AAP reported that names and locations of offenders were accessed.",
+        "zh-hant": "部長表示部分被存取的資料詳述囚犯的位置，AAP 報道罪犯的姓名及所在地被存取。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Visitor, victim and staff information",
+        "zh-hant": "訪客、受害人及職員資料"
+      },
+      "detail": {
+        "en": "The minister said no visitor, victim or staff information had been accessed.",
+        "zh-hant": "部長表示沒有訪客、受害人或職員的資料被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "The minister announced the breach.",
+        "zh-hant": "部長公布入侵事件。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from ABC News and The Canberra Times (AAP) reports of 16 December 2026 quoting the minister.",
+        "zh-hant": "本頁根據 ABC News 及《坎培拉時報》（AAP）2026年12月16日 引述部長的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司的新聞",
+      "title": "Authorities say AI being weaponised by hackers amid spate of cyber attacks in NSW",
+      "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Canberra Times (AAP)",
+      "publisherZh": "《坎培拉時報》（澳洲聯合新聞社）",
+      "title": "Lives at risk amid spiralling legal service breaches",
+      "url": "https://www.canberratimes.com.au/story/9410399/lives-at-risk-amid-spiralling-legal-service-breaches/",
+      "accessed": "2026-12-16"
+    }
+  ],
+  "organisationZh": "新南威爾士州懲教署（Corrective Services NSW）"
+}

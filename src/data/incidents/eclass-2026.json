@@ -1,7 +1,7 @@
 {
   "slug": "eclass-2026",
   "published": "2026-12-15",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "status": "published",
   "tag": "media-reported",
   "risk": "medium",
@@ -11,7 +11,7 @@
   "organisation": "eClass",
   "organisationZh": "eClass",
   "aliases": [],
-  "category": "network-intrusion",
+  "category": "data-breach",
   "line": {
     "en": "cloud service suspended after a malicious attack, schools advised to take systems offline",
     "zh-hant": "雲端服務在惡意攻擊後暫停，學校獲建議將系統下線"
@@ -27,8 +27,8 @@
     "zh-hant": "eClass — 雲端服務在惡意攻擊後暫停，學校獲建議將系統下線"
   },
   "summary": {
-    "en": "On 15 December 2026, RTHK reported that the online learning and school administration platform eClass had suffered abnormal connectivity problems, and that a school notice said a malicious attack had been found on Monday 14 December. HK01 reported that eClass said its cloud service would be suspended for the whole of 15 December.",
-    "zh-hant": "2026年12月15日，香港電台報道，網上學習及學校行政平台 eClass 出現異常連接問題，而一間學校的通告指在 12月14日（星期一）發現惡意攻擊。香港01報道，eClass 表示其雲端服務在 12月15日 全日暫停。"
+    "en": "On 15 December 2026, RTHK reported that the online learning and school administration platform eClass had suffered abnormal connectivity problems, and that a school notice said a malicious attack had been found on Monday 14 December. HK01 reported that eClass said its cloud service would be suspended for the whole of 15 December. On 16 December 2026, Sing Tao Headline reported that eClass confirmed unauthorised data access involving about 50 schools.",
+    "zh-hant": "2026年12月15日，香港電台報道，網上學習及學校行政平台 eClass 出現異常連接問題，而一間學校的通告指在 12月14日（星期一）發現惡意攻擊。香港01報道，eClass 表示其雲端服務在 12月15日 全日暫停。2026年12月16日，星島頭條報道，eClass 確認有未經授權的資料存取，涉及約 50 間學校。"
   },
   "known": [
     {
@@ -38,24 +38,32 @@
     {
       "en": "RTHK reports that the Education Bureau said it was highly concerned, had contacted the software developer, and urged the supplier to investigate the security loopholes thoroughly.",
       "zh-hant": "香港電台報道，教育局表示非常關注事件，已聯絡軟件開發商，並敦促供應商徹底排查保安漏洞。"
+    },
+    {
+      "en": "Sing Tao Headline reports that eClass confirmed unauthorised data access involving about 50 schools, had contacted those schools directly, and had reported the incident to the police and the Office of the Privacy Commissioner for Personal Data. Police confirmed they had received a report, and the case is being investigated as access to a computer with criminal or dishonest intent, with no arrests so far. The Privacy Commissioner said it had started an investigation.",
+      "zh-hant": "星島頭條報道，eClass 證實有約 50 間學校遭到未經授權的資料存取，已直接聯絡各校交代詳情，並已報警及通報個人資料私隱專員公署。警方證實已接獲報案，案件以「有犯罪或不誠實意圖而取用電腦」調查，暫未有人被捕。私隱專員公署表示已展開調查。"
+    },
+    {
+      "en": "RTHK reported on 16 December 2026 that the Secretary for Education, Christine Choi, said the Education Bureau had instructed the eClass supplier to make sure school systems operate safely and to assess risks, and that the service was expected to resume on Friday 18 December if no other problems arise. on.cc reports that a school principal said some parents had received suspected scam calls that could state details about their children, and that his school had warned parents.",
+      "zh-hant": "香港電台在 2026年12月16日 報道，教育局局長蔡若蓮表示，教育局已責成 eClass 供應商確保學校系統運作安全並做好風險評估，如無其他問題，預期服務可在 12月18日（星期五）恢復。東網報道，一名校長表示有家長接獲能說出子女資料的懷疑詐騙電話，學校已提醒家長。"
     }
   ],
   "unknown": [
     {
-      "en": "eClass has not said whether any personal data of students, parents or staff was accessed.",
-      "zh-hant": "eClass 沒有說明學生、家長或教職員的個人資料有沒有被存取。"
+      "en": "eClass has not published the number of people affected. Sing Tao Headline reports that personal data that may have leaked includes names, dates of birth, addresses, email addresses and phone numbers, and that the number of people affected is still to be confirmed.",
+      "zh-hant": "eClass 沒有公布受影響人數。星島頭條報道，可能外洩的個人資料包括姓名、出生日期、地址、電郵地址及電話號碼，具體受影響人數仍待確認。"
     }
   ],
   "exposure": [
     {
-      "level": "not-reported",
+      "level": "partial",
       "title": {
-        "en": "Types of personal data",
-        "zh-hant": "個人資料類別"
+        "en": "Personal data of about 50 schools",
+        "zh-hant": "約 50 間學校的個人資料"
       },
       "detail": {
-        "en": "The reports do not say whether personal data was accessed.",
-        "zh-hant": "報道沒有說明個人資料有沒有被存取。"
+        "en": "Sing Tao Headline reports that eClass confirmed unauthorised data access involving about 50 schools, involving personal data such as phone numbers. It reports that the personal data that may have leaked includes names, dates of birth, addresses, email addresses and phone numbers.",
+        "zh-hant": "星島頭條報道，eClass 證實有約 50 間學校遭到未經授權的資料存取，涉及電話號碼等個人資料。報道指可能外洩的個人資料包括姓名、出生日期、地址、電郵地址及電話號碼。"
       }
     },
     {
@@ -137,6 +145,13 @@
         "en": "eClass suspended its cloud service for the whole day.",
         "zh-hant": "eClass 全日暫停雲端服務。"
       }
+    },
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Sing Tao Headline reported that eClass confirmed unauthorised data access involving about 50 schools, and the Education Bureau said service was expected to resume on 18 December.",
+        "zh-hant": "星島頭條報道 eClass 確認約 50 間學校遭未經授權的資料存取，教育局表示預期服務在 12月18日 恢復。"
+      }
     }
   ],
   "changelog": [
@@ -145,6 +160,13 @@
       "text": {
         "en": "Page published on 15 December 2026.",
         "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Updated with 16 December 2026 reports: eClass confirmed unauthorised data access involving about 50 schools and reported it to police and the Privacy Commissioner; service expected to resume on 18 December; reports of suspected scam calls to parents.",
+        "zh-hant": "根據 2026年12月16日 的報道作出更新：eClass 確認約 50 間學校遭未經授權的資料存取，並已報警及通報私隱專員公署；預期服務在 12月18日 恢復；有報道指家長接獲懷疑詐騙電話。"
       }
     }
   ],
@@ -172,6 +194,30 @@
       "title": "教育局非常關注eClass受惡意攻擊 已敦促供應商徹底排查",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881597-20261215.htm",
       "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Sing Tao Headline",
+      "publisherZh": "星島頭條",
+      "title": "eClass遭惡意攻擊停運50校恐洩私隱",
+      "url": "https://www.stheadline.com/daily-hongkong/3648468/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "蔡若蓮：已責成eClass供應商確保系統運作安全做好風險評估",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881732-20261216.htm",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "on.cc",
+      "publisherZh": "東網",
+      "title": "eClass資料外洩　校長：有家長接獲懷疑詐騙電話",
+      "url": "https://hk.on.cc/hk/bkn/cnt/news/20261216/bkn-20261216104550590-1216_00822_001.html",
+      "accessed": "2026-12-16"
     }
   ]
 }

@@ -1,0 +1,182 @@
+{
+  "slug": "optimizely-web-experimentation-2026",
+  "published": "2026-11-18",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "US",
+  "country": "US",
+  "organisation": "Optimizely",
+  "aliases": [],
+  "category": "network-intrusion",
+  "line": {
+    "en": "malicious code placed on customer websites through its Web Experimentation tool",
+    "zh-hant": "攻擊者透過其 Web Experimentation 工具在客戶網站植入惡意程式碼"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Optimizely",
+    "Web Experimentation",
+    "iTnews",
+    "TPG",
+    "Vodafone"
+  ],
+  "title": {
+    "en": "Optimizely — malicious code placed on customer websites through its Web Experimentation tool",
+    "zh-hant": "Optimizely — 攻擊者透過其 Web Experimentation 工具在客戶網站植入惡意程式碼"
+  },
+  "summary": {
+    "en": "Optimizely said that on 16 November 2026 an attacker used a flaw in Optimizely Web Experimentation, a tool that loads scripts on customer websites so teams can test different versions of pages, to put malicious code on some of its customers' websites. It said it fixed the vulnerability within hours and notified affected customers directly.",
+    "zh-hant": "Optimizely 表示，2026年11月16日，攻擊者利用 Optimizely Web Experimentation 的漏洞，在部分客戶的網站植入惡意程式碼。該工具會在客戶網站載入程式碼，讓團隊測試不同版本的網頁。它說已在數小時內修補漏洞，並直接通知受影響的客戶。"
+  },
+  "known": [
+    {
+      "en": "Optimizely said the attacker used a flaw in a legacy free-trial sign-up flow, now shut down, to impersonate real users at its customers, then edited custom code so it loaded a malicious script. It said the script swapped cryptocurrency wallet addresses, and a later version captured card details typed into forms on the page itself, but not cards entered in payment-provider frames such as Stripe or Adyen. On iPhones and iPads it loaded a second stage aimed at older Apple software.",
+      "zh-hant": "Optimizely 表示，攻擊者利用一個舊有的免費試用註冊流程的漏洞（現已關閉），冒充其客戶的真實用戶，然後修改自訂程式碼，使其載入惡意程式。它說該程式會替換加密貨幣錢包地址，其後的版本亦會擷取在網頁本身表格輸入的信用卡資料，但不會擷取在 Stripe 或 Adyen 等付款服務商框架內輸入的信用卡資料。在 iPhone 及 iPad 上，它會載入針對較舊 Apple 軟件的第二階段程式。"
+    },
+    {
+      "en": "Optimizely said its investigation indicates that no passwords or credentials were stolen, no Optimizely administrator account was compromised and no customer passwords were exposed. It said malicious code was removed from every affected project by 22:24 UTC on 16 November.",
+      "zh-hant": "Optimizely 表示，調查顯示沒有密碼或登入資料被盜，沒有 Optimizely 管理員帳戶被入侵，亦沒有客戶密碼外洩。它說所有受影響項目中的惡意程式碼已在 11月16日 22:24 UTC（協調世界時）前移除。"
+    },
+    {
+      "en": "iTnews reported on 18 November 2026 that Australian organisations on a security researcher's list of affected sites included Vodafone Australia, HSBC Australia, Rest Super, TPG Telecom, Betashares and others. It quoted TPG Telecom as saying it had paused Optimizely on parts of the Vodafone website and had found no evidence that Vodafone systems or customer data were compromised.",
+      "zh-hant": "iTnews 在 2026年11月18日 報道，一名保安研究人員列出的受影響網站中，澳洲機構包括 Vodafone Australia、HSBC Australia、Rest Super、TPG Telecom、Betashares 等。報道引述 TPG Telecom 表示，已暫停 Vodafone 網站部分頁面的 Optimizely 功能，並未發現 Vodafone 系統或客戶資料被入侵的證據。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Optimizely has not said how many visitors entered payment details on affected pages, or how many Australian sites were affected.",
+      "zh-hant": "Optimizely 沒有說明有多少訪客在受影響頁面輸入付款資料，或有多少澳洲網站受影響。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Payment card details typed into affected pages",
+        "zh-hant": "在受影響頁面輸入的信用卡資料"
+      },
+      "detail": {
+        "en": "Optimizely said the malicious script could capture card details typed into forms on affected pages. It has not said how many were taken.",
+        "zh-hant": "Optimizely 表示，惡意程式可以擷取在受影響頁面表格中輸入的信用卡資料。它沒有說明有多少被取走。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Passwords and credentials",
+        "zh-hant": "密碼及登入資料"
+      },
+      "detail": {
+        "en": "Optimizely said no passwords or credentials were stolen.",
+        "zh-hant": "Optimizely 表示沒有密碼或登入資料被盜。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-16",
+      "text": {
+        "en": "The malicious code was placed on customer websites and later removed.",
+        "zh-hant": "惡意程式碼被植入客戶網站，其後被移除。"
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "text": {
+        "en": "iTnews reported the incident and the Australian sites affected.",
+        "zh-hant": "iTnews 報道事故及受影響的澳洲網站。"
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "text": {
+        "en": "Optimizely published its public account of the incident.",
+        "zh-hant": "Optimizely 公開交代事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from Optimizely's public incident update of 25 November 2026 and iTnews' report of 18 November 2026.",
+        "zh-hant": "本頁根據 Optimizely 2026年11月25日 的公開事故更新及 iTnews 2026年11月18日 的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Optimizely",
+      "publisherZh": "Optimizely",
+      "title": "Web Experimentation security incident update (25 November 2026)",
+      "url": "https://www.optimizely.com/field-notes/articles/web-experimentation-security-incident-update",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "iTnews",
+      "publisherZh": "iTnews",
+      "title": "Hijacked website testing tool plants card skimmer on Australian brands' sites",
+      "url": "https://www.itnews.com.au/news/hijacked-website-testing-tool-plants-card-skimmer-on-australian-brands-sites-630407",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

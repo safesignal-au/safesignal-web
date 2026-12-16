@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "technical": [],
   "unknown": [],
   "slug": "cabrini-health-2026",
@@ -32,6 +32,10 @@
     {
       "en": "Cabrini said it sent an SMS to people who might be affected and for whom it had contact details, and that it was still working through more data. It said its text alerts about this incident will not include links. The support line is 03 9508 8988. This page does not describe any patient's care.",
       "zh-hant": "Cabrini 說已向可能受影響、並且有聯絡資料的人發送短訊，仍在處理其餘資料。它說關於這宗事件的短訊不會包含連結。支援電話是 03 9508 8988。本頁不會描述任何病人的治療。"
+    },
+    {
+      "en": "In an update dated 11 December 2026, Cabrini said that while core patient records have not been accessed, some information related to the administrative management of patient health information was involved, and that there is no evidence that payment card details were impacted. It said its investigation is now complete and that it is contacting those whose personal information was involved directly, to explain what was involved and the steps they can take.",
+      "zh-hant": "在 2026年12月11日 的更新中，Cabrini 表示核心病人紀錄沒有被存取，但涉及一些與病人健康資料行政管理工作相關的資料，亦沒有證據顯示付款卡資料受到影響。它說調查現已完成，並正直接聯絡個人資料涉及其中的人士，向他們解釋涉及哪些資料及可以採取的步驟。"
     }
   ],
   "exposure": [
@@ -42,8 +46,19 @@
         "zh-hant": "有限的病人資料"
       },
       "detail": {
-        "en": "Cabrini said some patient information was in the compromised data. It did not list the fields.",
-        "zh-hant": "Cabrini 說被入侵的資料中有一些病人資料。它沒有列出欄位。"
+        "en": "Cabrini said some patient information was in the compromised data, and later said some information related to the administrative management of patient health information was involved, while core patient records have not been accessed.",
+        "zh-hant": "Cabrini 說被入侵的資料中有一些病人資料，其後表示涉及一些與病人健康資料行政管理工作相關的資料，而核心病人紀錄沒有被存取。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Core patient records and payment cards",
+        "zh-hant": "核心病人紀錄及付款卡"
+      },
+      "detail": {
+        "en": "Cabrini said core patient records have not been accessed, and that there is no evidence that payment card details were impacted.",
+        "zh-hant": "Cabrini 表示核心病人紀錄沒有被存取，亦沒有證據顯示付款卡資料受到影響。"
       }
     }
   ],
@@ -113,6 +128,13 @@
         "en": "Cabrini published this update.",
         "zh-hant": "Cabrini 公布這次更新。"
       }
+    },
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "Cabrini published an update saying its investigation is complete and that it is contacting affected people directly.",
+        "zh-hant": "Cabrini 發布更新，表示調查已完成，並正直接聯絡受影響人士。"
+      }
     }
   ],
   "changelog": [
@@ -121,6 +143,13 @@
       "text": {
         "en": "Page added from Cabrini's update. No patient is named.",
         "zh-hant": "本頁根據 Cabrini 的更新加入。沒有點名任何病人。"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Updated with Cabrini's update of 11 December 2026: core patient records not accessed, some administrative patient health management information involved, no evidence payment cards were affected, investigation complete and affected people being contacted.",
+        "zh-hant": "根據 Cabrini 2026年12月11日 的更新作出更新：核心病人紀錄沒有被存取，涉及一些病人健康資料的行政管理資料，沒有證據顯示付款卡受影響，調查已完成並正聯絡受影響人士。"
       }
     }
   ],
@@ -132,6 +161,14 @@
       "title": "Update on cyber security incident, 9 December",
       "url": "https://www.cabrini.com.au/update-on-cyber-security-incident-9-december/",
       "accessed": "2026-12-15"
+    },
+    {
+      "tier": 1,
+      "publisher": "Cabrini Health",
+      "publisherZh": "Cabrini Health",
+      "title": "Cyber incident update – 11 December",
+      "url": "https://www.cabrini.com.au/cyber-incident-update-11-december/",
+      "accessed": "2026-12-16"
     }
   ]
 }
