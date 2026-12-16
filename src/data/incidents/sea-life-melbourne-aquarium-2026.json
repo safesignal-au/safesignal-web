@@ -1,0 +1,173 @@
+{
+  "slug": "sea-life-melbourne-aquarium-2026",
+  "published": "2026-12-04",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "SEA LIFE Melbourne Aquarium",
+  "organisationZh": "SEA LIFE Melbourne Aquarium",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "annual pass holder details may have been exposed through a booking provider",
+    "zh-hant": "年票持有人資料可能經訂票供應商外洩"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "SEA LIFE",
+    "Merlin Entertainments"
+  ],
+  "title": {
+    "en": "SEA LIFE Melbourne Aquarium — annual pass holder details may have been exposed through a booking provider",
+    "zh-hant": "SEA LIFE Melbourne Aquarium — 年票持有人資料可能經訂票供應商外洩"
+  },
+  "summary": {
+    "en": "SEA LIFE Melbourne Aquarium began contacting affected guests about a data breach involving a third-party booking provider, according to reports of 4 December 2026. YourLifeChoices, citing news.com.au, reported that the aquarium is operated by Melbourne Underwater World Pty Ltd, part of Merlin Entertainments, and that the operator said it first became aware of the incident on 14 November 2026.",
+    "zh-hant": "根據2026年12月4日的報道，SEA LIFE Melbourne Aquarium 開始聯絡受影響的賓客，告知一宗涉及第三方訂票供應商的資料外洩事故。YourLifeChoices 引述 news.com.au 報道，該水族館由 Merlin Entertainments 旗下的 Melbourne Underwater World Pty Ltd 營運，營運商表示在2026年11月14日首次得知事故。"
+  },
+  "known": [
+    {
+      "en": "The reports said information that may have been accessed includes names, dates of birth and home addresses, and that phone numbers, email addresses and annual pass barcodes may also have been exposed. Details of family members linked to affected annual pass records may also have been involved.",
+      "zh-hant": "報道指，可能被存取的資料包括姓名、出生日期及住址，電話號碼、電郵地址及年票條碼亦可能外洩。與受影響年票紀錄相關的家庭成員資料亦可能涉及在內。"
+    },
+    {
+      "en": "A spokesperson for Merlin Entertainments said the company became aware of unauthorised systems access affecting a third-party supplier, took steps to investigate and secure affected systems, and notified the relevant authorities. The spokesperson said affected guests were being contacted directly, and that the company did not believe payment details or passwords had been compromised.",
+      "zh-hant": "Merlin Entertainments 發言人表示，公司得知影響第三方供應商的未經授權系統存取，已採取措施調查及保護受影響系統，並通知有關當局。發言人表示正直接聯絡受影響賓客，而公司不相信付款資料或密碼受損。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The number of affected customers has not been disclosed.",
+      "zh-hant": "受影響的顧客人數沒有公布。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Pass holder and family contact details",
+        "zh-hant": "年票持有人及家庭成員聯絡資料"
+      },
+      "detail": {
+        "en": "The reports listed names, dates of birth, addresses, phone numbers, emails and pass barcodes as possibly accessed.",
+        "zh-hant": "報道列出姓名、出生日期、地址、電話號碼、電郵及年票條碼可能被存取。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Payment details and passwords",
+        "zh-hant": "付款資料及密碼"
+      },
+      "detail": {
+        "en": "The operator said it did not believe these had been compromised.",
+        "zh-hant": "營運商表示不相信這些資料受損。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-14",
+      "text": {
+        "en": "The operator said it became aware of the incident.",
+        "zh-hant": "營運商表示在這天得知事故。"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "text": {
+        "en": "Media reported that affected guests were being contacted.",
+        "zh-hant": "媒體報道受影響賓客正獲聯絡。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from news.com.au's report of 4 December 2026 and YourLifeChoices.",
+        "zh-hant": "本頁根據 news.com.au 2026 年 12 月 4 日的報道及 YourLifeChoices 擬備。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "news.com.au",
+      "publisherZh": "news.com.au",
+      "title": "Personal details of Sea Life Melbourne Aquarium pass holders exposed in data breach",
+      "url": "https://www.news.com.au/technology/online/hacking/personal-details-of-sea-life-melbourne-aquarium-pass-holders-exposed-in-data-breach/news-story/39a4d032875082a1b4edcce203fac9d8",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "YourLifeChoices",
+      "publisherZh": "YourLifeChoices",
+      "title": "Melbourne aquarium pass holders warned after personal data breach",
+      "url": "https://www.yourlifechoices.com.au/technology/melbourne-aquarium-pass-holders-warned-after-personal-data-breach/",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

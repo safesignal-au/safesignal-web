@@ -1,0 +1,155 @@
+{
+  "slug": "austin-health-2026",
+  "published": "2026-12-14",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Austin Health",
+  "organisationZh": "Austin Health",
+  "aliases": [],
+  "category": "network-intrusion",
+  "line": {
+    "en": "unauthorised access to internal information, services operating as normal",
+    "zh-hant": "內部資料遭未經授權存取，服務運作正常"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Austin Health"
+  ],
+  "title": {
+    "en": "Austin Health — unauthorised access to internal information, services operating as normal",
+    "zh-hant": "Austin Health — 內部資料遭未經授權存取，服務運作正常"
+  },
+  "summary": {
+    "en": "Austin Health, which runs the Austin Hospital in Melbourne's north-east and other facilities, said on its website that it is responding to a cyber security incident involving unauthorised access to internal information. It said there has been no disruption to hospital services and patients should continue to attend appointments as usual.",
+    "zh-hant": "營運墨爾本東北部 Austin Hospital 及其他設施的 Austin Health 在網站表示，正處理一宗涉及內部資料遭未經授權存取的網絡安全事故。院方表示醫院服務沒有受阻，病人應如常赴診。"
+  },
+  "known": [
+    {
+      "en": "Austin Health said it is working with external specialists to review the affected files, to establish who has been impacted, what information was taken and any potential risks, and that it will contact affected individuals directly.",
+      "zh-hant": "Austin Health 表示正與外部專家審查受影響的檔案，以確定誰受影響、哪些資料被取走及任何潛在風險，並會直接聯絡受影響人士。"
+    },
+    {
+      "en": "The Age reported on 15 December 2026 that hackers gained unauthorised access after impersonating IT staff and convincing employees to provide access. It cited a Department of Health source who said the same technique had been used against six Victorian health services in recent weeks.",
+      "zh-hant": "《The Age》在2026年12月15日報道，黑客冒充資訊科技職員，說服員工提供存取權限後，未經授權進入系統。報道引述一名衞生部門消息人士，指同一手法在最近數星期被用於六個維多利亞州醫療服務機構。"
+    },
+    {
+      "en": "Austin Health asked patients, staff and the community to stay alert to unexpected calls, emails or text messages, particularly those requesting personal or financial information.",
+      "zh-hant": "Austin Health 請病人、職員及社區人士留意突然收到的來電、電郵或短訊，尤其是要求提供個人或財務資料的訊息。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Austin Health has not yet said what information was accessed or who was affected.",
+      "zh-hant": "Austin Health 尚未說明哪些資料被存取，或誰受影響。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Types of personal data",
+        "zh-hant": "個人資料類別"
+      },
+      "detail": {
+        "en": "Austin Health said it was still reviewing the affected files to establish what information was taken.",
+        "zh-hant": "Austin Health 表示仍在審查受影響的檔案，以確定哪些資料被取走。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Austin Health confirmed it was responding to a cyber incident.",
+        "zh-hant": "Austin Health 確認正處理一宗網絡事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from Austin Health's statement on its website and The Age's report of 15 December 2026.",
+        "zh-hant": "本頁根據 Austin Health 網站上的聲明及《The Age》2026 年 12 月 15 日的報道擬備。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Austin Health",
+      "publisherZh": "Austin Health",
+      "title": "Cyber security incident",
+      "url": "https://www.austin.org.au/cyber-security-incident/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Age",
+      "publisherZh": "《The Age》",
+      "title": "Victorian health service hacks: Six facilities targeted in social engineering scheme",
+      "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

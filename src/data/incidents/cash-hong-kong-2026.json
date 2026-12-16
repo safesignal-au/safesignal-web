@@ -1,0 +1,185 @@
+{
+  "slug": "cash-hong-kong-2026",
+  "published": "2026-12-15",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Composers and Authors Society of Hong Kong (CASH)",
+  "organisationZh": "香港作曲家及作詞家協會",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "member data on a former members' website may be involved in a data security incident",
+    "zh-hant": "前會員網站的會員資料可能涉及資料保安事故"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [],
+  "title": {
+    "en": "Composers and Authors Society of Hong Kong (CASH) — member data on a former members' website may be involved in a data security incident",
+    "zh-hant": "香港作曲家及作詞家協會 — 前會員網站的會員資料可能涉及資料保安事故"
+  },
+  "summary": {
+    "en": "On 15 December 2026, the Composers and Authors Society of Hong Kong (CASH) said some personal data of members stored on a former members' website, which was discontinued in 2024, may have been involved in a data security incident. It said it had reported the case to the police, notified the Office of the Privacy Commissioner for Personal Data (PCPD), and engaged independent cyber security experts to investigate.",
+    "zh-hant": "2026年12月15日，香港作曲家及作詞家協會（CASH）表示，已於2024年停用的前會員網站所儲存的部分會員個人資料，可能涉及一宗資料保安事故。協會表示已向警方報案，通知個人資料私隱專員公署，並委聘獨立網絡安全專家調查。"
+  },
+  "known": [
+    {
+      "en": "CASH said there was no sign that its current website and systems were affected, and that it had sent members an important notice asking them to stay alert to suspicious messages and scams.",
+      "zh-hant": "協會表示，沒有跡象顯示現有網站及系統受到影響，並已向會員發出重要通知，提醒提高警覺，慎防可疑訊息及詐騙活動。"
+    },
+    {
+      "en": "on.cc reported that CASH told members by email that on 10 December 2026 it received an email from an unidentified person claiming to have obtained a database of member data and asking for payment. It reported that, according to the email, the person claimed to hold a database from March 2024 of the former members' website, which was maintained and hosted by an external IT service provider whose service ended at the end of March 2024.",
+      "zh-hant": "《東網》報道，CASH 向會員發電郵表示，在2026年12月10日收到一名身份不明人士的電郵，對方聲稱已取得載有會員資料的數據庫，並要求付款。報道指，根據該電郵，對方聲稱持有前會員網站於2024年3月的數據庫；該網站由一間外聘資訊科技服務供應商負責維護及託管，有關服務已在2024年3月底終止。"
+    },
+    {
+      "en": "on.cc reported that, according to CASH's email to members, the data involved may include members' names, membership numbers and contact details stored on the former website in March 2024, and that there was no sign at this stage that bank account details, royalty payment records or Hong Kong identity card numbers were affected.",
+      "zh-hant": "《東網》報道，根據 CASH 給會員的電郵，涉及的資料可能包括前網站於2024年3月所儲存的會員姓名、會員編號及聯絡資料，現階段並無跡象顯示銀行帳戶資料、版權費支付紀錄或香港身份證號碼受影響。"
+    },
+    {
+      "en": "The Standard reported that members who think they may be affected can email the membership department at membership@cash.org.hk, and that members who receive suspicious calls or messages can call 2846 3268 or email security@cash.org.hk.",
+      "zh-hant": "《The Standard》報道，懷疑受影響的會員可電郵至會員部 membership@cash.org.hk；收到可疑來電或訊息的會員可致電 2846 3268 或電郵至 security@cash.org.hk 查詢。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "CASH has not said how many members may be affected. The investigation was continuing.",
+      "zh-hant": "協會沒有說明可能有多少會員受影響。調查仍在進行。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Member details from the former website",
+        "zh-hant": "前網站的會員資料"
+      },
+      "detail": {
+        "en": "on.cc reported that the data may include names, membership numbers and contact details stored in March 2024.",
+        "zh-hant": "《東網》報道，有關資料可能包括2024年3月儲存的姓名、會員編號及聯絡資料。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Bank, royalty and identity card details",
+        "zh-hant": "銀行、版權費及身份證資料"
+      },
+      "detail": {
+        "en": "on.cc reported that there was no sign at this stage that bank account details, royalty payment records or Hong Kong identity card numbers were affected.",
+        "zh-hant": "《東網》報道，現階段並無跡象顯示銀行帳戶資料、版權費支付紀錄或香港身份證號碼受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. If you suspect a scam, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。如懷疑遇到騙案，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "on.cc reported that CASH received the email from an unidentified person on this day.",
+        "zh-hant": "《東網》報道，CASH 在這天收到身份不明人士的電郵。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "CASH announced the possible data security incident.",
+        "zh-hant": "協會公布可能涉及資料保安事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from RTHK, The Standard and on.cc reports of 15 December 2026 on the society's announcement.",
+        "zh-hant": "本頁根據香港電台、《The Standard》及《東網》2026 年 12 月 15 日對協會公布的報道擬備。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "香港作曲家及作詞家協會稱部分停用會員個人資料或涉資料保安事故",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881671-20261215.htm",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Standard",
+      "publisherZh": "《The Standard》",
+      "title": "Music royalty body CASH flags suspected data breach on defunct website",
+      "url": "https://www.thestandard.com.hk/news/article/351495/Music-royalty-body-CASH-flags-suspected-data-breach-on-defunct-website",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "on.cc (Oriental Daily)",
+      "publisherZh": "《東網》（東方日報）",
+      "title": "已停用會員數據庫疑外洩 作曲家及作詞家協會遭勒索",
+      "url": "https://hk.on.cc/hk/bkn/cnt/news/20261215/bkn-20261215210007487-1215_00822_001.html",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "slug": "4cyte-pathology-2026",
+  "published": "2026-12-09",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "4Cyte Pathology",
+  "organisationZh": "4Cyte Pathology",
+  "aliases": [],
+  "category": "network-intrusion",
+  "line": {
+    "en": "unauthorised access limited to a single device, staff records may be affected",
+    "zh-hant": "未經授權存取限於一部裝置，員工紀錄可能受影響"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "4Cyte Pathology",
+    "4Cyte"
+  ],
+  "title": {
+    "en": "4Cyte Pathology — unauthorised access limited to a single device, staff records may be affected",
+    "zh-hant": "4Cyte Pathology — 未經授權存取限於一部裝置，員工紀錄可能受影響"
+  },
+  "summary": {
+    "en": "Cyber Daily reported on 9 December 2026 that 4Cyte Pathology, an Australian pathology provider, said it was investigating a cyber incident involving unauthorised access to a portion of its technology environment. A company spokesman said the incident appeared limited to a single device, which had been contained.",
+    "zh-hant": "Cyber Daily 在2026年12月9日報道，澳洲病理服務機構 4Cyte Pathology 表示，正調查一宗涉及其部分科技環境遭未經授權存取的網絡事故。公司發言人表示，事故看來限於一部裝置，並已受控制。"
+  },
+  "known": [
+    {
+      "en": "The spokesman said there was no evidence at that stage that any patient pathology test results had been accessed, and that preliminary investigations indicated employee records for a limited number of staff may have been affected.",
+      "zh-hant": "發言人表示，當時沒有證據顯示任何病人的病理檢驗結果被存取，而初步調查顯示少數員工的僱員紀錄可能受影響。"
+    },
+    {
+      "en": "Cyber Daily reported that 4Cyte said it was aware of claims made about the incident and was investigating to validate them, and that it would notify affected parties if its investigation established that personal information had been impacted. Its services remained unaffected.",
+      "zh-hant": "Cyber Daily 報道，4Cyte 表示知悉有關事故的聲稱，正調查以核實，如調查確定個人資料受影響，會通知受影響人士。其服務沒有受影響。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "4Cyte has not said how many staff were affected or confirmed whether any patient data was involved.",
+      "zh-hant": "4Cyte 沒有說明有多少員工受影響，亦沒有確認是否涉及病人資料。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Some staff records",
+        "zh-hant": "部分員工紀錄"
+      },
+      "detail": {
+        "en": "4Cyte said employee records for a limited number of staff may have been affected.",
+        "zh-hant": "4Cyte 表示少數員工的僱員紀錄可能受影響。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Patient test results",
+        "zh-hant": "病人檢驗結果"
+      },
+      "detail": {
+        "en": "4Cyte said there was no evidence at that stage that patient pathology test results had been accessed.",
+        "zh-hant": "4Cyte 表示，當時沒有證據顯示病人的病理檢驗結果被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-09",
+      "text": {
+        "en": "Cyber Daily reported 4Cyte's statement.",
+        "zh-hant": "Cyber Daily 報道 4Cyte 的聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from Cyber Daily's report of 9 December 2026, which quotes a 4Cyte Pathology spokesman, and techAU. The hackers' claims and figures are not repeated.",
+        "zh-hant": "本頁根據 Cyber Daily 2026 年 12 月 9 日引述 4Cyte Pathology 發言人的報道及 techAU 擬備。黑客的聲稱及數字沒有在本頁重複。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Cyber Daily",
+      "publisherZh": "Cyber Daily",
+      "title": "Exclusive: 4Cyte Pathology investigating data breach, hacker claims lab data exposed",
+      "url": "https://www.cyberdaily.au/security/14556-exclusive-4cyte-pathology-investigating-data-breach-hacker-claims-lab-data-exposed",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "techAU",
+      "publisherZh": "techAU",
+      "title": "Australia's worst cyber month on record: more than 25 organisations hit in just 10 days",
+      "url": "https://techau.com.au/australias-worst-cyber-month-on-record-more-than-25-organisations-hit-in-just-10-days/",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

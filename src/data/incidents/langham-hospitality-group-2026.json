@@ -1,0 +1,162 @@
+{
+  "slug": "langham-hospitality-group-2026",
+  "published": "2026-12-11",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Langham Hospitality Group",
+  "organisationZh": "朗廷酒店集團",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "guest booking data accessed at an external technology provider",
+    "zh-hant": "外部技術服務供應商的賓客預訂資料被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [],
+  "title": {
+    "en": "Langham Hospitality Group — guest booking data accessed at an external technology provider",
+    "zh-hant": "朗廷酒店集團 — 外部技術服務供應商的賓客預訂資料被存取"
+  },
+  "summary": {
+    "en": "Langham Hospitality Group posted a notice, last updated on 11 December 2026, saying it had learned of a security incident involving guest booking data. It said that on 11 December 2026 its external technology provider, Shiji (Singapore) Pte. Ltd., told it that booking data stored in the Shiji ReviewPro Reputation Management system had been leaked, and that an unknown third party had accessed booking data of several hotels without authorisation, including data of its hotels.",
+    "zh-hant": "朗廷酒店集團在官網發出通告（最後更新日期為2026年12月11日），表示近日得悉有關賓客預訂資料的保安事故。集團表示，2026年12月11日接獲外部技術服務供應商石基新加坡（Shiji）通知，指其酒店輿評和滿意度管理系統 Shiji ReviewPro Reputation Management 中儲存的預訂資料發生外洩，有不明第三方未經授權存取了多間酒店的預訂資料，當中包括朗廷旗下酒店的資料。"
+  },
+  "known": [
+    {
+      "en": "The notice said the data accessed included hotel details, booking details, check-in dates and booking status, guest names, guest email addresses, guest phone numbers, and guest nationality and language.",
+      "zh-hant": "通告表示，被存取的資料包括酒店資料、預訂資料、入住日期及預訂狀態、賓客姓名、賓客電郵地址、賓客電話號碼，以及賓客國籍及語言。"
+    },
+    {
+      "en": "The notice said that, based on the information available, Shiji initially inferred that the data may be used to send fraudulent WhatsApp messages. It said the fraudulent WhatsApp messages circulating were not sent by Langham or authorised by it, and that Shiji said the situation was under control.",
+      "zh-hant": "通告表示，根據目前掌握的資訊，Shiji 初步推斷該等資料可能被用於發送欺詐性 WhatsApp 通訊。集團表示，流傳的欺詐 WhatsApp 訊息並非由朗廷發出，亦未經其授權，而 Shiji 表示有關情況現已受到控制。"
+    },
+    {
+      "en": "Langham said its hotels will never ask for personal or payment details through WhatsApp, SMS or email after a booking is confirmed. HK01 reported on 15 December 2026 that Langham had emailed possibly affected customers and engaged an independent IT forensics company to test its system security.",
+      "zh-hant": "朗廷表示，確認預訂後，旗下酒店絕不會透過 WhatsApp、短訊或電郵要求提供個人資料或付款相關資料。香港01在2026年12月15日報道，朗廷已向可能受影響的客戶發送電郵，並委託獨立的資訊科技取證公司測試其系統安全。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Langham has not said how many guests were affected.",
+      "zh-hant": "朗廷沒有說明有多少賓客受影響。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Booking and contact details",
+        "zh-hant": "預訂及聯絡資料"
+      },
+      "detail": {
+        "en": "The notice listed booking details, stay dates, names, email addresses, phone numbers, nationality and language.",
+        "zh-hant": "通告列出預訂資料、入住日期、姓名、電郵地址、電話號碼、國籍及語言。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. If you suspect a scam, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。如懷疑遇到騙案，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "Langham said it received Shiji's notice, and its own notice is dated this day.",
+        "zh-hant": "朗廷表示在這天接獲 Shiji 通知，其通告日期亦為這天。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "HK01 reported the notice.",
+        "zh-hant": "香港01報道有關通告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from Langham Hospitality Group's notice of 11 December 2026 and HK01's report of 15 December 2026.",
+        "zh-hant": "本頁根據朗廷酒店集團 2026 年 12 月 11 日的通告及香港01 2026 年 12 月 15 日的報道擬備。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Langham Hospitality Group",
+      "publisherZh": "朗廷酒店集團",
+      "title": "提示：請提防來歷不明的訊息 (Unsolicited Message notice)",
+      "url": "https://www.langhamhotels.com/tc/the-langham/hong-kong/unsolicited-message/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "HK01",
+      "publisherZh": "香港01",
+      "title": "朗廷酒店集團技術服務供應商涉有訂房資料外泄 籲提防可疑訊息",
+      "url": "https://www.hk01.com/%E7%A4%BE%E4%BC%9A%E6%96%B0%E9%97%BB/60422169/",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

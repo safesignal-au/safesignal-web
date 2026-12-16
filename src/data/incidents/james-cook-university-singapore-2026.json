@@ -1,0 +1,172 @@
+{
+  "slug": "james-cook-university-singapore-2026",
+  "published": "2026-12-10",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "SG",
+  "country": "SG",
+  "organisation": "James Cook University Singapore",
+  "organisationZh": "James Cook University Singapore",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "personal data of current and former students accessed",
+    "zh-hant": "現屆及舊生的個人資料被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "id-document"
+  ],
+  "keep": [
+    "James Cook University",
+    "JCU",
+    "PDPC"
+  ],
+  "title": {
+    "en": "James Cook University Singapore — personal data of current and former students accessed",
+    "zh-hant": "James Cook University Singapore — 現屆及舊生的個人資料被存取"
+  },
+  "summary": {
+    "en": "On 11 December 2026, James Cook University Singapore (JCU Singapore), the Singapore campus of the Australian James Cook University, published a notice of a personal data breach involving certain university systems. It said that on 24 November 2026 the university detected unauthorised activity involving several of its systems in Australia and Singapore.",
+    "zh-hant": "2026年12月11日，澳洲 James Cook University 的新加坡校區 James Cook University Singapore（JCU Singapore）發布通知，公布一宗涉及部分大學系統的個人資料外洩事故。校方表示，2026年11月24日發現涉及澳洲及新加坡多個系統的未經授權活動。"
+  },
+  "known": [
+    {
+      "en": "JCU Singapore said the investigation confirmed that personal data held in certain JCU Singapore systems was accessed without authorisation. It said there was no evidence of a bulk download, but it could not be certain the information remained exclusively within its control, so it treated the incident as a personal data breach.",
+      "zh-hant": "JCU Singapore 表示，調查確認儲存在部分 JCU Singapore 系統的個人資料被未經授權存取。校方表示沒有證據顯示資料被大量下載，但無法確定資料仍完全在其控制之內，因此把事件視為個人資料外洩。"
+    },
+    {
+      "en": "It said the information potentially affected relates primarily to current and former students and may include names, contact details, residential addresses and identification information such as passport numbers, NRIC numbers and Foreign Identification Numbers.",
+      "zh-hant": "校方表示，可能受影響的資料主要涉及現屆及舊生，可能包括姓名、聯絡資料、住址，以及護照號碼、新加坡身份證（NRIC）號碼及外國身份證號碼（FIN）等身份資料。"
+    },
+    {
+      "en": "JCU Singapore said it sent individual notifications on 10 December 2026 to those identified as potentially affected, and that it had notified Singapore authorities including the Personal Data Protection Commission (PDPC). It said the incident had been contained.",
+      "zh-hant": "JCU Singapore 表示，在2026年12月10日向被識別為可能受影響的人士逐一發出通知，並已通知包括新加坡個人資料保護委員會（PDPC）在內的新加坡當局。校方表示事故已受控制。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The university has not said how many students were affected.",
+      "zh-hant": "大學沒有說明有多少學生受影響。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Student contact and identification details",
+        "zh-hant": "學生聯絡及身份資料"
+      },
+      "detail": {
+        "en": "JCU Singapore listed names, contact details, addresses and identification numbers as potentially affected.",
+        "zh-hant": "JCU Singapore 列出姓名、聯絡資料、地址及身份證明號碼可能受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-24",
+      "text": {
+        "en": "JCU detected the unauthorised activity.",
+        "zh-hant": "JCU 發現未經授權活動。"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "JCU Singapore notified potentially affected individuals.",
+        "zh-hant": "JCU Singapore 通知可能受影響的人士。"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "JCU Singapore published its notice.",
+        "zh-hant": "JCU Singapore 發布通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from the JCU Singapore notice of 11 December 2026 and The Straits Times. The entry is listed under Singapore, where the affected campus and students are.",
+        "zh-hant": "本頁根據 JCU Singapore 2026 年 12 月 11 日的通知及《海峽時報》擬備。本條目列於受影響校區及學生所在的新加坡。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "James Cook University Singapore",
+      "publisherZh": "James Cook University Singapore",
+      "title": "Personal Data Breach Notice",
+      "url": "https://www.jcu.edu.sg/personal-data-breach-notice",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Straits Times",
+      "publisherZh": "《海峽時報》",
+      "title": "Student data exposed in cyberattack on James Cook University's Singapore, Australia systems",
+      "url": "https://www.straitstimes.com/singapore/personal-data-exposed-in-cyberattack-on-james-cook-universitys-singapore-australia-systems",
+      "accessed": "2026-12-16"
+    }
+  ],
+  "city": "Singapore"
+}

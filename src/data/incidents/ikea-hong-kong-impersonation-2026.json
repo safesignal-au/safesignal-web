@@ -1,0 +1,161 @@
+{
+  "slug": "ikea-hong-kong-impersonation-2026",
+  "published": "2026-12-15",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "IKEA Hong Kong",
+  "organisationZh": "宜家家居（香港）",
+  "aliases": [],
+  "category": "scam-impersonation",
+  "line": {
+    "en": "customers report scam messages posing as its staff and quoting order details",
+    "zh-hant": "顧客報稱收到冒充其職員、引述訂單資料的詐騙訊息"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [],
+  "title": {
+    "en": "IKEA Hong Kong — customers report scam messages posing as its staff and quoting order details",
+    "zh-hant": "宜家家居（香港） — 顧客報稱收到冒充其職員、引述訂單資料的詐騙訊息"
+  },
+  "summary": {
+    "en": "The Standard reported on 16 December 2026 that IKEA Hong Kong had warned customers to beware of fake customer service scams, after customers reported receiving targeted fraudulent messages quoting accurate purchase details. It reported that IKEA Hong Kong had suspended online order tracking and management functions.",
+    "zh-hant": "《The Standard》在2026年12月16日報道，宜家家居（香港）提醒顧客提防假冒客戶服務的騙案，此前有顧客報稱收到針對性的詐騙訊息，內容準確引述購買資料。報道指宜家家居（香港）已暫停網上訂單追蹤及管理功能。"
+  },
+  "known": [
+    {
+      "en": "In a statement on its website, IKEA Hong Kong said that customers should be vigilant against fraudulent calls or messages from anyone claiming to be an IKEA employee, and that it will never ask customers for one-time passwords, verification codes or bank account details.",
+      "zh-hant": "宜家家居（香港）在網站聲明中表示，顧客應提防任何自稱宜家職員的詐騙來電或訊息，並表示絕不會向顧客索取一次性密碼、驗證碼或銀行帳戶資料。"
+    },
+    {
+      "en": "The Standard reported that shoppers said on social media that they received scam messages quoting their names and purchased items shortly after shopping at IKEA, and that some questioned whether there had been a data leak. It reported that IKEA Hong Kong's statement made no mention of a data breach, and that a separate notice said order tracking and management were suspended due to a system update.",
+      "zh-hant": "《The Standard》報道，有顧客在社交媒體表示，在宜家購物後不久收到引述其姓名及購買貨品的詐騙訊息，部分人質疑是否發生資料外洩。報道指宜家家居（香港）的聲明沒有提及資料外洩，另一則通知則表示訂單追蹤及管理功能因系統更新而暫停。"
+    },
+    {
+      "en": "The Standard reported that police urged people to verify the other party's identity before making transactions or transfers, and to report suspected scams.",
+      "zh-hant": "《The Standard》報道，警方呼籲市民在交易或轉賬前核實對方身份，並舉報懷疑騙案。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "IKEA Hong Kong has not said whether customer data was leaked.",
+      "zh-hant": "宜家家居（香港）沒有說明顧客資料有沒有外洩。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Customer data",
+        "zh-hant": "顧客資料"
+      },
+      "detail": {
+        "en": "No data breach has been confirmed. IKEA Hong Kong's statement did not mention a data breach.",
+        "zh-hant": "沒有確認發生資料外洩。宜家家居（香港）的聲明沒有提及資料外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. If you suspect a scam, call the Police Anti-Scam Helpline 18222.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。如懷疑遇到騙案，致電警方「防騙易」熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Sing Tao reported IKEA Hong Kong's warning.",
+        "zh-hant": "《星島頭條》報道宜家家居（香港）的呼籲。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from IKEA Hong Kong's anti-fraud statement on its website and reports by The Standard and Sing Tao. The entry is about impersonation scams; it does not state that a data breach occurred.",
+        "zh-hant": "本頁根據宜家家居（香港）網站上的防詐騙聲明，以及《The Standard》和《星島頭條》的報道擬備。本條目關於冒充騙案，並沒有指稱發生資料外洩。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "IKEA Hong Kong",
+      "publisherZh": "宜家家居（香港）",
+      "title": "IKEA Anti-fraud Statement: Stay Alert to Protect Your Interests",
+      "url": "https://www.ikea.com.hk/en/news/detail/anti-fraud-statement-stay-alert-to-protect-your-interests",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Standard",
+      "publisherZh": "《The Standard》",
+      "title": "IKEA HK warns of fake staff scams after YouTuber loses seven-figure sum",
+      "url": "https://www.thestandard.com.hk/news/article/351493/IKEA-HK-warns-of-fake-staff-scams-after-YouTuber-loses-seven-figure-sum",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "Sing Tao Headline",
+      "publisherZh": "《星島頭條》",
+      "title": "精準詐騙｜宜家IKEA籲慎防假客服 官網部分功能暫停 有YouTuber報稱被呃7位數",
+      "url": "https://www.stheadline.com/breaking-news/3648392/",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

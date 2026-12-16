@@ -1,0 +1,155 @@
+{
+  "slug": "australian-finance-group-websites-2026",
+  "published": "2026-12-11",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Australian Finance Group (AFG)",
+  "organisationZh": "Australian Finance Group（AFG）",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "data of 13 brokers accessed through two ancillary websites",
+    "zh-hant": "13 名經紀的資料經兩個附屬網站被存取"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "AFG",
+    "Australian Finance Group"
+  ],
+  "title": {
+    "en": "Australian Finance Group (AFG) — data of 13 brokers accessed through two ancillary websites",
+    "zh-hant": "Australian Finance Group（AFG） — 13 名經紀的資料經兩個附屬網站被存取"
+  },
+  "summary": {
+    "en": "Broker Daily reported on 11 December 2026 that Australian Finance Group (AFG) confirmed data belonging to brokers had been accessed in a cyber breach involving two of its ancillary websites. It reported that AFG said the unauthorised access was brief, occurred recently and was detected on the same day, and that 13 brokers had data accessed through online forms.",
+    "zh-hant": "Broker Daily 在2026年12月11日報道，Australian Finance Group（AFG）確認，在涉及旗下兩個附屬網站的網絡入侵中，屬於經紀的資料被存取。報道指 AFG 表示，未經授權存取時間很短，最近發生並在同日被發現，共有13名經紀透過網上表格提交的資料被存取。"
+  },
+  "known": [
+    {
+      "en": "Broker Daily reported that AFG contacted the affected brokers directly, that both websites, which are used by brokers, were taken offline, and that AFG confirmed its other platforms were not accessed.",
+      "zh-hant": "Broker Daily 報道，AFG 已直接聯絡受影響的經紀，兩個供經紀使用的網站已下線，而 AFG 確認其他平台沒有被存取。"
+    },
+    {
+      "en": "Broker Daily and The Adviser reported that AFG said no customer data was accessed.",
+      "zh-hant": "Broker Daily 及 The Adviser 報道，AFG 表示沒有客戶資料被存取。"
+    },
+    {
+      "en": "This is a separate incident from the suspicious activity affecting the BrokerEngine platform that AFG reported on 14 December 2026, which is covered on this site's BrokerEngine page.",
+      "zh-hant": "這與 AFG 在2026年12月14日通報的 BrokerEngine 平台可疑活動是不同事件，後者見本網站的 BrokerEngine 頁面。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "AFG has not said which types of broker data were accessed.",
+      "zh-hant": "AFG 沒有說明被存取的是哪些類別的經紀資料。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Types of broker data",
+        "zh-hant": "經紀資料類別"
+      },
+      "detail": {
+        "en": "The reports say data of 13 brokers was accessed through online forms, without listing the fields.",
+        "zh-hant": "報道指13名經紀透過網上表格提交的資料被存取，但沒有列出欄位。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "Broker Daily reported AFG's confirmation.",
+        "zh-hant": "Broker Daily 報道 AFG 的確認。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from Broker Daily and The Adviser reports quoting Australian Finance Group. This is separate from the BrokerEngine incident.",
+        "zh-hant": "本頁根據 Broker Daily 及 The Adviser 引述 Australian Finance Group 的報道擬備。這與 BrokerEngine 事件是不同事件。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Broker Daily",
+      "publisherZh": "Broker Daily",
+      "title": "AFG confirms broker data accessed in cyber breach",
+      "url": "https://www.brokerdaily.au/broker/22361-afg-confirms-broker-data-accessed-in-cyber-breach",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Adviser",
+      "publisherZh": "The Adviser",
+      "title": "AFG takes two websites offline after broker data breach",
+      "url": "https://www.theadviser.com.au/aggregator/49398-afg-takes-two-websites-offline-after-broker-data-breach",
+      "accessed": "2026-12-16"
+    }
+  ]
+}
