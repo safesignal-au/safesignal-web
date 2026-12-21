@@ -1,0 +1,156 @@
+{
+  "slug": "st-vincents-hospital-melbourne-2026",
+  "published": "2026-12-08",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "St Vincent's Hospital Melbourne",
+  "organisationZh": "St Vincent's Hospital Melbourne",
+  "aliases": [],
+  "category": "network-intrusion",
+  "line": {
+    "en": "unauthorised access to internal information, hospital operations not affected",
+    "zh-hant": "內部資料遭未經授權存取，醫院運作未受影響"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "St Vincent's Hospital Melbourne",
+    "St Vincent's"
+  ],
+  "title": {
+    "en": "St Vincent's Hospital Melbourne — unauthorised access to internal information, hospital operations not affected",
+    "zh-hant": "St Vincent's Hospital Melbourne — 內部資料遭未經授權存取，醫院運作未受影響"
+  },
+  "summary": {
+    "en": "St Vincent's Hospital Melbourne said it is responding to a data breach involving unauthorised access to internal information, which it understands is part of a broader campaign targeting Victorian health services. It said there has been no impact on hospital operations.",
+    "zh-hant": "St Vincent's Hospital Melbourne 表示，正處理一宗涉及內部資料遭未經授權存取的資料外洩事故，並理解事件是針對維多利亞州醫療服務機構的更廣泛行動的一部分。院方表示醫院運作沒有受影響。"
+  },
+  "known": [
+    {
+      "en": "The hospital said it took steps to contain the incident, notified the appropriate authorities, and is investigating what information may have been accessed and who may be impacted.",
+      "zh-hant": "院方表示已採取措施控制事故，通知有關當局，並正調查可能被存取的資料及可能受影響的人士。"
+    },
+    {
+      "en": "It said the matter is limited to St Vincent's Hospital Melbourne and there is no evidence any other St Vincent's sites have been impacted.",
+      "zh-hant": "院方表示事件只涉及 St Vincent's Hospital Melbourne，沒有證據顯示其他 St Vincent's 院舍受影響。"
+    },
+    {
+      "en": "The Age reported on 15 December 2026 that St Vincent's was among the Victorian health services targeted by hackers impersonating IT staff, according to a Department of Health source. This is a separate incident from the 2023 St Vincent's Health Australia incident already on this site.",
+      "zh-hant": "《The Age》在2026年12月15日報道，一名衞生部門消息人士表示，St Vincent's 是被冒充資訊科技職員的黑客針對的維多利亞州醫療服務機構之一。這與本網站已有的2023年 St Vincent's Health Australia 事故是不同事件。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The hospital has not said what information was accessed or whether patient records were involved.",
+      "zh-hant": "院方沒有說明哪些資料被存取，或是否涉及病人紀錄。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Types of personal data",
+        "zh-hant": "個人資料類別"
+      },
+      "detail": {
+        "en": "The hospital said an investigation is in progress to determine what information may have been accessed.",
+        "zh-hant": "院方表示正進行調查，以確定可能被存取的資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "text": {
+        "en": "The hospital's statement was publicly reported.",
+        "zh-hant": "院方的聲明被公開報道。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from St Vincent's Hospital Melbourne's statement and The Age's report of 15 December 2026. This is separate from the 2023 St Vincent's Health Australia incident.",
+        "zh-hant": "本頁根據 St Vincent's Hospital Melbourne 的聲明及《The Age》2026 年 12 月 15 日的報道擬備。這與 2023 年 St Vincent's Health Australia 事故是不同事件。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "St Vincent's Health Australia",
+      "publisherZh": "St Vincent's Health Australia",
+      "title": "Data breach at St Vincent's Hospital Melbourne",
+      "url": "https://www.svha.org.au/news/latest/data-breach-at-st-vincent-s-hospital-melbourne",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Age",
+      "publisherZh": "《The Age》",
+      "title": "Victorian health service hacks: Six facilities targeted in social engineering scheme",
+      "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

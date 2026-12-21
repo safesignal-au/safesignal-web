@@ -1,0 +1,159 @@
+{
+  "slug": "acnc-charity-portal-2026",
+  "published": "2026-12-14",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Australian Charities and Not-for-profits Commission (ACNC)",
+  "organisationZh": "澳洲慈善及非牟利機構委員會（ACNC）",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "names and email addresses in 352 Charity Portal records accessed",
+    "zh-hant": "352 個慈善機構網上平台紀錄的姓名及電郵地址被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email"
+  ],
+  "keep": [
+    "ACNC",
+    "OAIC"
+  ],
+  "title": {
+    "en": "Australian Charities and Not-for-profits Commission (ACNC) — names and email addresses in 352 Charity Portal records accessed",
+    "zh-hant": "澳洲慈善及非牟利機構委員會（ACNC） — 352 個慈善機構網上平台紀錄的姓名及電郵地址被存取"
+  },
+  "summary": {
+    "en": "On 14 December 2026, the Australian Charities and Not-for-profits Commission (ACNC) said it had identified a cyber security incident involving unauthorised access to data it holds. It said investigations confirmed unauthorised access to login information from the ACNC Charity Portal covering 2 to 5 December 2026, through a third-party service provider.",
+    "zh-hant": "2026年12月14日，澳洲慈善及非牟利機構委員會（ACNC）表示，發現一宗涉及未經授權存取其持有資料的網絡安全事故。委員會表示，調查確認在2026年12月2日至5日期間，有人透過第三方服務供應商未經授權存取 ACNC 慈善機構網上平台（Charity Portal）的登入資料。"
+  },
+  "known": [
+    {
+      "en": "The ACNC said the first and last name and the email address used to log in were accessed for 352 unique records. It said no other information was accessed, and no evidence was identified that the information was copied or altered.",
+      "zh-hant": "ACNC 表示，352 個獨立紀錄中用於登入的名字、姓氏及電郵地址被存取。委員會表示沒有其他資料被存取，亦沒有發現資料被複製或更改的證據。"
+    },
+    {
+      "en": "The ACNC said it had directly contacted those affected with advice on steps to take, and had notified the Office of the Australian Information Commissioner (OAIC).",
+      "zh-hant": "ACNC 表示已直接聯絡受影響人士，提供應採取步驟的建議，並已通知澳洲資訊專員辦公室（OAIC）。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The ACNC has not named the third-party service provider.",
+      "zh-hant": "ACNC 沒有公開第三方服務供應商的名稱。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Login name and email address",
+        "zh-hant": "登入姓名及電郵地址"
+      },
+      "detail": {
+        "en": "The ACNC said the first and last name and email address used to log in were accessed for 352 records.",
+        "zh-hant": "ACNC 表示，352 個紀錄中用於登入的姓名及電郵地址被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "text": {
+        "en": "Start of the period for which login information was accessed, as stated by the ACNC.",
+        "zh-hant": "ACNC 所述登入資料被存取期間的開始日期。"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "The ACNC published its notice.",
+        "zh-hant": "ACNC 發布通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from the ACNC notice of 14 December 2026 and SmartCompany.",
+        "zh-hant": "本頁根據 ACNC 2026 年 12 月 14 日的通知及 SmartCompany 擬備。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Australian Charities and Not-for-profits Commission",
+      "publisherZh": "澳洲慈善及非牟利機構委員會",
+      "title": "Unauthorised access to names and email addresses in 352 ACNC Charity Portal records",
+      "url": "https://www.acnc.gov.au/media/news/unauthorised-access-names-and-email-addresses-352-acnc-charity-portal-records",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "SmartCompany",
+      "publisherZh": "SmartCompany",
+      "title": "LIVE UPDATE: Cybersecurity incidents and breaches on December 15",
+      "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

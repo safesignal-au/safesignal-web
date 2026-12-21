@@ -1,7 +1,7 @@
 {
   "slug": "legal-aid-nsw-2026",
   "published": "2026-12-15",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "status": "published",
   "tag": "media-reported",
   "risk": "high",
@@ -41,6 +41,14 @@
     {
       "en": "The Sydney Morning Herald reports that Legal Aid NSW said it would contact people whose data had been compromised, and that its banner said protecting clients' privacy and confidentiality were among its highest priorities. The Herald said it was unclear how much information had been taken.",
       "zh-hant": "《悉尼先驅晨報》報道，法律援助署表示會聯絡資料被入侵的人士，並指其橫額表示保護當事人的私隱及保密是其首要任務之一。該報表示，有多少資料被取走仍不清楚。"
+    },
+    {
+      "en": "ABC News reported on 16 December 2026 that Legal Aid NSW chief executive Monique Hitter said a staff member received a phishing voice call from someone impersonating an ICT helpdesk worker, and that the attacker was granted remote access to Legal Aid's computer system. She said the incident resulted in unauthorised access to documents on Legal Aid NSW computers, that the attacker's access was stopped as soon as the breach was identified, and that there were no system outages.",
+      "zh-hant": "ABC News 在 2026年12月16日 報道，法律援助署行政總裁 Monique Hitter 表示，一名職員接到一個假冒資訊科技支援人員的釣魚語音來電，攻擊者因而獲得遙距存取法律援助署電腦系統的權限。她說事件導致法律援助署電腦上的文件被未經授權存取，入侵一被發現，攻擊者的存取即被截停，亦沒有出現系統中斷。"
+    },
+    {
+      "en": "ABC News reports that Ms Hitter said she was unable to provide details about the types of documents accessed, and that the organisation would be contacting people who had been affected. The Canberra Times, publishing an AAP report on 16 December 2026, reports that files from the organisation's computers were downloaded onto a private server after a staff member allowed remote access, and that investigators are still determining which documents were reached. Ms Hitter said clients affected would be contacted as soon as possible.",
+      "zh-hant": "ABC News 報道，Hitter 表示未能提供被存取文件類別的詳情，而機構會聯絡受影響人士。《坎培拉時報》在 2026年12月16日 刊登澳洲聯合新聞社（AAP）的報道，指職員容許遙距存取後，機構電腦的檔案被下載到一個私人伺服器，調查人員仍在確定哪些文件被取得。Hitter 表示會盡快聯絡受影響的當事人。"
     }
   ],
   "unknown": [
@@ -117,10 +125,24 @@
   "technical": [],
   "timeline": [
     {
+      "date": "2026-12-14",
+      "text": {
+        "en": "The breach was identified on Monday afternoon, according to the AAP report published by The Canberra Times.",
+        "zh-hant": "據《坎培拉時報》刊登的 AAP 報道，入侵在星期一下午被發現。"
+      }
+    },
+    {
       "date": "2026-12-15",
       "text": {
         "en": "Legal Aid NSW posted a banner saying it was responding to a cyber security incident that had become a police investigation.",
         "zh-hant": "法律援助署張貼橫額，表示正處理一宗已成為警方調查的網絡安全事故。"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Legal Aid NSW's chief executive described how the attacker gained remote access, in reports by ABC News and AAP.",
+        "zh-hant": "法律援助署行政總裁說明攻擊者如何取得遙距存取權限，ABC News 及 AAP 作出報道。"
       }
     }
   ],
@@ -130,6 +152,13 @@
       "text": {
         "en": "Page published on 15 December 2026.",
         "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Updated with 16 December 2026 reports from ABC News and AAP: the attacker gained remote access after a staff member was phoned by someone impersonating an IT helpdesk worker, documents on Legal Aid NSW computers were accessed, and files were downloaded to a private server. The types of documents involved are still not known.",
+        "zh-hant": "根據 ABC News 及 AAP 2026年12月16日 的報道作出更新：職員接到假冒資訊科技支援人員的來電後，攻擊者取得遙距存取權限，法律援助署電腦上的文件被存取，檔案被下載到私人伺服器。涉及的文件類別仍不清楚。"
       }
     }
   ],
@@ -149,6 +178,22 @@
       "title": "NSW Legal Aid, NSW Police and TAFE latest victims of cyberattacks",
       "url": "https://www.smh.com.au/national/nsw/nsw-legal-aid-nsw-police-and-tafe-latest-victims-of-cyberattacks-20261215-p61mod.html",
       "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司的新聞",
+      "title": "Authorities say AI being weaponised by hackers amid spate of cyber attacks in NSW",
+      "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Canberra Times (AAP)",
+      "publisherZh": "《坎培拉時報》（澳洲聯合新聞社）",
+      "title": "Lives at risk amid spiralling legal service breaches",
+      "url": "https://www.canberratimes.com.au/story/9410399/lives-at-risk-amid-spiralling-legal-service-breaches/",
+      "accessed": "2026-12-16"
     }
   ]
 }

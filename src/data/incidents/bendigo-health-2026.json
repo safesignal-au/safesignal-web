@@ -1,0 +1,161 @@
+{
+  "slug": "bendigo-health-2026",
+  "published": "2026-12-07",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Bendigo Health",
+  "organisationZh": "Bendigo Health",
+  "aliases": [],
+  "category": "network-intrusion",
+  "line": {
+    "en": "unauthorised access to internal information, patient care continuing",
+    "zh-hant": "內部資料遭未經授權存取，病人護理照常"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Bendigo Health"
+  ],
+  "title": {
+    "en": "Bendigo Health — unauthorised access to internal information, patient care continuing",
+    "zh-hant": "Bendigo Health — 內部資料遭未經授權存取，病人護理照常"
+  },
+  "summary": {
+    "en": "Bendigo Health, a regional Victorian public health service, said on 7 December 2026 that it is responding to a cyber security incident involving unauthorised access to internal information. It said it became aware of the incident on Thursday 3 December 2026 and activated its response procedures.",
+    "zh-hant": "維多利亞州地區公立醫療服務機構 Bendigo Health 在2026年12月7日表示，正處理一宗涉及內部資料遭未經授權存取的網絡安全事故。院方表示在2026年12月3日（星期四）得知事故，並啟動應變程序。"
+  },
+  "known": [
+    {
+      "en": "Bendigo Health said it is working with cyber security experts and relevant authorities to understand what information may have been involved and identify anyone who may be affected. It said there has been no disruption to patient care or service delivery.",
+      "zh-hant": "Bendigo Health 表示正與網絡安全專家及有關當局合作，了解可能涉及哪些資料，並識別可能受影響的人。院方表示病人護理及服務沒有受阻。"
+    },
+    {
+      "en": "The Age reported on 15 December 2026 that a Department of Health source said hackers impersonating IT staff had been used in the hacking of six Victorian health services in recent weeks, and listed Bendigo Health among the services targeted.",
+      "zh-hant": "《The Age》在2026年12月15日報道，一名衞生部門消息人士表示，冒充資訊科技職員的黑客在最近數星期入侵了六個維多利亞州醫療服務機構，並列出 Bendigo Health 為其中之一。"
+    },
+    {
+      "en": "Bendigo Health asked staff and the community to be wary of unusual communications, including unexpected calls from people claiming to be technical support, and not to install software or allow remote access if asked by an unexpected caller.",
+      "zh-hant": "Bendigo Health 請職員及社區人士提防異常通訊，包括自稱技術支援的突然來電，並不要按突然來電者的要求安裝軟件或允許遙距存取裝置。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Bendigo Health has not said what information was involved or how many people were affected.",
+      "zh-hant": "Bendigo Health 沒有說明涉及哪些資料，或有多少人受影響。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Types of personal data",
+        "zh-hant": "個人資料類別"
+      },
+      "detail": {
+        "en": "Bendigo Health said it was still working to understand what information may have been involved.",
+        "zh-hant": "Bendigo Health 表示仍在了解可能涉及哪些資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "text": {
+        "en": "Bendigo Health said it became aware of the incident.",
+        "zh-hant": "Bendigo Health 表示在這天得知事故。"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "text": {
+        "en": "Bendigo Health published its statement.",
+        "zh-hant": "Bendigo Health 發表聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from Bendigo Health's statement and The Age's report of 15 December 2026.",
+        "zh-hant": "本頁根據 Bendigo Health 的聲明及《The Age》2026 年 12 月 15 日的報道擬備。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Bendigo Health",
+      "publisherZh": "Bendigo Health",
+      "title": "Cyber security incident at Bendigo Health",
+      "url": "https://www.bendigohealth.org.au/news/page/2849",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Age",
+      "publisherZh": "《The Age》",
+      "title": "Victorian health service hacks: Six facilities targeted in social engineering scheme",
+      "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

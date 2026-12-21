@@ -1,0 +1,172 @@
+{
+  "slug": "nib-world-nomads-2026",
+  "published": "2026-12-15",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "nib Travel (World Nomads)",
+  "organisationZh": "nib Travel（World Nomads）",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "World Nomads customer names, dates of birth and email addresses accessed",
+    "zh-hant": "World Nomads 客戶的姓名、出生日期及電郵地址被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "email"
+  ],
+  "keep": [
+    "nib",
+    "nib Travel",
+    "World Nomads"
+  ],
+  "title": {
+    "en": "nib Travel (World Nomads) — World Nomads customer names, dates of birth and email addresses accessed",
+    "zh-hant": "nib Travel（World Nomads） — World Nomads 客戶的姓名、出生日期及電郵地址被存取"
+  },
+  "summary": {
+    "en": "The Australian Financial Review reported on 15 December 2026 that nib revealed, following questions from the paper, that hackers had accessed names, dates of birth and email addresses of customers in its World Nomads business, which sells travel insurance globally. It reported that the breach was at a part of nib's travel insurance arm that nib sold about two and a half months earlier but still operates on behalf of the new owner.",
+    "zh-hant": "《澳洲金融評論報》（AFR）在2026年12月15日報道，nib 在該報查詢後披露，黑客存取了其 World Nomads 業務客戶的姓名、出生日期及電郵地址；該業務在全球銷售旅遊保險。報道指，事故涉及 nib 旅遊保險部門的一部分，nib 約兩個半月前已出售該部分，但仍代新擁有人營運。"
+  },
+  "known": [
+    {
+      "en": "MDE Insights reported that nib told The Guardian it detected the unauthorised access on 8 December 2026, took the affected web service offline and contained the incident, and that nib said the incident did not involve banking or card details, medical information, travel information or claims records.",
+      "zh-hant": "MDE Insights 報道，nib 向《衛報》表示，在2026年12月8日發現未經授權存取，已將受影響的網上服務下線並控制事故，並表示事件不涉及銀行或信用卡資料、醫療資料、旅遊資料或索償紀錄。"
+    },
+    {
+      "en": "MDE Insights reported that nib said its other travel brands, private health insurance and NDIS plan management businesses were not affected.",
+      "zh-hant": "MDE Insights 報道，nib 表示其其他旅遊品牌、私人醫療保險及 NDIS 計劃管理業務沒有受影響。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The reports do not give a count of affected customers.",
+      "zh-hant": "報道沒有提供受影響客戶的人數。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Name, date of birth and email",
+        "zh-hant": "姓名、出生日期及電郵"
+      },
+      "detail": {
+        "en": "nib said names, dates of birth and email addresses were accessed.",
+        "zh-hant": "nib 表示姓名、出生日期及電郵地址被存取。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Card, medical, travel and claims details",
+        "zh-hant": "信用卡、醫療、旅遊及索償資料"
+      },
+      "detail": {
+        "en": "nib said these were not involved.",
+        "zh-hant": "nib 表示這些資料沒有涉及。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "text": {
+        "en": "nib said it detected the unauthorised access.",
+        "zh-hant": "nib 表示在這天發現未經授權存取。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "The Australian Financial Review reported nib's disclosure.",
+        "zh-hant": "《澳洲金融評論報》報道 nib 的披露。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from the Australian Financial Review's report of 15 December 2026 and MDE Insights, which reports nib's statement to The Guardian.",
+        "zh-hant": "本頁根據《澳洲金融評論報》2026 年 12 月 15 日的報道及 MDE Insights 擬備，後者報道 nib 向《衛報》作出的聲明。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Australian Financial Review",
+      "publisherZh": "《澳洲金融評論報》",
+      "title": "Hackers breach NIB travel insurance business, access customer data",
+      "url": "https://www.afr.com/technology/hackers-breach-nib-travel-insurance-business-access-customer-data-20261215-p61mdf",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "MDE Insights",
+      "publisherZh": "MDE Insights",
+      "title": "World Nomads customers' details accessed in breach of service run by nib Travel",
+      "url": "https://mdeinsights.com/au/articles/world-nomads-customer-data-nib-travel-web-service-breach/",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

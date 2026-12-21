@@ -1,0 +1,153 @@
+{
+  "slug": "jb-hi-fi-commercial-education-portal-2026",
+  "published": "2026-12-10",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "JB Hi-Fi (Commercial and Education Portal)",
+  "organisationZh": "JB Hi-Fi（商業及教育網上平台）",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "customer details potentially accessed at a third-party hosting provider",
+    "zh-hant": "顧客資料可能在第三方寄存服務供應商被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "JB Hi-Fi",
+    "PayPal"
+  ],
+  "title": {
+    "en": "JB Hi-Fi (Commercial and Education Portal) — customer details potentially accessed at a third-party hosting provider",
+    "zh-hant": "JB Hi-Fi（商業及教育網上平台） — 顧客資料可能在第三方寄存服務供應商被存取"
+  },
+  "summary": {
+    "en": "SmartCompany reported that on 10 December 2026 JB Hi-Fi notified customers of unauthorised activity involving a third-party hosting provider responsible for its Commercial and Education Portal. It said information potentially accessed included customer names, email addresses, delivery addresses, phone numbers and email addresses associated with PayPal accounts.",
+    "zh-hant": "SmartCompany 報道，JB Hi-Fi 在2026年12月10日通知顧客，負責其商業及教育網上平台（Commercial and Education Portal）的第三方寄存服務供應商出現未經授權活動。報道指，可能被存取的資料包括顧客姓名、電郵地址、送貨地址、電話號碼，以及與 PayPal 帳戶相關的電郵地址。"
+  },
+  "known": [
+    {
+      "en": "SmartCompany reported that the incident did not affect JB Hi-Fi's retail website or physical stores, and that JB Hi-Fi took the Commercial and Education Portal offline while it worked with its provider to investigate and secure the service.",
+      "zh-hant": "SmartCompany 報道，事故沒有影響 JB Hi-Fi 的零售網站或實體店，而 JB Hi-Fi 已將商業及教育網上平台下線，並與供應商合作調查及保護該服務。"
+    },
+    {
+      "en": "techAU also listed the incident, saying the portal separately notified customers of unauthorised activity at a third-party hosting provider.",
+      "zh-hant": "techAU 亦列出這宗事故，指該平台另行通知顧客第三方寄存服務供應商出現未經授權活動。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The number of customers affected has not been reported.",
+      "zh-hant": "受影響的顧客人數沒有報道。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Contact and delivery details",
+        "zh-hant": "聯絡及送貨資料"
+      },
+      "detail": {
+        "en": "SmartCompany said names, emails, delivery addresses, phone numbers and PayPal-linked emails were potentially accessed.",
+        "zh-hant": "SmartCompany 表示，姓名、電郵、送貨地址、電話號碼及 PayPal 相關電郵可能被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "JB Hi-Fi notified customers, as reported by SmartCompany.",
+        "zh-hant": "據 SmartCompany 報道，JB Hi-Fi 在這天通知顧客。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from SmartCompany and techAU reports of JB Hi-Fi's notice to customers.",
+        "zh-hant": "本頁根據 SmartCompany 及 techAU 對 JB Hi-Fi 客戶通知的報道擬備。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "SmartCompany",
+      "publisherZh": "SmartCompany",
+      "title": "One week, 18 businesses, millions of records: Australia's cyber breach crisis deepens",
+      "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "techAU",
+      "publisherZh": "techAU",
+      "title": "Australia's worst cyber month on record: more than 25 organisations hit in just 10 days",
+      "url": "https://techau.com.au/australias-worst-cyber-month-on-record-more-than-25-organisations-hit-in-just-10-days/",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

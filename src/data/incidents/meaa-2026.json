@@ -1,0 +1,175 @@
+{
+  "slug": "meaa-2026",
+  "published": "2026-12-16",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Media, Entertainment and Arts Alliance (MEAA)",
+  "aliases": [
+    "MEAA"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "some member details affected through a technology provider",
+    "zh-hant": "部分會員資料因科技服務供應商事故受影響"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "MEAA"
+  ],
+  "title": {
+    "en": "Media, Entertainment and Arts Alliance (MEAA) — some member details affected through a technology provider",
+    "zh-hant": "澳洲媒體、娛樂及藝術聯盟（MEAA） — 部分會員資料因科技服務供應商事故受影響"
+  },
+  "summary": {
+    "en": "Cyber Daily reported on 16 December 2026 that the Media, Entertainment and Arts Alliance (MEAA), the union for journalists, artists and performers, had begun contacting members after being informed that some of its data held by a third party had been compromised. It quoted an email sent by the union's Acting Chief Executive, Adam Portelli, on 16 December.",
+    "zh-hant": "Cyber Daily 在 2026年12月16日 報道，代表新聞工作者、藝術家及表演者的工會澳洲媒體、娛樂及藝術聯盟（MEAA）得悉其存放在第三方的部分資料被入侵後，已開始聯絡會員。報道引述工會署理行政總裁 Adam Portelli 在 12月16日 發出的電郵。"
+  },
+  "known": [
+    {
+      "en": "Cyber Daily quotes the email as saying MEAA is investigating a cyber incident involving a technology provider which connects some information systems used by MEAA, that it was made aware of the incident the day before, and that the incident appears to have affected a number of other organisations.",
+      "zh-hant": "Cyber Daily 引述電郵表示，MEAA 正在調查一宗涉及連接 MEAA 部分資訊系統的科技服務供應商的網絡事故，工會在前一天得知事故，而事故似乎影響了多個其他機構。"
+    },
+    {
+      "en": "According to the email quoted by Cyber Daily, MEAA understands from the technology provider that its membership database and membership portals, including ongoing payment systems, have not been affected, but it is assessing the types of data compromised, which appear to include some member details. The email said MEAA had disabled access to the technology provider's systems.",
+      "zh-hant": "根據 Cyber Daily 引述的電郵，MEAA 從科技服務供應商得知，其會員數據庫及會員平台（包括持續付款系統）沒有受影響，但工會正在評估被入侵的資料類別，當中似乎包括部分會員資料。電郵表示 MEAA 已停用對該科技服務供應商系統的存取。"
+    },
+    {
+      "en": "The Guardian's list of affected organisations, updated on 16 December 2026, includes the Media, Entertainment and Arts Alliance among multiple unions.",
+      "zh-hant": "《衛報》在 2026年12月16日 更新的受影響機構名單中，把澳洲媒體、娛樂及藝術聯盟列為多個受影響工會之一。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "MEAA has not said which member details were affected, how many members were affected, or named the technology provider.",
+      "zh-hant": "MEAA 沒有說明哪些會員資料受影響、有多少會員受影響，也沒有說出科技服務供應商的名稱。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Some member details",
+        "zh-hant": "部分會員資料"
+      },
+      "detail": {
+        "en": "MEAA's email, as quoted by Cyber Daily, said the compromised data appears to include some member details.",
+        "zh-hant": "據 Cyber Daily 引述，MEAA 的電郵表示被入侵的資料似乎包括部分會員資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Membership database and payment systems",
+        "zh-hant": "會員數據庫及付款系統"
+      },
+      "detail": {
+        "en": "MEAA said that, based on advice from the technology provider, its membership database and membership portals, including ongoing payment systems, have not been affected.",
+        "zh-hant": "MEAA 表示，根據科技服務供應商的意見，其會員數據庫及會員平台（包括持續付款系統）沒有受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "MEAA said it was made aware of the incident.",
+        "zh-hant": "MEAA 表示在當天得知事故。"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "MEAA emailed members, and Cyber Daily reported it.",
+        "zh-hant": "MEAA 向會員發出電郵，Cyber Daily 作出報道。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from Cyber Daily's report of 16 December 2026 quoting MEAA's email to members, and The Guardian's list of 16 December 2026.",
+        "zh-hant": "本頁根據 Cyber Daily 2026年12月16日 引述 MEAA 給會員電郵的報道，以及《衛報》2026年12月16日 的名單加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Cyber Daily",
+      "publisherZh": "Cyber Daily",
+      "title": "Exclusive: MEAA confirms cyber incident impacting technology provider, \"some member details\" impacted",
+      "url": "https://www.cyberdaily.au/security/14601-exclusive-meaa-confirms-cyber-incident-impacting-technology-provider-some-member-details-impacted",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Guardian",
+      "publisherZh": "《衛報》",
+      "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+      "accessed": "2026-12-16"
+    }
+  ],
+  "organisationZh": "澳洲媒體、娛樂及藝術聯盟（MEAA）"
+}

@@ -1,0 +1,186 @@
+{
+  "slug": "yotpo-2026",
+  "published": "2026-12-10",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "US",
+  "country": "US",
+  "city": "",
+  "organisation": "Yotpo",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "shopper data from stores that use its review and loyalty tools accessed",
+    "zh-hant": "使用其評論及會員積分工具的商店的顧客資料被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "Yotpo",
+    "KMD Brands"
+  ],
+  "title": {
+    "en": "Yotpo — shopper data from stores that use its review and loyalty tools accessed",
+    "zh-hant": "Yotpo — 使用其評論及會員積分工具的商店的顧客資料被存取"
+  },
+  "summary": {
+    "en": "Yotpo, a provider of online reviews and loyalty programs for online stores, said in a notice on its website that it told its business customers on 10 December 2026 that it had become aware of third-party claims that they had gained access to Yotpo data. It said its investigation found that a third party obtained unauthorised access to Yotpo data, and that data from some of its customers' stores was included.",
+    "zh-hant": "為網上商店提供網上評論及會員積分服務的 Yotpo 在網站通知中表示，它在 2026年12月10日 告知其企業客戶，得悉有第三方聲稱已取得 Yotpo 的資料。它說調查發現有第三方未經授權取得 Yotpo 的資料，當中包括部分客戶商店的資料。"
+  },
+  "known": [
+    {
+      "en": "Yotpo said the data relates to orders placed with merchants that use Yotpo and, depending on the merchant, may include shopper names, email addresses, phone numbers, and order and product details. It said affected stores were sent a report on 12 December with a list of affected shoppers. On 14 December 2026 it said its external cyber security experts had confirmed the unauthorised access was contained.",
+      "zh-hant": "Yotpo 表示，有關資料涉及在使用 Yotpo 的商戶下的訂單，視乎商戶而定，可能包括顧客姓名、電郵地址、電話號碼，以及訂單及產品資料。它說受影響的商店在 12月12日 收到報告及受影響顧客的名單。2026年12月14日，它表示其外部網絡安全專家已確認未經授權的存取已受控。"
+    },
+    {
+      "en": "SmartCompany reported on 16 December 2026 that Rip Curl and Kathmandu owner KMD Brands, Purebaby and the Australian arm of Antler had told Australian customers their data was exposed through the Yotpo breach. The West Australian reported the same day that Sportscraft said an unauthorised third party had downloaded customer information from Yotpo, and that SABA, Jag and Alpha-H had contacted customers with similar emails.",
+      "zh-hant": "SmartCompany 在 2026年12月16日 報道，擁有 Rip Curl 及 Kathmandu 的 KMD Brands、Purebaby 及英國行李箱品牌 Antler 的澳洲業務，已告知澳洲顧客其資料在 Yotpo 事故中外洩。《西澳人報》同日報道，Sportscraft 表示有未經授權的第三方從 Yotpo 下載了顧客資料，而 SABA、Jag 及 Alpha-H 亦向顧客發出類似電郵。"
+    },
+    {
+      "en": "SmartCompany reports that overseas retailers, including Barnes & Noble in the United States, have also told customers their data was exposed in the Yotpo incident. Yotpo said shoppers should ask the store they bought from about their information.",
+      "zh-hant": "SmartCompany 報道，海外零售商，包括美國的 Barnes & Noble，亦已告知顧客其資料在 Yotpo 事故中外洩。Yotpo 表示，顧客應向購買商品的商店查詢自己的資料。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Yotpo has not said how many shoppers or stores were affected, or how the access happened.",
+      "zh-hant": "Yotpo 沒有說明有多少顧客或商店受影響，或存取是如何發生。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Shopper contact and order details",
+        "zh-hant": "顧客聯絡及訂單資料"
+      },
+      "detail": {
+        "en": "Yotpo said the data may include shopper names, email addresses, phone numbers, and order and product details, depending on the merchant.",
+        "zh-hant": "Yotpo 表示，視乎商戶而定，資料可能包括顧客姓名、電郵地址、電話號碼，以及訂單及產品資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "Yotpo told its business customers it was aware of third-party claims about access to its data.",
+        "zh-hant": "Yotpo 告知企業客戶，得悉有第三方聲稱取得其資料。"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "text": {
+        "en": "Yotpo sent affected stores a report and a list of affected shoppers.",
+        "zh-hant": "Yotpo 向受影響商店發出報告及受影響顧客名單。"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "text": {
+        "en": "Yotpo said the unauthorised access was contained.",
+        "zh-hant": "Yotpo 表示未經授權的存取已受控。"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Australian retailers including KMD Brands, Sportscraft and Purebaby told customers, as reported by SmartCompany and The West Australian.",
+        "zh-hant": "據 SmartCompany 及《西澳人報》報道，KMD Brands、Sportscraft 及 Purebaby 等澳洲零售商通知顧客。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from Yotpo's notice of security incident and reports by SmartCompany and The West Australian of 16 December 2026.",
+        "zh-hant": "本頁根據 Yotpo 的安全事故通知，以及 SmartCompany 及《西澳人報》2026年12月16日 的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Yotpo",
+      "publisherZh": "Yotpo",
+      "title": "Notice of security incident",
+      "url": "https://www.yotpo.com/blog/notice-of-security-incident",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "SmartCompany",
+      "publisherZh": "SmartCompany",
+      "title": "Yotpo breach exposes customer data for Rip Curl, Purebaby, Antler, and more",
+      "url": "https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "The West Australian",
+      "publisherZh": "《西澳人報》",
+      "title": "Growing list of Australian retailers including Sportscraft, JAG caught up in Yotpo cyber breach",
+      "url": "https://thewest.com.au/business/retail/popular-clothing-brand-sportscraft-latest-cyber-hack-victim-with-saba-and-alpha-h-also-affected-c-23305205",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

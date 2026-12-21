@@ -1,7 +1,7 @@
 {
   "slug": "tafe-nsw-2026",
   "published": "2026-12-15",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "status": "published",
   "tag": "media-reported",
   "risk": "medium",
@@ -39,6 +39,10 @@
     {
       "en": "The minister said the incident was detected in the past couple of days. He said the system had automatically changed the passwords of the students and staff whose data was accessed. TAFE NSW notified the NSW privacy commissioner and the people affected, and is working with Cyber Security NSW.",
       "zh-hant": "部長表示，事件在過去數天內被發現。他說系統已自動更改資料被存取的學生及職員的密碼。TAFE NSW 已通知新南威爾士州私隱專員及受影響人士，並正與 Cyber Security NSW 合作。"
+    },
+    {
+      "en": "Cyber Daily reported on 16 December 2026 that a TAFE NSW spokesperson said the organisation's investigations have not identified any unauthorised access to passwords, phone numbers, physical addresses, academic records, assessment results or financial information.",
+      "zh-hant": "Cyber Daily 在 2026年12月16日 報道，TAFE NSW 發言人表示，機構的調查沒有發現密碼、電話號碼、住址、學業紀錄、評估成績或財務資料被未經授權存取。"
     }
   ],
   "unknown": [
@@ -57,6 +61,17 @@
       "detail": {
         "en": "ABC News reports that these were accessed for about 1,600 people, and that the minister said they did not appear to have been downloaded.",
         "zh-hant": "ABC News 報道約 1,600 人的這些資料被存取，部長表示這些資料似乎沒有被下載。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Passwords, phone numbers, addresses, academic and financial information",
+        "zh-hant": "密碼、電話號碼、地址、學業及財務資料"
+      },
+      "detail": {
+        "en": "TAFE NSW said its investigations have not identified any unauthorised access to these types of information, as quoted by Cyber Daily.",
+        "zh-hant": "據 Cyber Daily 引述，TAFE NSW 表示調查沒有發現這些類別的資料被未經授權存取。"
       }
     }
   ],
@@ -120,6 +135,13 @@
         "en": "The minister confirmed the incident, and ABC News reported it.",
         "zh-hant": "部長確認事件，ABC News 作出報道。"
       }
+    },
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Cyber Daily quoted TAFE NSW on the types of information its investigations have not found to be accessed.",
+        "zh-hant": "Cyber Daily 引述 TAFE NSW 說明調查沒有發現被存取的資料類別。"
+      }
     }
   ],
   "changelog": [
@@ -133,8 +155,15 @@
     {
       "date": "2026-12-15",
       "text": {
-        "en": "Tagged media reported, because the official statements are cited through media reports.",
-        "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+        "en": "Listed as media reported, because TAFE NSW and the minister are quoted through media reports.",
+        "zh-hant": "列為媒體報道，因為 TAFE NSW 及部長的說法是透過傳媒報道引述。"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Updated with Cyber Daily's report of 16 December 2026 quoting TAFE NSW: investigations have not identified unauthorised access to passwords, phone numbers, physical addresses, academic records, assessment results or financial information.",
+        "zh-hant": "根據 Cyber Daily 2026年12月16日 引述 TAFE NSW 的報道作出更新：調查沒有發現密碼、電話號碼、住址、學業紀錄、評估成績或財務資料被未經授權存取。"
       }
     }
   ],
@@ -154,6 +183,14 @@
       "title": "NSW Legal Aid, NSW Police and TAFE latest victims of cyberattacks",
       "url": "https://www.smh.com.au/national/nsw/nsw-legal-aid-nsw-police-and-tafe-latest-victims-of-cyberattacks-20261215-p61mod.html",
       "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "Cyber Daily",
+      "publisherZh": "Cyber Daily",
+      "title": "TAFE NSW says student and staff data breached in cyber security incident",
+      "url": "https://www.cyberdaily.au/security/14598-tafe-nsw-says-student-and-staff-data-breached-in-cyber-security-incident",
+      "accessed": "2026-12-16"
     }
   ]
 }

@@ -1,0 +1,156 @@
+{
+  "slug": "origin-energy-customer-portal-2026",
+  "published": "2026-12-16",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Origin Energy",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised access to customer information through its online customer portal",
+    "zh-hant": "客戶資料經網上客戶平台遭未經授權存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone"
+  ],
+  "keep": [
+    "Origin Energy",
+    "1Bill"
+  ],
+  "title": {
+    "en": "Origin Energy — unauthorised access to customer information through its online customer portal",
+    "zh-hant": "Origin Energy — 客戶資料經網上客戶平台遭未經授權存取"
+  },
+  "summary": {
+    "en": "On 16 December 2026, Origin Energy told the ASX that it is investigating a cyber security incident involving unauthorised access to customer information. It said the unauthorised access to its online customer portal was identified as part of ongoing security testing, and that this incident is not related to the cyber security incident at 1Bill announced on 14 December 2026.",
+    "zh-hant": "2026年12月16日，Origin Energy 向澳洲證券交易所表示，正在調查一宗涉及客戶資料遭未經授權存取的網絡安全事故。它說，在持續進行的保安測試中發現其網上客戶平台遭未經授權存取，而這宗事故與 2026年12月14日 公布的 1Bill 網絡安全事故無關。"
+  },
+  "known": [
+    {
+      "en": "Origin said investigations into the number of customers affected and the scope of data accessed are continuing. It said that, at this stage, it believes the type of information accessed includes names, addresses and telephone numbers.",
+      "zh-hant": "Origin 表示，仍在調查受影響的客戶人數及被存取資料的範圍。它說現階段相信被存取的資料類別包括姓名、地址及電話號碼。"
+    },
+    {
+      "en": "Origin said its security team has identified how the system was illegally accessed and, working with global cyber security experts, has taken immediate steps to secure the system. It said customers can continue to contact Origin and transact as normal through the customer portal and other channels.",
+      "zh-hant": "Origin 表示，其保安團隊已找出系統被非法存取的途徑，並與全球網絡安全專家合作，立即採取措施保護系統。它說客戶可以繼續透過客戶平台及其他渠道聯絡 Origin 及如常處理事務。"
+    },
+    {
+      "en": "Origin said it is updating and engaging with the relevant government agencies, and encouraged customers to remain alert to suspicious emails, text messages and phone calls.",
+      "zh-hant": "Origin 表示正通知相關政府機構並與它們合作，並鼓勵客戶提防可疑的電郵、短訊及來電。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Origin has not said how many customers were affected or the full scope of the data accessed.",
+      "zh-hant": "Origin 沒有說明有多少客戶受影響，或被存取資料的全部範圍。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, addresses and telephone numbers",
+        "zh-hant": "姓名、地址及電話號碼"
+      },
+      "detail": {
+        "en": "Origin said it believes the information accessed includes names, addresses and telephone numbers.",
+        "zh-hant": "Origin 表示相信被存取的資料包括姓名、地址及電話號碼。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Origin announced the incident to the ASX.",
+        "zh-hant": "Origin 向澳洲證券交易所公布事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from Origin Energy's ASX announcement of 16 December 2026 and Proactive Investors' report. This is a separate incident from the 1Bill incident of 14 December 2026 and the Origin Energy incident of August 2026.",
+        "zh-hant": "本頁根據 Origin Energy 2026年12月16日 的澳洲證券交易所公告及 Proactive Investors 的報道加入。這宗事故與 2026年12月14日 的 1Bill 事故及 Origin Energy 2026年8月 的事故不同。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Origin Energy (ASX announcement)",
+      "publisherZh": "Origin Energy（澳洲證券交易所公告）",
+      "title": "Origin investigating cyber security incident (16 December 2026)",
+      "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077x5sg0mn48qj.pdf",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "Proactive Investors",
+      "publisherZh": "Proactive Investors",
+      "title": "Origin Energy hit by second cyber security incident as customer portal breached",
+      "url": "https://www.proactiveinvestors.com/companies/news/1103629/origin-energy-hit-by-second-cyber-security-incident-as-customer-portal-breached-1103629.html",
+      "accessed": "2026-12-16"
+    }
+  ]
+}

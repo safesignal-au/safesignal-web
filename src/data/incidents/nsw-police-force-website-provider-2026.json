@@ -1,7 +1,7 @@
 {
   "slug": "nsw-police-force-website-provider-2026",
   "published": "2026-12-15",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "status": "published",
   "tag": "media-reported",
   "risk": "medium",
@@ -43,6 +43,14 @@
     {
       "en": "The Sydney Morning Herald reports that NSW Police maintains a portal for people involved in car crashes to request information about the incidents, usually as part of insurance claims.",
       "zh-hant": "《悉尼先驅晨報》報道，警隊設有一個平台，供涉及車禍的人士索取事故資料，通常用於保險索償。"
+    },
+    {
+      "en": "ABC News reported on 16 December 2026 that NSW Police temporarily suspended online services that day after the third-party provider linked to its website was breached. It reports that NSW Police Cybercrime Squad Commander Detective Superintendent Matt Craft said a small number of documents were exported from the system to a virtual private server set up by the attacker. The Canberra Times, publishing an AAP report the same day, reports that Commander Craft said about seven documents, containing details of two people, were believed to have been accessed.",
+      "zh-hant": "ABC News 在 2026年12月16日 報道，與警隊網站相關的第三方供應商被入侵後，警隊當天暫時停止網上服務。報道指警隊網絡罪案小組指揮官 Matt Craft 警司表示，少量文件被從系統匯出到攻擊者設立的私人虛擬伺服器。《坎培拉時報》同日刊登的 AAP 報道指，Craft 指揮官表示相信約七份文件被存取，當中載有兩人的資料。"
+    },
+    {
+      "en": "ABC News reports that the affected services include the NSW Police Force Community Portal and GunSafe Portal, and that minor crime reporting, police check applications, insurance-related reports, gun permit applications and sexual assault reporting are unavailable online while they are offline. Cyber Daily reported that NSW Police said on its Facebook page that it took the portals offline as a precautionary security measure, following advice from the Australian Signals Directorate and Cyber Security NSW.",
+      "zh-hant": "ABC News 報道，受影響的服務包括警隊社區平台（Community Portal）及槍械安全平台（GunSafe Portal），在平台離線期間，輕微罪案舉報、警方紀錄查核申請、保險相關報告、槍械許可證申請及性侵犯舉報均無法在網上進行。Cyber Daily 報道，警隊在其 Facebook 專頁表示，根據澳洲信號局及 Cyber Security NSW 的建議，作為預防性保安措施，暫時關閉這些平台。"
     }
   ],
   "unknown": [
@@ -131,6 +139,13 @@
         "en": "NSW Police confirmed the breach to media.",
         "zh-hant": "警隊向傳媒確認入侵事件。"
       }
+    },
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "NSW Police temporarily suspended online services delivered through the Community Portal and GunSafe Portal, and police described the scale of the documents accessed.",
+        "zh-hant": "警隊暫時停止經社區平台及槍械安全平台提供的網上服務，警方說明被存取文件的規模。"
+      }
     }
   ],
   "changelog": [
@@ -139,6 +154,13 @@
       "text": {
         "en": "Page published on 15 December 2026.",
         "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Updated with 16 December 2026 reports: NSW Police took its Community and GunSafe portals offline as a precaution, and police said a small number of documents were exported, with about seven documents containing details of two people believed to have been accessed.",
+        "zh-hant": "根據 2026年12月16日 的報道作出更新：警隊作為預防措施關閉社區平台及槍械安全平台，警方表示少量文件被匯出，相信約七份載有兩人資料的文件被存取。"
       }
     }
   ],
@@ -166,6 +188,30 @@
       "title": "NSW Police and TAFE NSW caught up in cyberattack crisis as websites hacked",
       "url": "https://7news.com.au/news/cyber-attack/nsw-police-and-tafe-nsw-caught-up-in-cyberattack-crisis-as-websites-hacked--c-23302592",
       "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司的新聞",
+      "title": "Authorities say AI being weaponised by hackers amid spate of cyber attacks in NSW",
+      "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Canberra Times (AAP)",
+      "publisherZh": "《坎培拉時報》（澳洲聯合新聞社）",
+      "title": "Lives at risk amid spiralling legal service breaches",
+      "url": "https://www.canberratimes.com.au/story/9410399/lives-at-risk-amid-spiralling-legal-service-breaches/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "Cyber Daily",
+      "publisherZh": "Cyber Daily",
+      "title": "NSW Police confirms third-party data breach impacting \"insurance matters\"",
+      "url": "https://www.cyberdaily.au/security/14597-nsw-police-confirms-third-party-data-breach-impacting-insurance-matters",
+      "accessed": "2026-12-16"
     }
   ]
 }

@@ -1,0 +1,177 @@
+{
+  "slug": "village-roadshow-theme-parks-2026",
+  "published": "2026-12-04",
+  "updated": "2026-12-16",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Village Roadshow Theme Parks",
+  "organisationZh": "Village Roadshow Theme Parks",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "customer ticket order details accessed through ticketing provider accesso",
+    "zh-hant": "顧客的門票訂單資料經票務供應商 accesso 被存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob"
+  ],
+  "keep": [
+    "Village Roadshow",
+    "accesso",
+    "OAIC"
+  ],
+  "title": {
+    "en": "Village Roadshow Theme Parks — customer ticket order details accessed through ticketing provider accesso",
+    "zh-hant": "Village Roadshow Theme Parks — 顧客的門票訂單資料經票務供應商 accesso 被存取"
+  },
+  "summary": {
+    "en": "Village Roadshow Theme Parks, the Gold Coast operator of Warner Bros. Movie World, Sea World, Wet'n'Wild and other attractions, confirmed that personal information of its customers was accessed without authorisation following a cyber security incident at international ticketing technology provider accesso. Australasian Leisure Management reported that, in a communication to customers, the operator said the incident involved unauthorised third-party access on 22 November 2026 to records associated with online ticket purchases, including print-at-home tickets.",
+    "zh-hant": "在黃金海岸營運 Warner Bros. Movie World、Sea World、Wet'n'Wild 及其他景點的 Village Roadshow Theme Parks 確認，國際票務科技供應商 accesso 發生網絡安全事故後，其顧客的個人資料被未經授權存取。Australasian Leisure Management 報道，營運商在給顧客的通知中表示，事故涉及2026年11月22日第三方未經授權存取與網上購票（包括可自行打印的門票）相關的紀錄。"
+  },
+  "known": [
+    {
+      "en": "The reports said the information accessed may include customer names, email addresses and telephone numbers, and for some guests gender, dates of birth, residential addresses and ticket barcodes.",
+      "zh-hant": "報道指，被存取的資料可能包括顧客姓名、電郵地址及電話號碼，部分賓客亦可能涉及性別、出生日期、住址及門票條碼。"
+    },
+    {
+      "en": "Village Roadshow said accesso had assured it that there was no evidence payment or banking information was involved, and that accesso had blocked further access and confirmed its systems were secure.",
+      "zh-hant": "Village Roadshow 表示，accesso 向其保證沒有證據顯示涉及付款或銀行資料，而 accesso 已阻止進一步存取，並確認系統安全。"
+    },
+    {
+      "en": "The operator said existing tickets continue to work, and that guests whose ticket barcodes were compromised would be contacted about replacements. It said it was not aware of any misuse of customer information, and that the Office of the Australian Information Commissioner (OAIC) would be notified.",
+      "zh-hant": "營運商表示現有門票繼續有效，門票條碼受影響的賓客會獲聯絡安排補發。營運商表示未知悉顧客資料被濫用，並會通知澳洲資訊專員辦公室（OAIC）。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The number of customers affected has not been disclosed.",
+      "zh-hant": "受影響的顧客人數沒有公布。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Ticket order contact details",
+        "zh-hant": "門票訂單聯絡資料"
+      },
+      "detail": {
+        "en": "The reports listed names, emails and phone numbers, and for some guests date of birth, address and ticket barcodes.",
+        "zh-hant": "報道列出姓名、電郵及電話號碼，部分賓客亦涉及出生日期、地址及門票條碼。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Payment and banking details",
+        "zh-hant": "付款及銀行資料"
+      },
+      "detail": {
+        "en": "Village Roadshow said accesso saw no evidence these were involved.",
+        "zh-hant": "Village Roadshow 表示 accesso 沒有發現涉及這些資料的證據。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked contact or identity details can make a scam message sound real.",
+    "zh-hant": "外洩的聯絡或身份資料，可以令騙案訊息聽起來像真的。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "A call or message that quotes your details",
+        "zh-hant": "引用你資料的來電或訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your order, booking, account or personal details and offers a refund or asks you to verify.",
+        "zh-hant": "來電者或訊息說出你的訂單、預訂、帳戶或個人資料，並提出退款或要求你核實。"
+      },
+      "detail": {
+        "en": "Hang up and contact the organisation through its own app, website or a number you look up yourself.",
+        "zh-hant": "掛線，並透過機構自己的應用程式、網站或你自行查到的號碼聯絡機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat messages that know your details as unproven",
+        "zh-hant": "知道你資料的訊息，不等於證明了身份"
+      },
+      "body": {
+        "en": "A caller or message that knows your name, order, booking or other details has not proved who it is from. Do not use a link or number in an unexpected message.",
+        "zh-hant": "知道你姓名、訂單、預訂或其他資料的來電或訊息，並未證明來自誰。不要使用突然收到的訊息裡的連結或號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact the organisation yourself",
+        "zh-hant": "自己聯絡有關機構"
+      },
+      "body": {
+        "en": "Use the organisation's own app, type its website address, or call a number you look up yourself. Do not give anyone a one-time code, password or bank details.",
+        "zh-hant": "使用機構自己的應用程式、輸入其網址，或打你自行查到的號碼。不要向任何人提供一次性驗證碼、密碼或銀行資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report a scam and get support",
+        "zh-hant": "報告騙案並尋求支援"
+      },
+      "body": {
+        "en": "If money moved, call your bank on the number on your card. Report scams to Scamwatch. IDCARE gives free help with identity theft and cyber incidents.",
+        "zh-hant": "如果金錢已轉出，請用卡上的號碼致電銀行。向 Scamwatch 報告騙案。IDCARE 提供有關身份盜用及網絡事故的免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-22",
+      "text": {
+        "en": "Date of the unauthorised access, as stated in the customer communication.",
+        "zh-hant": "顧客通知所述的未經授權存取日期。"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "text": {
+        "en": "Village Roadshow communicated with customers.",
+        "zh-hant": "Village Roadshow 通知顧客。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Page added from Australasian Leisure Management and 7NEWS reports of Village Roadshow's message to customers.",
+        "zh-hant": "本頁根據 Australasian Leisure Management 及 7NEWS 對 Village Roadshow 給顧客訊息的報道擬備。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Australasian Leisure Management",
+      "publisherZh": "Australasian Leisure Management",
+      "title": "Village Roadshow Theme Parks confirms customer data exposure in accesso cyber security incident",
+      "url": "https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident",
+      "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "7NEWS",
+      "publisherZh": "7NEWS",
+      "title": "Urgent warning for Gold Coast theme park visitors after Village Roadshow data breach exposes personal details",
+      "url": "https://7news.com.au/news/cyber-attack/urgent-warning-for-gold-coast-theme-park-visitors-after-village-roadshow-data-breach-exposes-personal-details-c-23255728",
+      "accessed": "2026-12-16"
+    }
+  ]
+}
