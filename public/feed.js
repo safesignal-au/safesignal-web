@@ -292,8 +292,19 @@
     }
   }
 
-  var detailReady = false;
-  var detailPromise = null;
+  var worldLand = null;
+  var appliedCoast = 'world';
+  var regionShapes = {};
+  var regionLoads = {};
+
+  function rememberWorld() {
+    if (worldLand) return;
+    worldLand = [];
+    var kids = svg.children;
+    for (var i = 0; i < kids.length; i += 1) {
+      if (String(kids[i].tagName).toLowerCase() === 'path') worldLand.push(kids[i]);
+    }
+  }
 
   function coastStroke(d) {
     var out = [];
@@ -331,7 +342,21 @@
     return out.join('');
   }
 
+  function restoreWorld() {
+    rememberWorld();
+    var current = svg.querySelectorAll('path.land, path.land-stroke');
+    for (var i = 0; i < current.length; i += 1) {
+      if (worldLand.indexOf(current[i]) === -1) current[i].parentNode.removeChild(current[i]);
+    }
+    var before = svg.querySelector('g');
+    for (var n = 0; n < worldLand.length; n += 1) {
+      if (worldLand[n].parentNode !== svg) svg.insertBefore(worldLand[n], before);
+    }
+    appliedCoast = 'world';
+  }
+
   function applyDetail(shapes) {
+    rememberWorld();
     var ns = 'http://www.w3.org/2000/svg';
     var old = svg.querySelectorAll('path.land, path.land-stroke');
     for (var i = 0; i < old.length; i += 1) old[i].parentNode.removeChild(old[i]);
@@ -350,16 +375,29 @@
       svg.insertBefore(el, before);
       svg.insertBefore(stroke, before);
     }
-    detailReady = true;
   }
 
-  function loadDetail() {
-    if (!detailPromise) {
-      detailPromise = fetch('/map-detail.json')
-        .then(function (response) { return response.json(); })
-        .then(applyDetail);
+  function regionUrl(view) {
+    var name = String(view || '').toLowerCase().replace(/[^a-z]/g, '');
+    if (!/^[a-z]{2,12}$/.test(name)) return '';
+    return '/map-regions/' + name + '.json';
+  }
+
+  function loadRegion(view) {
+    if (regionShapes[view]) return Promise.resolve(regionShapes[view]);
+    if (!regionLoads[view]) {
+      var url = regionUrl(view);
+      if (!url) return Promise.reject(new Error('map'));
+      regionLoads[view] = fetch(url).then(function (response) {
+        if (!response.ok) throw new Error('map');
+        return response.json();
+      }).then(function (shapes) {
+        if (!Array.isArray(shapes)) throw new Error('map');
+        regionShapes[view] = shapes;
+        return shapes;
+      });
     }
-    return detailPromise;
+    return regionLoads[view];
   }
 
   function paintMap(view) {
@@ -429,17 +467,25 @@
     var view = chip ? chip.getAttribute('data-map-view') || 'world' : 'world';
     if (slug === 'all') view = 'world';
     if (svg && svg.clientWidth) {
-      var zoomed = view !== 'world' && view !== 'au';
-      if (zoomed && !detailReady) {
+      if (view === 'world') {
+        if (appliedCoast !== 'world') restoreWorld();
+        if (view !== drawnView) {
+          paintToken += 1;
+          paintMap(view);
+        }
+      } else if (appliedCoast !== view) {
         var hold = svg.parentNode;
         if (hold && hold.classList) hold.classList.remove('is-ready');
         var token = ++paintToken;
         var wanted = view;
-        loadDetail().then(function () {
+        loadRegion(wanted).then(function (shapes) {
           if (token !== paintToken) return;
+          applyDetail(shapes);
+          appliedCoast = wanted;
           paintMap(wanted);
         }).catch(function () {
           if (token !== paintToken) return;
+          restoreWorld();
           paintMap(wanted);
         });
       } else if (view !== drawnView) {
