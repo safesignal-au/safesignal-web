@@ -1,0 +1,173 @@
+{
+  "slug": "allied-media-nz-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "NZ",
+  "country": "NZ",
+  "organisation": "Allied Media",
+  "aliases": [
+    "Otago Daily Times"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "subscriber, advertiser and retailer records, including bank account numbers, accessed in a cyber incident",
+    "zh-hant": "網絡事故中，訂戶、廣告商及零售商紀錄（包括銀行帳戶號碼）遭存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "financial-statement"
+  ],
+  "keep": [
+    "Allied Media",
+    "Otago Daily Times"
+  ],
+  "title": {
+    "en": "Allied Media — subscriber, advertiser and retailer records accessed in a cyber incident",
+    "zh-hant": "Allied Media — 網絡事故中訂戶、廣告商及零售商紀錄遭存取"
+  },
+  "summary": {
+    "en": "On 3 December 2026, New Zealand publisher Allied Media (publisher of the Otago Daily Times) confirmed that files containing current and former subscriber, advertiser and retailer records were accessed during a 24 November 2026 cyber incident. The records accessed include names, addresses, email addresses, phone numbers, bank account numbers and payment details. Allied Media says it is confident that no credit or debit card numbers and no ODT.co.nz passwords were accessed.",
+    "zh-hant": "2026年12月3日，紐西蘭出版商 Allied Media（Otago Daily Times 出版商）確認，在 2026年11月24日 的網絡事故中，載有現任及前任訂戶、廣告商及零售商紀錄的檔案遭到存取。遭存取的紀錄包括姓名、地址、電郵地址、電話號碼、銀行帳戶號碼及付款資料。Allied Media 表示有信心沒有信用卡或扣帳卡號碼及 ODT.co.nz 密碼被存取。"
+  },
+  "known": [
+    {
+      "en": "Allied Media said files containing subscriber, advertiser and retailer records—including an older backup of its subscriber system—were accessed, affecting publications such as the Otago Daily Times, ODT.co.nz, Kiwi Gardener, Rugby News and Classic Driver.",
+      "zh-hant": "Allied Media 表示，載有訂戶、廣告商及零售商紀錄的檔案（包括較舊的訂戶系統備份）遭存取，涉及 Otago Daily Times、ODT.co.nz、Kiwi Gardener、Rugby News 及 Classic Driver 等刊物。"
+    },
+    {
+      "en": "Allied Media notified New Zealand's Privacy Commissioner, is emailing affected people directly, and said it is confident that no credit or debit card numbers and no ODT.co.nz passwords were accessed.",
+      "zh-hant": "Allied Media 已通報紐西蘭私隱專員公署並直接電郵受影響人士，同時表示有信心沒有信用卡或扣帳卡號碼及 ODT.co.nz 密碼被存取。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Allied Media has not published the exact total number of affected subscribers, advertisers and retailers.",
+      "zh-hant": "Allied Media 尚未公布受影響訂戶、廣告商及零售商的確切總人數。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, contact details and bank account details",
+        "zh-hant": "姓名、聯絡資料及銀行帳戶資料"
+      },
+      "detail": {
+        "en": "Allied Media confirmed subscriber, advertiser and retailer records including names, addresses, email addresses, phone numbers, bank account numbers and payment details were accessed.",
+        "zh-hant": "Allied Media 確認訂戶、廣告商及零售商紀錄（包括姓名、地址、電郵地址、電話號碼、銀行帳戶號碼及付款資料）遭存取。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Credit and debit card numbers and ODT.co.nz passwords",
+        "zh-hant": "信用卡及扣帳卡號碼及 ODT.co.nz 密碼"
+      },
+      "detail": {
+        "en": "Allied Media said it is confident that no credit or debit card numbers and no ODT.co.nz passwords were accessed.",
+        "zh-hant": "Allied Media 表示有信心沒有信用卡或扣帳卡號碼及 ODT.co.nz 密碼被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Exposed subscription and bank account records can be used for fake renewal or direct-debit scams.",
+    "zh-hant": "外洩的訂閱及銀行帳戶紀錄可被用作假冒續訂或自動轉帳詐騙。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake newspaper subscription or invoice emails",
+        "zh-hant": "假冒報章訂閱或帳單電郵"
+      },
+      "sign": {
+        "en": "An email or call quotes your subscription details and asks you to update your bank or payment details urgently.",
+        "zh-hant": "電郵或來電說出你的訂閱資料，並要求你緊急更新銀行或付款資料。"
+      },
+      "detail": {
+        "en": "Contact Allied Media directly through its official website before making any payment change.",
+        "zh-hant": "更改任何付款安排前，先透過 Allied Media 官方網站直接聯絡核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Monitor your bank account for unauthorised direct debits",
+        "zh-hant": "留意銀行帳戶有否未經授權自動轉帳"
+      },
+      "body": {
+        "en": "Check your bank statements regularly for unfamiliar debits and notify your bank immediately if anything looks wrong.",
+        "zh-hant": "定期查閱銀行月結單有否不明扣帳，如有異常請立即通知銀行。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for scam calls or emails quoting your subscription",
+        "zh-hant": "提防引用訂閱資料的詐騙來電或電郵"
+      },
+      "body": {
+        "en": "Because older subscriber backups were involved, even former subscribers should treat unexpected messages mentioning Allied Media or Otago Daily Times with caution.",
+        "zh-hant": "由於涉及較舊的訂戶備份，即使前訂戶亦應對提及 Allied Media 或 Otago Daily Times 的突發訊息保持警覺。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams to official authorities",
+        "zh-hant": "向官方機構舉報懷疑騙案"
+      },
+      "body": {
+        "en": "Report suspicious messages to Own Your Online (CERT NZ) in New Zealand or Scamwatch in Australia.",
+        "zh-hant": "在紐西蘭可向 Own Your Online（CERT NZ）舉報可疑訊息，在澳洲則可向 Scamwatch 舉報。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-24",
+      "text": {
+        "en": "Some Allied Media technology systems were affected by a cyber incident, which disrupted newspaper production.",
+        "zh-hant": "Allied Media 部分資訊系統受網絡事故影響，報章製作受阻。"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "text": {
+        "en": "Allied Media confirmed subscriber, advertiser and retailer records were accessed and began notifying affected people.",
+        "zh-hant": "Allied Media 確認訂戶、廣告商及零售商紀錄遭存取，並開始通知受影響人士。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page added from Allied Media's 3 December 2026 notice and 1News report.",
+        "zh-hant": "本頁根據 Allied Media 2026年12月3日 公告及 1News 報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Allied Media",
+      "publisherZh": "Allied Media",
+      "title": "Cyber incident: personal information of subscribers, advertisers and retailers",
+      "url": "https://alliedmedia.co.nz/2026/12/03/cyber-incident-personal-information-of-subscribers-advertisers-and-retailers/",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "1News",
+      "publisherZh": "1News",
+      "title": "Otago Daily Times subscribers' details accessed in Allied Media hack",
+      "url": "https://www.1news.co.nz/2026/12/03/otago-daily-times-subscribers-details-accessed-in-allied-media-hack/",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

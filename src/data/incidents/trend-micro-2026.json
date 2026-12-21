@@ -1,0 +1,190 @@
+{
+  "slug": "trend-micro-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "JP",
+  "country": "JP",
+  "city": "Tokyo",
+  "organisation": "Trend Micro",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "partner portal data and login passwords leaked from a Japanese server hit through the Microsoft IIS NemesIIS vulnerability (CVE-2026-142748)",
+    "zh-hant": "日本伺服器遭利用 Microsoft IIS NemesIIS 漏洞（CVE-2026-142748）入侵，合作夥伴平台資料及登入密碼外洩"
+  },
+  "dataTypes": [
+    "name-address",
+    "email"
+  ],
+  "keep": [
+    "Trend Micro",
+    "NemesIIS",
+    "CVE-2026-142748"
+  ],
+  "title": {
+    "en": "Trend Micro — partner portal data breached via NemesIIS vulnerability",
+    "zh-hant": "Trend Micro — 合作夥伴平台資料因 NemesIIS 漏洞外洩"
+  },
+  "summary": {
+    "en": "On 15 December 2026, Trend Micro, a cyber security company, said on its Japanese website that it was affected by attacks using the Microsoft IIS vulnerability known as NemesIIS (CVE-2026-142748). It said information leaked from one affected IIS server, and that some partners registered on its corporate partner portal were affected. Reports citing the notice said the leaked data included names, company names, email addresses, usernames and portal passwords.",
+    "zh-hant": "2026年12月15日，網絡安全公司 Trend Micro 在其日本網站表示，受到利用 Microsoft IIS「NemesIIS」漏洞（CVE-2026-142748）的攻擊影響。它說資料從一部受影響的 IIS 伺服器外洩，部分在其企業合作夥伴平台登記的合作夥伴受影響。引述公告的報道指，外洩資料包括姓名、公司名稱、電郵地址、用戶名稱及平台密碼。"
+  },
+  "known": [
+    {
+      "en": "Trend Micro said it identified more than 50,000 assets across its group that could be affected by the vulnerability and took defensive steps, and that it detected and contained attack attempts early. It said information still leaked from one of the affected IIS servers. BleepingComputer reported that the server was a resource server for Japan, and that the leaked partner portal data included first and last names, company names, email addresses, usernames and login passwords.",
+      "zh-hant": "Trend Micro 表示，已在集團內找出超過 50,000 項可能受該漏洞影響的資產並採取防禦措施，亦在早期偵測到攻擊企圖並加以控制。它說資料仍從其中一部受影響的 IIS 伺服器外洩。BleepingComputer 報道，該伺服器是供日本使用的資源伺服器，外洩的合作夥伴平台資料包括姓名、公司名稱、電郵地址、用戶名稱及登入密碼。"
+    },
+    {
+      "en": "Trend Micro said it reset all affected passwords and had not found any unauthorised login using the leaked information. It said its products, services and contracts were not affected, and that it was contacting affected partners individually and reporting to the authorities as required by law.",
+      "zh-hant": "Trend Micro 表示已重設所有受影響密碼，目前未發現有人利用外洩資料未經授權登入。它說其產品、服務及合約未受影響，並正逐一聯絡受影響的合作夥伴，以及按法例向有關當局報告。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Trend Micro has not published the exact number of partner accounts affected.",
+      "zh-hant": "Trend Micro 尚未公布受影響合作夥伴帳戶的確切數目。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Partner portal contact details and credentials",
+        "zh-hant": "合作夥伴平台聯絡資料及登入憑證"
+      },
+      "detail": {
+        "en": "Names, company names, email addresses, usernames and partner portal passwords were exposed on a Japanese server.",
+        "zh-hant": "日本伺服器上的姓名、公司名稱、電郵地址、用戶名稱及合作夥伴平台密碼遭到外洩。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Trend Micro security products",
+        "zh-hant": "Trend Micro 保安產品"
+      },
+      "detail": {
+        "en": "Reports citing Trend Micro said its products and services were not affected.",
+        "zh-hant": "引述 Trend Micro 的報道表示，其產品及服務未受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Stolen partner credentials can be tested on other business accounts or used in targeted phishing.",
+    "zh-hant": "被盜的合作夥伴登入憑證可能會在其他商業帳戶被嘗試登入，或用於針對性釣魚。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake Trend Micro partner or security notices",
+        "zh-hant": "假冒 Trend Micro 合作夥伴或保安通知"
+      },
+      "sign": {
+        "en": "An email asks you to reset your Trend Micro partner login through an unfamiliar link.",
+        "zh-hant": "電郵要求你透過陌生連結重設 Trend Micro 合作夥伴登入密碼。"
+      },
+      "detail": {
+        "en": "Sign in directly through Trend Micro's official portal address.",
+        "zh-hant": "直接經 Trend Micro 官方平台網址登入。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Change any password reused from the partner portal",
+        "zh-hant": "更改與合作夥伴平台重複使用的密碼"
+      },
+      "body": {
+        "en": "If you used the Japanese Trend Micro partner portal, immediately change that password on any other service where you reused it.",
+        "zh-hant": "如你曾使用日本 Trend Micro 合作夥伴平台，請立即在所有使用相同密碼的其他服務上更改密碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Patch Microsoft IIS servers for CVE-2026-142748",
+        "zh-hant": "為 Microsoft IIS 伺服器修補 CVE-2026-142748"
+      },
+      "body": {
+        "en": "Organisations running ASP.NET on IIS should apply Microsoft's December 2026 security patches and rotate machine keys, because patching alone does not remove access attackers may already have gained.",
+        "zh-hant": "運作 IIS 上 ASP.NET 的機構應套用 Microsoft 2026年12月 的保安修補程式，並輪換機器金鑰，因為單靠修補並不能移除攻擊者可能已取得的存取權限。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for partner-targeted phishing",
+        "zh-hant": "提防針對合作夥伴的釣魚電郵"
+      },
+      "body": {
+        "en": "Verify unexpected Trend Micro partner emails directly through official channels before clicking links or opening attachments.",
+        "zh-hant": "點擊連結或開啟附件前，應先透過官方渠道核實突發的 Trend Micro 合作夥伴電郵。"
+      }
+    }
+  ],
+  "technical": [
+    {
+      "label": {
+        "en": "Software flaw number",
+        "zh-hant": "軟件漏洞編號"
+      },
+      "value": {
+        "en": "CVE-2026-142748 (NemesIIS), an actively exploited Microsoft ASP.NET on IIS vulnerability.",
+        "zh-hant": "CVE-2026-142748（NemesIIS），一個正被積極利用的 Microsoft IIS ASP.NET 漏洞。"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "text": {
+        "en": "Microsoft disclosed and patched CVE-2026-142748.",
+        "zh-hant": "Microsoft 披露並修補 CVE-2026-142748。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Trend Micro disclosed the partner portal leak in a notice on its Japanese website.",
+        "zh-hant": "Trend Micro 在其日本網站的公告中披露合作夥伴平台資料外洩。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page added from Trend Micro's Japanese notice of 15 December 2026 and BleepingComputer and The Record reports.",
+        "zh-hant": "本頁根據 Trend Micro 2026年12月15日 的日本公告，以及 BleepingComputer 及 The Record 的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Trend Micro",
+      "publisherZh": "Trend Micro（趨勢科技）",
+      "title": "【重要】法人向けパートナーポータル登録者情報の漏洩に関するお知らせ (Important: notice on leakage of registered information on the corporate partner portal)",
+      "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "BleepingComputer",
+      "publisherZh": "BleepingComputer",
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Record",
+      "publisherZh": "The Record",
+      "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+      "url": "https://therecord.media/trend-micro-nemesiis-breach",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

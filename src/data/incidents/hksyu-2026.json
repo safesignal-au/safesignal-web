@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "technical": [],
   "unknown": [],
   "slug": "hksyu-2026",
@@ -13,11 +13,12 @@
   "organisationZh": "香港樹仁大學",
   "category": "data-breach",
   "line": {
-    "en": "student system and admissions system",
-    "zh-hant": "學生系統及入學申請系統"
+    "en": "student system and admissions system breached, then a further attack on its online form system",
+    "zh-hant": "學生系統及入學申請系統被入侵，其後網上表格系統再遭攻擊"
   },
   "dataTypes": [
     "name-address",
+    "email",
     "phone",
     "id-document"
   ],
@@ -27,8 +28,8 @@
     "PCPD"
   ],
   "title": {
-    "en": "Hong Kong Shue Yan University — student system and admissions system",
-    "zh-hant": "香港樹仁大學 — 學生系統及入學申請系統"
+    "en": "Hong Kong Shue Yan University — student system and admissions system breached, then a further attack on its online form system",
+    "zh-hant": "香港樹仁大學 — 學生系統及入學申請系統被入侵，其後網上表格系統再遭攻擊"
   },
   "summary": {
     "en": "RTHK and HK01 reported that on 1 December 2026 Hong Kong Shue Yan University said it found on 30 November that its student information system had been broken into and that passwords of 227 users had been changed. They reported that the university said a postgraduate admissions system was attacked the same day, affecting 490 users.",
@@ -38,6 +39,10 @@
     {
       "en": "RTHK and HK01 report that the university said the student-system information included names, partial Hong Kong identity-card numbers, correspondence addresses, phone numbers of students and emergency contacts, and departments of study. They report that the university said the admissions system included names and contact details, and no credit-card data, and that it reported the incident to the PCPD and the police. This page does not name any student.",
       "zh-hant": "RTHK 及 HK01 報道，大學說學生系統的資料包括姓名、部分香港身份證號碼、通訊地址、學生及緊急聯絡人的電話，以及就讀學系。報道指大學說入學系統包括姓名及聯絡資料，沒有信用卡資料，並已向 PCPD 及警方通報。本頁不會點名任何學生。"
+    },
+    {
+      "en": "On 17 December 2026, RTHK reported that Hong Kong Shue Yan University suffered another cyberattack breaching more than 7,700 accounts in its online form system, compromising names, email addresses, contact addresses and phone numbers of staff, students, parents, admission applicants and event participants.",
+      "zh-hant": "2026年12月17日，香港電台報道，香港樹仁大學再遭網絡攻擊，網上表格系統逾 7,700 個帳戶資料外洩，涉及教職員、學生、家長、入學申請人及活動參加者的姓名、電郵地址、聯絡地址及電話號碼。"
     }
   ],
   "exposure": [
@@ -48,8 +53,8 @@
         "zh-hant": "學生聯絡資料及部分身份號碼"
       },
       "detail": {
-        "en": "RTHK and HK01 report that the university listed those fields for the 227 student-system users.",
-        "zh-hant": "RTHK 及 HK01 報道，大學列出 227 名學生系統用戶的這些欄位。"
+        "en": "RTHK and HK01 report that the university listed those fields for the 227 student-system users. On 17 December 2026, RTHK reported a further online form system breach affecting more than 7,700 accounts (names, emails, addresses and phone numbers).",
+        "zh-hant": "RTHK 及 HK01 報道，大學列出 227 名學生系統用戶的這些欄位。 2026年12月17日，香港電台報道網上表格系統再遭入侵，影響逾 7,700 個帳戶（姓名、電郵、地址及電話號碼）。"
       }
     },
     {
@@ -130,6 +135,13 @@
         "en": "RTHK and HK01 reported the university's statement.",
         "zh-hant": "RTHK 及 HK01 報道大學的說明。"
       }
+    },
+    {
+      "date": "2026-12-17",
+      "text": {
+        "en": "RTHK reported a further cyberattack on Shue Yan University's online form system breaching more than 7,700 accounts.",
+        "zh-hant": "香港電台報道，樹仁大學網上表格系統再遭網絡攻擊，逾 7,700 個帳戶受影響。"
+      }
     }
   ],
   "changelog": [
@@ -145,6 +157,13 @@
       "text": {
         "en": "Tagged media reported, because the official statements are cited through media reports.",
         "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Added 17 December 2026 RTHK report on a further online form system breach affecting more than 7,700 accounts.",
+        "zh-hant": "根據香港電台 2026年12月17日 報道，加入網上表格系統再遭入侵並影響逾 7,700 個帳戶的更新。"
       }
     }
   ],
@@ -164,6 +183,14 @@
       "title": "樹仁資訊兩系統遭黑客入侵　當中227用戶學生姓名、身份證等外泄",
       "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60416759/%E6%A8%B9%E4%BB%81%E8%B3%87%E8%A8%8A%E5%85%A9%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E7%95%B6%E4%B8%AD227%E7%94%A8%E6%88%B6%E5%AD%B8%E7%94%9F%E5%A7%93%E5%90%8D-%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%AD%89%E5%A4%96%E6%B3%84",
       "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "St Paul's reports eClass breach amid Shue Yan hack",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1881897-20261217.htm",
+      "accessed": "2026-12-21"
     }
   ]
 }

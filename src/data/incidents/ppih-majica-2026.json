@@ -1,0 +1,178 @@
+{
+  "slug": "ppih-majica-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "JP",
+  "country": "JP",
+  "city": "Tokyo",
+  "organisation": "Pan Pacific International Holdings",
+  "aliases": [
+    "DON DON DONKI",
+    "Don Quijote",
+    "PPIH",
+    "majica"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised server access to majica e-money service exposing personal data of 748,515 customers",
+    "zh-hant": "電子錢包 majica 伺服器遭未經授權存取，導致 748,515 名客戶個人資料外洩"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "id-document",
+    "financial-statement"
+  ],
+  "keep": [
+    "majica",
+    "DON DON DONKI",
+    "VISA"
+  ],
+  "title": {
+    "en": "Pan Pacific International Holdings — 748,515 majica customers' personal data exposed",
+    "zh-hant": "泛太平洋國際控股 — majica 748,515 名客戶個人資料外洩"
+  },
+  "summary": {
+    "en": "On 18 December 2026, Pan Pacific International Holdings (parent company of Don Quijote and DON DON DONKI) said a third party had accessed servers of its majica electronic money service without authorisation, and that some personal data had leaked. It detected the access on 16 December 2026. It said the records of customer enquiries involved 748,515 customers.",
+    "zh-hant": "2026年12月18日，DON DON DONKI 母公司日本泛太平洋國際控股表示，第三方未經授權存取旗下電子錢包 majica 的伺服器，部分個人資料外洩。公司在 2026年12月16日 偵測到有關存取，並表示客戶查詢紀錄涉及 748,515 名客戶。"
+  },
+  "known": [
+    {
+      "en": "The company's notice said the leaked enquiry records included 566,967 phone numbers, 261,457 names, 124,181 email addresses, 26,654 addresses, 24,894 dates of birth, 1,212 VISA prepaid card numbers, 582 bank account numbers, 547 credit card numbers (without security codes or expiry dates) and 169 passport numbers (without photos or other details). The counts overlap. It also said contact details of staff at 645 business partners were leaked.",
+      "zh-hant": "公司公告表示，外洩的查詢紀錄包括 566,967 個電話號碼、261,457 個姓名、124,181 個電郵地址、26,654 個地址、24,894 個出生日期、1,212 個 VISA 預付卡號碼、582 個銀行帳戶號碼、547 個信用卡號碼（不含安全碼及有效期）及 169 個護照號碼（不含相片或其他資料）。各項數字有重疊。公司亦表示，645 間業務夥伴的職員聯絡資料外洩。"
+    },
+    {
+      "en": "The company shut down affected servers, said it had received no reports of secondary misuse as of 18 December 2026, and stated it would contact affected customers individually.",
+      "zh-hant": "公司已停止受影響伺服器運作，並表示截至 2026年12月18日 未接獲二次損害報告，將會逐一聯絡受影響客戶。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The company has not publicly identified the attacker or specified the exact software vulnerability exploited.",
+      "zh-hant": "公司尚未公開攻擊者身份，亦未說明被利用的具體軟件漏洞。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, contact details, dates of birth, payment card, bank account and passport numbers",
+        "zh-hant": "姓名、聯絡資料、出生日期、付款卡、銀行帳戶及護照號碼"
+      },
+      "detail": {
+        "en": "The company said enquiry records involving 748,515 customers were leaked, including phone numbers, names, email addresses, addresses, dates of birth, VISA prepaid card numbers, bank account numbers, credit card numbers (without security codes or expiry dates) and passport numbers.",
+        "zh-hant": "公司表示，涉及 748,515 名客戶的查詢紀錄外洩，包括電話號碼、姓名、電郵地址、地址、出生日期、VISA 預付卡號碼、銀行帳戶號碼、信用卡號碼（不含安全碼及有效期）及護照號碼。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Exposed phone numbers and card or passport details can be used in phishing SMS or payment fraud.",
+    "zh-hant": "外洩的電話號碼、卡號或護照資料，可被用作釣魚短訊或付款詐騙。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake majica or Don Quijote security alerts",
+        "zh-hant": "假冒 majica 或驚安之殿堂保安警示"
+      },
+      "sign": {
+        "en": "An SMS or email asks you to verify your majica wallet, card or passport details through a link.",
+        "zh-hant": "短訊或電郵要求你經連結核實 majica 電子錢包、銀行卡或護照資料。"
+      },
+      "detail": {
+        "en": "Check notices only inside the official majica app or at majica-net.com.",
+        "zh-hant": "只透過官方 majica 應用程式或 majica-net.com 查閱公告。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Monitor card and bank statements closely",
+        "zh-hant": "密切留意信用卡及銀行月結單"
+      },
+      "body": {
+        "en": "If you used majica in Japan, check your VISA prepaid card, credit card and bank statements for unfamiliar charges and contact your issuer immediately if you spot any.",
+        "zh-hant": "如你曾在日本使用 majica，請檢查 VISA 預付卡、信用卡及銀行月結單有否不明交易，如有發現請立即聯絡發卡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for phishing SMS and calls",
+        "zh-hant": "提防釣魚短訊及來電"
+      },
+      "body": {
+        "en": "Do not click links or share personal details in unexpected messages claiming to be from majica or DON DON DONKI.",
+        "zh-hant": "切勿點擊自稱來自 majica 或 DON DON DONKI 的可疑訊息連結或披露個人資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Wait for official notification and update reused passwords",
+        "zh-hant": "留意官方通知並更新重複使用的密碼"
+      },
+      "body": {
+        "en": "Watch for direct notice from majica confirming which of your fields were affected, and change your password if you reused your majica password elsewhere.",
+        "zh-hant": "留意 majica 的直接通知以確認你受影響的資料欄位；如你在其他網站重複使用 majica 密碼，請立即更改。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Unauthorised access to majica servers was detected and affected servers were shut down.",
+        "zh-hant": "公司偵測到 majica 伺服器遭未經授權存取並停止受影響伺服器運作。"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "text": {
+        "en": "Pan Pacific International Holdings published a notice saying personal data of 748,515 customers had leaked.",
+        "zh-hant": "泛太平洋國際控股發表公告，表示 748,515 名客戶的個人資料外洩。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page added from the companies' notice of 18 December 2026 and ITmedia NEWS and HK01 reports.",
+        "zh-hant": "本頁根據公司 2026年12月18日 的公告，以及 ITmedia NEWS 及香港01的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Pan Pacific International Holdings",
+      "publisherZh": "泛太平洋國際控股（Pan Pacific International Holdings）",
+      "title": "majica 不正アクセスに関する個人情報漏えいのお詫びとお知らせ (Apology and notice of personal information leak due to unauthorised access to majica), 18 December 2026 (PDF)",
+      "url": "https://www.majica-net.com/info_management_pdf/20261218183514_notice.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "HK01",
+      "publisherZh": "香港01",
+      "title": "DONKI母企電子錢包遭入侵　74.9萬客戶個資外泄　涉護照銀行帳號",
+      "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423952/donki%E6%AF%8D%E4%BC%81%E9%9B%BB%E5%AD%90%E9%8C%A2%E5%8C%85%E9%81%AD%E5%85%A5%E4%BE%B5-74-9%E8%90%AC%E5%AE%A2%E6%88%B6%E5%80%8B%E8%B3%87%E5%A4%96%E6%B3%84-%E6%B6%89%E8%AD%B7%E7%85%A7%E9%8A%80%E8%A1%8C%E5%B8%B3%E8%99%9F",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "ITmedia NEWS",
+      "publisherZh": "ITmedia NEWS",
+      "title": "ドンキの電子マネー「majica」に不正アクセス、顧客情報約75万件漏えい",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004204/",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "organisationZh": "泛太平洋國際控股"
+}

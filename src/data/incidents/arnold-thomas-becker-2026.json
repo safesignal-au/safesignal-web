@@ -1,0 +1,161 @@
+{
+  "slug": "arnold-thomas-becker-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Arnold Thomas & Becker",
+  "aliases": [
+    "ATB"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised third party accessed and copied files mainly relating to client enquiries",
+    "zh-hant": "未經授權第三方存取並複製主要涉及客戶查詢的檔案"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "Arnold Thomas & Becker",
+    "ATB",
+    "ACSC",
+    "OAIC"
+  ],
+  "title": {
+    "en": "Arnold Thomas & Becker — unauthorised third party accessed and copied client enquiry files",
+    "zh-hant": "Arnold Thomas & Becker — 未經授權第三方存取並複製客戶查詢檔案"
+  },
+  "summary": {
+    "en": "Melbourne personal injury law firm Arnold Thomas & Becker published a privacy update confirming that an unauthorised third party accessed and copied some files held by the firm. The firm said the information mainly relates to enquiries made to the firm, including names, contact details and limited information about the nature of the enquiry or legal matter.",
+    "zh-hant": "墨爾本人身傷亡律師行 Arnold Thomas & Becker 發表私隱更新，確認有未經授權第三方存取並複製該行持有的部分檔案。該行表示，涉及的資料主要與向該行作出的查詢有關，包括姓名、聯絡資料及有關查詢或法律事宜性質的有限資料。"
+  },
+  "known": [
+    {
+      "en": "Arnold Thomas & Becker said it immediately took precautionary measures to safeguard its systems and engaged independent cyber security specialists to investigate.",
+      "zh-hant": "Arnold Thomas & Becker 表示已即時採取預防措施保障系統，並聘請獨立網絡安全專家調查。"
+    },
+    {
+      "en": "The firm stated its internal systems were not impacted, remain fully operational, and that it notified the ACSC and the OAIC.",
+      "zh-hant": "該行表示內部系統未受影響並維持正常運作，並已通知 ACSC 及 OAIC。"
+    },
+    {
+      "en": "Cyber Daily reported on 15 December 2026 that an extortion group had claimed to hold data from the firm; the group's broader claims have not been independently verified.",
+      "zh-hant": "Cyber Daily 於 2026年12月15日 報道有勒索組織聲稱持有該行資料，惟該組織提出的較廣泛說法尚未獲獨立核實。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Arnold Thomas & Becker has not published the exact number of people whose enquiry files were copied or how the unauthorised third party obtained access.",
+      "zh-hant": "Arnold Thomas & Becker 尚未公布被複製查詢檔案的確切人數，亦未說明未經授權第三方如何取得存取權限。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, contact details and limited enquiry information",
+        "zh-hant": "姓名、聯絡資料及有限查詢資料"
+      },
+      "detail": {
+        "en": "ATB confirmed the copied files mainly relate to enquiries and include names, contact details and limited information about the enquiry or legal matter.",
+        "zh-hant": "ATB 確認被複製檔案主要涉及查詢，包括姓名、聯絡資料及有關查詢或法律事宜性質的有限資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "People who contacted a law firm about a sensitive matter may be targeted with impersonation calls or emails.",
+    "zh-hant": "曾就敏感事宜聯絡律師行的人士，可能會成為冒充來電或電郵的目標。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Unsolicited calls or emails about a legal claim",
+        "zh-hant": "有關法律申索的不明來電或電郵"
+      },
+      "sign": {
+        "en": "Someone contacts you referencing ATB or your enquiry and asks for passwords, bank details or remote access to your device.",
+        "zh-hant": "有人聯絡你並提及 ATB 或你的查詢，要求你提供密碼、銀行資料或容許遠端存取你的裝置。"
+      },
+      "detail": {
+        "en": "Do not engage; hang up and contact ATB directly using the contact details on its official website.",
+        "zh-hant": "切勿理會，應立即掛線並透過 ATB 官方網站上的聯絡方式直接查詢。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be cautious of unexpected messages mentioning ATB or a legal matter",
+        "zh-hant": "提防提及 ATB 或法律事宜的突發訊息"
+      },
+      "body": {
+        "en": "ATB says it will never ask for your password, payment or bank details in connection with this incident. Verify any contact directly with the firm.",
+        "zh-hant": "ATB 表示絕不會就此事故向你索取密碼、付款或銀行資料。如有任何疑問，請直接向該行核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not search for or download published leak files",
+        "zh-hant": "切勿搜尋或下載網上外洩檔案"
+      },
+      "body": {
+        "en": "Avoid attempting to locate or open files hosted on criminal leak sites, which can expose your device to malware or scams.",
+        "zh-hant": "切勿嘗試尋找或開啟犯罪外洩網站上的檔案，以免裝置感染惡意軟件或受騙。"
+      }
+    },
+    {
+      "title": {
+        "en": "Use official support lines if you are concerned",
+        "zh-hant": "如有憂慮請使用官方支援熱線"
+      },
+      "body": {
+        "en": "Contact ATB through the details on its official privacy update page, and reach out to IDCARE for free cyber and identity support or Lifeline if you need emotional support.",
+        "zh-hant": "請透過 ATB 官方私隱更新頁面上的聯絡方式查詢；如需免費網絡及身份支援可聯絡 IDCARE，如需情緒支援可致電 Lifeline。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Cyber Daily reported an extortion group's claim about the firm. Arnold Thomas & Becker has published a privacy update confirming that an unauthorised third party accessed and copied some of its files.",
+        "zh-hant": "Cyber Daily 報道有勒索組織就該行作出聲稱。Arnold Thomas & Becker 其後發表私隱更新，確認有未經授權第三方存取並複製該行部分檔案。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page added from Arnold Thomas & Becker's official privacy update and Cyber Daily's 15 December 2026 report.",
+        "zh-hant": "本頁根據 Arnold Thomas & Becker 官方私隱更新及 Cyber Daily 2026年12月15日 的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Arnold Thomas & Becker",
+      "publisherZh": "Arnold Thomas & Becker",
+      "title": "Privacy Update: Cyber incident: information and support",
+      "url": "https://www.arnoldthomasbecker.com.au/privacy-update/",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "Cyber Daily",
+      "publisherZh": "Cyber Daily",
+      "title": "Exclusive: Injury lawyers Arnold Thomas & Becker hit by alleged 2027 Dataleaks cyber attack",
+      "url": "https://www.cyberdaily.au/security/14586-exclusive-injury-lawyers-arnold-thomas-becker-hit-by-alleged-2027-dataleaks-cyberattack",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

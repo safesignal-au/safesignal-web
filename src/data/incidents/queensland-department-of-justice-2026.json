@@ -1,7 +1,7 @@
 {
   "slug": "queensland-department-of-justice-2026",
   "published": "2026-12-10",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "status": "published",
   "tag": "officially-confirmed",
   "risk": "high",
@@ -11,8 +11,8 @@
   "organisation": "Queensland Department of Justice",
   "category": "data-breach",
   "line": {
-    "en": "11,300 documents accessed in a phishing incident",
-    "zh-hant": "釣魚事件中有 11,300 份文件被存取"
+    "en": "more than 11,600 files accessed in a phishing incident, including details of 199 victims of crime",
+    "zh-hant": "釣魚事件中有超過 11,600 份檔案被存取，包括 199 名罪案受害者的資料"
   },
   "dataTypes": [
     "name-address"
@@ -23,12 +23,12 @@
     "Steve Minnikin"
   ],
   "title": {
-    "en": "Queensland Department of Justice — 11,300 documents accessed in a phishing incident",
-    "zh-hant": "昆士蘭司法部 — 釣魚事件中有 11,300 份文件被存取"
+    "en": "Queensland Department of Justice — more than 11,600 files accessed in a phishing incident",
+    "zh-hant": "昆士蘭司法部 — 釣魚事件中有超過 11,600 份檔案被存取"
   },
   "summary": {
-    "en": "On 10 December 2026, Queensland's Open Data Minister, Steve Minnikin, said a phishing incident had affected the Queensland Department of Justice. ABC News reported on 12 December 2026 that he said 11,300 documents were accessed on 9 December. He said at least 12 of the documents reviewed so far held confidential personal information.",
-    "zh-hant": "2026年12月10日，昆士蘭開放數據部長 Steve Minnikin 表示，一宗釣魚事件影響了昆士蘭司法部（Queensland Department of Justice）。ABC News 在 2026年12月12日 報道，他說 12月9日 有 11,300 份文件被存取。他說到目前為止已審閱的文件中，最少有 12 份載有機密個人資料。"
+    "en": "On 10 December 2026, Queensland's Open Data Minister, Steve Minnikin, said a phishing incident had affected the Queensland Department of Justice. ABC News reported on 12 December 2026 that he said 11,300 documents were accessed on 9 December. On 18 December 2026, ABC News reported that Queensland's Attorney-General confirmed more than 11,600 files were accessed, including confidential information relating to 199 victims of crime at Beenleigh Magistrates Court.",
+    "zh-hant": "2026年12月10日，昆士蘭開放數據部長 Steve Minnikin 表示，一宗釣魚事件影響了昆士蘭司法部（Queensland Department of Justice）。ABC News 在 2026年12月12日 報道，他說 12月9日 有 11,300 份文件被存取。2026年12月18日，ABC News 報道，昆士蘭律政司司長確認有超過 11,600 份檔案被存取，當中包括 Beenleigh Magistrates Court 199 名罪案受害者的機密資料。"
   },
   "known": [
     {
@@ -38,6 +38,10 @@
     {
       "en": "The Queensland Government's cyber response page, updated on 14 December 2026, said the department continues to investigate a phishing incident which occurred on 9 December. It said a review found a number of duplicate documents, which are being cross-checked, and that a further update will follow.",
       "zh-hant": "昆士蘭政府的網絡事故應對頁面在 2026年12月14日 更新，表示部門繼續調查 12月9日 發生的釣魚事件。它說審閱發現若干重複文件，正在交叉核對，其後會再作更新。"
+    },
+    {
+      "en": "On 18 December 2026, ABC News reported that Queensland's Attorney-General confirmed more than 11,600 files were accessed in the 9 December phishing incident, including confidential information relating to 199 victims of crime involved in criminal proceedings at Beenleigh Magistrates Court.",
+      "zh-hant": "2026年12月18日，ABC News 報道，昆士蘭律政司司長確認在 12月9日 的釣魚事故中有超過 11,600 份檔案遭到存取，當中包括涉及 Beenleigh Magistrates Court 刑事法律程序的 199 名罪案受害者機密資料。"
     }
   ],
   "unknown": [
@@ -54,8 +58,8 @@
         "zh-hant": "部門文件，部分載有機密資料"
       },
       "detail": {
-        "en": "The minister said 11,300 documents were accessed. He said at least 12 of the documents reviewed so far held confidential personal information.",
-        "zh-hant": "部長表示有 11,300 份文件被存取。他說已審閱的文件中最少有 12 份載有機密個人資料。"
+        "en": "The minister said 11,300 documents were accessed. He said at least 12 of the documents reviewed so far held confidential personal information. On 18 December 2026, the Attorney-General confirmed more than 11,600 files were accessed, including confidential details of 199 victims of crime at Beenleigh Magistrates Court.",
+        "zh-hant": "部長表示有 11,300 份文件被存取。他說已審閱的文件中最少有 12 份載有機密個人資料。 2026年12月18日，律政司司長確認有超過 11,600 份檔案遭到存取，包括 Beenleigh Magistrates Court 的 199 名罪案受害者的機密資料。"
       }
     }
   ],
@@ -140,6 +144,13 @@
         "en": "The Queensland Government said duplicate documents were being cross-checked.",
         "zh-hant": "昆士蘭政府表示正在交叉核對重複文件。"
       }
+    },
+    {
+      "date": "2026-12-18",
+      "text": {
+        "en": "Queensland's Attorney-General confirmed more than 11,600 files were accessed, including confidential details of 199 victims of crime at Beenleigh Magistrates Court, as reported by ABC News.",
+        "zh-hant": "據 ABC News 報道，昆士蘭律政司司長確認超過 11,600 份檔案遭存取，包括 Beenleigh Magistrates Court 199 名罪案受害者的機密資料。"
+      }
     }
   ],
   "changelog": [
@@ -148,6 +159,13 @@
       "text": {
         "en": "Page published on 15 December 2026.",
         "zh-hant": "本頁於 2026年12月15日 刊登。"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Added 18 December 2026 figures from ABC News confirming more than 11,600 accessed files, including 199 victims of crime at Beenleigh Magistrates Court.",
+        "zh-hant": "根據 ABC News 2026年12月18日 的報道更新數字，確認超過 11,600 份檔案遭存取，當中涉及 Beenleigh Magistrates Court 的 199 名罪案受害者。"
       }
     }
   ],
@@ -175,6 +193,14 @@
       "title": "Victims, witnesses confidential information accessed in justice department cyber incident",
       "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
       "accessed": "2026-12-15"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司（ABC News）",
+      "title": "Almost 200 victims details leaked in Queensland justice department hack",
+      "url": "https://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980",
+      "accessed": "2026-12-21"
     }
   ],
   "organisationZh": "昆士蘭司法部"

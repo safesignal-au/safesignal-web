@@ -1,0 +1,176 @@
+{
+  "slug": "kmart-australia-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Kmart Australia",
+  "aliases": [
+    "Kmart"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "customer names, email addresses and order details accessed through third-party marketing platform Yotpo",
+    "zh-hant": "客戶姓名、電郵地址及訂單資料經第三方營銷平台 Yotpo 遭未經授權存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email"
+  ],
+  "keep": [
+    "Kmart Australia",
+    "Yotpo"
+  ],
+  "title": {
+    "en": "Kmart Australia — customer names, email addresses and order details accessed via Yotpo",
+    "zh-hant": "Kmart Australia — 客戶姓名、電郵地址及訂單資料經 Yotpo 遭未經授權存取"
+  },
+  "summary": {
+    "en": "On 20–21 December 2026, The Guardian and iTnews reported that Kmart Australia apologised after an unauthorised third party accessed customer information held on third-party e-commerce marketing platform Yotpo, including names, email addresses, order numbers and products ordered.",
+    "zh-hant": "2026年12月20日至21日，The Guardian 及 iTnews 報道，Kmart Australia 就第三方電商營銷平台 Yotpo 遭未經授權存取客戶資料致歉，受影響資料包括客戶姓名、電郵地址、訂單編號及所購產品。"
+  },
+  "known": [
+    {
+      "en": "A Kmart spokesperson told media that affected customer information held on Yotpo included names, email addresses, order numbers and products ordered.",
+      "zh-hant": "Kmart 發言人向傳媒表示，存放在 Yotpo 的受影響客戶資料包括姓名、電郵地址、訂單編號及所購產品。"
+    },
+    {
+      "en": "Kmart said Yotpo confirmed no Kmart customer phone numbers, postal addresses, passwords, payment details or Kmart account information were accessed, and that the incident is contained.",
+      "zh-hant": "Kmart 表示，Yotpo 已確認沒有存取任何 Kmart 客戶電話號碼、郵寄地址、密碼、付款資料或 Kmart 帳戶資料，事故亦已受控。"
+    },
+    {
+      "en": "This page covers what Kmart told customers. The wider incident at Yotpo, and the other retailers affected by it, are covered on SafeSignal's Yotpo page.",
+      "zh-hant": "本頁記錄 Kmart 向顧客發出的通知。Yotpo 的整體事故，以及受其影響的其他零售商，載於 SafeSignal 的 Yotpo 頁面。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Kmart Australia has not disclosed how many customers were affected.",
+      "zh-hant": "Kmart Australia 尚未公布受影響的客戶人數。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, email addresses and order details",
+        "zh-hant": "姓名、電郵地址及訂單資料"
+      },
+      "detail": {
+        "en": "Kmart said names, email addresses, order numbers and products ordered were accessed on Yotpo's platform.",
+        "zh-hant": "Kmart 表示，Yotpo 平台上的客戶姓名、電郵地址、訂單編號及所購產品遭到存取。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Passwords, payment details and addresses",
+        "zh-hant": "密碼、付款資料及地址"
+      },
+      "detail": {
+        "en": "Kmart said Yotpo confirmed no phone numbers, postal addresses, passwords, payment details or Kmart account information were accessed.",
+        "zh-hant": "Kmart 表示，Yotpo 確認電話號碼、郵寄地址、密碼、付款資料及 Kmart 帳戶資料均未被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Real order numbers and product names can make fake delivery or refund emails look genuine.",
+    "zh-hant": "真實的訂單編號及產品名稱，可令偽冒派遞或退款電郵看似真實。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake order refund or delivery emails",
+        "zh-hant": "偽冒訂單退款或派遞電郵"
+      },
+      "sign": {
+        "en": "An email names an item you actually bought from Kmart and asks you to enter card details for a refund or redelivery fee.",
+        "zh-hant": "電郵列出你確曾向 Kmart 購買的商品，並要求你輸入銀行卡資料以辦理退款或重新派遞費。"
+      },
+      "detail": {
+        "en": "Check your order directly in the Kmart app or website instead of clicking links in the email.",
+        "zh-hant": "直接在 Kmart 應用程式或官方網站查核訂單，切勿點擊電郵內的連結。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat emails quoting your Kmart order with caution",
+        "zh-hant": "對引用 Kmart 訂單資料的電郵保持警覺"
+      },
+      "body": {
+        "en": "Knowing your name, order number and product purchased does not prove an email is from Kmart. Never click links asking for payment details or passwords.",
+        "zh-hant": "對方知道你的姓名、訂單編號及所購商品，並不代表電郵來自 Kmart。切勿點擊要求輸入付款資料或密碼的連結。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check orders through official Kmart channels only",
+        "zh-hant": "只透過 Kmart 官方渠道查核訂單"
+      },
+      "body": {
+        "en": "Log in directly via the Kmart website or app if you want to verify any refund, recall or delivery message.",
+        "zh-hant": "如需核實任何退款、回收或派遞通知，請直接登入 Kmart 官方網站或應用程式查閱。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report phishing and scams",
+        "zh-hant": "舉報釣魚及詐騙訊息"
+      },
+      "body": {
+        "en": "Forward suspicious emails to Scamwatch or report them through scamwatch.gov.au, and contact your bank immediately if you shared card details.",
+        "zh-hant": "請透過 scamwatch.gov.au 向 Scamwatch 舉報可疑電郵；如曾披露銀行卡資料，請立即聯絡銀行。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "Yotpo became aware of third-party claims alleging access to its data.",
+        "zh-hant": "Yotpo 得悉有第三方聲稱存取其資料。"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "text": {
+        "en": "The Guardian and iTnews reported Kmart Australia confirmed customer names, emails and order details held on Yotpo were accessed.",
+        "zh-hant": "The Guardian 及 iTnews 報道，Kmart Australia 確認存放在 Yotpo 的客戶姓名、電郵及訂單資料遭到存取。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page added from The Guardian and iTnews reports of 20–21 December 2026.",
+        "zh-hant": "本頁根據 The Guardian 及 iTnews 2026年12月20日至21日 的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "iTnews",
+      "publisherZh": "iTnews",
+      "title": "Kmart and Aldi Australia disclose cyberattacks",
+      "url": "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Guardian",
+      "publisherZh": "衛報（The Guardian）",
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

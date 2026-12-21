@@ -1,0 +1,163 @@
+{
+  "slug": "aldi-australia-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Aldi Australia",
+  "aliases": [
+    "ALDI Australia"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "security incident affecting some internal applications and supplier systems, with no customer data reported affected",
+    "zh-hant": "保安事故影響部分內部應用程式及供應商系統，暫未報稱涉及客戶資料"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Aldi Australia"
+  ],
+  "title": {
+    "en": "Aldi Australia — security incident affecting internal applications and supplier systems",
+    "zh-hant": "Aldi Australia — 保安事故影響內部應用程式及供應商系統"
+  },
+  "summary": {
+    "en": "On 19–21 December 2026, The Guardian and iTnews reported that Aldi Australia disclosed a security incident affecting some of its internal applications and supplier systems. Aldi stated that no customer data was affected and its supply chains were not disrupted.",
+    "zh-hant": "2026年12月19日至21日，The Guardian 及 iTnews 報道，Aldi Australia 披露一宗影響部分內部應用程式及供應商系統的保安事故。Aldi 表示沒有客戶資料受影響，供應鏈運作亦未受阻。"
+  },
+  "known": [
+    {
+      "en": "An Aldi Australia spokesperson told media the company was aware of a security incident affecting some internal applications and supplier systems.",
+      "zh-hant": "Aldi Australia 發言人向傳媒表示，公司知悉一宗影響部分內部應用程式及供應商系統的保安事故。"
+    },
+    {
+      "en": "Aldi said no customer data was affected, its supply chains were not disrupted, and internal teams were working to restore access as soon as possible.",
+      "zh-hant": "Aldi 表示沒有客戶資料受影響，供應鏈未受干擾，內部團隊正盡快恢復系統存取。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Aldi Australia has not stated whether any supplier or employee records were accessed during the incident.",
+      "zh-hant": "Aldi Australia 尚未說明事故中是否有供應商或員工紀錄遭到存取。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Customer data",
+        "zh-hant": "客戶資料"
+      },
+      "detail": {
+        "en": "Aldi Australia stated that no customer data was affected by the incident.",
+        "zh-hant": "Aldi Australia 表示沒有客戶資料在事故中受影響。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Supplier and internal business records",
+        "zh-hant": "供應商及內部業務紀錄"
+      },
+      "detail": {
+        "en": "Aldi said internal applications and supplier systems were affected, but has not reported whether any supplier data was accessed.",
+        "zh-hant": "Aldi 指內部應用程式及供應商系統受影響，但未公布是否有供應商資料被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Business partners and suppliers should watch for fake invoice or bank-detail change requests.",
+    "zh-hant": "商業合作夥伴及供應商應提防假冒發票或更改銀行帳戶資料的要求。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake supplier payment or portal reset messages",
+        "zh-hant": "假冒供應商付款或平台重設訊息"
+      },
+      "sign": {
+        "en": "An email claims Aldi's supplier portal or bank details changed because of the security incident.",
+        "zh-hant": "電郵聲稱因保安事故而更改了 Aldi 供應商平台登入連結或收款銀行資料。"
+      },
+      "detail": {
+        "en": "Confirm any account or payment change using an existing, trusted contact number.",
+        "zh-hant": "透過既有且可信的聯絡電話核實任何帳戶或付款變更。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Shoppers do not need to take special action unless notified",
+        "zh-hant": "如未獲通知，顧客暫毋須採取特別行動"
+      },
+      "body": {
+        "en": "Aldi Australia says no customer data was affected, though shoppers should still ignore unexpected messages claiming to offer Aldi vouchers or refunds.",
+        "zh-hant": "Aldi Australia 指沒有客戶資料受影響，但顧客仍應提防聲稱提供 Aldi 禮券或退款的可疑訊息。"
+      }
+    },
+    {
+      "title": {
+        "en": "Suppliers should verify payment and login requests by phone",
+        "zh-hant": "供應商應致電核實付款及登入要求"
+      },
+      "body": {
+        "en": "If you supply goods or services to Aldi Australia, verify any unusual invoice, bank detail or portal login request through a known contact.",
+        "zh-hant": "如你是 Aldi Australia 的供應商，凡收到異常的發票、銀行資料或平台登入要求，均應透過已知聯絡人核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspicious impersonation attempts",
+        "zh-hant": "舉報可疑冒充訊息"
+      },
+      "body": {
+        "en": "Report scam emails or texts impersonating Aldi Australia to Scamwatch at scamwatch.gov.au.",
+        "zh-hant": "如收到冒充 Aldi Australia 的詐騙電郵或短訊，請到 scamwatch.gov.au 向 Scamwatch 舉報。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-19",
+      "text": {
+        "en": "Aldi Australia confirmed to media a security incident affecting some internal applications and supplier systems, with no customer data affected.",
+        "zh-hant": "Aldi Australia 向傳媒確認發生影響部分內部應用程式及供應商系統的保安事故，並指沒有客戶資料受影響。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page added from The Guardian and iTnews reports of 20–21 December 2026.",
+        "zh-hant": "本頁根據 The Guardian 及 iTnews 2026年12月20日至21日 的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "iTnews",
+      "publisherZh": "iTnews",
+      "title": "Kmart and Aldi Australia disclose cyberattacks",
+      "url": "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Guardian",
+      "publisherZh": "衛報（The Guardian）",
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

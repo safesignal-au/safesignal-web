@@ -1,0 +1,180 @@
+{
+  "slug": "amp-bank-simpology-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "AMP Bank",
+  "aliases": [
+    "Simpology"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "home loan customer identity documents and mortgage records accessed through third-party provider Simpology",
+    "zh-hant": "透過第三方供應商 Simpology 存取按揭客戶身份證明文件及貸款申請紀錄"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "id-document",
+    "financial-statement"
+  ],
+  "keep": [
+    "AMP Bank",
+    "Simpology"
+  ],
+  "title": {
+    "en": "AMP Bank — home loan customer identity documents and mortgage records accessed through Simpology",
+    "zh-hant": "AMP Bank — 透過第三方供應商 Simpology 存取按揭客戶身份證明文件及貸款申請紀錄"
+  },
+  "summary": {
+    "en": "On 18 December 2026, AMP Bank confirmed a cybersecurity incident involving Simpology, a third-party technology provider supporting its mortgage lending operations. Preliminary investigations indicate unauthorised access to identity documents, personal details and mortgage application records relating to approximately 4,950 individuals.",
+    "zh-hant": "2026年12月18日，AMP Bank 確認其按揭貸款業務的第三方技術供應商 Simpology 發生網絡安全事故。初步調查顯示，約 4,950 名人士的身份證明文件、個人資料及按揭申請紀錄遭到未經授權存取。"
+  },
+  "known": [
+    {
+      "en": "AMP Bank said Simpology's preliminary investigation indicates information relating to approximately 4,950 individuals was accessed, including identity documents, personal details and mortgage application records.",
+      "zh-hant": "AMP Bank 表示，Simpology 的初步調查顯示約 4,950 名人士的資料遭到存取，包括身份證明文件、個人資料及按揭申請紀錄。"
+    },
+    {
+      "en": "AMP Bank stated there is no impact to AMP Bank savings and transaction accounts or account information.",
+      "zh-hant": "AMP Bank 表示，AMP Bank 的儲蓄及交易帳戶或帳戶資料未受影響。"
+    },
+    {
+      "en": "Simpology has taken steps to contain the incident, and AMP Bank said it is working with Simpology to identify and directly contact affected individuals with protective advice and support.",
+      "zh-hant": "Simpology 已採取措施控制事故，AMP Bank 表示正與 Simpology 合作識別並直接聯絡受影響人士，提供防護建議及支援。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "AMP Bank has not published the exact date the unauthorised access occurred or confirmed which specific identity document types were included for each individual.",
+      "zh-hant": "AMP Bank 沒有公布未經授權存取發生的確切日期，亦未確認個別人士涉及哪些具體身份證明文件類別。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Identity documents and mortgage application records",
+        "zh-hant": "身份證明文件及按揭申請紀錄"
+      },
+      "detail": {
+        "en": "AMP Bank said identity documents, personal details and mortgage application records for approximately 4,950 home loan customers were accessed.",
+        "zh-hant": "AMP Bank 表示，約 4,950 名按揭客戶的身份證明文件、個人資料及按揭申請紀錄遭到存取。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Savings and transaction accounts",
+        "zh-hant": "儲蓄及交易帳戶"
+      },
+      "detail": {
+        "en": "AMP Bank said there is no impact to AMP Bank savings and transaction accounts or account information.",
+        "zh-hant": "AMP Bank 表示，儲蓄及交易帳戶及相關帳戶資料未受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Stolen mortgage and identity records can be used for targeted impersonation or credit fraud.",
+    "zh-hant": "被盜的按揭及身份紀錄可被用作針對性冒充或信貸詐騙。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake calls or emails about your home loan",
+        "zh-hant": "冒充有關按揭貸款的來電或電郵"
+      },
+      "sign": {
+        "en": "Someone contacts you quoting your mortgage application details and asks for passwords, one-time codes or urgent bank transfers.",
+        "zh-hant": "有人聯絡你並說出你的按揭申請資料，然後要求你提供密碼、一次性驗證碼或緊急轉帳。"
+      },
+      "detail": {
+        "en": "Hang up and contact AMP Bank directly using the number on its official website or your card.",
+        "zh-hant": "立即掛線，並使用 AMP Bank 官方網站或銀行卡上的號碼直接聯絡銀行。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Check your credit report and set a credit ban if affected",
+        "zh-hant": "查閱信貸報告並在受影響時設定信貸封鎖"
+      },
+      "body": {
+        "en": "If AMP Bank notifies you that identity documents were accessed, request free credit reports from Equifax, Experian and illion and consider placing a credit ban to block unauthorised loan applications.",
+        "zh-hant": "如收到 AMP Bank 通知指你的身份證明文件被存取，請向 Equifax、Experian 及 illion 索取免費信貸報告，並考慮申請信貸封鎖，以阻止未經授權的貸款申請。"
+      }
+    },
+    {
+      "title": {
+        "en": "Replace compromised identity documents if advised",
+        "zh-hant": "按指示更換受影響的身份證明文件"
+      },
+      "body": {
+        "en": "Follow AMP Bank's official notification on whether your driver licence, passport or other document numbers need to be replaced or flagged with the issuing agency.",
+        "zh-hant": "按照 AMP Bank 的官方通知，確認是否需要更換駕駛執照、護照或其他證件號碼，或向發證機構報備。"
+      }
+    },
+    {
+      "title": {
+        "en": "Verify all contact independently and seek free support",
+        "zh-hant": "自行核實所有聯絡並尋求免費支援"
+      },
+      "body": {
+        "en": "Do not click links in unexpected messages claiming to be from AMP Bank or Simpology. Contact IDCARE for free identity support and report scams to Scamwatch.",
+        "zh-hant": "切勿點擊自稱來自 AMP Bank 或 Simpology 的可疑訊息連結。如需免費身份支援可聯絡 IDCARE，並向 Scamwatch 舉報騙案。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "text": {
+        "en": "AMP Bank published a media statement confirming unauthorised access to home loan customer data via third-party provider Simpology affecting approximately 4,950 individuals.",
+        "zh-hant": "AMP Bank 發表媒體聲明，確認透過第三方供應商 Simpology 發生未經授權存取按揭客戶資料事故，影響約 4,950 名人士。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page added from AMP Bank's 18 December 2026 media statement and ABC News and iTnews reports.",
+        "zh-hant": "本頁根據 AMP Bank 2026年12月18日 的媒體聲明及 ABC News 與 iTnews 報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "AMP Bank",
+      "publisherZh": "AMP Bank",
+      "title": "AMP Bank home loan customer security update",
+      "url": "https://www.amp.com.au/about-amp/news/2026/december/AMP-Bank-home-loan-customer-security-update",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司（ABC News）",
+      "title": "Financial services giant AMP Bank confirms cyber attack affecting nearly 5,000 people",
+      "url": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "iTnews",
+      "publisherZh": "iTnews",
+      "title": "AMP Bank home loan customers caught in data breach",
+      "url": "https://www.itnews.com.au/news/amp-bank-home-loan-customers-caught-in-data-breach-631200",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

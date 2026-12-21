@@ -1,7 +1,7 @@
 {
   "slug": "toll-group-2020",
   "published": "2020-05-05",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "tag": "officially-confirmed",
   "risk": "high",
   "region": "AU",
@@ -212,16 +212,39 @@
         "en": "Page published from Toll's IT systems updates. The 20 May and 28 May statements are both included so the difference between them stays visible.",
         "zh-hant": "本頁根據 Toll 的資訊系統更新刊登。5月20日及5月28日的說法都寫入，令兩者的分別仍然可見。"
       }
+    },
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Toll's IT systems update page no longer works, so it was replaced with iTnews and BleepingComputer reports from May 2020 that quote Toll's statements.",
+        "zh-hant": "Toll 的資訊系統更新頁面已失效，因此改為引述 iTnews 及 BleepingComputer 在 2020年5月 引述 Toll 說法的報道。"
+      }
     }
   ],
   "sources": [
     {
-      "tier": 1,
-      "publisher": "Toll Group",
-      "publisherZh": "Toll 集團",
-      "title": "Toll IT systems update",
-      "url": "https://www.tollgroup.com/toll-it-systems-updates",
-      "accessed": "2026-12-14"
+      "tier": 2,
+      "publisher": "iTnews",
+      "publisherZh": "iTnews",
+      "title": "Toll Group suffers second ransomware attack this year",
+      "url": "https://www.itnews.com.au/news/toll-group-suffers-second-ransomware-attack-this-year-547757",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "iTnews",
+      "publisherZh": "iTnews",
+      "title": "Toll Group attackers accessed personal and payroll data of staff",
+      "url": "https://www.itnews.com.au/news/toll-group-attackers-accessed-personal-and-payroll-data-of-staff-548702",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "BleepingComputer",
+      "publisherZh": "BleepingComputer",
+      "title": "Toll Group hit by ransomware a second time, deliveries affected",
+      "url": "https://www.bleepingcomputer.com/news/security/toll-group-hit-by-ransomware-a-second-time-deliveries-affected/",
+      "accessed": "2026-12-21"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "slug": "yotpo-2026",
   "published": "2026-12-10",
-  "updated": "2026-12-16",
+  "updated": "2026-12-21",
   "status": "published",
   "tag": "officially-confirmed",
   "risk": "high",
@@ -44,6 +44,10 @@
     {
       "en": "SmartCompany reports that overseas retailers, including Barnes & Noble in the United States, have also told customers their data was exposed in the Yotpo incident. Yotpo said shoppers should ask the store they bought from about their information.",
       "zh-hant": "SmartCompany 報道，海外零售商，包括美國的 Barnes & Noble，亦已告知顧客其資料在 Yotpo 事故中外洩。Yotpo 表示，顧客應向購買商品的商店查詢自己的資料。"
+    },
+    {
+      "en": "Between 17 and 21 December 2026, ABC News and iTnews reported that additional Australian retailers disclosed customer impacts from the Yotpo breach, including Kmart Australia, Bonds and LSKD alongside Rip Curl, Kathmandu, Sportscraft and Purebaby.. Kmart Australia's notice to its customers is covered on SafeSignal's Kmart Australia page.",
+      "zh-hant": "2026年12月17日至21日，ABC News 及 iTnews 報道，受 Yotpo 外洩影響並披露事件的澳洲零售商進一步擴大，包括 Kmart Australia、Bonds 及 LSKD，連同早前的 Rip Curl、Kathmandu、Sportscraft 及 Purebaby。Kmart Australia 向顧客發出的通知，載於 SafeSignal 的 Kmart Australia 頁面。"
     }
   ],
   "unknown": [
@@ -146,6 +150,13 @@
         "en": "Australian retailers including KMD Brands, Sportscraft and Purebaby told customers, as reported by SmartCompany and The West Australian.",
         "zh-hant": "據 SmartCompany 及《西澳人報》報道，KMD Brands、Sportscraft 及 Purebaby 等澳洲零售商通知顧客。"
       }
+    },
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "ABC News and iTnews reported additional affected Australian retailers including Kmart Australia, Bonds and LSKD.",
+        "zh-hant": "ABC News 及 iTnews 報道，受影響的澳洲零售商增至包括 Kmart Australia、Bonds 及 LSKD。"
+      }
     }
   ],
   "changelog": [
@@ -154,6 +165,13 @@
       "text": {
         "en": "Page added from Yotpo's notice of security incident and reports by SmartCompany and The West Australian of 16 December 2026.",
         "zh-hant": "本頁根據 Yotpo 的安全事故通知，以及 SmartCompany 及《西澳人報》2026年12月16日 的報道加入。"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Added 17–21 December 2026 ABC News and iTnews updates listing Kmart Australia, Bonds and LSKD among affected Australian retailers.",
+        "zh-hant": "根據 ABC News 及 iTnews 2026年12月17日至21日 報道，補充 Kmart Australia、Bonds 及 LSKD 等受影響澳洲零售商。"
       }
     }
   ],
@@ -181,6 +199,22 @@
       "title": "Growing list of Australian retailers including Sportscraft, JAG caught up in Yotpo cyber breach",
       "url": "https://thewest.com.au/business/retail/popular-clothing-brand-sportscraft-latest-cyber-hack-victim-with-saba-and-alpha-h-also-affected-c-23305205",
       "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司（ABC News）",
+      "title": "Yotpo data breach hits Australian major retailers. Here's what you should know",
+      "url": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "iTnews",
+      "publisherZh": "iTnews",
+      "title": "Kmart and Aldi Australia disclose cyberattacks",
+      "url": "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219",
+      "accessed": "2026-12-21"
     }
   ]
 }
