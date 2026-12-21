@@ -1,0 +1,159 @@
+{
+  "slug": "department-of-home-affairs-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Canberra",
+  "organisation": "Department of Home Affairs",
+  "aliases": [
+    "Australian Department of Home Affairs"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "cyber incident affecting a limited number of non-core online services and public-facing forms",
+    "zh-hant": "網絡事故影響少數非核心網上服務及公眾表格平台"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Department of Home Affairs"
+  ],
+  "title": {
+    "en": "Department of Home Affairs — cyber incident affecting non-core online services",
+    "zh-hant": "Department of Home Affairs — 網絡事故影響非核心網上服務"
+  },
+  "summary": {
+    "en": "On 20 December 2026, ABC News and The Guardian reported that Australia's Department of Home Affairs posted a notice stating it was responding to a cyber incident affecting a limited number of non-core online services. Some online forms and portals were taken offline as a precaution while investigations continued.",
+    "zh-hant": "2026年12月20日，ABC News 及 The Guardian 報道，澳洲 Department of Home Affairs 在網站發出通告，表示正處理一宗影響少數非核心網上服務的網絡事故。部門已基於預防措施將部分網上表格及平台離線並繼續調查。"
+  },
+  "known": [
+    {
+      "en": "ABC News and The Guardian reported that the department described the incident as involving a public-facing system supporting a discrete business function that is not part of its core operational systems.",
+      "zh-hant": "ABC News 及 The Guardian 報道，該部門指事故涉及一個支援特定業務功能的對外系統，並非其核心運作系統的一部分。"
+    },
+    {
+      "en": "According to the updated notice quoted by The Guardian on 21 December 2026, the department said it identified and contained the incident through its own monitoring and put alternative arrangements in place for affected services.",
+      "zh-hant": "根據 The Guardian 於 2026年12月21日 引述的更新通告，該部門表示透過自身監察發現並控制了事故，並為受影響服務作出了替代安排。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The department has not stated whether any personal information was accessed or stolen, or which specific online forms were taken offline.",
+      "zh-hant": "該部門尚未說明是否有任何個人資料遭到存取或盜取，亦未列出具體離線的網上表格。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Personal information",
+        "zh-hant": "個人資料"
+      },
+      "detail": {
+        "en": "The department has not reported whether any personal information was accessed during the incident.",
+        "zh-hant": "該部門尚未公布事故中是否有個人資料遭到存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Scammers often exploit news of government service outages to send fake visa, customs or immigration messages.",
+    "zh-hant": "騙徒常借政府服務受阻的消息，發出假冒簽證、海關或入境事務的訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake immigration or visa verification messages",
+        "zh-hant": "假冒入境事務或簽證核實訊息"
+      },
+      "sign": {
+        "en": "An email, text or call claims your visa or form submission failed due to the outage and asks you to log in via a link or pay a fee.",
+        "zh-hant": "電郵、短訊或來電聲稱你的簽證或表格提交因系統故障失敗，要求你經連結登入或繳費。"
+      },
+      "detail": {
+        "en": "Go directly to homeaffairs.gov.au by typing the address yourself rather than using links in messages.",
+        "zh-hant": "自行輸入 homeaffairs.gov.au 查核，切勿點擊訊息內的連結。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Use official government websites directly",
+        "zh-hant": "直接前往官方政府網站"
+      },
+      "body": {
+        "en": "If you need to submit a form or check an application, type homeaffairs.gov.au directly into your browser and follow the department's alternative arrangements.",
+        "zh-hant": "如需提交表格或查詢申請，請直接在瀏覽器輸入 homeaffairs.gov.au，並按部門公布的替代安排處理。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ignore unexpected links claiming to be from Home Affairs",
+        "zh-hant": "切勿理會自稱來自該部門的可疑連結"
+      },
+      "body": {
+        "en": "Treat any unexpected email, SMS or phone call mentioning the cyber incident and asking for logins, passport details or payment as suspicious.",
+        "zh-hant": "凡提及是次網絡事故並索取登入資料、護照資料或款項的突發電郵、短訊或來電，均應提高警覺。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報懷疑騙案"
+      },
+      "body": {
+        "en": "Report suspicious messages impersonating Australian government agencies to Scamwatch, and contact IDCARE if you have shared personal details.",
+        "zh-hant": "如收到冒充澳洲政府機構的可疑訊息，請向 Scamwatch 舉報；如已披露個人資料，請聯絡 IDCARE 尋求協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-20",
+      "text": {
+        "en": "ABC News and The Guardian reported the Department of Home Affairs took some non-core online forms and portals offline while investigating a cyber incident.",
+        "zh-hant": "ABC News 及 The Guardian 報道，Department of Home Affairs 在調查網絡事故期間將部分非核心網上表格及平台離線。"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "The Guardian reported an updated department notice stating the incident affected a public-facing system and had been contained through internal monitoring.",
+        "zh-hant": "The Guardian 報道該部門更新通告，指事故涉及對外系統，並已透過內部監察受控。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page added from ABC News and The Guardian reports of 20 December 2026.",
+        "zh-hant": "本頁根據 ABC News 及 The Guardian 2026年12月20日 的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司（ABC News）",
+      "title": "Australia's Department of Home Affairs hit by cyber attack affecting online services",
+      "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Guardian",
+      "publisherZh": "衛報（The Guardian）",
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "slug": "government-of-alberta-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "CA",
+  "country": "CA",
+  "organisation": "Government of Alberta",
+  "aliases": [
+    "Alberta Government"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "cyberattack on provincial government system estimated to affect about 350,000 residents, including health numbers and SINs",
+    "zh-hant": "省政府系統遭受網絡攻擊，估計約 350,000 名居民受影響，涉及醫療號碼及社會保險號碼"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "id-document",
+    "health"
+  ],
+  "keep": [
+    "Alberta"
+  ],
+  "title": {
+    "en": "Government of Alberta — cyberattack estimated to affect about 350,000 residents",
+    "zh-hant": "加拿大 Alberta 省政府 — 網絡攻擊估計影響約 350,000 名居民"
+  },
+  "summary": {
+    "en": "The Government of Alberta says there was a cybersecurity breach in which someone gained access to government systems without permission and released information online. On 19 December 2026, the province estimated that about 350,000 people could be affected. It said the information may include names, dates of birth, addresses, Alberta health care numbers and Social Insurance Numbers.",
+    "zh-hant": "加拿大 Alberta 省政府表示，發生一宗網絡保安事故，有人未經許可進入政府系統並在網上發布資料。2026年12月19日，省政府估計約 350,000 人可能受影響。它說有關資料可能包括姓名、出生日期、地址、Alberta 醫療號碼及社會保險號碼。"
+  },
+  "known": [
+    {
+      "en": "In a news release on 19 December 2026, the province said it estimated about 350,000 people could be affected, and that the number may go up or down as it continues its review and finds duplicate records.",
+      "zh-hant": "省政府在 2026年12月19日 的新聞稿中表示，估計約 350,000 人可能受影響，隨着審閱繼續及找出重複紀錄，數字可能增加或減少。"
+    },
+    {
+      "en": "The province said the personal information involved varies by person and may include names, dates of birth, addresses, Alberta Health Care numbers and Social Insurance Numbers. It said it will offer credit monitoring to affected people and contact them directly.",
+      "zh-hant": "省政府表示，涉及的個人資料因人而異，可能包括姓名、出生日期、地址、Alberta 醫療號碼及社會保險號碼。它說會為受影響人士提供信貸監察服務，並直接聯絡他們。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The final verified count of unique individuals affected has not yet been confirmed.",
+      "zh-hant": "最終核實的受影響獨立人數尚未確定。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, dates of birth, addresses, health-care numbers and Social Insurance Numbers",
+        "zh-hant": "姓名、出生日期、地址、醫療號碼及社會保險號碼"
+      },
+      "detail": {
+        "en": "About 350,000 residents may have had names, birth dates, addresses, health-care numbers and Social Insurance Numbers exposed.",
+        "zh-hant": "約 350,000 名居民的姓名、出生日期、地址、醫療號碼及社會保險號碼可能外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Government ID numbers and health-care numbers can be used for identity theft and tax or benefit fraud.",
+    "zh-hant": "政府身份號碼及醫療號碼可被用作身份盜用及稅務或福利詐騙。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake provincial government or credit-monitoring emails",
+        "zh-hant": "假冒省政府或信貸監察電郵"
+      },
+      "sign": {
+        "en": "An email asks you to enter your Social Insurance Number or bank details on an unofficial website to enrol in credit monitoring.",
+        "zh-hant": "電郵要求你在非官方網站輸入社會保險號碼或銀行資料以登記信貸監察。"
+      },
+      "detail": {
+        "en": "Enrol only through official alberta.ca notices.",
+        "zh-hant": "只透過官方 alberta.ca 公告登記。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Watch for official notification and credit monitoring from Alberta",
+        "zh-hant": "留意 Alberta 官方通知及信貸監察安排"
+      },
+      "body": {
+        "en": "Current or former Alberta residents should check official alberta.ca announcements for credit-monitoring enrolment details.",
+        "zh-hant": "現任或前任 Alberta 居民應查閱 alberta.ca 官方公告，了解信貸監察登記詳情。"
+      }
+    },
+    {
+      "title": {
+        "en": "Monitor credit reports and government benefit accounts",
+        "zh-hant": "監察信貸報告及政府福利帳戶"
+      },
+      "body": {
+        "en": "Check Canadian credit bureaus (Equifax Canada and TransUnion Canada) and CRA accounts for unfamiliar applications or changes.",
+        "zh-hant": "檢查加拿大信貸機構（Equifax Canada 及 TransUnion Canada）及稅務帳戶有否不明申請或變動。"
+      }
+    },
+    {
+      "title": {
+        "en": "Treat unexpected government calls or links as suspicious",
+        "zh-hant": "對突發政府來電或連結保持警覺"
+      },
+      "body": {
+        "en": "Do not give out your SIN, health number or banking details over the phone or via links in unexpected messages.",
+        "zh-hant": "切勿在電話或突發訊息連結中透露社會保險號碼、醫療號碼或銀行資料。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "The Government of Alberta confirmed a cyberattack involving accessed personal data.",
+        "zh-hant": "Alberta 省政府確認發生涉及個人資料被存取的網絡攻擊。"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "text": {
+        "en": "The province estimated about 350,000 Albertans may be affected and announced credit monitoring, as reported by CBC News.",
+        "zh-hant": "據 CBC News 報道，省政府估計約 350,000 名 Alberta 居民可能受影響，並宣布提供信貸監察。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page added from the Government of Alberta's cybersecurity incident page and its 19 December 2026 news release, with CBC News and The Record reports.",
+        "zh-hant": "本頁根據加拿大 Alberta 省政府的網絡保安事故頁面及其 2026年12月19日 的新聞稿，以及 CBC News 及 The Record 的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Government of Alberta",
+      "publisherZh": "加拿大 Alberta 省政府",
+      "title": "Cybersecurity incident",
+      "url": "https://www.alberta.ca/cybersecurity-incident",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "CBC News",
+      "publisherZh": "加拿大廣播公司（CBC News）",
+      "title": "About 350,000 Albertans may be affected by cyberattack, province says",
+      "url": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-credit-monitoring-data-9.7468879",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Record",
+      "publisherZh": "The Record",
+      "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+      "url": "https://therecord.media/canada-alberta-cyberattack-data",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "organisationZh": "加拿大 Alberta 省政府"
+}

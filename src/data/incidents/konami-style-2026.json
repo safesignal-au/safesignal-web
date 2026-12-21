@@ -1,0 +1,183 @@
+{
+  "slug": "konami-style-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "JP",
+  "country": "JP",
+  "city": "Tokyo",
+  "organisation": "Konami",
+  "aliases": [
+    "Konami Style",
+    "Konami Digital Entertainment"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised access to Konami Style online store potentially affecting up to 2.24 million customer records dating back to 2003",
+    "zh-hant": "Konami Style 網上商店遭未經授權存取，最多或影響 2.24 百萬份自 2003 年起的客戶紀錄"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob"
+  ],
+  "keep": [
+    "Konami",
+    "Konami Style"
+  ],
+  "title": {
+    "en": "Konami — up to 2.24 million Konami Style customer records potentially exposed",
+    "zh-hant": "Konami — Konami Style 最多 2.24 百萬份客戶紀錄或遭外洩"
+  },
+  "summary": {
+    "en": "On 17 December 2026, Konami Digital Entertainment said that its Japanese online store Konami Style was accessed without authorisation on 16 December 2026, and that some customer information may have leaked. It said this may include up to about 2.24 million customer registration records from 24 July 2003 to 16 December 2026, and up to about 6 million shipping records.",
+    "zh-hant": "2026年12月17日，Konami Digital Entertainment 表示，其日本網上商店 Konami Style 在 2026年12月16日 遭未經授權存取，部分客戶資料可能外洩。它說當中最多可能涉及約 2.24 百萬份 2003年7月24日 至 2026年12月16日 的客戶註冊資料，以及最多約 600 萬份送貨資料。"
+  },
+  "known": [
+    {
+      "en": "Konami said the registration records that may have leaked include names, dates of birth, phone numbers, addresses, email addresses, purchase history and login IDs, but not passwords. It said the shipping records include names, phone numbers and addresses. It also said some digital game codes, including codes already sold, may have been involved.",
+      "zh-hant": "Konami 表示，可能外洩的註冊資料包括姓名、出生日期、電話號碼、地址、電郵地址、購買紀錄及登入名稱，但不包括密碼。它說送貨資料包括姓名、電話號碼及地址。它亦表示部分遊戲數碼序號（包括已售出的序號）可能涉及在內。"
+    },
+    {
+      "en": "Konami said it blocked outside access, stopped the affected service and carried out emergency maintenance. It said no credit card information was leaked, and that it reported the incident to Japan's Personal Information Protection Commission.",
+      "zh-hant": "Konami 表示已阻斷外部存取、停止受影響服務並進行緊急維護。它說沒有信用卡資料外洩，並已向日本個人資料保護委員會報告事件。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Konami has not confirmed the final number of unique customers whose data was confirmed exfiltrated.",
+      "zh-hant": "Konami 尚未確認最終確定外洩資料的獨立客戶人數。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Customer registration and shipping records",
+        "zh-hant": "客戶註冊及送貨紀錄"
+      },
+      "detail": {
+        "en": "Konami said up to about 2.24 million registration records and up to about 6 million shipping records may have leaked. The registration records include names, dates of birth, phone numbers, addresses, email addresses, purchase history and login IDs.",
+        "zh-hant": "Konami 表示，最多約 2.24 百萬份註冊資料及最多約 600 萬份送貨資料可能外洩。註冊資料包括姓名、出生日期、電話號碼、地址、電郵地址、購買紀錄及登入名稱。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Passwords and credit card details",
+        "zh-hant": "密碼及信用卡資料"
+      },
+      "detail": {
+        "en": "Konami said passwords were not included in the registration records that may have leaked, and that no credit card information was leaked.",
+        "zh-hant": "Konami 表示，可能外洩的註冊資料不包括密碼，亦沒有信用卡資料外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Historical order and login ID data can be used for targeted gaming phishing emails.",
+    "zh-hant": "過往訂單及登入名稱資料可被用作針對遊戲玩家的釣魚電郵。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake Konami order or game-code emails",
+        "zh-hant": "假冒 Konami 訂單或遊戲序號電郵"
+      },
+      "sign": {
+        "en": "An email references an old Konami Style purchase and asks you to log in to claim a replacement code or refund.",
+        "zh-hant": "電郵提及你過往在 Konami Style 的購買紀錄，並要求你登入以領取替換序號或退款。"
+      },
+      "detail": {
+        "en": "Navigate directly to official Konami websites rather than clicking links in emails.",
+        "zh-hant": "直接前往 Konami 官方網站查閱，切勿點擊電郵內的連結。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Watch for phishing targeting your Konami email",
+        "zh-hant": "提防針對你 Konami 電郵的釣魚訊息"
+      },
+      "body": {
+        "en": "Be wary of unexpected emails referencing Konami Style orders, login IDs or replacement digital codes.",
+        "zh-hant": "對提及 Konami Style 訂單、登入名稱或替換數碼序號的突發電郵保持警覺。"
+      }
+    },
+    {
+      "title": {
+        "en": "Enable two-factor authentication on your Konami account",
+        "zh-hant": "為 Konami 帳戶啟用雙重認證"
+      },
+      "body": {
+        "en": "Even though Konami said passwords were not included, turning on two-factor authentication protects your gaming account against credential-stuffing attacks.",
+        "zh-hant": "即使 Konami 表示資料不包括密碼，啟用雙重認證仍有助保護遊戲帳戶免受撞庫攻擊。"
+      }
+    },
+    {
+      "title": {
+        "en": "Monitor for identity misuse of exposed birth dates and addresses",
+        "zh-hant": "留意出生日期及地址被濫用的風險"
+      },
+      "body": {
+        "en": "Because dates of birth and addresses may be involved, treat unsolicited account recovery or delivery calls with suspicion.",
+        "zh-hant": "由於可能涉及出生日期及地址，如收到突發帳戶復原或派遞來電應保持懷疑。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Konami detected unauthorised access to the Konami Style online store and suspended the site.",
+        "zh-hant": "Konami 偵測到 Konami Style 網上商店遭未經授權存取並暫停網站運作。"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "text": {
+        "en": "Konami Digital Entertainment published its notice on the incident.",
+        "zh-hant": "Konami Digital Entertainment 發表有關事故的公告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page added from Konami Digital Entertainment's notice of 17 December 2026 and BleepingComputer and GamesRadar+ reports.",
+        "zh-hant": "本頁根據 Konami Digital Entertainment 2026年12月17日 的公告，以及 BleepingComputer 及 GamesRadar+ 的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Konami Digital Entertainment",
+      "publisherZh": "Konami Digital Entertainment",
+      "title": "オンラインショッピングサービスへの不正アクセスによるお客様の個人情報流出に関するお詫びとお知らせ (Apology and notice on leakage of customer personal information due to unauthorised access to the online shopping service)",
+      "url": "https://www.konami.com/games/corporate/ja/news/notice/20261217/",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "BleepingComputer",
+      "publisherZh": "BleepingComputer",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "GamesRadar+",
+      "publisherZh": "GamesRadar+",
+      "title": "Konami shuts online store down as the Metal Gear and Silent Hill maker investigates security breach potentially leaking PC games – and over 2 million accounts in Japan",
+      "url": "https://www.gamesradar.com/games/konami-shuts-online-store-down-as-the-metal-gear-and-silent-hill-maker-investigates-security-breach-potentially-leaking-pc-games-and-over-2-million-accounts-in-japan/",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

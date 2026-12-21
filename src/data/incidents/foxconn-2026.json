@@ -1,0 +1,161 @@
+{
+  "slug": "foxconn-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "TW",
+  "country": "TW",
+  "organisation": "Foxconn",
+  "aliases": [
+    "Hon Hai Precision Industry",
+    "Hon Hai",
+    "鴻海"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "cyberattack on certain group systems confirmed in a regulatory filing; no personal data confirmed exposed",
+    "zh-hant": "監管公告確認集團部分系統遭受網絡攻擊；未確認有個人資料外洩"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Foxconn"
+  ],
+  "title": {
+    "en": "Foxconn — confirmed security breach on certain group systems",
+    "zh-hant": "Foxconn — 確認集團部分系統遭受保安入侵"
+  },
+  "summary": {
+    "en": "On 2 December 2026, Foxconn (Hon Hai Precision Industry) confirmed in a regulatory statement that certain group servers had been compromised in a cyberattack. Foxconn said it patched the vulnerabilities and that overall group operations were unaffected.",
+    "zh-hant": "2026年12月2日，Foxconn（鴻海精密工業）在監管公告中確認集團部分伺服器在網絡攻擊中受損。Foxconn 表示已修補漏洞，集團整體營運未受影響。"
+  },
+  "known": [
+    {
+      "en": "Foxconn confirmed the cyberattack on certain group systems in a London Stock Exchange regulatory statement and told media it contained the incident and patched vulnerabilities.",
+      "zh-hant": "Foxconn 在倫敦證券交易所監管公告中確認部分集團系統遭受網絡攻擊，並向傳媒表示已控制事故及修補漏洞。"
+    },
+    {
+      "en": "BleepingComputer and SecurityWeek reported that an extortion group claimed to have stolen recruitment, employee and supplier files; those specific claims have not been independently verified by Foxconn.",
+      "zh-hant": "BleepingComputer 及 SecurityWeek 報道有勒索組織聲稱盜取招聘、員工及供應商檔案，惟 Foxconn 未有獨立證實該組織的具體說法。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Foxconn has not publicly confirmed how many employees, job applicants or suppliers had data accessed.",
+      "zh-hant": "Foxconn 尚未公開確認有多少員工、求職者或供應商的資料遭到存取。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Employee, recruitment and supplier records",
+        "zh-hant": "員工、招聘及供應商紀錄"
+      },
+      "detail": {
+        "en": "Foxconn confirmed certain group servers were compromised. It has not said whether personal data was taken. Media reported that an extortion group claimed to have stolen employee, recruitment and supplier records; Foxconn has not confirmed that claim.",
+        "zh-hant": "Foxconn 確認部分集團伺服器被入侵，但沒有說明是否有個人資料被取走。傳媒報道有勒索組織聲稱盜取員工、招聘及供應商紀錄；Foxconn 未有證實該聲稱。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Staff, job applicants and suppliers should watch for targeted phishing or fake HR and invoice emails.",
+    "zh-hant": "員工、求職者及供應商應提防針對性釣魚或偽冒人力資源及發票電郵。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake HR or supplier billing emails",
+        "zh-hant": "假冒人力資源或供應商帳單電郵"
+      },
+      "sign": {
+        "en": "An email references a Foxconn job application or supplier contract and asks for bank details or login credentials.",
+        "zh-hant": "電郵提及 Foxconn 求職申請或供應商合約，並要求提供銀行資料或登入憑證。"
+      },
+      "detail": {
+        "en": "Verify through official Foxconn HR or procurement contacts before responding.",
+        "zh-hant": "回覆前先透過官方 Foxconn 人力資源或採購聯絡渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Watch for phishing targeting staff, applicants and suppliers",
+        "zh-hant": "提防針對員工、求職者及供應商的釣魚訊息"
+      },
+      "body": {
+        "en": "Treat unexpected messages about Foxconn recruitment, payroll or supplier payments with caution.",
+        "zh-hant": "對有關 Foxconn 招聘、薪酬或供應商付款的突發訊息保持警覺。"
+      }
+    },
+    {
+      "title": {
+        "en": "Verify bank-detail changes by phone",
+        "zh-hant": "致電核實銀行資料變更"
+      },
+      "body": {
+        "en": "Suppliers should confirm any payment or bank account update using an established phone number.",
+        "zh-hant": "供應商如收到付款或銀行帳戶更新要求，應致電既有聯絡號碼核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Monitor personal accounts if you applied or worked there",
+        "zh-hant": "曾求職或任職人士應留意個人帳戶安全"
+      },
+      "body": {
+        "en": "Watch for identity-misuse signs and enable two-factor authentication on your personal email and banking accounts.",
+        "zh-hant": "留意身份被冒用的跡象，並為個人電郵及銀行帳戶啟用雙重認證。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "text": {
+        "en": "Foxconn confirmed a cyberattack on certain group systems in a regulatory statement, reported by BleepingComputer and SecurityWeek.",
+        "zh-hant": "Foxconn 在監管公告中確認集團部分系統遭受網絡攻擊，並由 BleepingComputer 及 SecurityWeek 報道。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page added from Foxconn's London Stock Exchange statement and BleepingComputer and SecurityWeek reports of 2 December 2026.",
+        "zh-hant": "本頁根據 Foxconn 倫敦證券交易所公告及 BleepingComputer 與 SecurityWeek 2026年12月2日 的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Foxconn (London Stock Exchange regulatory filing)",
+      "publisherZh": "Foxconn（倫敦證券交易所監管公告）",
+      "title": "Statement on Cyberattack on Certain Group Systems",
+      "url": "https://www.londonstockexchange.com/en/news/article/HHPD/statement-on-cyberattack-on-certain-group-systems/0fd2-46-22-0b-29-4516a5",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "BleepingComputer",
+      "publisherZh": "BleepingComputer",
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "SecurityWeek",
+      "publisherZh": "SecurityWeek",
+      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+      "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

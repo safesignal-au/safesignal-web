@@ -1,0 +1,160 @@
+{
+  "slug": "nestle-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "CH",
+  "country": "CH",
+  "organisation": "Nestlé",
+  "aliases": [
+    "Nestle"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "confirmed cyberattack accessing employee, consumer and business partner data",
+    "zh-hant": "確認遭受網絡攻擊，員工、消費者及商業夥伴資料遭到存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "employment"
+  ],
+  "keep": [
+    "Nestlé"
+  ],
+  "title": {
+    "en": "Nestlé — confirmed cyberattack impacting employee, consumer and partner data",
+    "zh-hant": "Nestlé — 確認遭受網絡攻擊，影響員工、消費者及合作夥伴資料"
+  },
+  "summary": {
+    "en": "On 10 December 2026, BleepingComputer and The Record reported that Nestlé confirmed attackers breached its systems and accessed information belonging to employees, consumers and business partners. Nestlé said it took steps to contain the incident with external cybersecurity experts.",
+    "zh-hant": "2026年12月10日，BleepingComputer 及 The Record 報道，Nestlé 確認攻擊者入侵其系統，並存取屬於員工、消費者及商業夥伴的資料。Nestlé 表示已聯同外部網絡安全專家採取措施控制事故。"
+  },
+  "known": [
+    {
+      "en": "BleepingComputer and The Record reported that Nestlé confirmed unauthorised third-party access to employee, consumer and partner information. The Record quoted Nestlé as saying its business operations and ability to serve customers and consumers remained unaffected.",
+      "zh-hant": "BleepingComputer 及 The Record 報道，Nestlé 確認有未經授權第三方存取員工、消費者及合作夥伴資料。The Record 引述 Nestlé 表示，公司業務運作及服務顧客和消費者的能力未受影響。"
+    },
+    {
+      "en": "BleepingComputer and The Record reported that two extortion groups claimed responsibility for the attack; Have I Been Pwned added a Nestlé breach entry on 20 December 2026.",
+      "zh-hant": "BleepingComputer 及 The Record 報道有兩個勒索組織聲稱發動攻擊；Have I Been Pwned 亦於 2026年12月20日 加入 Nestlé 外洩紀錄。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Nestlé has not published a country-by-country breakdown of affected consumers or employees.",
+      "zh-hant": "Nestlé 尚未公布各地區受影響消費者或員工的分項人數。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Employee, consumer and partner records",
+        "zh-hant": "員工、消費者及商業夥伴紀錄"
+      },
+      "detail": {
+        "en": "BleepingComputer and The Record reported that Nestlé confirmed attackers accessed information belonging to employees, consumers and business partners.",
+        "zh-hant": "BleepingComputer 及 The Record 報道，Nestlé 確認攻擊者存取了員工、消費者及商業夥伴的資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Global consumer and partner contact data can be used in brand-impersonation phishing campaigns.",
+    "zh-hant": "全球消費者及合作夥伴的聯絡資料可被用作冒充品牌的釣魚攻擊。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake Nestlé brand or supplier messages",
+        "zh-hant": "假冒 Nestlé 品牌或供應商訊息"
+      },
+      "sign": {
+        "en": "An email claiming to be from Nestlé or one of its brands asks you to verify account or payment details.",
+        "zh-hant": "自稱來自 Nestlé 或旗下品牌的電郵，要求你核實帳戶或付款資料。"
+      },
+      "detail": {
+        "en": "Verify directly via official brand websites or known business contacts.",
+        "zh-hant": "直接透過品牌官方網站或既有商業聯絡人核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Check if your email appears in Have I Been Pwned",
+        "zh-hant": "在 Have I Been Pwned 檢查電郵有否受影響"
+      },
+      "body": {
+        "en": "Current or former Nestlé staff, partners or account holders can check haveibeenpwned.com to see if their email address appears in the December 2026 listing.",
+        "zh-hant": "現任或前任 Nestlé 員工、合作夥伴或帳戶持有人可到 haveibeenpwned.com 查核電郵有否出現在 2026年12月 的外洩名單中。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for targeted phishing and invoice scams",
+        "zh-hant": "提防針對性釣魚及發票詐騙"
+      },
+      "body": {
+        "en": "Treat unexpected emails referencing Nestlé accounts, promotions or supplier invoices with caution and verify payment changes by phone.",
+        "zh-hant": "對提及 Nestlé 帳戶、推廣活動或供應商發票的突發電郵保持警覺，付款變更應致電核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Change any reused passwords",
+        "zh-hant": "更改重複使用的密碼"
+      },
+      "body": {
+        "en": "If you hold a Nestlé consumer or partner portal account, update your password and ensure you do not reuse it on other services.",
+        "zh-hant": "如你持有 Nestlé 消費者或合作夥伴平台帳戶，請更新密碼並確保不在其他服務重複使用。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "BleepingComputer and The Record reported that Nestlé confirmed unauthorised access to employee, consumer and business partner data.",
+        "zh-hant": "BleepingComputer 及 The Record 報道，Nestlé 確認員工、消費者及商業夥伴資料遭未經授權存取。"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "text": {
+        "en": "Have I Been Pwned added a breach listing for Nestlé.",
+        "zh-hant": "Have I Been Pwned 加入 Nestlé 資料外洩紀錄。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page added from BleepingComputer and The Record reports of Nestlé's 10 December 2026 statement. Tagged media reported, because Nestlé's own statement could be read only through media reports.",
+        "zh-hant": "本頁根據 BleepingComputer 及 The Record 對 Nestlé 2026年12月10日 聲明的報道加入。標為媒體報道，因為 Nestlé 本身的聲明只能透過傳媒報道閱讀。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "BleepingComputer",
+      "publisherZh": "BleepingComputer",
+      "title": "Nestlé confirms cyberattack impacting customer, partner data",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Record",
+      "publisherZh": "The Record",
+      "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+      "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

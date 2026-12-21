@@ -1,7 +1,7 @@
 {
   "slug": "louis-vuitton-hong-kong-2025",
   "published": "2025-07-19",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "tag": "officially-confirmed",
   "risk": "high",
   "region": "HK",
@@ -126,24 +126,23 @@
         "en": "Page published on 15 December 2026.",
         "zh-hant": "本頁於 2026年12月15日 刊登。"
       }
+    },
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "The RTHK source link was removed because it no longer works. The Privacy Commissioner's official response, which confirms the incident and the number of customers affected, is still cited.",
+        "zh-hant": "由於香港電台的來源連結已失效，該連結已移除。個人資料私隱專員公署的官方回應仍然引述，當中確認事件及受影響顧客人數。"
+      }
     }
   ],
   "sources": [
-    {
-      "tier": 2,
-      "publisher": "RTHK",
-      "publisherZh": "香港電台",
-      "title": "Data of 419,000 Louis Vuitton customers in HK leaked",
-      "url": "https://news.rthk.hk/rthk/en/component/k2/1814186-20250719.htm",
-      "accessed": "2026-12-15"
-    },
     {
       "tier": 1,
       "publisher": "PCPD",
       "publisherZh": "個人資料私隱專員公署",
       "title": "Response to media enquiry (Chinese)",
       "url": "https://www.pcpd.org.hk/tc_chi/news_events/media_enquiry/enquiry_20250719.html",
-      "accessed": "2026-12-15"
+      "accessed": "2026-12-21"
     }
   ]
 }

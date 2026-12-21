@@ -1,7 +1,7 @@
 {
   "slug": "eclass-2026",
   "published": "2026-12-15",
-  "updated": "2026-12-16",
+  "updated": "2026-12-21",
   "status": "published",
   "tag": "media-reported",
   "risk": "medium",
@@ -46,6 +46,14 @@
     {
       "en": "RTHK reported on 16 December 2026 that the Secretary for Education, Christine Choi, said the Education Bureau had instructed the eClass supplier to make sure school systems operate safely and to assess risks, and that the service was expected to resume on Friday 18 December if no other problems arise. on.cc reports that a school principal said some parents had received suspected scam calls that could state details about their children, and that his school had warned parents.",
       "zh-hant": "香港電台在 2026年12月16日 報道，教育局局長蔡若蓮表示，教育局已責成 eClass 供應商確保學校系統運作安全並做好風險評估，如無其他問題，預期服務可在 12月18日（星期五）恢復。東網報道，一名校長表示有家長接獲能說出子女資料的懷疑詐騙電話，學校已提醒家長。"
+    },
+    {
+      "en": "On 17 December 2026, RTHK reported that the PCPD said around 2,800 students, parents and staff at St Paul's Co-educational College were affected in the eClass cyberattack, with potentially compromised data including names, phone numbers, email addresses, email content and student photos.",
+      "zh-hant": "2026年12月17日，香港電台報道，個人資料私隱專員公署表示聖保羅男女中學約 2,800 名學生、家長及教職員在 eClass 網絡攻擊中受影響，可能外洩資料包括姓名、電話號碼、電郵地址、電郵內容及學生照片。"
+    },
+    {
+      "en": "On 20 December 2026, on.cc reported that eClass had been restoring services for schools in stages since the morning of 18 December, and that the work was still going on. It reported that the PCPD said 24 schools had notified it of a data breach as of 17 December.",
+      "zh-hant": "2026年12月20日，東網報道，eClass 自 12月18日 早上起分批恢復各校服務，有關工作仍在進行。報道又指，私隱專員公署表示截至 12月17日 共接獲 24 間學校的資料外洩事故通報。"
     }
   ],
   "unknown": [
@@ -62,8 +70,8 @@
         "zh-hant": "約 50 間學校的個人資料"
       },
       "detail": {
-        "en": "Sing Tao Headline reports that eClass confirmed unauthorised data access involving about 50 schools, involving personal data such as phone numbers. It reports that the personal data that may have leaked includes names, dates of birth, addresses, email addresses and phone numbers.",
-        "zh-hant": "星島頭條報道，eClass 證實有約 50 間學校遭到未經授權的資料存取，涉及電話號碼等個人資料。報道指可能外洩的個人資料包括姓名、出生日期、地址、電郵地址及電話號碼。"
+        "en": "Sing Tao Headline reports that eClass confirmed unauthorised data access involving about 50 schools, involving personal data such as phone numbers. It reports that the personal data that may have leaked includes names, dates of birth, addresses, email addresses and phone numbers. RTHK reported that the PCPD said about 2,800 students, parents and staff at St Paul's Co-educational College were affected, including names, phone numbers, email addresses, email content and student photos.",
+        "zh-hant": "星島頭條報道，eClass 證實有約 50 間學校遭到未經授權的資料存取，涉及電話號碼等個人資料。報道指可能外洩的個人資料包括姓名、出生日期、地址、電郵地址及電話號碼。 香港電台報道，個人資料私隱專員公署表示聖保羅男女中學約 2,800 名學生、家長及教職員受影響，涉及姓名、電話號碼、電郵地址、電郵內容及學生照片。"
       }
     },
     {
@@ -152,6 +160,20 @@
         "en": "Sing Tao Headline reported that eClass confirmed unauthorised data access involving about 50 schools, and the Education Bureau said service was expected to resume on 18 December.",
         "zh-hant": "星島頭條報道 eClass 確認約 50 間學校遭未經授權的資料存取，教育局表示預期服務在 12月18日 恢復。"
       }
+    },
+    {
+      "date": "2026-12-17",
+      "text": {
+        "en": "RTHK reported that the PCPD confirmed about 2,800 students, parents and staff at St Paul's Co-educational College were affected.",
+        "zh-hant": "香港電台報道，私隱專員公署確認聖保羅男女中學約 2,800 名學生、家長及教職員受影響。"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "text": {
+        "en": "on.cc reported that eClass was restoring services in stages, and the PCPD said 24 schools had notified it of a data breach as of 17 December.",
+        "zh-hant": "東網報道，eClass 正分批恢復服務，私隱專員公署表示截至 12月17日 已有 24 間學校作出資料外洩通報。"
+      }
     }
   ],
   "changelog": [
@@ -167,6 +189,13 @@
       "text": {
         "en": "Updated with 16 December 2026 reports: eClass confirmed unauthorised data access involving about 50 schools and reported it to police and the Privacy Commissioner; service expected to resume on 18 December; reports of suspected scam calls to parents.",
         "zh-hant": "根據 2026年12月16日 的報道作出更新：eClass 確認約 50 間學校遭未經授權的資料存取，並已報警及通報私隱專員公署；預期服務在 12月18日 恢復；有報道指家長接獲懷疑詐騙電話。"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Updated with 17 December 2026 RTHK report: the PCPD said about 2,800 students, parents and staff at St Paul's Co-educational College were affected. Updated with 20 December 2026 on.cc report: eClass services were being restored in stages, and 24 schools had notified the PCPD of a data breach as of 17 December.",
+        "zh-hant": "根據香港電台 2026年12月17日 的報道更新：私隱專員公署表示聖保羅男女中學約 2,800 名學生、家長及教職員受影響。根據東網 2026年12月20日 的報道更新：eClass 服務正分批恢復，截至 12月17日 已有 24 間學校向私隱專員公署作出資料外洩通報。"
       }
     }
   ],
@@ -218,6 +247,22 @@
       "title": "eClass資料外洩　校長：有家長接獲懷疑詐騙電話",
       "url": "https://hk.on.cc/hk/bkn/cnt/news/20261216/bkn-20261216104550590-1216_00822_001.html",
       "accessed": "2026-12-16"
+    },
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "St Paul's reports eClass breach amid Shue Yan hack",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1881897-20261217.htm",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "on.cc (Oriental Daily)",
+      "publisherZh": "東網（東方日報）",
+      "title": "eClass未完全復常服務　24校作外洩通報",
+      "url": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220033526130-1220_00822_001.html",
+      "accessed": "2026-12-21"
     }
   ]
 }
