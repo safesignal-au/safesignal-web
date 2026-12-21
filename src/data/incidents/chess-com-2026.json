@@ -1,0 +1,171 @@
+{
+  "slug": "chess-com-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "US",
+  "country": "US",
+  "organisation": "Chess.com",
+  "aliases": [
+    "Chess"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "A scraped dataset containing 4.6 million unique Chess.com email addresses, usernames, names and countries was added to Have I Been Pwned in September 2026.",
+    "zh-hant": "一份包含 4.6 million 個不重複 Chess.com 電郵地址、用戶名稱、姓名及國家的擷取資料集，於 2026年9月 被加入 Have I Been Pwned。"
+  },
+  "dataTypes": [
+    "name-address",
+    "email"
+  ],
+  "keep": [
+    "Chess.com",
+    "Have I Been Pwned"
+  ],
+  "title": {
+    "en": "Chess.com — 4.6 million user emails exposed in scraped dataset",
+    "zh-hant": "Chess.com — 擷取資料集外洩 4.6 million 個用戶電郵"
+  },
+  "summary": {
+    "en": "On 13 September 2026, Have I Been Pwned added a dataset posted online in August 2026 containing 7.3 million rows and 4.6 million unique email addresses linked to global online chess platform Chess.com, alongside usernames, names and countries. Analysis indicated the data was obtained by scraping, with no passwords or payment details included.",
+    "zh-hant": "2026年9月13日，Have I Been Pwned 加入一份於 2026年8月 在網上公開的資料集，當中包含全球網上國際象棋平台 Chess.com 的 7.3 million 筆紀錄及 4.6 million 個不重複電郵地址，連同用戶名稱、姓名及國家資料。分析顯示該批資料屬擷取所得，不包含密碼或付款資料。"
+  },
+  "known": [
+    {
+      "en": "Have I Been Pwned added Chess.com (2026) on 13 September 2026, reporting 7.3 million rows and 4.6 million unique email addresses in its description (its overview lists 4.7 million affected addresses) alongside usernames, names, countries and account details.",
+      "zh-hant": "Have I Been Pwned 於 2026年9月13日 加入 Chess.com (2026)，其說明指資料集包含 7.3 million 筆紀錄及 4.6 million 個不重複電郵地址（概覽則列出 4.7 million 個受影響地址），連同用戶名稱、姓名、國家及帳戶資料。"
+    },
+    {
+      "en": "Have I Been Pwned and heise online reported that analysis pointed to scraping rather than a password database breach, noting 99% of the email addresses had already appeared in earlier breaches.",
+      "zh-hant": "Have I Been Pwned 及 heise online 報道指分析顯示資料屬擷取所得而非密碼資料庫外洩，其中 99% 的電郵地址早已在過往其他外洩事件中出現。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "It is not publicly confirmed how many Australian or Hong Kong Chess.com players appear in the 4.6 million email addresses.",
+      "zh-hant": "目前未有公開確認該 4.6 million 個電郵地址中有多少屬於澳洲或香港的 Chess.com 用戶。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Email addresses, usernames, names and countries",
+        "zh-hant": "電郵地址、用戶名稱、姓名及國家"
+      },
+      "detail": {
+        "en": "The scraped dataset contained 4.6 million unique email addresses along with usernames, names, countries and Chess.com account details.",
+        "zh-hant": "擷取資料集包含 4.6 million 個不重複電郵地址，連同用戶名稱、姓名、國家及 Chess.com 帳戶資料。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Passwords and payment card details",
+        "zh-hant": "密碼及付款卡資料"
+      },
+      "detail": {
+        "en": "Neither Have I Been Pwned nor media reports indicated that passwords or payment details were present in the dataset.",
+        "zh-hant": "Have I Been Pwned 及傳媒報道均未指該資料集包含密碼或付款資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Scraped email lists combined with usernames and real names are commonly reused for spam and phishing emails.",
+    "zh-hant": "結合用戶名稱及真實姓名的擷取電郵名單，常被重複用於發送垃圾郵件及釣魚電郵。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake Chess.com membership or security emails",
+        "zh-hant": "假冒 Chess.com 會籍或保安電郵"
+      },
+      "sign": {
+        "en": "An email addresses you by your Chess.com username or real name and asks you to click a link to reset your password or renew a subscription.",
+        "zh-hant": "電郵以你的 Chess.com 用戶名稱或真實姓名稱呼你，並要求點擊連結重設密碼或續訂會籍。"
+      },
+      "detail": {
+        "en": "Do not click links in unexpected emails. Go directly to chess.com in your browser to check your account.",
+        "zh-hant": "切勿點擊意外電郵中的連結，請直接在瀏覽器前往 chess.com 查核帳戶。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Check if your email was included",
+        "zh-hant": "查核你的電郵有否受影響"
+      },
+      "body": {
+        "en": "You can check whether your email address appears in the Chess.com (2026) dataset on haveibeenpwned.com.",
+        "zh-hant": "你可在 haveibeenpwned.com 查核自己的電郵地址有否出現在 Chess.com (2026) 資料集中。"
+      }
+    },
+    {
+      "title": {
+        "en": "Use a unique password and enable two-factor authentication",
+        "zh-hant": "使用獨立密碼並啟用雙重認證"
+      },
+      "body": {
+        "en": "The dataset did not include passwords, but Have I Been Pwned found that 99% of the email addresses had already appeared in earlier breaches. Make sure your Chess.com and email passwords are unique, and turn on two-factor authentication.",
+        "zh-hant": "這份資料集不包含密碼，但 Have I Been Pwned 發現當中 99% 的電郵地址早已在過往其他外洩事件中出現。請確保 Chess.com 及電郵帳戶使用獨立密碼，並啟用雙重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ignore unexpected links in Chess.com-themed emails",
+        "zh-hant": "切勿點擊 Chess.com 主題意外電郵中的連結"
+      },
+      "body": {
+        "en": "Verify any billing or account notices by logging in directly at chess.com rather than following email links.",
+        "zh-hant": "直接登入 chess.com 核實任何帳單或帳戶通知，切勿跟隨電郵連結。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-08-01",
+      "text": {
+        "en": "A scraped dataset allegedly sourced from Chess.com was posted online.",
+        "zh-hant": "一份據稱來自 Chess.com 的擷取資料集在網上公開。"
+      }
+    },
+    {
+      "date": "2026-09-13",
+      "text": {
+        "en": "Have I Been Pwned added the Chess.com (2026) dataset with 4.6 million unique email addresses.",
+        "zh-hant": "Have I Been Pwned 加入包含 4.6 million 個不重複電郵地址的 Chess.com (2026) 資料集。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page published on 21 December 2026.",
+        "zh-hant": "本頁於 2026年12月21日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Have I Been Pwned",
+      "publisherZh": "Have I Been Pwned",
+      "title": "Chess.com (2026) Data Breach",
+      "url": "https://haveibeenpwned.com/breach/Chess2026",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "heise online",
+      "publisherZh": "heise online",
+      "title": "HIBP: 4.7 million Chess.com records leaked via scraping",
+      "url": "https://www.heise.de/en/news/HIBP-4-7-million-Chess-com-records-leaked-via-scraping-11452190.html",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

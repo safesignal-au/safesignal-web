@@ -1,0 +1,181 @@
+{
+  "slug": "revolut-drivewealth-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "GB",
+  "country": "GB",
+  "city": "London",
+  "organisation": "Revolut",
+  "aliases": [
+    "DriveWealth",
+    "Revolut Australia"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "A security incident at US brokerage partner DriveWealth exposed historical personal profile data for some Revolut customers.",
+    "zh-hant": "美國券商合作夥伴 DriveWealth 發生保安事故，外洩部分 Revolut 客戶的歷史個人資料。"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "employment"
+  ],
+  "keep": [
+    "Revolut",
+    "DriveWealth",
+    "Scamwatch",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "Revolut — historical customer data exposed in DriveWealth breach",
+    "zh-hant": "Revolut — DriveWealth 外洩事故影響歷史客戶資料"
+  },
+  "summary": {
+    "en": "In late September 2026, digital bank Revolut (which holds a banking licence in Australia and operates worldwide) notified affected customers that US brokerage partner DriveWealth suffered a data security incident exposing historical personal profile data, biographical details and partial DriveWealth account numbers. Revolut confirmed its own systems, passwords, payment cards, ID documents and customer funds were unaffected.",
+    "zh-hant": "2026年9月下旬，在澳洲持有銀行牌照並於全球營運的數碼銀行 Revolut 通知受影響客戶，其美國券商合作夥伴 DriveWealth 發生資料保安事故，外洩歷史個人檔案資料、基本背景資料及部分 DriveWealth 帳戶號碼。Revolut 確認其自家系統、密碼、付款卡、身份證明文件及客戶資金均未受影響。"
+  },
+  "known": [
+    {
+      "en": "Revolut informed affected customers in late September 2026 that US broker DriveWealth experienced unauthorised access to historical personal data of some customers, including names, email addresses, phone numbers, postal addresses, employment details, citizenship, age, gender and partial DriveWealth account numbers.",
+      "zh-hant": "Revolut 於 2026年9月下旬 通知受影響客戶，美國券商 DriveWealth 遭到未經授權存取，涉及部分客戶的歷史個人資料，包括姓名、電郵地址、電話號碼、郵寄地址、就業資料、國籍、年齡、性別及部分 DriveWealth 帳戶號碼。"
+    },
+    {
+      "en": "Revolut stated its own systems and infrastructure were not compromised, customer funds and investments remained safe, and no Revolut passwords, passcodes, card details or identity documents were exposed.",
+      "zh-hant": "Revolut 表示其自身系統及基建並無受損，客戶資金及投資保持安全，且沒有 Revolut 密碼、登入碼、銀行卡資料或身份證明文件外洩。"
+    },
+    {
+      "en": "This is not the same as the incident Revolut disclosed on 14 September 2026, when it said it had mistakenly given customer data to fraudsters who sent requests from a government agency's email domain. The DriveWealth incident happened at a partner company, not in Revolut's own systems.",
+      "zh-hant": "這與 Revolut 於 2026年9月14日 披露的事件並不相同：當時 Revolut 表示誤將客戶資料交予透過政府機構電郵網域發出請求的騙徒。DriveWealth 事故發生在合作夥伴的系統，並非 Revolut 自家系統。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Neither Revolut nor DriveWealth has publicly disclosed the total number of Revolut customers affected globally or in Australia.",
+      "zh-hant": "Revolut 及 DriveWealth 均沒有公開披露全球或澳洲受影響 Revolut 客戶的總數。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Historical profile, contact and employment details",
+        "zh-hant": "歷史個人檔案、聯絡及就業資料"
+      },
+      "detail": {
+        "en": "Potentially impacted records held by DriveWealth included names, email addresses, phone numbers, postal addresses, employment information, citizenship, age, gender and partial DriveWealth account numbers.",
+        "zh-hant": "由 DriveWealth 持有並可能受影響的紀錄包括姓名、電郵地址、電話號碼、郵寄地址、就業資料、國籍、年齡、性別及部分 DriveWealth 帳戶號碼。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Revolut passwords, cards, ID documents and funds",
+        "zh-hant": "Revolut 密碼、付款卡、身份證件及資金"
+      },
+      "detail": {
+        "en": "Revolut confirmed no passwords, passcodes, payment card details, bank account details or ID documents were exposed, and customer funds and investments were safe.",
+        "zh-hant": "Revolut 確認沒有密碼、登入碼、付款卡資料、銀行帳戶資料或身份證明文件外洩，客戶資金及投資安全。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Exposed contact details and partial brokerage account numbers can be used in fake investment or Revolut security-alert scams.",
+    "zh-hant": "外洩的聯絡資料及部分證券帳戶號碼，可能被用作假冒投資平台或 Revolut 保安警示的騙案。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake Revolut or US-stock account alerts",
+        "zh-hant": "假冒 Revolut 或美股帳戶警示"
+      },
+      "sign": {
+        "en": "An email, text or call quotes your personal details or partial trading account number and asks you to verify your passcode or move funds.",
+        "zh-hant": "電郵、短訊或來電說出你的個人資料或部分交易帳戶號碼，並要求你核實密碼或轉移資金。"
+      },
+      "detail": {
+        "en": "Check all alerts only inside the official Revolut app. Never share passcodes or one-time codes with anyone.",
+        "zh-hant": "只在官方 Revolut 應用程式內查核所有警示，切勿向任何人透露登入碼或一次性驗證碼。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Check whether you received a direct email from DriveWealth or Revolut",
+        "zh-hant": "查核有否收到 DriveWealth 或 Revolut 的直接電郵"
+      },
+      "body": {
+        "en": "Revolut said affected customers were contacted directly by email. Verify any message by opening the official Revolut app directly rather than clicking links.",
+        "zh-hant": "Revolut 表示已直接以電郵聯絡受影響客戶。請直接開啟官方 Revolut 應用程式核實任何訊息，切勿點擊電郵連結。"
+      }
+    },
+    {
+      "title": {
+        "en": "Guard against investment and banking impersonation",
+        "zh-hant": "提防冒充投資或銀行機構的騙案"
+      },
+      "body": {
+        "en": "Treat unexpected calls or messages quoting your contact details, employer or partial account number as suspicious.",
+        "zh-hant": "對引用你聯絡資料、僱主或部分帳戶號碼的意外來電或訊息保持高度警覺。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspicious approaches",
+        "zh-hant": "舉報可疑接觸"
+      },
+      "body": {
+        "en": "Report scam attempts to Scamwatch (Australia) or your local scam authority, and contact IDCARE if you need free identity support.",
+        "zh-hant": "向 Scamwatch（澳洲）或當地防騙機構舉報詐騙企圖；如需免費身份支援，可聯絡 IDCARE。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-09-24",
+      "text": {
+        "en": "Media reported Revolut had notified customers of the third-party data breach at US broker DriveWealth.",
+        "zh-hant": "傳媒報道 Revolut 已就美國券商 DriveWealth 的第三方資料外洩事故通知客戶。"
+      }
+    },
+    {
+      "date": "2026-09-28",
+      "text": {
+        "en": "Australian media reported both Stake and Revolut were impacted by the DriveWealth third-party cyber attack.",
+        "zh-hant": "澳洲傳媒報道 Stake 及 Revolut 均受 DriveWealth 第三方網絡攻擊影響。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page published on 21 December 2026.",
+        "zh-hant": "本頁於 2026年12月21日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTÉ News",
+      "publisherZh": "愛爾蘭廣播電視（RTÉ News）",
+      "title": "Irish Revolut customers impacted by data breach",
+      "url": "https://www.rte.ie/news/business/2026/0924/1592820-revolut-data/",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "Cyber Daily",
+      "publisherZh": "Cyber Daily",
+      "title": "Stake and Revolut both impacted by third-party cyber attack",
+      "url": "https://www.cyberdaily.au/security/14240-stake-and-revolut-both-impacted-by-third-party-cyber-attack",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

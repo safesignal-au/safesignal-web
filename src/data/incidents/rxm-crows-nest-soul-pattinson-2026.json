@@ -1,0 +1,177 @@
+{
+  "slug": "rxm-crows-nest-soul-pattinson-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "RxM (Crows Nest Soul Pattinson Chemist)",
+  "aliases": [
+    "RxM Management",
+    "Crows Nest Soul Pattinson",
+    "Soul Pattinson Chemist"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "RxM Management publicly notified patients of Crows Nest Soul Pattinson Chemist after a 19 March 2026 network breach exposed Medicare, Centrelink, DVA and medication records.",
+    "zh-hant": "RxM Management 就 2026年3月19日 網絡入侵公開通知 Crows Nest Soul Pattinson 藥房病人，事故涉及 Medicare、Centrelink、DVA 及用藥紀錄。"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "id-document",
+    "health"
+  ],
+  "keep": [
+    "RxM",
+    "Crows Nest Soul Pattinson",
+    "Medicare",
+    "Centrelink",
+    "DVA",
+    "OAIC",
+    "ID Support NSW",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "RxM (Crows Nest Soul Pattinson Chemist) — patient and Medicare records breached",
+    "zh-hant": "RxM (Crows Nest Soul Pattinson Chemist) — 病人及 Medicare 紀錄外洩"
+  },
+  "summary": {
+    "en": "On 23 September 2026, ID Support NSW published a public alert alongside RxM Management Pty Ltd's notification regarding a 19 March 2026 cyber incident at Sydney's Crows Nest Soul Pattinson Chemist. Unauthorised access to copies of patient records up to 19 March 2026 may have exposed names, contact details, dates of birth, Medicare and Centrelink card details, DVA numbers and medication details.",
+    "zh-hant": "2026年9月23日，ID Support NSW 與 RxM Management Pty Ltd 發布公開通知，交代悉尼 Crows Nest Soul Pattinson 藥房於 2026年3月19日 發生的網絡安全事故。未經授權存取截至 2026年3月19日 的病人紀錄副本，可能外洩姓名、聯絡資料、出生日期、Medicare 及 Centrelink 卡資料、DVA 檔案號碼及用藥詳情。"
+  },
+  "known": [
+    {
+      "en": "RxM Management confirmed that on 19 March 2026 it identified unauthorised access to part of its computer network, isolated affected devices, and notified the OAIC, NSW Police Cybercrime Squad and Services Australia.",
+      "zh-hant": "RxM Management 確認於 2026年3月19日 發現部分電腦網絡遭到未經授權存取，隨即隔離受影響裝置，並通報 OAIC、新州警方網絡罪案調查科及 Services Australia。"
+    },
+    {
+      "en": "Exposed patient records held up to and including 19 March 2026 may include full names, dates of birth, gender, residential addresses, emails, phone numbers, partial Centrelink concession card details, Medicare card details (number, position, colour and expiry), partial Veteran Card and DVA file numbers, and medication details.",
+      "zh-hant": "截至 2026年3月19日 受影響的病人紀錄可能包括全名、出生日期、性別、住址、電郵、電話號碼、部分 Centrelink 優惠卡資料、Medicare 卡資料（號碼、位置、顏色及有效期）、部分退伍軍人卡及 DVA 檔案號碼，以及用藥資料。"
+    },
+    {
+      "en": "ID Support NSW published a public data breach alert for Crows Nest Soul Pattinson Chemist on 23 September 2026.",
+      "zh-hant": "ID Support NSW 於 2026年9月23日 就 Crows Nest Soul Pattinson 藥房發布公開資料外洩警示。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "RxM's public notification does not publish a final count of affected patients on its website, and its investigation remained ongoing at the time of notification.",
+      "zh-hant": "RxM 的公開通知網站沒有刊載最終受影響病人總數，且在通知時調查仍在進行中。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Personal, Medicare, Centrelink, DVA and medication details",
+        "zh-hant": "個人、Medicare、Centrelink、DVA 及用藥資料"
+      },
+      "detail": {
+        "en": "Records up to 19 March 2026 may include full name, date of birth, gender, address, email, phone numbers, Medicare card details, partial Centrelink and Veteran/DVA card details, and medication information.",
+        "zh-hant": "截至 2026年3月19日 的紀錄可能包括全名、出生日期、性別、地址、電郵、電話號碼、Medicare 卡資料、部分 Centrelink 及退伍軍人/DVA 卡資料，以及用藥資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Stolen pharmacy, Medicare and Centrelink details can be misused for identity theft or convincing medical and government scams.",
+    "zh-hant": "被竊取的藥房、Medicare 及 Centrelink 資料可能被濫用於身份盜用或逼真的醫療及政府騙案。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake pharmacy, Medicare or Centrelink messages",
+        "zh-hant": "假冒藥房、Medicare 或 Centrelink 訊息"
+      },
+      "sign": {
+        "en": "A caller or text mentions your prescriptions, Medicare card or Centrelink concession details and asks for payment or extra ID.",
+        "zh-hant": "來電或短訊提及你的處方藥物、Medicare 卡或 Centrelink 優惠卡資料，並要求付款或提供額外身份證明。"
+      },
+      "detail": {
+        "en": "Do not click links or share bank details. Check your myGov account directly or call Services Australia on an official number.",
+        "zh-hant": "切勿點擊連結或提供銀行資料，請直接查核 myGov 帳戶或致電 Services Australia 官方號碼。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Consider replacing your Medicare card if you were a patient",
+        "zh-hant": "如曾為該藥房病人，可考慮更換 Medicare 卡"
+      },
+      "body": {
+        "en": "If you gave details to Crows Nest Soul Pattinson on or before 19 March 2026, you can ask for a replacement Medicare card through myGov or Services Australia if you are worried, and check for any direct notice from RxM.",
+        "zh-hant": "如你於 2026年3月19日 或之前向 Crows Nest Soul Pattinson 提供過資料，若有擔心，可透過 myGov 或 Services Australia 申請更換 Medicare 卡，並留意 RxM 的直接通知。"
+      }
+    },
+    {
+      "title": {
+        "en": "Monitor financial accounts and watch for phishing",
+        "zh-hant": "監察金融帳戶並提防釣魚訊息"
+      },
+      "body": {
+        "en": "Check bank and card statements for unusual activity and do not click links or download attachments in unexpected emails or texts.",
+        "zh-hant": "檢查銀行及信用卡月結單有否異常活動，並切勿點擊意外電郵或短訊內的連結或下載附件。"
+      }
+    },
+    {
+      "title": {
+        "en": "Get free help from ID Support NSW or IDCARE",
+        "zh-hant": "向 ID Support NSW 或 IDCARE 尋求免費協助"
+      },
+      "body": {
+        "en": "Contact ID Support NSW or IDCARE for free guidance if you suspect identity misuse or need help replacing government credentials.",
+        "zh-hant": "如懷疑身份資料被濫用或需要協助更換政府證件，可聯絡 ID Support NSW 或 IDCARE 獲取免費指導。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-03-19",
+      "text": {
+        "en": "RxM identified unauthorised access to part of its computer network and isolated affected devices.",
+        "zh-hant": "RxM 發現部分電腦網絡遭未經授權存取，並隔離受影響裝置。"
+      }
+    },
+    {
+      "date": "2026-09-23",
+      "text": {
+        "en": "ID Support NSW published a public alert pointing patients to RxM's data breach notification page.",
+        "zh-hant": "ID Support NSW 發布公開警示，引導病人查閱 RxM 的資料外洩通知網頁。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page published on 21 December 2026.",
+        "zh-hant": "本頁於 2026年12月21日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "RxM Management (Crows Nest Soul Pattinson)",
+      "publisherZh": "RxM Management（Crows Nest Soul Pattinson 官方通知）",
+      "title": "Crows Nest Soul Pattinson Chemist - Data Breach Notification",
+      "url": "https://www.spcrowsnest.com.au/",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 1,
+      "publisher": "ID Support NSW (NSW Government)",
+      "publisherZh": "新南威爾士州政府 ID Support NSW",
+      "title": "Crows Nest Soul Pattinson Chemist Data Breach",
+      "url": "https://www.nsw.gov.au/departments-and-agencies/id-support-nsw/learn/news/crows-nest-soul-pattinson-chemist-data-breach",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

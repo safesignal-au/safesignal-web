@@ -1,0 +1,187 @@
+{
+  "slug": "stake-drivewealth-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Stake",
+  "aliases": [
+    "HelloStake",
+    "Stake Wall St",
+    "DriveWealth"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "Australian investing platform Stake confirmed some Stake Wall St customer details were exposed in a cyber incident at US partner DriveWealth.",
+    "zh-hant": "澳洲投資平台 Stake 確認部分 Stake Wall St 客戶資料因美國合作夥伴 DriveWealth 發生網絡事故而外洩。"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "financial-statement"
+  ],
+  "keep": [
+    "Stake",
+    "DriveWealth",
+    "OAIC",
+    "Scamwatch",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "Stake — customer personal and account snapshot data exposed via DriveWealth",
+    "zh-hant": "Stake — 經 DriveWealth 外洩客戶個人及帳戶概覽資料"
+  },
+  "summary": {
+    "en": "On 21 September 2026, Sydney-based investing platform Stake confirmed that a cyber incident at its US brokerage partner DriveWealth exposed personal details of some Stake Wall St customers, including contact details, W-8/W-9 tax status, DriveWealth account numbers and aggregate portfolio and cash snapshots. Stake's own systems, passwords, TFNs, bank details and individual holdings were not accessed.",
+    "zh-hant": "2026年9月21日，總部位於悉尼的投資平台 Stake 確認，其美國券商合作夥伴 DriveWealth 發生網絡事故，外洩部分 Stake Wall St 客戶的個人資料，包括聯絡資料、W-8/W-9 稅務身份、DriveWealth 帳戶號碼及投資組合與現金總值概覽。Stake 自家系統、密碼、稅務檔案號碼、銀行資料及個別持股均未受影響。"
+  },
+  "known": [
+    {
+      "en": "Stake published an official notice on 21 September 2026 confirming that DriveWealth experienced a data security incident affecting personal information of some current and former Stake Wall St customers.",
+      "zh-hant": "Stake 於 2026年9月21日 發布官方公告，確認 DriveWealth 發生資料保安事故，影響部分現有及過往 Stake Wall St 客戶的個人資料。"
+    },
+    {
+      "en": "Affected details may include name, email address, phone number, postal address, W-8 or W-9 tax status and country of taxation (excluding tax file numbers), DriveWealth account number, an aggregate portfolio value snapshot and a cash balance / buying power snapshot.",
+      "zh-hant": "受影響資料可能包括姓名、電郵地址、電話號碼、郵寄地址、W-8 或 W-9 稅務身份及納稅國家（不包括稅務檔案號碼）、DriveWealth 帳戶號碼、投資組合總值概覽及現金結餘／購買力概覽。"
+    },
+    {
+      "en": "Stake confirmed its own app and systems were unaffected, no unauthorised trades or withdrawals occurred, no Stake passwords, TFNs, ID documents, bank details or individual holdings were accessed, and it notified the OAIC and New Zealand's Privacy Commissioner.",
+      "zh-hant": "Stake 確認其應用程式及系統未受影響，並無未經授權交易或提款，亦無 Stake 密碼、稅務檔案號碼、身份證件、銀行資料或個別持股被存取，並已通報 OAIC 及新西蘭私隱專員公署。"
+    },
+    {
+      "en": "Australian media reported on 28 September 2026 that the same DriveWealth incident also affected customers of Revolut, including customers in Australia. That is a separate matter from Revolut's earlier disclosure that it had handed customer data to fraudsters who used a government agency's email domain.",
+      "zh-hant": "澳洲傳媒於 2026年9月28日 報道，同一宗 DriveWealth 事故亦影響 Revolut 的客戶，包括澳洲客戶。這與 Revolut 較早前披露誤將客戶資料交予使用政府機構電郵網域的騙徒，屬兩宗不同事件。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Stake has not publicly disclosed how many Australian or New Zealand customers were affected.",
+      "zh-hant": "Stake 沒有公開披露有多少澳洲或新西蘭客戶受影響。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Contact details, tax status, account numbers and balance snapshots",
+        "zh-hant": "聯絡資料、稅務身份、帳戶號碼及結餘概覽"
+      },
+      "detail": {
+        "en": "Some affected customers had names, emails, phone numbers, postal addresses, W-8/W-9 tax status, DriveWealth account numbers, and aggregate portfolio and cash snapshots exposed.",
+        "zh-hant": "部分受影響客戶的姓名、電郵、電話號碼、郵寄地址、W-8/W-9 稅務身份、DriveWealth 帳戶號碼，以及投資組合與現金總值概覽外洩。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Passwords, TFNs, bank details, ID documents and trading history",
+        "zh-hant": "密碼、稅務檔案號碼、銀行資料、身份證件及交易紀錄"
+      },
+      "detail": {
+        "en": "DriveWealth's investigation determined that Stake login credentials, TFNs, government ID numbers, bank account details, ID document images and individual holdings were not accessed.",
+        "zh-hant": "DriveWealth 的調查確定 Stake 登入憑證、稅務檔案號碼、政府身份編號、銀行帳戶資料、身份證件影像及個別持股均未被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Knowing your contact details, account number and approximate portfolio value allows scammers to run targeted investment or tax-form phishing.",
+    "zh-hant": "掌握你的聯絡資料、帳戶號碼及大概投資組合總值，可讓騙徒發動針對性的投資或稅務表格釣魚騙案。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake Stake or W-8BEN tax-renewal messages",
+        "zh-hant": "假冒 Stake 或 W-8BEN 稅表續期訊息"
+      },
+      "sign": {
+        "en": "An email or call quotes your DriveWealth account number or portfolio balance and urges you to click a link to re-verify your W-8BEN form or unlock trading.",
+        "zh-hant": "電郵或來電說出你的 DriveWealth 帳戶號碼或投資組合結餘，並催促你點擊連結重新核實 W-8BEN 表格或解鎖交易。"
+      },
+      "detail": {
+        "en": "Never click links in unexpected messages. Log in directly through the official Stake app or hellostake.com.",
+        "zh-hant": "切勿點擊意外訊息中的連結，請直接透過官方 Stake 應用程式或 hellostake.com 登入。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Check for an official email from Stake",
+        "zh-hant": "查核有否收到 Stake 的官方電郵"
+      },
+      "body": {
+        "en": "Stake emailed affected customers directly to list which exact fields applied to them, including inactive Stake Wall St account holders.",
+        "zh-hant": "Stake 已直接發電郵通知受影響客戶具體涉及哪些資料，當中包括已停用的 Stake Wall St 帳戶持有人。"
+      }
+    },
+    {
+      "title": {
+        "en": "Verify investment or tax requests inside the Stake app",
+        "zh-hant": "在 Stake 應用程式內核實任何投資或稅務要求"
+      },
+      "body": {
+        "en": "Ignore unsolicited calls or emails quoting your balance or account number, and keep multi-factor authentication enabled on your Stake and email accounts.",
+        "zh-hant": "對引用你結餘或帳戶號碼的突發來電或電郵保持警覺，並在 Stake 及電郵帳戶保持啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report scam attempts",
+        "zh-hant": "舉報詐騙企圖"
+      },
+      "body": {
+        "en": "Report suspicious messages to Scamwatch and contact IDCARE for free help if you suspect identity misuse.",
+        "zh-hant": "向 Scamwatch 舉報可疑訊息；如懷疑身份資料被濫用，可聯絡 IDCARE 獲取免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-09-21",
+      "text": {
+        "en": "Stake published its official notice and began emailing affected customers about the DriveWealth incident.",
+        "zh-hant": "Stake 發布官方公告，並開始就 DriveWealth 事故以電郵通知受影響客戶。"
+      }
+    },
+    {
+      "date": "2026-09-28",
+      "text": {
+        "en": "Australian media reported Stake and Revolut were both impacted by the DriveWealth third-party breach.",
+        "zh-hant": "澳洲傳媒報道 Stake 及 Revolut 均受 DriveWealth 第三方外洩事故影響。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page published on 21 December 2026.",
+        "zh-hant": "本頁於 2026年12月21日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Stake",
+      "publisherZh": "Stake 官方公告",
+      "title": "DriveWealth Data Security Incident",
+      "url": "https://hellostake.com/au/blog/stake-updates/drivewealth-data-security-incident",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "Cyber Daily",
+      "publisherZh": "Cyber Daily",
+      "title": "Stake and Revolut both impacted by third-party cyber attack",
+      "url": "https://www.cyberdaily.au/security/14240-stake-and-revolut-both-impacted-by-third-party-cyber-attack",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "slug": "estee-lauder-hong-kong-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Estée Lauder Hong Kong",
+  "organisationZh": "雅詩蘭黛香港",
+  "aliases": [
+    "Estée Lauder",
+    "Estee Lauder",
+    "雅詩蘭黛",
+    "Oracle"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "Up to 6,000 current and former Hong Kong employees of Estée Lauder may have had HKID, passport, bank and payroll details exposed via an August 2025 Oracle system breach.",
+    "zh-hant": "雅詩蘭黛香港多達 6,000 名現職及前僱員的香港身份證、護照、銀行及薪酬等資料，疑因供應商 Oracle 系統於 2025年8月 遭入侵而外洩。"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "id-document",
+    "employment",
+    "financial-statement"
+  ],
+  "keep": [
+    "Estée Lauder",
+    "Oracle",
+    "PCPD",
+    "18222"
+  ],
+  "title": {
+    "en": "Estée Lauder Hong Kong — up to 6,000 staff records exposed via Oracle",
+    "zh-hant": "雅詩蘭黛香港 — 經 Oracle 系統外洩多達 6,000 名僱員資料"
+  },
+  "summary": {
+    "en": "In September 2026, Hong Kong media reported that current and former Hong Kong employees of cosmetics group Estée Lauder received notices that an August 2025 hack of supplier Oracle's enterprise software exposed sensitive staff data. Hong Kong's privacy watchdog (PCPD) confirmed it launched a compliance check on 14 July 2026 after a complaint and said up to 6,000 Hong Kong staff could be affected.",
+    "zh-hant": "2026年9月，香港傳媒報道化妝品集團 Estée Lauder（雅詩蘭黛）的本港現職及前僱員接獲通知，指供應商 Oracle 企業軟件早於 2025年8月 遭黑客入侵，導致敏感員工資料外洩。個人資料私隱專員公署（PCPD）證實於 2026年7月14日 接獲投訴後展開循規審查，初步指事件可能影響多達 6,000 名本港僱員。"
+  },
+  "known": [
+    {
+      "en": "In a notice dated 17 July 2026, The Estée Lauder Companies said that on or around 9 August 2025 an unauthorised third party gained access to the Oracle E-Business Suite system it uses for HR management, and obtained personal information of certain individuals. The company said it determined this on 19 June 2026.",
+      "zh-hant": "The Estée Lauder Companies 在 2026年7月17日 發出的通知中表示，約於 2025年8月9日，未經授權第三方進入其用於人力資源管理的 Oracle E-Business Suite 系統，取得若干人士的個人資料。公司表示於 2026年6月19日 確定此事。"
+    },
+    {
+      "en": "East Week reported on 24 September 2026 that the Office of the Privacy Commissioner for Personal Data (PCPD) confirmed receiving a complaint on 14 July 2026 and starting a compliance check, noting it had not received a voluntary breach notification from Estée Lauder as of early September 2026.",
+      "zh-hant": "《東周刊》於 2026年9月24日 報道，個人資料私隱專員公署（PCPD）證實於 2026年7月14日 接獲投訴後隨即展開循規審查，並指截至 2026年9月初 並無接獲 Estée Lauder 主動通報。"
+    },
+    {
+      "en": "Preliminary PCPD information indicated up to 6,000 current or former Hong Kong staff may be affected, with exposed data potentially including names, contact details, dates of birth, Hong Kong identity card numbers, passport numbers, user IDs and expired passwords, bank account passwords, ethnicity, and employment records such as salary and performance.",
+      "zh-hant": "PCPD 初步資料顯示多達 6,000 名本港現職或前僱員可能受影響，涉及資料可能包括姓名、聯絡資料、出生日期、香港身份證號碼、護照號碼、使用者編號及過期密碼、銀行帳戶密碼、種族，以及薪酬與工作表現等僱傭資料。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Estée Lauder has not publicly published a Hong Kong breach statement confirming the final number of affected employees or why notification took over a year after the August 2025 Oracle intrusion.",
+      "zh-hant": "Estée Lauder 沒有公開發表香港事故聲明以確認最終受影響僱員人數，亦未公開解釋為何在 2025年8月 Oracle 系統遭入侵逾一年後才通知員工。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Identity, contact, bank and employment records",
+        "zh-hant": "身份證明、聯絡、銀行及僱傭資料"
+      },
+      "detail": {
+        "en": "Preliminary information reported by media from the PCPD included names, contact details, dates of birth, HKID numbers, passport numbers, user IDs, expired passwords, bank account passwords, ethnicity and payroll/performance records.",
+        "zh-hant": "傳媒引述 PCPD 的初步資料包括姓名、聯絡資料、出生日期、香港身份證號碼、護照號碼、使用者編號、過期密碼、銀行帳戶密碼、種族，以及薪酬和工作表現紀錄。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Leaked HKID, passport, banking and payroll details create a high risk of identity theft, fraudulent loan applications and targeted phishing.",
+    "zh-hant": "外洩的香港身份證、護照、銀行及薪酬資料會帶來極高的身份盜用、冒名申請貸款及針對性釣魚風險。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Impersonation calls citing HR, payroll or identity numbers",
+        "zh-hant": "引用人事、薪酬或身份證號碼的冒充來電"
+      },
+      "sign": {
+        "en": "A caller or message posing as HR, a bank or a government official quotes your HKID number, salary or former employment details and demands verification or transfers.",
+        "zh-hant": "假冒人事部、銀行或政府人員的來電或訊息說出你的香港身份證號碼、薪酬或前僱主資料，並要求核實或轉帳。"
+      },
+      "detail": {
+        "en": "Hang up immediately. Never share one-time passcodes or bank logins, and verify directly through official bank numbers or Scameter.",
+        "zh-hant": "立即掛線。切勿透露一次性驗證碼或網上銀行登入資料，並透過銀行官方號碼或「防騙視伏器」核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Change any reused passwords and secure bank accounts",
+        "zh-hant": "更改任何重複使用的密碼並加強銀行保安"
+      },
+      "body": {
+        "en": "If you worked at Estée Lauder in Hong Kong, immediately change any bank or online passwords that may overlap with old work credentials and turn on multi-factor authentication.",
+        "zh-hant": "如你曾任職於雅詩蘭黛香港，請立即更改任何可能與舊工作帳戶重複的銀行或網上密碼，並啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Monitor bank statements and credit reports",
+        "zh-hant": "監察銀行月結單及信貸報告"
+      },
+      "body": {
+        "en": "Check bank accounts, credit cards and your Hong Kong credit report regularly for unauthorised accounts or loan enquiries.",
+        "zh-hant": "定期檢查銀行帳戶、信用卡及香港信貸報告，留意有否未經授權的開戶或貸款查詢。"
+      }
+    },
+    {
+      "title": {
+        "en": "Use Scameter and call 18222 if targeted",
+        "zh-hant": "如遇可疑情況請用防騙視伏器及致電 18222"
+      },
+      "body": {
+        "en": "Check suspicious phone numbers or links on Hong Kong Police's Scameter, call the Anti-Deception Coordination Centre on 18222, or contact the PCPD if you have privacy concerns.",
+        "zh-hant": "透過香港警務處「防騙視伏器」查核可疑電話或連結、致電反詐騙協調中心熱線 18222，如有私隱查詢亦可聯絡個人資料私隱專員公署。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2025-08-01",
+      "text": {
+        "en": "Supplier Oracle's enterprise software system was breached in August 2025.",
+        "zh-hant": "供應商 Oracle 企業軟件系統於 2025年8月 遭黑客入侵。"
+      }
+    },
+    {
+      "date": "2026-07-14",
+      "text": {
+        "en": "Hong Kong's PCPD received a complaint and opened a compliance check.",
+        "zh-hant": "香港個人資料私隱專員公署（PCPD）接獲投訴並展開循規審查。"
+      }
+    },
+    {
+      "date": "2026-07-17",
+      "text": {
+        "en": "The Estée Lauder Companies dated its breach notice to affected individuals.",
+        "zh-hant": "The Estée Lauder Companies 向受影響人士發出的外洩通知註明此日期。"
+      }
+    },
+    {
+      "date": "2026-09-24",
+      "text": {
+        "en": "Hong Kong media reported staff had begun receiving breach notices and that up to 6,000 Hong Kong staff could be affected.",
+        "zh-hant": "香港傳媒報道僱員陸續接獲外洩通知信，多達 6,000 名本港僱員可能受影響。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page published on 21 December 2026.",
+        "zh-hant": "本頁於 2026年12月21日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "The Estée Lauder Companies (notice filed with the California Attorney General)",
+      "publisherZh": "The Estée Lauder Companies（向加州總檢察長提交的通知）",
+      "title": "Notice of Data Breach (17 July 2026)",
+      "url": "https://oag.ca.gov/system/files/ELC%20-%20U.S.%20Individual%20Notification%20Letter.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "East Week (Sing Tao)",
+      "publisherZh": "《東周刊》（星島新聞集團）",
+      "title": "六千港僱員資料外洩逾年不報 私隱署介入調查跨國企業",
+      "url": "https://eastweek.stheadline.com/witness/21699/%E5%85%AD%E5%8D%83%E6%B8%AF%E5%83%B1%E5%93%A1%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E9%80%BE%E5%B9%B4%E4%B8%8D%E5%A0%B1%E7%A7%81%E9%9A%B1%E7%BD%B2%E4%BB%8B%E5%85%A5%E8%AA%BF%E6%9F%A5%E8%B7%A8%E5%9C%8B%E4%BC%81%E6%A5%AD-%E6%94%BF%E5%AE%98%E8%8E%8A",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "TechRitual",
+      "publisherZh": "TechRitual 資安",
+      "title": "香港雅詩蘭黛約 6,000 名僱員資料外洩 供應商 Oracle 系統遭入侵逾年先通知",
+      "url": "https://www.techritual.com/security/news/data-breach-hk-925122164/",
+      "accessed": "2026-12-21"
+    }
+  ]
+}
