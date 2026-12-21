@@ -1,0 +1,204 @@
+{
+  "slug": "rms-cloud-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "RMS Cloud",
+  "aliases": [
+    "RMS",
+    "Reflections Holidays",
+    "BIG4",
+    "G'Day Parks"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "Unauthorised access to booking software provider RMS Cloud exposed guest contact and reservation details, sparking payment phishing scams.",
+    "zh-hant": "住宿預訂軟件供應商 RMS Cloud 遭未經授權存取，外洩住客聯絡及預訂資料，並引發假冒付款釣魚騙案。"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "RMS Cloud",
+    "WhatsApp",
+    "Scamwatch",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "RMS Cloud — third-party accommodation booking breach",
+    "zh-hant": "RMS Cloud — 第三方住宿預訂系統資料外洩"
+  },
+  "summary": {
+    "en": "On 26 October 2026, Melbourne-based booking software provider RMS Cloud detected unauthorised access to a limited part of its environment. Basic contact details and reservation information for guests with upcoming stays at multiple hotels and holiday park operators were exposed, followed by targeted phishing emails, SMS and WhatsApp messages asking guests to update payment details.",
+    "zh-hant": "2026年10月26日，總部位於墨爾本的預訂軟件供應商 RMS Cloud 發現其環境中有限部分遭到未經授權存取。多間酒店及度假公園營運商的即將入住住客基本聯絡資料及預訂資料受影響，其後出現針對性的釣魚電郵、短訊及 WhatsApp 訊息，要求住客更新付款資料。"
+  },
+  "known": [
+    {
+      "en": "RMS Cloud confirmed in its 2 December 2026 update that unauthorised access was identified on 26 October 2026 and affected basic contact information and hotel booking details for guests with upcoming reservations across multiple accommodation customers.",
+      "zh-hant": "RMS Cloud 於 2026年12月2日 的更新中確認，於 2026年10月26日 發現未經授權存取，影響多間住宿機構客戶即將入住住客的基本聯絡資料及酒店預訂詳情。"
+    },
+    {
+      "en": "Australian holiday park operators including BIG4, Reflections Holidays and G'Day Parks warned guests on 27 October 2026 about fraudulent emails, SMS and WhatsApp messages referencing genuine bookings and claiming payment had failed.",
+      "zh-hant": "包括 BIG4、Reflections Holidays 及 G'Day Parks 在內的澳洲度假公園營運商於 2026年10月27日 提醒住客提防引用真實預訂紀錄、訛稱付款失敗的詐騙電郵、短訊及 WhatsApp 訊息。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "RMS Cloud has not published the total number of affected guests or accommodation operators, and its review of the impacted dataset was still ongoing as of 2 December 2026.",
+      "zh-hant": "RMS Cloud 沒有公布受影響住客或住宿營運商的總數，截至 2026年12月2日，其對受影響資料集的檢視仍在進行中。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Guest contact and booking details",
+        "zh-hant": "住客聯絡及預訂資料"
+      },
+      "detail": {
+        "en": "RMS Cloud confirmed basic contact information and upcoming hotel or holiday park reservation details were impacted.",
+        "zh-hant": "RMS Cloud 確認基本聯絡資料及即將入住的酒店或度假公園預訂詳情受影響。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Payment card information",
+        "zh-hant": "付款卡資料"
+      },
+      "detail": {
+        "en": "RMS said no payment card information had been exposed from its systems. The later phishing messages asked guests for payment details.",
+        "zh-hant": "RMS 表示其系統並無外洩任何付款卡資料。其後的釣魚訊息則要求住客提供付款資料。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Additional personal or payment records",
+        "zh-hant": "其他個人或付款紀錄"
+      },
+      "detail": {
+        "en": "RMS Cloud said it would work with affected accommodation customers to notify individuals directly if its ongoing review identifies additional categories of personal information.",
+        "zh-hant": "RMS Cloud 表示，如持續檢視發現有其他類別的個人資料受影響，將與有關住宿機構合作直接通知受影響人士。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Scammers are actively using genuine reservation details to trick travellers into paying twice or handing over card details.",
+    "zh-hant": "騙徒正積極利用真實預訂詳情，誘使旅客重複付款或交出信用卡資料。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake failed-payment messages",
+        "zh-hant": "假冒付款失敗訊息"
+      },
+      "sign": {
+        "en": "An email, SMS or WhatsApp message quotes your exact holiday park or hotel booking and warns your reservation will be cancelled unless you enter card details.",
+        "zh-hant": "電郵、短訊或 WhatsApp 訊息說出你準確的度假公園或酒店預訂紀錄，並警告若不輸入信用卡資料便會取消預訂。"
+      },
+      "detail": {
+        "en": "Do not click links or enter card details from unexpected messages. Call the hotel or holiday park directly using the phone number on its official website.",
+        "zh-hant": "切勿點擊意外訊息內的連結或輸入卡資料。請使用酒店或度假公園官方網站上的電話號碼直接致電核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Ignore payment links in unexpected booking messages",
+        "zh-hant": "切勿理會意外預訂訊息中的付款連結"
+      },
+      "body": {
+        "en": "Even if an email, SMS or WhatsApp message knows your check-in dates and property name, do not click its payment link or send card details.",
+        "zh-hant": "即使電郵、短訊或 WhatsApp 訊息知道你的入住日期及住宿名稱，亦不要點擊當中的付款連結或提供卡資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Verify directly with your accommodation provider",
+        "zh-hant": "直接向住宿機構核實"
+      },
+      "body": {
+        "en": "Check your booking status by calling the hotel or holiday park on a number you look up yourself on its official website.",
+        "zh-hant": "透過在官方網站自行查到的電話號碼致電酒店或度假公園，核實你的預訂狀態。"
+      }
+    },
+    {
+      "title": {
+        "en": "Act quickly if you entered card details",
+        "zh-hant": "如已輸入卡資料請盡快處理"
+      },
+      "body": {
+        "en": "Contact your bank immediately using the number on the back of your card to block or replace it. Report scams to Scamwatch and seek free help from IDCARE if needed.",
+        "zh-hant": "立即使用銀行卡背面的電話聯絡銀行封鎖或更換卡片。向 Scamwatch 舉報騙案，如有需要可向 IDCARE 尋求免費協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-10-26",
+      "text": {
+        "en": "RMS Cloud identified unauthorised access to a limited part of its environment.",
+        "zh-hant": "RMS Cloud 發現其環境中有限部分遭到未經授權存取。"
+      }
+    },
+    {
+      "date": "2026-10-27",
+      "text": {
+        "en": "Australian holiday park operators warned guests about phishing emails, SMS and WhatsApp messages using genuine booking details.",
+        "zh-hant": "澳洲度假公園營運商提醒住客提防使用真實預訂資料的釣魚電郵、短訊及 WhatsApp 訊息。"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "text": {
+        "en": "RMS Cloud published an updated incident notice and phishing guidance.",
+        "zh-hant": "RMS Cloud 發布最新事件公告及防範釣魚指引。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page published on 21 December 2026.",
+        "zh-hant": "本頁於 2026年12月21日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "RMS Cloud",
+      "publisherZh": "RMS Cloud 官方公告",
+      "title": "RMS cyber incident update - 2nd December",
+      "url": "https://www.rmscloud.com/news/rms-cyber-incident-update-2nd-december",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司新聞（ABC News）",
+      "title": "Major holiday park operators warn guests about fraudulent emails, messages seeking credit card details",
+      "url": "https://www.abc.net.au/news/2026-10-27/rms-holiday-booking-software-hacked/107315194",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "Cyber Daily",
+      "publisherZh": "Cyber Daily",
+      "title": "Aussie holiday park operators compromised by RMS Cloud third-party breach",
+      "url": "https://www.cyberdaily.au/security/14364-aussie-holiday-park-operators-compromised-by-rms-cloud-third-party-breach",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

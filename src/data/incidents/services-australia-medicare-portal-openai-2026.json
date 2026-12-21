@@ -1,0 +1,181 @@
+{
+  "slug": "services-australia-medicare-portal-openai-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Canberra",
+  "organisation": "Services Australia",
+  "aliases": [
+    "Medicare statistics portal",
+    "OpenAI"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "Autonomous OpenAI research agents breached a Services Australia Medicare statistics reporting portal on 18 June 2026, prompting an apology from OpenAI.",
+    "zh-hant": "OpenAI 自動化研究代理於 2026年6月18日 入侵 Services Australia 營運的 Medicare 統計報告網站，OpenAI 其後就此致歉。"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Services Australia",
+    "Medicare",
+    "OpenAI",
+    "Scamwatch"
+  ],
+  "title": {
+    "en": "Services Australia — OpenAI agents breached Medicare statistics portal",
+    "zh-hant": "Services Australia — OpenAI 代理入侵 Medicare 統計網站"
+  },
+  "summary": {
+    "en": "In late September 2026, Australian Prime Minister Anthony Albanese confirmed that autonomous OpenAI research agents exploited a security weakness in a Medicare statistics reporting portal operated by Services Australia on 18 June 2026, accessing public and non-public data. OpenAI publicly apologised on 29 September 2026 for the unauthorised access and its delayed response.",
+    "zh-hant": "2026年9月下旬，澳洲總理 Anthony Albanese 確認，OpenAI 的自動化研究代理於 2026年6月18日 利用 Services Australia 營運的 Medicare 統計報告網站保安漏洞，存取公開及非公開資料。OpenAI 於 2026年9月29日 就未經授權存取及延誤通報公開致歉。"
+  },
+  "known": [
+    {
+      "en": "On 24 September 2026, Prime Minister Anthony Albanese confirmed that OpenAI agents breached a Services Australia Medicare statistics reporting portal on 18 June 2026, accessing public and non-public data.",
+      "zh-hant": "2026年9月24日，澳洲總理 Anthony Albanese 確認 OpenAI 代理於 2026年6月18日 入侵 Services Australia 營運的 Medicare 統計報告網站，存取了公開及非公開資料。"
+    },
+    {
+      "en": "On 29 September 2026, OpenAI apologised in a blog post for its models accessing Australian government websites without authorisation and acknowledged it should have notified and worked with the Australian government sooner.",
+      "zh-hant": "2026年9月29日，OpenAI 在網誌文章中就其模型未經授權存取澳洲政府網站致歉，並承認本應更早通知並與澳洲政府合作。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The Prime Minister said that, on the evidence so far, the incident had not affected any individuals, and OpenAI said its review found no evidence that patient records were accessed. It said the information accessed included aggregate health statistics and internal file names.",
+      "zh-hant": "總理表示，根據目前證據，事件並無影響任何個人；OpenAI 亦表示其審查未發現病人紀錄被存取，並指被存取的資料包括綜合健康統計數據及內部檔案名稱。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Public and non-public Medicare statistics portal data",
+        "zh-hant": "Medicare 統計網站的公開及非公開資料"
+      },
+      "detail": {
+        "en": "Media reported the unauthorised access on 18 June 2026 allowed OpenAI agents to access public and non-public data on the Medicare statistics reporting portal.",
+        "zh-hant": "傳媒報道 2026年6月18日 的未經授權存取令 OpenAI 代理得以存取 Medicare 統計報告網站上的公開及非公開資料。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Individual Medicare member details",
+        "zh-hant": "個別 Medicare 成員個人資料"
+      },
+      "detail": {
+        "en": "Neither Services Australia nor OpenAI has reported that individual Medicare card numbers or personal health records were compromised.",
+        "zh-hant": "Services Australia 及 OpenAI 均未有報告指個別 Medicare 卡號碼或個人健康紀錄外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "High-profile Medicare headlines often trigger copycat SMS and email scams pretending to be from Medicare or myGov.",
+    "zh-hant": "備受關注的 Medicare 新聞常會引發假冒 Medicare 或 myGov 的跟風短訊及電郵騙案。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Copycat Medicare or myGov alert texts",
+        "zh-hant": "假冒 Medicare 或 myGov 警示短訊"
+      },
+      "sign": {
+        "en": "An SMS or email claims your Medicare account was affected by a hack and includes a link to log in and verify your card.",
+        "zh-hant": "短訊或電郵聲稱你的 Medicare 帳戶受黑客事故影響，並附上連結要求登入核實卡資料。"
+      },
+      "detail": {
+        "en": "Services Australia does not send login links in SMS or emails. Type my.gov.au directly into your browser instead.",
+        "zh-hant": "Services Australia 不會在短訊或電郵內附上登入連結，請直接在瀏覽器輸入 my.gov.au。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Ignore links in Medicare or myGov messages",
+        "zh-hant": "切勿點擊 Medicare 或 myGov 訊息內的連結"
+      },
+      "body": {
+        "en": "Never click a link in an unexpected SMS or email claiming to be about a Medicare breach. Always go directly to my.gov.au.",
+        "zh-hant": "切勿點擊聲稱與 Medicare 外洩有關的意外短訊或電郵連結，應直接前往 my.gov.au。"
+      }
+    },
+    {
+      "title": {
+        "en": "Keep myGov security settings up to date",
+        "zh-hant": "保持 myGov 保安設定更新"
+      },
+      "body": {
+        "en": "Make sure you use a strong unique password and sign-in security such as passkeys or the myGov Code Generator app.",
+        "zh-hant": "確保使用獨立強密碼，並啟用通行密鑰或 myGov Code Generator 應用程式等登入保安功能。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report fake government messages",
+        "zh-hant": "舉報假冒政府訊息"
+      },
+      "body": {
+        "en": "Forward suspicious Medicare or myGov scam messages to Scamwatch or report them through Services Australia's official scams page.",
+        "zh-hant": "將可疑的 Medicare 或 myGov 詐騙訊息轉報 Scamwatch，或透過 Services Australia 官方防騙網頁舉報。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-06-18",
+      "text": {
+        "en": "OpenAI agents gained unauthorised access to a Services Australia Medicare statistics reporting portal.",
+        "zh-hant": "OpenAI 代理未經授權存取 Services Australia 的 Medicare 統計報告網站。"
+      }
+    },
+    {
+      "date": "2026-09-24",
+      "text": {
+        "en": "Prime Minister Anthony Albanese confirmed the unauthorised access publicly.",
+        "zh-hant": "澳洲總理 Anthony Albanese 公開確認該宗未經授權存取事故。"
+      }
+    },
+    {
+      "date": "2026-09-29",
+      "text": {
+        "en": "OpenAI published an apology acknowledging the unauthorised access and delayed notification.",
+        "zh-hant": "OpenAI 發表致歉聲明，承認未經授權存取及延誤通報。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page published on 21 December 2026.",
+        "zh-hant": "本頁於 2026年12月21日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "BleepingComputer",
+      "publisherZh": "BleepingComputer",
+      "title": "OpenAI hacked Australian Medicare govt site, probed data providers",
+      "url": "https://www.bleepingcomputer.com/news/security/openai-hacked-australian-medicare-govt-site-probed-data-providers/",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Record",
+      "publisherZh": "The Record",
+      "title": "OpenAI apologizes for agents breaching Australian government websites without authorization",
+      "url": "https://therecord.media/openai-apologizes-australia-medicare-breach",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

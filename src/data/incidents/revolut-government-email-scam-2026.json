@@ -1,0 +1,171 @@
+{
+  "slug": "revolut-government-email-scam-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "GB",
+  "country": "GB",
+  "city": "London",
+  "organisation": "Revolut",
+  "aliases": [
+    "Revolut Australia"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "Revolut confirmed it mistakenly disclosed sensitive customer data to fraudsters who sent fake emergency requests from a legitimate government email domain.",
+    "zh-hant": "Revolut 確認誤將敏感客戶資料交予利用真實政府電郵網域發送虛假緊急請求的騙徒。"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "id-document",
+    "employment",
+    "financial-statement"
+  ],
+  "keep": [
+    "Revolut",
+    "Scamwatch",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "Revolut — customer data handed to fraudsters using a government email domain",
+    "zh-hant": "Revolut — 騙徒利用政府電郵網域騙取客戶資料"
+  },
+  "summary": {
+    "en": "On 14 September 2026, media reported that digital bank Revolut confirmed disclosing sensitive customer data for a limited number of customers after fraudsters used a legitimate government agency email domain to submit fraudulent emergency data requests. Revolut blocked the address, alerted regulators and notified affected customers directly.",
+    "zh-hant": "2026年9月14日，傳媒報道數碼銀行 Revolut 確認，由於騙徒利用一個真實政府機構的電郵網域提交虛假緊急資料請求，導致少數客戶的敏感資料被誤交予未經授權第三方。Revolut 已封鎖該地址、通報監管機構並直接通知受影響客戶。"
+  },
+  "known": [
+    {
+      "en": "Revolut told media in mid-September 2026 that it identified an external impersonation scam in which an unauthorised third party used a legitimate government agency domain email to submit fraudulent requests for customer information.",
+      "zh-hant": "Revolut 於 2026年9月中旬 向傳媒表示，發現一宗外部冒充騙案，未經授權第三方利用真實政府機構網域電郵提交虛假客戶資料請求。"
+    },
+    {
+      "en": "Revolut said only a limited number of customers were affected, all affected individuals were notified directly, and the company blocked the email address and alerted the government agency, law enforcement, data protection and financial regulators.",
+      "zh-hant": "Revolut 表示僅有少數客戶受影響，所有受影響人士已獲直接通知，公司並已封鎖有關電郵地址及通報該政府機構、執法部門、私隱及金融監管機構。"
+    },
+    {
+      "en": "This is separate from the DriveWealth incident disclosed in late September 2026, when a security incident at Revolut's US brokerage partner exposed historical personal data of some Revolut customers.",
+      "zh-hant": "這與 2026年9月下旬 披露的 DriveWealth 事故屬兩宗不同事件：後者是 Revolut 的美國券商合作夥伴發生保安事故，外洩部分 Revolut 客戶的歷史個人資料。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Revolut did not publicly disclose the exact number of affected customers or name the government agency whose email domain was used.",
+      "zh-hant": "Revolut 沒有公開披露受影響客戶的確切人數，亦沒有說明被利用的是哪個政府機構的電郵網域。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Sensitive customer data for a limited number of accounts",
+        "zh-hant": "少數帳戶的敏感客戶資料"
+      },
+      "detail": {
+        "en": "Revolut confirmed sensitive customer information for a limited number of customers was disclosed. Customers' notices, as reported by media, listed names, dates of birth, occupations, contact details, copies of identity documents, facial verification images, account statements and transaction history.",
+        "zh-hant": "Revolut 確認少數客戶的敏感資料被披露。據傳媒報道，客戶通知列出的資料包括姓名、出生日期、職業、聯絡資料、身份證明文件副本、身份驗證自拍、帳戶月結單及交易紀錄。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Targeted financial and crypto customers face elevated risks of extortion, SIM-swap attempts and convincing law-enforcement or bank impersonation.",
+    "zh-hant": "成為目標的金融及加密貨幣客戶，面臨更高的勒索、SIM 卡騎劫及逼真冒充執法或銀行人員的風險。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Targeted bank, crypto or law-enforcement impersonation",
+        "zh-hant": "針對性冒充銀行、加密貨幣平台或執法人員"
+      },
+      "sign": {
+        "en": "A caller or message claims to be from Revolut security or a government agency and urges you to transfer funds or crypto to a 'safe' wallet.",
+        "zh-hant": "來電或訊息自稱來自 Revolut 保安團隊或政府機構，催促你將資金或加密貨幣轉移至「安全」錢包。"
+      },
+      "detail": {
+        "en": "Never move funds or share codes on an unexpected call or message. Verify everything directly inside the official Revolut app.",
+        "zh-hant": "切勿按意外來電或訊息指示轉移資金或提供驗證碼，一切請直接在官方 Revolut 應用程式內核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Check whether Revolut notified you directly",
+        "zh-hant": "查核 Revolut 有否直接通知你"
+      },
+      "body": {
+        "en": "Revolut said all affected customers were notified directly. Confirm any security notice inside the official Revolut app rather than clicking email links.",
+        "zh-hant": "Revolut 表示已直接通知所有受影響客戶。請在官方 Revolut 應用程式內確認任何保安通知，而非點擊電郵連結。"
+      }
+    },
+    {
+      "title": {
+        "en": "Strengthen authentication and mobile-number security",
+        "zh-hant": "加強帳戶認證及手機號碼保安"
+      },
+      "body": {
+        "en": "Use app-based multi-factor authentication instead of SMS where possible, and ask your mobile carrier to add a PIN or port-out lock against SIM swapping.",
+        "zh-hant": "盡量使用應用程式多重認證取代短訊驗證，並向電訊商要求加設密碼或攜號轉台鎖以防範 SIM 卡騎劫。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report extortion or impersonation immediately",
+        "zh-hant": "如遇勒索或冒充請立即舉報"
+      },
+      "body": {
+        "en": "Report suspicious approaches to local police and Scamwatch (Australia), and contact IDCARE if you need free identity-security advice.",
+        "zh-hant": "向當地警方及 Scamwatch（澳洲）舉報可疑接觸；如需免費身份保安建議，可聯絡 IDCARE。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-07-21",
+      "text": {
+        "en": "Revolut said the fraudulent request was received on 21 July 2026.",
+        "zh-hant": "Revolut 表示於 2026年7月21日 收到該虛假請求。"
+      }
+    },
+    {
+      "date": "2026-09-14",
+      "text": {
+        "en": "Media reported Revolut confirmed disclosing sensitive customer data to fraudsters using a legitimate government agency email domain.",
+        "zh-hant": "傳媒報道 Revolut 確認因騙徒使用真實政府機構電郵網域而誤洩敏感客戶資料。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page published on 21 December 2026.",
+        "zh-hant": "本頁於 2026年12月21日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "The Record",
+      "publisherZh": "The Record",
+      "title": "Revolut handed customer data to fraudsters using government email account",
+      "url": "https://therecord.media/revolut-scam-crypto-impersonation",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "Cyber Daily",
+      "publisherZh": "Cyber Daily",
+      "title": "Revolut discloses accidental data breach following government agency email scam",
+      "url": "https://www.cyberdaily.au/security/14183-revolut-discloses-accidental-data-breach-following-gov-agency-email-scam",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

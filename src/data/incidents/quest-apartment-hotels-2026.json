@@ -1,0 +1,208 @@
+{
+  "slug": "quest-apartment-hotels-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Quest Apartment Hotels",
+  "aliases": [
+    "Quest Hotels",
+    "Quest"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "Quest Apartment Hotels confirmed 1,991,613 customer records were affected in a third-party database breach, including 104,268 ID numbers and 46,727 credit cards with CVVs.",
+    "zh-hant": "Quest Apartment Hotels 確認第三方資料庫外洩影響 1,991,613 名客戶紀錄，包括 104,268 項證件號碼及 46,727 張附帶 CVV 的信用卡資料。"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "id-document",
+    "financial-statement"
+  ],
+  "keep": [
+    "Quest Apartment Hotels",
+    "CVV",
+    "NDIS",
+    "Medicare",
+    "WhatsApp",
+    "Scamwatch",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "Quest Apartment Hotels — 1,991,613 customer records breached",
+    "zh-hant": "Quest Apartment Hotels — 1,991,613 名客戶紀錄外洩"
+  },
+  "summary": {
+    "en": "After identifying unauthorised access to a database via a third-party technology vulnerability on 17 August 2026, Melbourne-based Quest Apartment Hotels confirmed on 16 September 2026 that approximately 1,991,613 customers with records from before June 2025 were affected. Exposed data included contact details, 297,739 credit card numbers (without CVV), 46,727 credit card numbers with CVV, 104,268 passport or driver's licence numbers, 225,300 vehicle registration numbers, 3,328 dates of birth, 271 NDIS numbers and 46 Medicare numbers.",
+    "zh-hant": "總部位於墨爾本的 Quest Apartment Hotels 於 2026年8月17日 發現第三方技術漏洞導致資料庫遭未經授權存取，並於 2026年9月16日 確認約 1,991,613 名在 2025年6月 之前留有紀錄的客戶受影響。外洩資料包括聯絡資料、297,739 個不含 CVV 的信用卡號碼、46,727 個附帶 CVV 的信用卡號碼、104,268 個護照或駕駛執照號碼、225,300 個車牌號碼、3,328 項出生日期、271 個 NDIS 號碼及 46 個 Medicare 號碼。"
+  },
+  "known": [
+    {
+      "en": "Quest identified unauthorised access on 17 August 2026, issued initial statements on 19 and 21 August, and on 16 September 2026 published completed forensic findings confirming approximately 1,991,613 customers were affected (all from records before June 2025).",
+      "zh-hant": "Quest 於 2026年8月17日 發現未經授權存取，8月19日 及 21日 發表初步聲明，並於 2026年9月16日 公布法證調查結果，確認約 1,991,613 名客戶受影響（全屬 2025年6月 之前的紀錄）。"
+    },
+    {
+      "en": "Beyond contact details, Quest confirmed the following affected record counts: 225,300 vehicle registration numbers, 104,268 passport and/or driver's licence numbers (numbers only, no scanned copies), 297,739 credit card numbers without CVV, 46,727 credit card numbers with CVV (including expired cards), 3,328 dates of birth, 271 NDIS numbers and 46 Medicare numbers.",
+      "zh-hant": "除聯絡資料外，Quest 確認受影響紀錄數目包括：225,300 個車牌號碼、104,268 個護照及／或駕駛執照號碼（僅限號碼，不含掃描副本）、297,739 個不含 CVV 的信用卡號碼、46,727 個附帶 CVV 的信用卡號碼（含已過期卡）、3,328 項出生日期、271 個 NDIS 號碼及 46 個 Medicare 號碼。"
+    },
+    {
+      "en": "On 23 September 2026 Quest advised affected guests to reissue passports and replace driver's licences, and on 25 September 2026 warned about unsolicited WhatsApp and email messages targeting guests.",
+      "zh-hant": "Quest 於 2026年9月23日 建議受影響住客補領護照及更換駕駛執照，並於 2026年9月25日 警告提防針對住客的未經請求 WhatsApp 及電郵訊息。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Quest has not publicly named the third-party technology provider or the threat actor responsible for the intrusion.",
+      "zh-hant": "Quest 沒有公開點名涉事的第三方技術供應商或發動入侵的威脅行為者。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Contact details, payment cards (including CVVs) and ID numbers",
+        "zh-hant": "聯絡資料、付款卡（含 CVV）及證件號碼"
+      },
+      "detail": {
+        "en": "Affected pre-June 2025 records included contact details across 1,991,613 customers, plus subsets with credit card numbers (297,739 without CVV; 46,727 with CVV), passport/driver's licence numbers (104,268), vehicle registration numbers (225,300), dates of birth (3,328), NDIS numbers (271) and Medicare numbers (46).",
+        "zh-hant": "受影響的 2025年6月 前紀錄涵蓋 1,991,613 名客戶的聯絡資料，以及部分人的信用卡號碼（297,739 個不含 CVV；46,727 個含 CVV）、護照／駕駛執照號碼（104,268）、車牌號碼（225,300）、出生日期（3,328）、NDIS 號碼（271）及 Medicare 號碼（46）。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Scanned copies of identity documents",
+        "zh-hant": "身份證明文件掃描副本"
+      },
+      "detail": {
+        "en": "Quest confirmed only document numbers were affected and no scanned copies of passports, driver's licences, NDIS cards or Medicare cards were exposed.",
+        "zh-hant": "Quest 確認僅涉及證件號碼，沒有護照、駕駛執照、NDIS 卡或 Medicare 卡的掃描副本外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Exposed credit card details, ID numbers and hotel contact records create serious risks of card fraud, identity theft and WhatsApp or email booking scams.",
+    "zh-hant": "外洩的信用卡資料、證件號碼及酒店聯絡紀錄，會帶來嚴重的信用卡盜刷、身份盜用以及 WhatsApp 或電郵預訂騙案風險。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Unsolicited WhatsApp or email hotel scams and card fraud",
+        "zh-hant": "未經請求的 WhatsApp 或電郵酒店騙案及信用卡盜刷"
+      },
+      "sign": {
+        "en": "You receive an unexpected WhatsApp message or email about a Quest stay, or spot unfamiliar transactions on a card previously used at Quest.",
+        "zh-hant": "收到有關 Quest 入住的意外 WhatsApp 訊息或電郵，或在曾於 Quest 使用的信用卡發現不明交易。"
+      },
+      "detail": {
+        "en": "Do not reply or click links. Replace any exposed payment card immediately through your bank and verify any stay directly on Quest's official website.",
+        "zh-hant": "切勿回覆或點擊連結。請立即透過銀行更換任何受影響的付款卡，並直接在 Quest 官方網站核實任何預訂。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Check Quest's direct notice and replace exposed cards or IDs",
+        "zh-hant": "查核 Quest 直接通知並更換外洩的銀行卡或證件"
+      },
+      "body": {
+        "en": "If Quest notified you that a current credit card, passport, driver's licence or Medicare number was exposed, contact your bank to cancel and reissue the card and follow Quest's guidance to replace your ID.",
+        "zh-hant": "如 Quest 通知你現役信用卡、護照、駕駛執照或 Medicare 號碼外洩，請聯絡銀行取消及重發卡片，並按 Quest 指引更換證件。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for WhatsApp and email phishing referencing Quest",
+        "zh-hant": "提防提及 Quest 的 WhatsApp 及電郵釣魚訊息"
+      },
+      "body": {
+        "en": "Do not click links or send payment details in unexpected WhatsApp messages or emails claiming to be from Quest Apartment Hotels.",
+        "zh-hant": "切勿點擊聲稱來自 Quest Apartment Hotels 的意外 WhatsApp 訊息或電郵中的連結或提供付款資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Monitor your credit report and get free support",
+        "zh-hant": "監察信貸報告並尋求免費支援"
+      },
+      "body": {
+        "en": "Check bank statements and credit reports for unauthorised activity. Report scams to Scamwatch and contact IDCARE for free identity-theft help.",
+        "zh-hant": "檢查銀行月結單及信貸報告有否未經授權活動。向 Scamwatch 舉報騙案，並聯絡 IDCARE 獲取免費身份盜用協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-08-17",
+      "text": {
+        "en": "Quest Apartment Hotels identified unauthorised access to a database via a third-party technology vulnerability.",
+        "zh-hant": "Quest Apartment Hotels 發現第三方技術漏洞導致資料庫遭未經授權存取。"
+      }
+    },
+    {
+      "date": "2026-08-19",
+      "text": {
+        "en": "Quest published its initial public statement on the cyber incident.",
+        "zh-hant": "Quest 就網絡事故發表初步公開聲明。"
+      }
+    },
+    {
+      "date": "2026-09-16",
+      "text": {
+        "en": "Quest published forensic results confirming 1,991,613 affected customers, including 46,727 credit cards with CVVs and 104,268 passport or licence numbers.",
+        "zh-hant": "Quest 公布法證結果，確認 1,991,613 名客戶受影響，當中包括 46,727 張含 CVV 的信用卡及 104,268 個護照或駕駛執照號碼。"
+      }
+    },
+    {
+      "date": "2026-09-23",
+      "text": {
+        "en": "Quest advised affected guests to reissue passports and replace driver's licences.",
+        "zh-hant": "Quest 建議受影響住客補領護照及更換駕駛執照。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page published on 21 December 2026.",
+        "zh-hant": "本頁於 2026年12月21日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Quest Apartment Hotels",
+      "publisherZh": "Quest Apartment Hotels 官方公告",
+      "title": "Data Breach Update",
+      "url": "https://www.questapartments.com.au/update",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司新聞（ABC News）",
+      "title": "Quest Apartment Hotels tells customers to replace passports and licences after security breach",
+      "url": "https://www.abc.net.au/news/2026-09-23/quest-tells-customers-to-replace-passports-amid-security-breach/107177222",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "Cyber Daily",
+      "publisherZh": "Cyber Daily",
+      "title": "Quest Hotels data breach: Almost 2m impacted, almost 50k credit cards compromised",
+      "url": "https://www.cyberdaily.au/security/14215-quest-hotels-data-breach-almost-two-million-impacted-almost-50-000-credit-cards-compromised",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

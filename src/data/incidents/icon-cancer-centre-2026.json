@@ -1,0 +1,176 @@
+{
+  "slug": "icon-cancer-centre-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Brisbane",
+  "organisation": "Icon Cancer Centre",
+  "aliases": [
+    "Icon Oncology Group",
+    "Icon Group"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "Icon Oncology Group confirmed unauthorised access to some Australian patient correspondence records held on a supplier's system.",
+    "zh-hant": "Icon Oncology Group 確認一名供應商系統上的部分澳洲病人往來紀錄遭到未經授權存取。"
+  },
+  "dataTypes": [
+    "name-address",
+    "health"
+  ],
+  "keep": [
+    "Icon Cancer Centre",
+    "Icon Oncology Group",
+    "Medicare",
+    "Scamwatch",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "Icon Cancer Centre — patient records compromised via supplier system",
+    "zh-hant": "Icon Cancer Centre — 病人紀錄經供應商系統外洩"
+  },
+  "summary": {
+    "en": "On 12 October 2026, Brisbane-headquartered Icon Oncology Group confirmed that some Icon Cancer Centre patient information held on a third-party supplier's system was accessed without authorisation, after a hacker offered allegedly stolen patient documents for sale on a forum. Icon said its own systems remained secure and patient care was unaffected.",
+    "zh-hant": "2026年10月12日，總部位於布里斯本的 Icon Oncology Group 確認，存放於第三方供應商系統的部分 Icon Cancer Centre 病人資料遭到未經授權存取；此前有黑客在論壇出售聲稱竊取的病人文件。Icon 表示其自家系統仍然安全，病人治療未受影響。"
+  },
+  "known": [
+    {
+      "en": "Icon Oncology Group confirmed in a 12 October 2026 notification quoted by media that it was managing a data breach involving unauthorised access to some patient information held on a supplier's system.",
+      "zh-hant": "傳媒引述 Icon Oncology Group 於 2026年10月12日 發布的公告指，集團正處理一宗涉及第三方供應商系統上部分病人資料遭未經授權存取的外洩事故。"
+    },
+    {
+      "en": "Icon said it obtained a copy of the impacted records, believed they were discrete correspondence documents rather than complete patient files, notified the Australian Federal Police and relevant regulators, and confirmed patient treatment was unaffected.",
+      "zh-hant": "Icon 表示已取得受影響紀錄的副本，相信有關檔案屬個別往來文件而非完整病人病歷，並已通報澳洲聯邦警察及相關監管機構，同時確認病人治療不受影響。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Icon Oncology Group has not publicly confirmed the total number of affected patients or the exact breakdown of data types confirmed across the records.",
+      "zh-hant": "Icon Oncology Group 沒有公開確認受影響病人的總數，亦未公布確認受影響的具體資料類別明細。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Patient correspondence documents on a supplier system",
+        "zh-hant": "供應商系統上的病人往來文件"
+      },
+      "detail": {
+        "en": "Icon confirmed some patient information held on a supplier's system was accessed and described the records as discrete correspondence documents rather than complete patient files; media reported sample files included patient, doctor and Medicare details.",
+        "zh-hant": "Icon 確認供應商系統上的部分病人資料被存取，並形容有關紀錄為個別往來文件而非完整病歷；傳媒報道樣本檔案包含病人、醫生及 Medicare 資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Icon's own clinical systems",
+        "zh-hant": "Icon 自家臨床系統"
+      },
+      "detail": {
+        "en": "Icon stated its own systems remained secure and operating normally, and patient care and treatment were not affected.",
+        "zh-hant": "Icon 表示其自家系統保持安全並正常運作，病人護理及治療不受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Stolen medical correspondence can be exploited in sensitive health-billing, Medicare or impersonation scams.",
+    "zh-hant": "被竊取的醫療往來文件可能被用作發動針對性的醫療帳單、Medicare 或冒充醫護騙案。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake clinic, doctor or Medicare messages",
+        "zh-hant": "假冒診所、醫生或 Medicare 訊息"
+      },
+      "sign": {
+        "en": "A caller or message names your treating doctor or appointment details and asks for urgent payment, Medicare numbers or identity documents.",
+        "zh-hant": "來電或訊息說出你的主診醫生或覆診詳情，並要求緊急付款、提供 Medicare 號碼或身份證明文件。"
+      },
+      "detail": {
+        "en": "Hang up and call your Icon Cancer Centre clinic directly on the official phone number you already use.",
+        "zh-hant": "掛線並直接使用你慣用的官方電話號碼致電所屬 Icon Cancer Centre 診所核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Watch for direct notification from Icon Cancer Centre",
+        "zh-hant": "留意 Icon Cancer Centre 的直接通知"
+      },
+      "body": {
+        "en": "Check for official correspondence from Icon Oncology Group confirming whether your details were in the affected supplier records.",
+        "zh-hant": "留意 Icon Oncology Group 的官方通知，確認你的資料是否包含在受影響的供應商紀錄內。"
+      }
+    },
+    {
+      "title": {
+        "en": "Verify unexpected medical or Medicare requests",
+        "zh-hant": "核實意外的醫療或 Medicare 要求"
+      },
+      "body": {
+        "en": "Do not share Medicare numbers, bank details or passwords over unexpected calls or texts. Call your clinic directly using a known official number.",
+        "zh-hant": "切勿在意外來電或短訊中提供 Medicare 號碼、銀行資料或密碼。請使用已知的官方號碼直接致電診所。"
+      }
+    },
+    {
+      "title": {
+        "en": "Get free support if your details are misused",
+        "zh-hant": "如資料被濫用可尋求免費支援"
+      },
+      "body": {
+        "en": "Report scams to Scamwatch and contact IDCARE for free, confidential help if you are concerned about identity or Medicare misuse.",
+        "zh-hant": "向 Scamwatch 舉報騙案；如擔心身份或 Medicare 資料被濫用，可聯絡 IDCARE 尋求免費及保密的協助。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-10-10",
+      "text": {
+        "en": "A threat actor offered allegedly stolen Icon Cancer Centre patient documents for sale on an underground forum.",
+        "zh-hant": "一名威脅行為者在地下論壇出售聲稱竊取自 Icon Cancer Centre 的病人文件。"
+      }
+    },
+    {
+      "date": "2026-10-12",
+      "text": {
+        "en": "Icon Oncology Group confirmed unauthorised access to some patient information held on a supplier's system.",
+        "zh-hant": "Icon Oncology Group 確認一名供應商系統上的部分病人資料遭到未經授權存取。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page published on 21 December 2026.",
+        "zh-hant": "本頁於 2026年12月21日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Cyber Daily",
+      "publisherZh": "Cyber Daily",
+      "title": "Exclusive: Australian patient data compromised in Icon Cancer Centre hack",
+      "url": "https://www.cyberdaily.au/security/14285-exclusive-australian-patient-data-compromised-in-icon-cancer-centre-hack",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "YourLifeChoices",
+      "publisherZh": "YourLifeChoices",
+      "title": "A data breach has hit Australia's largest dedicated cancer-care provider",
+      "url": "https://www.yourlifechoices.com.au/health/a-data-breach-has-hit-australias-largest-dedicated-cancer-care-provider-2/",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

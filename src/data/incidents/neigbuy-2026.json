@@ -1,0 +1,196 @@
+{
+  "slug": "neigbuy-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Neigbuy",
+  "organisationZh": "鄰住買",
+  "aliases": [
+    "鄰住買",
+    "Neigbuy HK"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "Hong Kong group-buying platform Neigbuy confirmed a suspected cyberattack affecting 33,054 customers, followed by fake customer-service scams totalling over HK$300,000.",
+    "zh-hant": "香港網購平台「鄰住買」確認系統疑遭網絡攻擊，影響 33,054 名客戶，並引發涉款逾 HK$300,000 的假客服騙案。"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "Neigbuy",
+    "WhatsApp",
+    "PCPD",
+    "18222"
+  ],
+  "title": {
+    "en": "Neigbuy — suspected cyberattack exposes 33,054 customers",
+    "zh-hant": "鄰住買 — 系統疑遭攻擊影響 33,054 名客戶"
+  },
+  "summary": {
+    "en": "On 1 September 2026, Hong Kong's privacy watchdog (PCPD) and online shopping platform Neigbuy disclosed a suspected cyberattack detected on 24 August 2026 that may have exposed names, phone numbers, email addresses, order records, pickup points and delivery addresses of 33,054 customers. Hong Kong Police reported 6 fake customer-service scams linked to the leak totalling over HK$300,000, while Neigbuy confirmed no login passwords, credit cards or bank details were involved.",
+    "zh-hant": "2026年9月1日，香港個人資料私隱專員公署（PCPD）及網購平台鄰住買（Neigbuy）披露，於 2026年8月24日 發現系統疑似遭受網絡攻擊，可能外洩 33,054 名客戶的姓名、聯絡電話、電郵地址、訂單資料、提貨點及送貨地址。香港警務處指接獲 6 宗假冒客服騙案，涉款超過 HK$300,000；鄰住買確認事件不涉及登入密碼、信用卡或銀行帳戶資料。"
+  },
+  "known": [
+    {
+      "en": "The PCPD said Neigbuy detected a suspected attack on 24 August 2026; Neigbuy notified the PCPD on 30 August 2026, reported the case to Hong Kong Police, isolated affected systems and rotated credentials.",
+      "zh-hant": "PCPD 表示鄰住買於 2026年8月24日 發現系統疑似遭受攻擊；鄰住買於 2026年8月30日 通報 PCPD 並向香港警務處報案，同時隔離相關系統及更換帳戶憑證。"
+    },
+    {
+      "en": "The PCPD stated the incident may affect 33,054 people, with potentially exposed data including names, phone numbers, email addresses, purchased items, order details, pickup points and delivery addresses; login passwords, credit card and bank account details were not involved.",
+      "zh-hant": "PCPD 表示事件可能影響 33,054 人，可能涉及姓名、電話號碼、電郵地址、所購商品、訂單資料、提貨點及送貨地址；事件不涉及登入密碼、信用卡及銀行帳戶資料。"
+    },
+    {
+      "en": "Hong Kong Police reported 6 impersonation scams in the preceding week where callers posed as Neigbuy or courier customer service claiming deposits, lost parcels or refunds, causing losses exceeding HK$300,000.",
+      "zh-hant": "香港警務處表示，過去一星期接獲 6 宗假冒鄰住買或速運公司客服的騙案，騙徒以交保證金、包裹遺失或退款為藉口，涉款超過 HK$300,000。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Neither Neigbuy nor authorities have publicly identified the attackers behind the suspected cyberattack.",
+      "zh-hant": "鄰住買及執法部門均沒有公開涉事疑似網絡攻擊的攻擊者身份。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, contact details, delivery addresses and order history",
+        "zh-hant": "姓名、聯絡資料、送貨地址及訂單紀錄"
+      },
+      "detail": {
+        "en": "Neigbuy's preliminary assessment confirmed names, phone numbers, email addresses, purchased items, order information, pickup points and delivery addresses may have been accessed across 33,054 customers.",
+        "zh-hant": "鄰住買初步評估確認，33,054 名客戶的姓名、聯絡電話、電郵地址、所購商品、訂單資料、提貨點及送貨地址可能被存取。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Passwords, credit cards and bank account details",
+        "zh-hant": "登入密碼、信用卡及銀行帳戶資料"
+      },
+      "detail": {
+        "en": "Neigbuy confirmed that login passwords, credit card numbers and bank account details were not involved in the incident.",
+        "zh-hant": "鄰住買確認是次事件不涉及登入密碼、信用卡及銀行帳戶資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Scammers are already using leaked Neigbuy order details to impersonate customer service or couriers and trick shoppers into transferring money.",
+    "zh-hant": "騙徒已利用外洩的鄰住買訂單資料假冒客服或速運公司，誘騙顧客轉帳。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake Neigbuy or courier refund and lost-parcel calls",
+        "zh-hant": "假冒鄰住買或速運公司的退款及遺失包裹來電"
+      },
+      "sign": {
+        "en": "A caller or WhatsApp message quotes your exact Neigbuy order and asks for a deposit, bank transfer, one-time code or order screenshot to process a refund.",
+        "zh-hant": "來電或 WhatsApp 訊息說出你準確的鄰住買訂單，並要求繳交保證金、銀行轉帳、提供驗證碼或訂單截圖以辦理退款。"
+      },
+      "detail": {
+        "en": "Neigbuy stressed it never asks for passwords, verification codes, card details or transfers by phone, SMS, WhatsApp or email, and its notices never include links.",
+        "zh-hant": "鄰住買強調絕不會透過電話、短訊、WhatsApp 或電郵要求提供密碼、驗證碼、卡資料或轉帳，通知亦不會包含任何連結。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Reject calls or WhatsApp messages quoting your order",
+        "zh-hant": "拒絕引用你訂單資料的來電或 WhatsApp 訊息"
+      },
+      "body": {
+        "en": "Knowing your order details does not prove a caller is genuine. Hang up and never transfer money, click links or share order screenshots or verification codes.",
+        "zh-hant": "對方能說出訂單資料並不代表是正規客服。請立即掛線，切勿轉帳、點擊連結或提供訂單截圖及驗證碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Update reused passwords and turn on multi-factor authentication",
+        "zh-hant": "更改重複使用的密碼並啟用多重認證"
+      },
+      "body": {
+        "en": "Follow the PCPD's advice to review your online account passwords and enable multi-factor authentication on your email and shopping accounts.",
+        "zh-hant": "按照 PCPD 建議，檢視並更改網上帳戶密碼，並為電郵及網購帳戶啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check Scameter and call 18222 if targeted",
+        "zh-hant": "如遇可疑情況請查閱防騙視伏器並致電 18222"
+      },
+      "body": {
+        "en": "Verify suspicious numbers on Hong Kong Police's Scameter. If you transferred money or need help, call your bank and the Anti-Deception Coordination Centre on 18222.",
+        "zh-hant": "透過香港警務處「防騙視伏器」查核可疑電話。如已轉帳或需要協助，請致電銀行及反詐騙協調中心熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-08-24",
+      "text": {
+        "en": "Neigbuy detected a suspected cyberattack on its system.",
+        "zh-hant": "鄰住買發現系統疑似遭受網絡攻擊。"
+      }
+    },
+    {
+      "date": "2026-08-30",
+      "text": {
+        "en": "Neigbuy formally notified Hong Kong's PCPD of the data breach.",
+        "zh-hant": "鄰住買正式向香港個人資料私隱專員公署（PCPD）通報資料外洩事故。"
+      }
+    },
+    {
+      "date": "2026-09-01",
+      "text": {
+        "en": "PCPD, Hong Kong Police and Neigbuy publicly warned customers after 6 fake customer-service scams caused losses over HK$300,000.",
+        "zh-hant": "PCPD、香港警務處及鄰住買公開提醒顧客，此前 6 宗假冒客服騙案已造成逾 HK$300,000 損失。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page published on 21 December 2026.",
+        "zh-hant": "本頁於 2026年12月21日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Neigbuy",
+      "publisherZh": "鄰住買官方公告",
+      "title": "重要通知（資料安全事故通告）",
+      "url": "https://www.neigbuy.com/promotion/security-notice-2026",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "RTHK News",
+      "publisherZh": "香港電台新聞（RTHK）",
+      "title": "「鄰住買」客戶資料外洩或影響逾3萬人 6宗假客服案涉款30萬",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1868423-20260901.htm",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Standard",
+      "publisherZh": "英文虎報（The Standard）",
+      "title": "Suspected cyberattack on Neigbuy may expose data of 33,000 users",
+      "url": "https://www.thestandard.com.hk/news/article/341556/Suspected-cyberattack-on-Neigbuy-may-expose-data-of-33000-users",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

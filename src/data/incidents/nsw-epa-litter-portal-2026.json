@@ -1,0 +1,179 @@
+{
+  "slug": "nsw-epa-litter-portal-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "NSW Environment Protection Authority",
+  "aliases": [
+    "NSW EPA",
+    "EPA NSW",
+    "Report Litter",
+    "Local Litter Check"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "The NSW EPA disclosed that a Salesforce guest-account issue may have exposed Report Litter reports and Local Litter Check user contact details.",
+    "zh-hant": "新南威爾士州環境保護局（NSW EPA）披露，Salesforce 訪客帳戶問題可能外洩 Report Litter 舉報資料及 Local Litter Check 用戶聯絡資料。"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "NSW EPA",
+    "Salesforce",
+    "Report Litter",
+    "Local Litter Check",
+    "ID Support NSW",
+    "Scamwatch"
+  ],
+  "title": {
+    "en": "NSW Environment Protection Authority — Salesforce litter portals disclosure",
+    "zh-hant": "NSW Environment Protection Authority — Salesforce 垃圾舉報平台資料外洩"
+  },
+  "summary": {
+    "en": "On 28 September 2026, the NSW Environment Protection Authority (NSW EPA) published a mandatory data breach notification after discovering on 6 August 2026 that a Salesforce guest-user account issue may have made Report Litter submissions and Local Litter Check user contact details available. Driver's licences and financial information were not captured by the portals.",
+    "zh-hant": "2026年9月28日，新南威爾士州環境保護局（NSW EPA）發布強制資料外洩通知，指其於 2026年8月6日 發現 Salesforce 訪客用戶帳戶問題，可能令 Report Litter 舉報內容及 Local Litter Check 用戶聯絡資料可供查閱。有關平台並無收集駕駛執照或財務資料。"
+  },
+  "known": [
+    {
+      "en": "The NSW EPA became aware on 6 August 2026 of a guest-user access issue in Salesforce affecting its Report Litter (launched in 2015, upgraded in 2021) and Local Litter Check (active since 2018) portals.",
+      "zh-hant": "NSW EPA 於 2026年8月6日 發現 Salesforce 訪客用戶存取問題，影響其 Report Litter（2015年推出、2021年升級）及 Local Litter Check（自 2018年運作）平台。"
+    },
+    {
+      "en": "The agency closed the affected portals between 6 August and 20 August 2026 to resolve the security issue and published its public notification on 28 September 2026.",
+      "zh-hant": "該機構於 2026年8月6日 至 2026年8月20日 期間暫時關閉涉事平台以修復保安問題，並於 2026年9月28日 發布公開通知。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The NSW EPA said it was unable to determine how long the personal information may have been available before the portals were closed on 6 August 2026, and did not state the number of affected users.",
+      "zh-hant": "NSW EPA 表示無法確定個人資料在 2026年8月6日 關閉平台前已可供查閱多久，亦沒有說明受影響用戶人數。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Litter reports and user contact details",
+        "zh-hant": "垃圾舉報紀錄及用戶聯絡資料"
+      },
+      "detail": {
+        "en": "Litter reports submitted via Report Litter and contact details of Local Litter Check users may have been accessible.",
+        "zh-hant": "經 Report Litter 提交的垃圾舉報及 Local Litter Check 用戶的聯絡資料可能可供查閱。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Driver's licences and financial details",
+        "zh-hant": "駕駛執照及財務資料"
+      },
+      "detail": {
+        "en": "The NSW EPA confirmed that sensitive documents such as driver's licences and financial information are not captured by the portals.",
+        "zh-hant": "NSW EPA 確認該等平台不會收集駕駛執照及財務資料等敏感文件。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Exposed contact details can be used in phishing emails or texts posing as NSW government agencies.",
+    "zh-hant": "外洩的聯絡資料可能被用於假冒新南威爾士州政府機構的釣魚電郵或短訊。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake NSW Government or EPA follow-up messages",
+        "zh-hant": "假冒新州政府或 EPA 的跟進訊息"
+      },
+      "sign": {
+        "en": "An unexpected email or SMS claims to follow up on a litter report or fine and asks you to click a link or confirm personal details.",
+        "zh-hant": "突如其來的電郵或短訊聲稱跟進垃圾舉報或罰款，並要求你點擊連結或確認個人資料。"
+      },
+      "detail": {
+        "en": "Do not open links or attachments from unexpected senders. Check directly on the official epa.nsw.gov.au website.",
+        "zh-hant": "切勿開啟不明寄件人的連結或附件，請直接前往 epa.nsw.gov.au 官方網站核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be cautious of unexpected emails, calls or texts",
+        "zh-hant": "對意外電郵、來電或短訊保持警覺"
+      },
+      "body": {
+        "en": "If you used Report Litter or Local Litter Check, avoid clicking links or downloading attachments in unexpected messages claiming to be from the NSW EPA.",
+        "zh-hant": "如你曾使用 Report Litter 或 Local Litter Check，請避免點擊聲稱來自 NSW EPA 的意外訊息中的連結或下載附件。"
+      }
+    },
+    {
+      "title": {
+        "en": "Use strong unique passwords and multi-factor authentication",
+        "zh-hant": "使用獨立強密碼及多重認證"
+      },
+      "body": {
+        "en": "Update any reused passwords on your email and online accounts and turn on multi-factor authentication where available.",
+        "zh-hant": "更新你在電郵及網上帳戶上重複使用的密碼，並在支援的服務啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact ID Support NSW or Scamwatch if targeted",
+        "zh-hant": "如成為目標請聯絡 ID Support NSW 或 Scamwatch"
+      },
+      "body": {
+        "en": "Contact ID Support NSW for free assistance if you suspect identity misuse, and report scam messages to Scamwatch.",
+        "zh-hant": "如懷疑身份資料被濫用，可聯絡 ID Support NSW 尋求免費協助，並向 Scamwatch 舉報詐騙訊息。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-08-06",
+      "text": {
+        "en": "NSW EPA became aware of the Salesforce guest-user issue and temporarily closed the affected portals.",
+        "zh-hant": "NSW EPA 發現 Salesforce 訪客用戶問題，並暫時關閉涉事平台。"
+      }
+    },
+    {
+      "date": "2026-08-20",
+      "text": {
+        "en": "NSW EPA reopened the portals after resolving the security issue.",
+        "zh-hant": "NSW EPA 在修復保安問題後重新開放有關平台。"
+      }
+    },
+    {
+      "date": "2026-09-28",
+      "text": {
+        "en": "NSW EPA published the mandatory public notification on its Data Breach Public Notification Register.",
+        "zh-hant": "NSW EPA 在其資料外洩公開通知名冊上發布強制公開通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page published on 21 December 2026.",
+        "zh-hant": "本頁於 2026年12月21日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "NSW Environment Protection Authority",
+      "publisherZh": "新南威爾士州環境保護局（NSW EPA）",
+      "title": "Data Breach Public Notification Register",
+      "url": "https://www.epa.nsw.gov.au/About-us/Access-to-information/data-breach-public-notification-register",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

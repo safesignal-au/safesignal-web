@@ -1,0 +1,173 @@
+{
+  "slug": "st-andrews-hospital-adelaide-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Adelaide",
+  "organisation": "St Andrew's Hospital",
+  "aliases": [
+    "St Andrew's Hospital Adelaide"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "St Andrew's Hospital in Adelaide notified patients after personal and health data was downloaded; 7NEWS reported it included Medicare numbers.",
+    "zh-hant": "阿德萊德 St Andrew's Hospital 因網絡事故導致病人個人及健康相關資料遭下載，並已通知受影響人士；7NEWS 報道有關資料包括 Medicare 號碼及醫療識別碼。"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "id-document",
+    "health"
+  ],
+  "keep": [
+    "St Andrew's Hospital",
+    "Medicare",
+    "OAIC",
+    "ACSC",
+    "Scamwatch",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "St Andrew's Hospital — patient personal and Medicare data stolen",
+    "zh-hant": "St Andrew's Hospital — 病人個人及 Medicare 資料被竊"
+  },
+  "summary": {
+    "en": "On 8 October 2026, Adelaide private hospital St Andrew's Hospital confirmed it was notifying affected individuals and federal regulators after personal and health-related information was downloaded from its servers in a cyber incident. Media reported stolen details included names, contact information, dates of birth, Medicare card numbers and healthcare identifiers.",
+    "zh-hant": "2026年10月8日，阿德萊德私家醫院 St Andrew's Hospital 確認，在一宗網絡事故中其伺服器上的個人及健康相關資料遭下載，院方已通知受影響人士及聯邦監管機構。傳媒報道被竊資料包括姓名、聯絡資料、出生日期、Medicare 卡號碼及醫療識別碼。"
+  },
+  "known": [
+    {
+      "en": "On 8 October 2026, St Andrew's Hospital confirmed a data breach affecting a group of individuals and said it had notified affected people, the Office of the Australian Information Commissioner (OAIC) and the Australian Cyber Security Centre (ACSC).",
+      "zh-hant": "2026年10月8日，St Andrew's Hospital 確認發生影響一批人士的資料外洩事故，並表示已通知受影響人士、澳洲資訊專員公署（OAIC）及澳洲網絡安全中心（ACSC）。"
+    },
+    {
+      "en": "7NEWS reported that downloaded information included patients' full names, phone numbers, residential addresses, email addresses, dates of birth, Medicare card numbers and healthcare identifiers.",
+      "zh-hant": "7NEWS 報道被下載的資料包括病人全名、電話號碼、住址、電郵地址、出生日期、Medicare 卡號碼及醫療識別碼。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "St Andrew's Hospital has not publicly disclosed how many individuals were affected or who was responsible for the cyber incident.",
+      "zh-hant": "St Andrew's Hospital 沒有公開披露有多少人士受影響，亦未說明誰人發動該宗網絡事故。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Personal, contact and Medicare details",
+        "zh-hant": "個人、聯絡及 Medicare 資料"
+      },
+      "detail": {
+        "en": "Media reported stolen records included full names, residential addresses, phone numbers, email addresses, dates of birth, Medicare card numbers and healthcare identifiers.",
+        "zh-hant": "傳媒報道被竊紀錄包括全名、住址、電話號碼、電郵地址、出生日期、Medicare 卡號碼及醫療識別碼。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Payment details and clinical notes",
+        "zh-hant": "付款資料及臨床病歷"
+      },
+      "detail": {
+        "en": "Public statements quoted in media did not confirm whether financial details or full clinical notes were accessed.",
+        "zh-hant": "傳媒引述的公開聲明沒有確認財務資料或完整臨床病歷是否被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Exposed contact details, dates of birth and Medicare numbers raise the risk of targeted health-billing scams and identity misuse.",
+    "zh-hant": "外洩的聯絡資料、出生日期及 Medicare 號碼，會增加針對性醫療帳單騙案及身份被冒用的風險。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake hospital billing or Medicare replacement calls",
+        "zh-hant": "假冒醫院收費或更換 Medicare 卡來電"
+      },
+      "sign": {
+        "en": "A caller or message quotes your address, date of birth or Medicare number and asks for card details or extra ID documents.",
+        "zh-hant": "來電或訊息說出你的地址、出生日期或 Medicare 號碼，並要求提供銀行卡資料或額外身份證明文件。"
+      },
+      "detail": {
+        "en": "Do not give out extra identity or banking details. Contact St Andrew's Hospital or Services Australia directly through official channels.",
+        "zh-hant": "切勿提供額外身份或銀行資料。請透過官方渠道直接聯絡 St Andrew's Hospital 或 Services Australia。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Check for a notification letter or email from the hospital",
+        "zh-hant": "留意醫院發出的通知信或電郵"
+      },
+      "body": {
+        "en": "If you were a patient at St Andrew's Hospital in Adelaide, follow the specific instructions and support options in any official notice you receive.",
+        "zh-hant": "如你曾是阿德萊德 St Andrew's Hospital 病人，請按照你收到的官方通知上的具體指示及支援選項行事。"
+      }
+    },
+    {
+      "title": {
+        "en": "Replace your Medicare card if notified it was exposed",
+        "zh-hant": "如獲通知 Medicare 卡資料外洩請更換新卡"
+      },
+      "body": {
+        "en": "You can request a replacement Medicare card through your myGov account or by contacting Services Australia directly.",
+        "zh-hant": "你可透過 myGov 帳戶或直接聯絡 Services Australia 申請更換新的 Medicare 卡。"
+      }
+    },
+    {
+      "title": {
+        "en": "Monitor for identity misuse and report scams",
+        "zh-hant": "留意身份被冒用並舉報騙案"
+      },
+      "body": {
+        "en": "Watch for unexpected bills or credit enquiries. Report scams to Scamwatch and contact IDCARE for free identity-theft support.",
+        "zh-hant": "留意異常帳單或信貸查詢。向 Scamwatch 舉報騙案，並聯絡 IDCARE 獲取免費身份盜用支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-10-08",
+      "text": {
+        "en": "St Andrew's Hospital publicly confirmed the data breach and said affected individuals and regulators had been notified.",
+        "zh-hant": "St Andrew's Hospital 公開確認資料外洩事故，並表示已通知受影響人士及監管機構。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page published on 21 December 2026.",
+        "zh-hant": "本頁於 2026年12月21日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司新聞（ABC News）",
+      "title": "'Group of individuals' impacted by data breach at SA hospital",
+      "url": "https://www.abc.net.au/news/2026-10-08/group-of-individuals-impacted-by-st-andrews-hospital-data-breach/107243514",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "7NEWS",
+      "publisherZh": "7NEWS",
+      "title": "Patients notified after personal data stolen in cyberattack on St Andrew's Hospital in Adelaide",
+      "url": "https://7news.com.au/news/patients-notified-after-personal-data-stolen-in-cyberattack-on-st-andrews-hospital-in-adelaide-c-22986855",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

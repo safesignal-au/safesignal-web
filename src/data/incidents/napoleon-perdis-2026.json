@@ -1,0 +1,188 @@
+{
+  "slug": "napoleon-perdis-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Napoleon Perdis",
+  "aliases": [
+    "Retail Express"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "Approximately 339,055 Napoleon Perdis in-store customer records were exposed after a breach at former third-party provider Retail Express.",
+    "zh-hant": "約 339,055 份 Napoleon Perdis 門市客戶紀錄因前第三方供應商 Retail Express 遭入侵而外洩。"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob"
+  ],
+  "keep": [
+    "Napoleon Perdis",
+    "Retail Express",
+    "Shopify",
+    "Scamwatch",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "Napoleon Perdis — 339,055 customer records exposed via Retail Express",
+    "zh-hant": "Napoleon Perdis — 經 Retail Express 外洩 339,055 份客戶紀錄"
+  },
+  "summary": {
+    "en": "On 16 October 2026, cosmetics brand Napoleon Perdis notified customers that a database run by former third-party provider Retail Express was accessed without authorisation between November 2025 and June 2026, affecting approximately 339,055 in-store customer records from before June 2025. No bank details, card numbers or website passwords were held in the database.",
+    "zh-hant": "2026年10月16日，化妝品品牌 Napoleon Perdis 通知客戶，前第三方供應商 Retail Express 運作的資料庫於 2025年11月 至 2026年6月 期間遭到未經授權存取，影響約 339,055 份 2025年6月 之前的門市客戶紀錄。該資料庫並無儲存銀行資料、卡號或網站密碼。"
+  },
+  "known": [
+    {
+      "en": "Napoleon Perdis said it became aware of the breach in June 2026, and in August 2026 Retail Express confirmed unauthorised access occurred between November 2025 and June 2026, affecting approximately 339,055 customer records.",
+      "zh-hant": "Napoleon Perdis 表示於 2026年6月 得悉事件，而 Retail Express 於 2026年8月 確認未經授權存取發生於 2025年11月 至 2026年6月 期間，影響約 339,055 份客戶紀錄。"
+    },
+    {
+      "en": "The affected records cover in-store activity before June 2025 only, including full names, dates of birth, email addresses, phone numbers, postal addresses, purchase history and total spend.",
+      "zh-hant": "受影響紀錄僅限於 2025年6月 之前的門市消費活動，包括全名、出生日期、電郵地址、電話號碼、郵寄地址、購買紀錄及總消費金額。"
+    },
+    {
+      "en": "Napoleon Perdis confirmed the affected system has been permanently shut down, its Shopify online store was not affected, and no payment card details, bank details or website passwords were exposed.",
+      "zh-hant": "Napoleon Perdis 確認涉事系統已永久關閉，其 Shopify 網上商店不受影響，亦無付款卡資料、銀行資料或網站密碼外洩。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Napoleon Perdis has not named the attackers or said whether the stolen customer records have been published online.",
+      "zh-hant": "Napoleon Perdis 沒有公開攻擊者身份，亦未說明被竊取的客戶紀錄是否已在網上公開。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, dates of birth, contact details and in-store purchase history",
+        "zh-hant": "姓名、出生日期、聯絡資料及門市購買紀錄"
+      },
+      "detail": {
+        "en": "Records from in-store purchases before June 2025 included full name, date of birth, email, phone number, postal address, purchase history and total spend.",
+        "zh-hant": "2025年6月 之前的門市購物紀錄包含全名、出生日期、電郵、電話號碼、郵寄地址、購買紀錄及總消費額。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Bank details, payment cards and website passwords",
+        "zh-hant": "銀行資料、付款卡及網站密碼"
+      },
+      "detail": {
+        "en": "No bank or card details or napoleonperdis.com passwords were held in the affected Retail Express database, and the Shopify online store was unaffected.",
+        "zh-hant": "受影響的 Retail Express 資料庫並無儲存銀行、卡資料或 napoleonperdis.com 密碼，Shopify 網上商店亦未受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Exposed contact details, dates of birth and past purchase history can be used to craft tailored retail or identity-verification scams.",
+    "zh-hant": "外洩的聯絡資料、出生日期及過往購買紀錄，可能被用作編造度身訂造的零售或身份核實騙案。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake refund, loyalty or order messages",
+        "zh-hant": "假冒退款、會員獎賞或訂單訊息"
+      },
+      "sign": {
+        "en": "An email, SMS or call quotes your name, date of birth or past Napoleon Perdis purchases and offers a refund or voucher via a link.",
+        "zh-hant": "電郵、短訊或來電說出你的姓名、出生日期或過往 Napoleon Perdis 購買紀錄，並透過連結提供退款或禮券。"
+      },
+      "detail": {
+        "en": "Do not click links or share payment details. Go directly to the official Napoleon Perdis website if you want to check an offer.",
+        "zh-hant": "切勿點擊連結或提供付款資料。如想查核優惠，請直接前往 Napoleon Perdis 官方網站。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Watch for scams quoting your personal or purchase details",
+        "zh-hant": "提防引用你個人或購物資料的騙案"
+      },
+      "body": {
+        "en": "Be wary of unexpected emails, texts or calls that mention your date of birth, address or past cosmetic purchases.",
+        "zh-hant": "對提及你出生日期、地址或過往化妝品購買紀錄的意外電郵、短訊或來電保持警覺。"
+      }
+    },
+    {
+      "title": {
+        "en": "Protect accounts that use date of birth for verification",
+        "zh-hant": "保護以出生日期核實身份的帳戶"
+      },
+      "body": {
+        "en": "Turn on multi-factor authentication on your email and banking accounts, as name, address and date of birth are often used in phone verification.",
+        "zh-hant": "為你的電郵及銀行帳戶啟用多重認證，因為姓名、地址及出生日期常被用於電話身份核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspicious messages",
+        "zh-hant": "舉報可疑訊息"
+      },
+      "body": {
+        "en": "Report scams to Scamwatch. If you believe your personal details have been misused, contact IDCARE for free support.",
+        "zh-hant": "向 Scamwatch 舉報騙案。如懷疑個人資料被濫用，可聯絡 IDCARE 獲取免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2025-11-01",
+      "text": {
+        "en": "Start of the period (November 2025 to June 2026) in which Retail Express confirmed unauthorised access occurred.",
+        "zh-hant": "Retail Express 確認未經授權存取期間（2025年11月 至 2026年6月）的開始月份。"
+      }
+    },
+    {
+      "date": "2026-06-01",
+      "text": {
+        "en": "Napoleon Perdis became aware of the breach at Retail Express.",
+        "zh-hant": "Napoleon Perdis 得悉 Retail Express 發生資料外洩。"
+      }
+    },
+    {
+      "date": "2026-10-16",
+      "text": {
+        "en": "Napoleon Perdis emailed affected customers and published its FAQ notice.",
+        "zh-hant": "Napoleon Perdis 向受影響客戶發送電郵並發布常見問題公告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page published on 21 December 2026.",
+        "zh-hant": "本頁於 2026年12月21日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Napoleon Perdis",
+      "publisherZh": "Napoleon Perdis 官方公告",
+      "title": "Retail Express security incident: your questions answered",
+      "url": "https://napoleon-perdis.gorgias.help/en-US/retail-express-security-incident-9061079",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司新聞（ABC News）",
+      "title": "Napoleon Perdis data breach affects 340,000 of the cosmetics company's clients",
+      "url": "https://www.abc.net.au/news/2026-10-17/napoleon-perdis-cyber-attack-cosmetics-company-300000/107279426",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

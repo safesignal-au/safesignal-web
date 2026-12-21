@@ -1,0 +1,191 @@
+{
+  "slug": "ofx-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "OFX",
+  "aliases": [
+    "OFX Group",
+    "OFX Group Limited"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "Australian international money-transfer firm OFX confirmed a 28 September 2026 breach exposing client and non-client personal details and transfer information.",
+    "zh-hant": "澳洲跨境匯款公司 OFX 確認於 2026年9月28日 發生資料外洩，外洩客戶及非客戶個人資料與部分匯款資料。"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "financial-statement"
+  ],
+  "keep": [
+    "OFX",
+    "ASX",
+    "ACSC",
+    "OAIC",
+    "Scamwatch",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "OFX — customer and transfer data accessed in cyber incident",
+    "zh-hant": "OFX — 網絡事故導致客戶及匯款資料被存取"
+  },
+  "summary": {
+    "en": "On 2 October 2026, ASX-listed Sydney money-transfer company OFX Group disclosed a cybersecurity incident involving unauthorised access to client and non-client data on 28 September 2026. Customer notifications sent in October confirmed exposure of names, contact details, dates of birth, secret-question answers and select transfer details, while no ID document copies or payment-enabling credentials were accessed.",
+    "zh-hant": "2026年10月2日，於 ASX 上市、總部位於悉尼的匯款公司 OFX Group 披露一宗發生於 2026年9月28日 的網絡安全事故，涉及未經授權存取客戶及非客戶資料。10月發出的客戶通知確認姓名、聯絡資料、出生日期、保安問題答案及部分匯款詳情受影響，但沒有身份證明文件副本或可用於付款的資料被存取。"
+  },
+  "known": [
+    {
+      "en": "In its 2 October 2026 ASX announcement, OFX Group confirmed unauthorised access to data relating to some clients and non-clients such as job applicants, with no unauthorised access to client accounts or funds and no financial loss identified.",
+      "zh-hant": "OFX Group 在 2026年10月2日 的 ASX 公告中確認，部分客戶及求職者等非客戶的資料遭到未經授權存取，但未發現客戶帳戶或資金被未經授權存取，亦無財務損失。"
+    },
+    {
+      "en": "OFX notified the Australian Cyber Security Centre (ACSC), the Office of the Australian Information Commissioner (OAIC) and other global regulators.",
+      "zh-hant": "OFX 已通知澳洲網絡安全中心（ACSC）、澳洲資訊專員公署（OAIC）及其他全球監管機構。"
+    },
+    {
+      "en": "Customer notices reported by SMBtech on 16 October 2026 confirmed unauthorised access occurred on 28 September 2026 (contained on 29 September) and involved names, usernames, addresses, emails, phone numbers, dates of birth, occupations, secret-question answers, select transfer and recipient details, communications, IP/device details and social media URLs.",
+      "zh-hant": "SMBtech 於 2026年10月16日 報道的客戶通知確認，未經授權存取發生於 2026年9月28日（29日受控），涉及姓名、用戶名稱、地址、電郵、電話號碼、出生日期、職業、保安問題答案、部分匯款及收款人資料、往來紀錄、IP/裝置資料及社交媒體網址。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "OFX has not publicly disclosed the total number of affected clients or job applicants, or named the party responsible.",
+      "zh-hant": "OFX 沒有公開披露受影響客戶或求職者的總數，亦未說明涉事攻擊者身份。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Personal, contact, secret-question and select transfer details",
+        "zh-hant": "個人、聯絡、保安問題及部分匯款資料"
+      },
+      "detail": {
+        "en": "Affected data included names, usernames, contact details, dates of birth, occupations, answers to secret questions, select transfer and recipient details, and some non-client records such as job applicants.",
+        "zh-hant": "受影響資料包括姓名、用戶名稱、聯絡資料、出生日期、職業、保安問題答案、部分匯款及收款人詳情，以及求職者等部分非客戶紀錄。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Identity document copies and client funds",
+        "zh-hant": "身份證明文件副本及客戶資金"
+      },
+      "detail": {
+        "en": "OFX stated no copies of identity documents were accessed, client accounts and funds were unaffected, and none of the accessed data could be used to make a payment on the OFX platform.",
+        "zh-hant": "OFX 表示沒有身份證明文件副本被存取，客戶帳戶及資金不受影響，而被存取的資料均不能用於在 OFX 平台進行付款。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Exposed transfer details and secret-question answers make follow-up bank or foreign-exchange impersonation scams much more convincing.",
+    "zh-hant": "外洩的匯款詳情及保安問題答案，會令後續冒充銀行或外匯公司的騙案更難辨別。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake OFX or bank security calls",
+        "zh-hant": "假冒 OFX 或銀行保安來電"
+      },
+      "sign": {
+        "en": "A caller quotes a real past transfer, recipient name or your secret question and urges you to verify your account or move funds.",
+        "zh-hant": "來電者說出真實的過往匯款、收款人姓名或你的保安問題，並催促你核實帳戶或轉移資金。"
+      },
+      "detail": {
+        "en": "Hang up immediately. Never read out one-time codes or transfer money on a caller's instruction, and contact OFX only via its official website or app.",
+        "zh-hant": "立即掛線。切勿按來電者指示讀出一次性驗證碼或轉帳，並只透過 OFX 官方網站或應用程式聯絡該公司。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Change reused security questions and passwords",
+        "zh-hant": "更改重複使用的保安問題及密碼"
+      },
+      "body": {
+        "en": "Update your secret questions on OFX and any other financial or email accounts where you used similar security answers, and enable multi-factor authentication.",
+        "zh-hant": "更新你在 OFX 及任何曾使用類似保安答案的其他金融或電郵帳戶上的保安問題，並啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Verify any call or email about a transfer",
+        "zh-hant": "核實任何有關匯款的來電或電郵"
+      },
+      "body": {
+        "en": "Do not trust a caller simply because they know your transfer history or date of birth. Log in directly at ofx.com to check your account.",
+        "zh-hant": "不要因來電者知道你的匯款紀錄或出生日期便輕信對方。請直接登入 ofx.com 查核你的帳戶。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspicious approaches quickly",
+        "zh-hant": "盡快舉報可疑接觸"
+      },
+      "body": {
+        "en": "If money has moved unexpectedly, call your bank immediately. Report scams to Scamwatch and contact IDCARE for free identity support.",
+        "zh-hant": "如發現資金異常轉出，請立即致電銀行。向 Scamwatch 舉報騙案，並聯絡 IDCARE 獲取免費身份支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-09-28",
+      "text": {
+        "en": "Unauthorised access to OFX data occurred; OFX contained the incident the following day.",
+        "zh-hant": "OFX 資料遭到未經授權存取；OFX 於翌日控制事故。"
+      }
+    },
+    {
+      "date": "2026-10-02",
+      "text": {
+        "en": "OFX Group disclosed the cybersecurity incident in an ASX announcement.",
+        "zh-hant": "OFX Group 在 ASX 公告中披露該宗網絡安全事故。"
+      }
+    },
+    {
+      "date": "2026-10-16",
+      "text": {
+        "en": "Media reported OFX had begun notifying affected customers of the specific personal and transfer details accessed.",
+        "zh-hant": "傳媒報道 OFX 已開始通知受影響客戶具體被存取的個人及匯款資料。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page published on 21 December 2026.",
+        "zh-hant": "本頁於 2026年12月21日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "OFX Group Limited (ASX)",
+      "publisherZh": "OFX Group Limited（ASX 官方公告）",
+      "title": "Cybersecurity incident",
+      "url": "https://announcements.asx.com.au/asxpdf/20261002/pdf/074vkzv9zn0dkq.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "SMBtech",
+      "publisherZh": "SMBtech",
+      "title": "OFX Confirms Customer Data Accessed In September Cyber Breach",
+      "url": "https://smbtech.au/news/ofx-confirms-customer-data-accessed-in-september-cyber-breach/",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

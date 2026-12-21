@@ -1,0 +1,176 @@
+{
+  "slug": "canva-2026",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Canva",
+  "aliases": [
+    "Canny",
+    "Canva for Enterprise"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "Canva confirmed some enterprise customer records were exposed via third-party feedback tool Canny; Canva accounts, passwords and designs were unaffected.",
+    "zh-hant": "Canva 確認部分企業客戶紀錄因第三方意見收集工具 Canny 遭入侵而外洩；Canva 帳戶、密碼及設計內容未受影響。"
+  },
+  "dataTypes": [
+    "name-address",
+    "email"
+  ],
+  "keep": [
+    "Canva",
+    "Canny",
+    "Salesforce",
+    "Scamwatch",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "Canva — enterprise customer records exposed via Canny",
+    "zh-hant": "Canva — 經 Canny 第三方工具外洩企業客戶紀錄"
+  },
+  "summary": {
+    "en": "On 19 October 2026, Sydney-headquartered software company Canva confirmed that unauthorised access to Canny, a third-party product feedback tool connected to Canva's Salesforce account, exposed some enterprise customer records including business contact details and routine business documentation. Canva said its own platform, user passwords and designs were not compromised.",
+    "zh-hant": "2026年10月19日，總部位於悉尼的軟件公司 Canva 確認，其連接至 Salesforce 帳戶的第三方產品意見收集工具 Canny 遭到未經授權存取，導致部分企業客戶紀錄外洩，包括商業聯絡資料及日常商業文件。Canva 表示其自家平台、用戶密碼及設計內容均未受影響。"
+  },
+  "known": [
+    {
+      "en": "A Canva spokesperson told media on 19 October 2026 that unauthorised access to Canny allowed access to some enterprise customer records through its connection to Canva's Salesforce account.",
+      "zh-hant": "Canva 發言人於 2026年10月19日 向傳媒表示，對 Canny 的未經授權存取透過其與 Canva Salesforce 帳戶的連接，令部分企業客戶紀錄被存取。"
+    },
+    {
+      "en": "Canva said it immediately revoked Canny's access, notified affected customers where required, and confirmed that Canva accounts, passwords, designs and content remained secure.",
+      "zh-hant": "Canva 表示已即時撤銷 Canny 的存取權限、按需要通知受影響客戶，並確認 Canva 帳戶、密碼、設計及內容仍然安全。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Canva has not disclosed the exact number of affected enterprise customers or when the unauthorised access to Canny began.",
+      "zh-hant": "Canva 沒有公布受影響企業客戶的確切數目，亦沒有說明對 Canny 的未經授權存取何時開始。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Enterprise business contact details and routine documentation",
+        "zh-hant": "企業商業聯絡資料及日常商業文件"
+      },
+      "detail": {
+        "en": "Canva confirmed business contact details and routine business documentation for some enterprise customers were accessed via Canny's Salesforce integration.",
+        "zh-hant": "Canva 確認部分企業客戶的商業聯絡資料及日常商業文件經 Canny 與 Salesforce 的整合被存取。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Canva accounts, passwords and designs",
+        "zh-hant": "Canva 帳戶、密碼及設計內容"
+      },
+      "detail": {
+        "en": "Canva stated its own platform and systems were not compromised and user accounts, passwords, designs and content remain secure.",
+        "zh-hant": "Canva 表示其自身平台及系統沒有遭到入侵，用戶帳戶、密碼、設計及內容均保持安全。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Exposed business contact details can be used for convincing fake invoice or software-renewal emails.",
+    "zh-hant": "外洩的商業聯絡資料可被用作發送逼真的虛假發票或軟件續約電郵。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake Canva Enterprise invoices or renewal notices",
+        "zh-hant": "假冒 Canva 企業版發票或續約通知"
+      },
+      "sign": {
+        "en": "An email to your finance or IT team quotes real company or licence details and asks to pay a new bank account or click a billing link.",
+        "zh-hant": "發送至財務或資訊科技團隊的電郵引用真實公司或授權資料，並要求轉帳至新銀行帳戶或點擊帳單連結。"
+      },
+      "detail": {
+        "en": "Verify any invoice or bank-detail change directly inside your Canva Enterprise admin console or through your known account representative.",
+        "zh-hant": "透過 Canva 企業版管理控制台或你熟知的帳戶代表，直接核實任何發票或銀行資料更改。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Alert finance and IT teams to invoice scams",
+        "zh-hant": "提醒財務及資訊科技團隊提防發票騙案"
+      },
+      "body": {
+        "en": "If your organisation uses Canva for Enterprise, warn staff to verify any unexpected billing, contract or renewal emails before paying or clicking links.",
+        "zh-hant": "如你的機構使用 Canva 企業版，請提醒員工在付款或點擊連結前，先核實任何突如其來的帳單、合約或續約電郵。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check for direct notifications from Canva",
+        "zh-hant": "留意 Canva 的直接通知"
+      },
+      "body": {
+        "en": "Review emails sent to your organisation's account administrators for official guidance on whether your enterprise records were affected.",
+        "zh-hant": "檢查發送至機構帳戶管理員的電郵，了解官方就你的企業紀錄是否受影響提供的指引。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspicious business emails",
+        "zh-hant": "舉報可疑商業電郵"
+      },
+      "body": {
+        "en": "Report scam attempts to Scamwatch. If you suspect identity or business impersonation, contact IDCARE for free guidance.",
+        "zh-hant": "向 Scamwatch 舉報詐騙企圖。如懷疑出現身份或企業冒充情況，可聯絡 IDCARE 獲取免費指導。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-10-16",
+      "text": {
+        "en": "A ransomware group listed Canva on a leak site claiming to have stolen Salesforce records.",
+        "zh-hant": "一個勒索軟件組織在洩露網站列出 Canva，聲稱竊取了 Salesforce 紀錄。"
+      }
+    },
+    {
+      "date": "2026-10-19",
+      "text": {
+        "en": "Canva confirmed that unauthorised access to third-party tool Canny exposed some enterprise customer records.",
+        "zh-hant": "Canva 確認第三方工具 Canny 遭未經授權存取，導致部分企業客戶紀錄外洩。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Page published on 21 December 2026.",
+        "zh-hant": "本頁於 2026年12月21日 刊登。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Cyber Daily",
+      "publisherZh": "Cyber Daily",
+      "title": "Exclusive: Aussie software giant Canva confirms third-party data incident",
+      "url": "https://www.cyberdaily.au/security/14317-exclusive-aussie-software-giant-canva-confirms-third-party-data-incident",
+      "accessed": "2026-12-21"
+    },
+    {
+      "tier": 2,
+      "publisher": "National Technology",
+      "publisherZh": "National Technology",
+      "title": "Canva confirms enterprise customer data exposed in third-party cyber incident",
+      "url": "https://www.nationaltechnology.co.uk/Canva_Confirms_Enterprise_Customer_Data_Exposed.php",
+      "accessed": "2026-12-21"
+    }
+  ]
+}
