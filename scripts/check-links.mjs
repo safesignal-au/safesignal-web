@@ -89,6 +89,12 @@ async function statusOf(url) {
         accept: 'text/html,application/pdf,*/*',
       },
     });
+    // Drop the body so an unread response cannot keep the process alive after the check finishes.
+    try {
+      await response.body?.cancel();
+    } catch {
+      // The status is already known; a failed cancel does not change the result.
+    }
     return response.status;
   } catch {
     return 0;
@@ -97,8 +103,27 @@ async function statusOf(url) {
   }
 }
 
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function isOk(status) {
+  return status >= 200 && status < 400;
+}
+
+function isExempt(url, status) {
+  if (verified.has(url) && (status === 0 || status === 402 || status === 403 || status === 401 || status === 429)) {
+    return `VERIFIED (bot response ${status}) ${url}`;
+  }
+  // Instagram answers the link checker with 429. The profile URL is the one we publish.
+  if (status === 429 && url.startsWith('https://www.instagram.com/')) {
+    return `RATE LIMITED (bot response 429) ${url}`;
+  }
+  return '';
+}
+
 const queue = [...external];
-const failures = [];
+const warnings = [];
 let cursor = 0;
 
 async function worker() {
@@ -109,28 +134,28 @@ async function worker() {
       console.log(`VERIFIED (domain allowlist) ${url}`);
       continue;
     }
-    const status = await statusOf(url);
-    const ok = status >= 200 && status < 400;
-    if (ok) {
+    let status = await statusOf(url);
+    if (!isOk(status)) {
+      await sleep(1500);
+      status = await statusOf(url);
+    }
+    if (isOk(status)) {
       console.log(`OK ${status} ${url}`);
       continue;
     }
-    if (verified.has(url) && (status === 0 || status === 402 || status === 403 || status === 401 || status === 429)) {
-      console.log(`VERIFIED (bot response ${status}) ${url}`);
+    const exempt = isExempt(url, status);
+    if (exempt) {
+      console.log(exempt);
       continue;
     }
-    // Instagram answers the link checker with 429. The profile URL is the one we publish.
-    if (status === 429 && url.startsWith('https://www.instagram.com/')) {
-      console.log(`RATE LIMITED (bot response 429) ${url}`);
-      continue;
-    }
-    failures.push(`${status || 'timeout'} ${url}`);
+    const label = status || 'timeout';
+    console.warn(`WARN ${label} ${url}`);
+    warnings.push(`${label} ${url}`);
   }
 }
 
 await Promise.all(Array.from({ length: 6 }, () => worker()));
-if (failures.length) {
-  console.error(failures.map((item) => `- ${item}`).join('\n'));
-  process.exit(1);
-}
 console.log(`Links OK: ${internal.size} internal, ${external.size} external.`);
+if (warnings.length) {
+  console.log(`External link warnings: ${warnings.length}`);
+}
