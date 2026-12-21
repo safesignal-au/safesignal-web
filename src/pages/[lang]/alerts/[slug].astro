@@ -3,7 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import LinkedText from '../../../components/LinkedText.astro';
 import Sources from '../../../components/Sources.astro';
 import HelpChannels from '../../../components/HelpChannels.astro';
-import { badgeClass, citySlug, formatDate, hasHelp, placeName, incidents, isLang, languages, readerMenuRegions, t, tx, type Lang } from '../../../lib/site';
+import { badgeClass, formatDate, hasHelp, placeFilterSlug, placeName, incidents, isLang, languages, readerMenuRegions, t, tx, type Lang } from '../../../lib/site';
 
 export function getStaticPaths() {
   return languages.flatMap((lang) => incidents.map((item) => ({ params: { lang, slug: item.slug } })));
@@ -15,7 +15,7 @@ const item = incidents.find((entry) => entry.slug === slug);
 if (!item) throw new Error(`Missing incident ${slug}`);
 const pageLang = lang as Lang;
 
-const placeSlug = item.city ? citySlug(item.city) : item.country ? item.country.toLowerCase() : 'all';
+const placeSlug = placeFilterSlug(item);
 const placeLabel = placeName(item, pageLang);
 const levelClass: Record<string, string> = {
   exposed: 'exposed',

@@ -1,7 +1,7 @@
 {
   "slug": "cuhk-library-2026",
   "published": "2026-12-10",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "status": "published",
   "tag": "media-reported",
   "risk": "medium",
@@ -143,6 +143,13 @@
         "en": "Page published on 15 December 2026.",
         "zh-hant": "本頁於 2026年12月15日 刊登。"
       }
+    },
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Replaced the Oriental Daily source with a Ming Pao report, and kept the HK01 report.",
+        "zh-hant": "以明報報道取代東方日報來源，並保留香港01報道。"
+      }
     }
   ],
   "sources": [
@@ -156,11 +163,11 @@
     },
     {
       "tier": 2,
-      "publisher": "Oriental Daily",
-      "publisherZh": "《東方日報》",
-      "title": "中大圖書館 遭入侵植程式碼 涉逾10萬人個資",
-      "url": "https://orientaldaily.on.cc/content/%E8%A6%81%E8%81%9E%E6%B8%AF%E8%81%9E/odn-20261211-1211_00176_261/%E4%B8%AD%E5%A4%A7%E5%9C%96%E6%9B%B8%E9%A4%A8--%E9%81%AD%E5%85%A5%E4%BE%B5%E6%A4%8D%E7%A8%8B%E5%BC%8F%E7%A2%BC--%E6%B6%89%E9%80%BE10%E8%90%AC%E4%BA%BA%E5%80%8B%E8%B3%87",
-      "accessed": "2026-12-15"
+      "publisher": "Ming Pao",
+      "publisherZh": "明報",
+      "title": "中大圖書館伺服器遭攻擊　館方：未有發現資料外泄",
+      "url": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261210/s00001/1796917452230/%E4%B8%AD%E5%A4%A7%E5%9C%96%E6%9B%B8%E9%A4%A8%E4%BC%BA%E6%9C%8D%E5%99%A8%E9%81%AD%E6%94%BB%E6%93%8A-%E9%A4%A8%E6%96%B9-%E6%9C%AA%E6%9C%89%E7%99%BC%E7%8F%BE%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84",
+      "accessed": "2026-12-21"
     }
   ]
 }
