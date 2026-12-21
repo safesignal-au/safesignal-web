@@ -15,7 +15,7 @@
         "title": { "en": "If you're in Hong Kong", "zh-hant": "身處香港" },
         "paragraphs": [
           {
-            "en": "Check a suspicious phone number, link, email or payment account on Scameter, the search tool on CyberDefender. A result of “no record” is not proof that it is safe. If you are unsure about a call or a message, call the Police Anti-Scam Helpline 18222. That line is for advice, not for emergencies. In an emergency in Hong Kong, call 999.",
+            "en": "Check a suspicious phone number, link, email or payment account on Scameter, the search tool on CyberDefender. A result of “no record” is not proof that it is safe. If you are unsure about a call or a message, call the Police Anti-Scam Helpline 18222. That line is a 24-hour advice line, not for emergencies. If you are in danger, or a crime is happening now, call 999 in Hong Kong. In Australia, call 000.",
             "zh-hant": "可以先用警方「守網者」的「防騙視伏器」，查可疑電話、網址、電郵或收款帳戶。搜尋結果如果是紫色「未有記錄」，不代表一定安全。不肯定一通來電或一則訊息時，可打反詐騙協調中心「防騙易」熱線 18222。這是 24 小時諮詢熱線，不是緊急電話。人有危險，或罪案正在發生，香港緊急情況請打 999；身處澳洲請打 000。"
           },
           {
@@ -249,8 +249,8 @@
             "zh-hant": "如果錢已轉出，或你已交出卡的資料，先用卡背面或銀行自己網站上的號碼打給銀行。不要用對方給你的號碼。"
           },
           {
-            "en": "Report a scam at the Hong Kong Police e-Report Centre, using the form for technology crime and deception. Police say an email acknowledgement follows about 15 minutes later. This is not an instant emergency service. In an emergency in Hong Kong, call 999. You can also report at the nearest police station.",
-            "zh-hant": "騙案可以到警務處網上報案中心舉報，表格是「舉報科技罪案及騙案」。警方說，提交成功後大約 15 分鐘會以電郵確認。這不是即時求助。人有危險，或罪案正在發生，香港緊急情況請打 999；身處澳洲請打 000。如果你認為自己已經被騙，也可以到就近警署報案。"
+            "en": "Report a scam at the Hong Kong Police e-Report Centre, using the form for technology crime and deception. Police say an email acknowledgement follows about 15 minutes later. This is not an instant emergency service. If you are in danger, or a crime is happening now, call 999 in Hong Kong. In Australia, call 000. You can also report at the nearest police station.",
+            "zh-hant": "詐騙可以到警務處網上報案中心舉報，表格是「舉報科技罪案及騙案」。警方說，提交成功後大約 15 分鐘會以電郵確認。這不是即時求助。人有危險，或罪案正在發生，香港緊急情況請打 999；身處澳洲請打 000。如果你認為自己已經被騙，也可以到就近警署報案。"
           },
           {
             "en": "To ask whether a message looks like a scam, call 18222. The Anti-Deception Coordination Centre says that line gives advice only. For a hacked account, malware or a phishing site, report it to HKCERT on 8105 6060. If the line is busy, leave a message and they will call you back.",

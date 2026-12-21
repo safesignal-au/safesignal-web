@@ -67,6 +67,26 @@
     }
   }
 
+  function preserveLangSwitch() {
+    var links = document.querySelectorAll('.lang-switch a[href]');
+    var suffix = location.search + location.hash;
+    for (var i = 0; i < links.length; i += 1) {
+      var href = links[i].getAttribute('href') || '';
+      var base = href.split('#')[0].split('?')[0];
+      links[i].setAttribute('href', base + suffix);
+    }
+  }
+
+  preserveLangSwitch();
+  window.addEventListener('hashchange', preserveLangSwitch);
+  window.addEventListener('popstate', preserveLangSwitch);
+  document.addEventListener('pointerdown', function (event) {
+    if (event.target && event.target.closest && event.target.closest('.lang-switch a[href]')) preserveLangSwitch();
+  });
+  document.addEventListener('click', function (event) {
+    if (event.target && event.target.closest && event.target.closest('.lang-switch a[href]')) preserveLangSwitch();
+  });
+
   apply(saved, false);
 
   document.addEventListener('click', function (event) {

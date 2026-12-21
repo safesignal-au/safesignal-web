@@ -44,10 +44,9 @@ const fullTitle = section === 'home' ? t(lang, 'home.shareTitle') : `${title} ·
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={new URL('/og.png?v=2', Astro.site).href} />
-    <!-- Cloudflare Web Analytics placeholder.
-         When the owner adds a token, load only the Cloudflare beacon and
-         extend script-src and connect-src in public/_headers for
-         static.cloudflareinsights.com. Do not add any other analytics. -->
+    <!-- Cloudflare Web Analytics is enabled at the edge. The beacon is
+         privacy-first and cookieless. CSP in public/_headers allows
+         static.cloudflareinsights.com and cloudflareinsights.com. -->
   </head>
   <body>
     {readerMenuRegions('en').map((code) => <div id={`reader-${code}`} class="anchor-target reader-anchor"></div>)}

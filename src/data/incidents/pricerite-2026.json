@@ -1,7 +1,7 @@
 {
   "slug": "pricerite-2026",
   "published": "2026-12-12",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "tag": "media-reported",
   "risk": "high",
   "region": "HK",
@@ -22,6 +22,7 @@
     "Pricerite",
     "Pricerite Home",
     "RTHK",
+    "HK01",
     "PCPD"
   ],
   "title": {
@@ -153,6 +154,13 @@
         "en": "Tagged media reported, because the official statements are cited through media reports.",
         "zh-hant": "標為媒體報道，因為官方說法是透過傳媒報道引用。"
       }
+    },
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Replaced the second RTHK source with an independent HK01 report, so the two news sources are from different outlets.",
+        "zh-hant": "以獨立的 HK01 報道取代第二個香港電台來源，讓兩篇新聞來自不同傳媒。"
+      }
     }
   ],
   "sources": [
@@ -166,11 +174,11 @@
     },
     {
       "tier": 2,
-      "publisher": "RTHK",
-      "publisherZh": "香港電台",
-      "title": "私隱公署接獲實惠通報疑遭黑客入侵 初步涉約134萬會員資料",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881284-20261212.htm",
-      "accessed": "2026-12-15"
+      "publisher": "HK01",
+      "publisherZh": "香港01",
+      "title": "資料外泄｜實惠第三方系統遭黑客入侵　近134萬會員資料遭存取",
+      "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60421105/%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-%E5%AF%A6%E6%83%A0%E7%AC%AC%E4%B8%89%E6%96%B9%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E8%BF%91134%E8%90%AC%E6%9C%83%E5%93%A1%E8%B3%87%E6%96%99%E9%81%AD%E5%AD%98%E5%8F%96",
+      "accessed": "2026-12-21"
     }
   ],
   "organisationZh": "實惠"

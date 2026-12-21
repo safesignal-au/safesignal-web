@@ -89,6 +89,11 @@ const data = JSON.stringify(payload).replace(/</g, '\\u003c');
       <h1>{t(pageLang, 'check.title')}</h1>
       <p class="lede">{t(pageLang, 'check.lede')}</p>
       <p class="notice">{t(pageLang, 'check.note')}</p>
+      <p class="notice">
+        {t(pageLang, 'check.searchHelp')}
+        {' '}
+        <a href={`/${pageLang}/alerts/`}>{t(pageLang, 'check.searchHelpLink')}</a>
+      </p>
     </div>
     <div class="check-tools">
       <label class="visually-hidden" for="check-search">{t(pageLang, 'check.search')}</label>
