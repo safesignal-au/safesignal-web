@@ -23,6 +23,6 @@
   },
   "devDependencies": {
     "html-validate": "^11.29.0",
-    "typescript": "^5.9.3"
+    "typescript": "^7.1.2"
   }
 }
