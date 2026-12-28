@@ -1,0 +1,201 @@
+{
+  "slug": "blackboard-lms-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "US",
+  "country": "US",
+  "organisation": "Blackboard",
+  "aliases": [
+    "Anthology",
+    "Learn.UQ",
+    "Blackboard LMS"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "unauthorised access via SSO issue led to a worldwide LMS outage; a limited number of institutions' data may be affected",
+    "zh-hant": "單一登入問題導致未經授權存取並引發全球學習平台停機；少數院校資料可能受影響"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Blackboard",
+    "Learn.UQ",
+    "SSO",
+    "University of Queensland"
+  ],
+  "title": {
+    "en": "Blackboard — unauthorised access triggers worldwide learning-platform outage",
+    "zh-hant": "Blackboard — 未經授權存取引發全球學習平台停機"
+  },
+  "summary": {
+    "en": "Education technology company Blackboard took its learning management system (LMS) offline worldwide after it found unauthorised access to a limited number of customer LMS environments through a configuration issue in single sign-on (SSO). SecurityWeek reported the outage hit customers across the Americas, Europe, the Middle East, Africa and Asia Pacific, including the US government cloud, and that data belonging to some institutions may have been compromised. Blackboard CEO Matthew Pittinsky said that outside directly impacted institutions, no unauthorised access to data occurred. The University of Queensland's IT status page said Learn.UQ and Essentials Blackboard were unavailable from 26 December 2026. Blackboard said on 27 December that it expected to restore most customers over 24 to 36 hours, and on 28 December that all instances were restored except those of the small number of customers affected by the incident.",
+    "zh-hant": "教育科技公司 Blackboard 發現有人透過單一登入（SSO）設定問題，未經授權存取少數客戶的學習管理系統（LMS）環境後，將全球 LMS 下線。SecurityWeek 報道停機影響美洲、歐洲、中東、非洲及亞太客戶（包括美國政府雲），部分院校資料可能受損。Blackboard 行政總裁 Matthew Pittinsky 表示，除直接受影響院校外，沒有其他資料遭未經授權存取。昆士蘭大學（University of Queensland）的 IT 狀況頁表示，Learn.UQ 及 Essentials Blackboard 由 2026 年 12 月 26 日起無法使用。Blackboard 於 12 月 27 日表示預計在 24 至 36 小時內恢復大多數客戶服務，並於 12 月 28 日表示除少數受事故影響的客戶外，所有系統已恢復。"
+  },
+  "known": [
+    {
+      "en": "SecurityWeek reported Blackboard's confirmation of unauthorised access, the global outage scope and the CEO's statement on limited data impact.",
+      "zh-hant": "SecurityWeek 報道 Blackboard 確認未經授權存取、全球停機範圍，以及行政總裁就有限資料影響的聲明。"
+    },
+    {
+      "en": "Blackboard's own outage updates page includes a letter from its CEO confirming the unauthorised access through an SSO configuration issue and saying it had contacted all institutions it believed were directly impacted.",
+      "zh-hant": "Blackboard 的停機更新頁載有行政總裁信函，確認有人透過 SSO 設定問題未經授權存取，並表示已聯絡所有相信直接受影響的院校。"
+    },
+    {
+      "en": "CASRAI summarised Blackboard's 27 December restoration timeline for most universities.",
+      "zh-hant": "CASRAI 概述 Blackboard 於 12 月 27 日公布的大多數大學恢復時間表。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Blackboard has not publicly listed which institutions were directly impacted or which data types were accessed.",
+      "zh-hant": "Blackboard 未公開列出直接受影響院校或被存取的資料類型。"
+    },
+    {
+      "en": "Whether Australian university student records were among compromised data is not confirmed in the cited sources.",
+      "zh-hant": "引述來源未確認澳洲大學學生紀錄是否屬於受損資料。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Institution data at a limited number of customers",
+        "zh-hant": "少數客戶的院校資料"
+      },
+      "detail": {
+        "en": "Blackboard said data at some directly impacted institutions may have been compromised but has not published data types; other customers were not described as having unauthorised data access.",
+        "zh-hant": "Blackboard 表示部分直接受影響院校的資料可能受損，但未公布資料類型；其他客戶未被描述為有未經授權資料存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Students and staff may see phishing that pretends to restore LMS access or reset SSO passwords.",
+    "zh-hant": "學生及教職員可能收到假裝恢復學習平台或重設單一登入密碼的釣魚。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake university IT or Blackboard login pages",
+        "zh-hant": "假冒大學 IT 或 Blackboard 登入頁"
+      },
+      "sign": {
+        "en": "An unexpected email urges you to 'reactivate Learn' via a link and asks for your university password.",
+        "zh-hant": "突如其來的電郵催促你透過連結「重新啟用學習平台」，並索取大學密碼。"
+      },
+      "detail": {
+        "en": "Use your university's official status page or IT help channels, not links in unexpected messages.",
+        "zh-hant": "請使用大學官方狀況頁或 IT 支援渠道，不要使用突發訊息中的連結。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Follow your university's official IT updates",
+        "zh-hant": "遵從大學官方 IT 更新"
+      },
+      "body": {
+        "en": "If Learn or Blackboard is unavailable, use status messages published by your institution rather than social media rumours.",
+        "zh-hant": "若學習平台無法使用，請以院校公布的狀況訊息為準，不要聽信社交媒體傳聞。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not enter passwords on unexpected restore links",
+        "zh-hant": "不要在突如其來的恢復連結輸入密碼"
+      },
+      "body": {
+        "en": "Attackers may impersonate Blackboard or campus IT during outages. Navigate to known bookmarks instead.",
+        "zh-hant": "停機期間攻擊者可能冒充 Blackboard 或校園 IT。請改用已知書籤進入。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for unusual account activity after service returns",
+        "zh-hant": "服務恢復後留意異常帳戶活動"
+      },
+      "body": {
+        "en": "Report unexpected course changes, email forwards or new devices to your university IT team.",
+        "zh-hant": "如發現異常課程變更、電郵轉寄或新裝置，請向大學 IT 團隊報告。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "text": {
+        "en": "Blackboard began taking learning-platform services offline worldwide amid a security incident (media reports).",
+        "zh-hant": "Blackboard 因保安事故開始將全球學習平台服務下線（傳媒報道）。"
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "text": {
+        "en": "Blackboard confirmed unauthorised access linked to SSO and outlined a 24–36 hour restoration plan for most customers.",
+        "zh-hant": "Blackboard 確認與單一登入相關的未經授權存取，並概述大多數客戶 24 至 36 小時恢復計劃。"
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "text": {
+        "en": "SecurityWeek reported the global outage scope and the CEO's statement that data impact was limited to directly affected institutions.",
+        "zh-hant": "SecurityWeek 報道全球停機範圍，以及行政總裁指資料影響限於直接受影響院校的聲明。"
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "text": {
+        "en": "Blackboard said all LMS instances had been restored except those of the small number of customers affected and notified about the incident.",
+        "zh-hant": "Blackboard 表示除少數受事故影響並已獲通知的客戶外，所有 LMS 系統已恢復。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from Blackboard's outage updates, the University of Queensland's IT status page, and SecurityWeek and CASRAI reports of the December 2026 incident.",
+        "zh-hant": "本頁根據 Blackboard 停機更新、昆士蘭大學（University of Queensland）IT 狀況頁，以及 SecurityWeek 及 CASRAI 對 2026 年 12 月事故的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Blackboard",
+      "publisherZh": "Blackboard",
+      "title": "Blackboard LMS Outage Updates",
+      "url": "https://www.blackboard.com/outage-updates",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "SecurityWeek",
+      "publisherZh": "SecurityWeek",
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "CASRAI",
+      "publisherZh": "CASRAI",
+      "title": "Blackboard confirms unauthorised access, plans to restore most universities over 24 to 36 hours",
+      "url": "https://casrai.org/news/blackboard-unauthorised-access-restoration-24-36-hours-2026",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 1,
+      "publisher": "University of Queensland",
+      "publisherZh": "昆士蘭大學（University of Queensland）",
+      "title": "Blackboard Learn | UQ Status",
+      "url": "https://status.its.uq.edu.au/affected/blackboard-learn/",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

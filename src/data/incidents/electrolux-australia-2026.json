@@ -1,0 +1,199 @@
+{
+  "slug": "electrolux-australia-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "SE",
+  "country": "SE",
+  "organisation": "Electrolux",
+  "aliases": [
+    "Electrolux Group",
+    "Westinghouse",
+    "AEG",
+    "BeefEater",
+    "Unilux"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "card-skimming code on five Australian online shops from 1 September to 25 December 2026 may have affected about 18,000 customers",
+    "zh-hant": "五個澳洲網店於 2026 年 9 月 1 日至 12 月 25 日出現信用卡盜錄程式，約 18,000 名顧客可能受影響"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "financial-statement"
+  ],
+  "keep": [
+    "Electrolux",
+    "Westinghouse",
+    "AEG",
+    "BeefEater",
+    "Unilux"
+  ],
+  "title": {
+    "en": "Electrolux — card-skimming code on five Australian online shops may affect about 18,000 customers",
+    "zh-hant": "Electrolux — 五個澳洲網店信用卡盜錄程式可能影響約 18,000 名顧客"
+  },
+  "summary": {
+    "en": "Electrolux Group told media on 27 December 2026 that malicious checkout code on five Australian online shops — shop.electrolux.com.au, shop.westinghouse.com.au, shop.aegaustralia.com.au, shop.beefeaterbbq.com.au and shop.uniluxaccessories.com.au — may have collected names, email and postal addresses, phone numbers and credit card details between 1 September and 25 December 2026. About 18,000 consumers may be impacted. Access was gained via a third-party supplier. Electrolux said the shops had been remediated and it would contact affected customers when contact details were clearer. On 28 December it told Bloomberg the final count would likely be significantly lower, without giving a new figure.",
+    "zh-hant": "Electrolux Group 於 2026 年 12 月 27 日向傳媒表示，其五個澳洲網店（Electrolux、Westinghouse、AEG、BeefEater、Unilux：shop.electrolux.com.au 等）的惡意結帳程式，可能於 2026 年 9 月 1 日至 12 月 25 日期間收集姓名、電郵及郵寄地址、電話及信用卡資料，約 18,000 名消費者可能受影響。存取經由第三方供應商取得。Electrolux 表示網店已修復，並會在釐清聯絡資料後聯絡受影響顧客。12 月 28 日該公司向彭博表示最終數字可能明顯較低，但未公布新數字。"
+  },
+  "known": [
+    {
+      "en": "ABC News and news.com.au quoted Electrolux Group's statement listing the five Australian shops, the 1 September to 25 December window and the approximate 18,000 figure.",
+      "zh-hant": "ABC News 及 news.com.au 引述 Electrolux Group 聲明，列出五個澳洲網店、9 月 1 日至 12 月 25 日時段及約 18,000 人數字。"
+    },
+    {
+      "en": "Electrolux said customers were redirected to an unauthorised form and that it had found no evidence its core systems or databases were compromised.",
+      "zh-hant": "Electrolux 表示顧客被導向未經授權表格，且未發現核心系統或資料庫遭入侵的證據。"
+    },
+    {
+      "en": "The company asked customers to check card statements and contact their bank about suspicious transactions.",
+      "zh-hant": "公司呼籲顧客檢查信用卡結單，並就可疑交易聯絡銀行。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Whether any customer's details were in fact taken, and the third-party supplier's name, were not stated in the quoted releases.",
+      "zh-hant": "引述聲明未說明是否確實有顧客資料被取走，亦未公布第三方供應商名稱。"
+    },
+    {
+      "en": "A later lower total was foreshadowed to Bloomberg without a replacement number.",
+      "zh-hant": "其後向彭博預告數字會較低，但未提供替代數字。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Names, contact details and payment card details at checkout",
+        "zh-hant": "結帳時的姓名、聯絡資料及付款卡資料"
+      },
+      "detail": {
+        "en": "Electrolux said malicious code may have collected names, email and postal addresses, phone numbers and credit card details entered at checkout on the five shops.",
+        "zh-hant": "Electrolux 表示惡意程式可能收集五個網店結帳時輸入的姓名、電郵及郵寄地址、電話及信用卡資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "People who shopped on the five sites in that window may see card fraud or phishing that quotes their order details.",
+    "zh-hant": "在該時段於五個網站購物的人士，可能遇到信用卡欺詐或引用訂單資料的釣魚。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Unexpected card charges or bank alerts",
+        "zh-hant": "異常信用卡扣帳或銀行警示"
+      },
+      "sign": {
+        "en": "Charges you do not recognise appear on a card used on one of the five Electrolux-branded Australian shops.",
+        "zh-hant": "你在五個 Electrolux 品牌澳洲網店使用的信用卡出現不明帳項。"
+      },
+      "detail": {
+        "en": "Contact your bank or card issuer promptly and ask about a replacement card.",
+        "zh-hant": "請立即聯絡銀行或發卡機構，並考慮更換新卡。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Check statements for cards used on the five Australian shops",
+        "zh-hant": "檢查曾在五個澳洲網店使用的信用卡結單"
+      },
+      "body": {
+        "en": "Review transactions from 1 September to 25 December 2026 and report anything suspicious to your bank or card issuer.",
+        "zh-hant": "請檢查 2026 年 9 月 1 日至 12 月 25 日的交易，並向銀行或發卡機構報告可疑項目。"
+      }
+    },
+    {
+      "title": {
+        "en": "Be wary of Electrolux-branded scam messages",
+        "zh-hant": "提防冒充 Electrolux 品牌的詐騙訊息"
+      },
+      "body": {
+        "en": "Do not click links in unexpected emails or texts about a refund or 'secure your account'. Use official websites or apps instead.",
+        "zh-hant": "切勿點擊突如其來有關退款或「保障帳戶」的電郵或短訊連結，應改用官方網站或應用程式。"
+      }
+    },
+    {
+      "title": {
+        "en": "Wait for Electrolux contact if you may be affected",
+        "zh-hant": "如可能受影響，等候 Electrolux 聯絡"
+      },
+      "body": {
+        "en": "Electrolux said it would contact consumers when contact details were clearer. Prefer messages that match what the company publishes through official channels.",
+        "zh-hant": "Electrolux 表示會在釐清聯絡資料後聯絡消費者。請優先相信與公司官方渠道公布內容相符的訊息。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-09-01",
+      "text": {
+        "en": "Electrolux said the malicious checkout code may have been present on the five Australian shops from this date.",
+        "zh-hant": "Electrolux 表示五個澳洲網店的惡意結帳程式可能自此日起出現。"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "text": {
+        "en": "Electrolux said the skimming window ended and the shops were remediated after the issue was identified.",
+        "zh-hant": "Electrolux 表示盜錄時段結束，網店在發現問題後已修復。"
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "text": {
+        "en": "ABC News and other outlets reported Electrolux Group's statement that about 18,000 customers may be impacted.",
+        "zh-hant": "ABC News 等媒體報道 Electrolux Group 聲明約 18,000 名顧客可能受影響。"
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "text": {
+        "en": "Electrolux told Bloomberg the final affected number would likely be significantly lower than 18,000.",
+        "zh-hant": "Electrolux 向彭博表示最終受影響人數可能明顯低於 18,000。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from ABC News, news.com.au and The Next Web reports of Electrolux Group's December 2026 statements.",
+        "zh-hant": "本頁根據 ABC News、news.com.au 及 The Next Web 對 Electrolux Group 2026 年 12 月聲明的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司",
+      "title": "Credit card details among data potentially stolen from 18,000 Electrolux customers",
+      "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "news.com.au",
+      "publisherZh": "news.com.au",
+      "title": "Electrolux confirms credit card details of 18,000 Australian shoppers exposed in checkout hack",
+      "url": "https://www.news.com.au/finance/business/retail/electrolux-confirms-credit-card-details-of-18000-australian-shoppers-exposed-in-checkout-hack/news-story/18f53eacf75c3052274242a99cf7db8c",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Next Web",
+      "publisherZh": "The Next Web",
+      "title": "Electrolux says card skimmer likely hit far fewer than 18,000 shoppers",
+      "url": "https://thenextweb.com/news/electrolux-card-skimmer-australia-shops-fewer-than-18000",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

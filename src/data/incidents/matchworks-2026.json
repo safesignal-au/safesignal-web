@@ -1,0 +1,177 @@
+{
+  "slug": "matchworks-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "MatchWorks",
+  "aliases": [
+    "GenU",
+    "Matchworks"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised third party accessed and downloaded client personal information; about 25,000 clients notified",
+    "zh-hant": "未經授權第三方存取並下載客戶個人資料；約 25,000 名客戶已獲通知"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "id-document",
+    "health"
+  ],
+  "keep": [
+    "MatchWorks",
+    "GenU",
+    "Services Australia",
+    "Centrelink",
+    "IDCARE"
+  ],
+  "title": {
+    "en": "MatchWorks — unauthorised access and download of client personal information; about 25,000 notified",
+    "zh-hant": "MatchWorks — 客戶個人資料遭未經授權存取及下載；約 25,000 人已獲通知"
+  },
+  "summary": {
+    "en": "Employment services provider MatchWorks published a 24 December 2026 notice saying it had written to clients whose personal information was accessed and downloaded without authorisation. ABC News reported that about 25,000 clients were informed and that information accessed varied, with some communications referring to names, emails, phone numbers, dates of birth, Centrelink Customer Reference Numbers, allowance information, disability type and medical or health information. MatchWorks said not every notified client had health or Centrelink details involved. It is working with government bodies including Services Australia and has arranged counselling support.",
+    "zh-hant": "就業服務機構 MatchWorks 於 2026 年 12 月 24 日發布公告，表示已致函個人資料遭未經授權存取及下載的客戶。ABC News 報道約 25,000 名客戶接獲通知，被存取資料因人而異，部分通訊提及姓名、電郵、電話、出生日期、Centrelink 客戶參考編號、津貼資料、殘疾類別及醫療或健康資料。MatchWorks 表示並非每名獲通知客戶都涉及健康或 Centrelink 資料。該機構正與包括 Services Australia 在內的政府機構合作，並已安排輔導支援。"
+  },
+  "known": [
+    {
+      "en": "MatchWorks' official breach page confirms unauthorised access and download of some client personal information and direct notifications to affected clients.",
+      "zh-hant": "MatchWorks 官方事故頁確認部分客戶個人資料遭未經授權存取及下載，並已直接通知受影響客戶。"
+    },
+    {
+      "en": "ABC News reported about 25,000 clients were contacted and quoted examples of Centrelink and disability-related fields in some notification emails.",
+      "zh-hant": "ABC News 報道約 25,000 名客戶接獲聯絡，並引述部分通知電郵中的 Centrelink 及殘疾相關欄位例子。"
+    },
+    {
+      "en": "GenU Group CEO Chelsea Tobin apologised and said the organisation was working with government agencies and offering counselling.",
+      "zh-hant": "GenU Group 行政總裁 Chelsea Tobin 致歉，並表示機構正與政府機構合作及提供輔導。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "MatchWorks has not published a single public list of every data field for every client; it says the information accessed varied.",
+      "zh-hant": "MatchWorks 未公開每名客戶的完整資料欄位清單；該機構表示被存取資料因人而異。"
+    },
+    {
+      "en": "The intrusion method and any threat-group attribution are not detailed on the public notice.",
+      "zh-hant": "公開公告未詳述入侵手法或任何威脅組織歸因。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Client personal information, varying by person",
+        "zh-hant": "客戶個人資料（因人而異）"
+      },
+      "detail": {
+        "en": "MatchWorks confirmed personal information was accessed and downloaded. ABC News reported some notices listed names, email addresses, phone numbers, dates of birth and, for some people, Centrelink or disability-related information. The Guardian reported that a client message it saw listed that client's name, email address, date of birth, government ID, medical information and allowance information.",
+        "zh-hant": "MatchWorks 確認個人資料遭存取及下載。ABC News 報道部分通知列出姓名、電郵、電話、出生日期，以及部分人士的 Centrelink 或殘疾相關資料。《衞報》報道其見到的一封客戶通知，列出該客戶的姓名、電郵、出生日期、政府身份證明文件、醫療資料及津貼資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Jobseekers and people on income support may be targeted with scams that quote Centrelink or disability details.",
+    "zh-hant": "求職者及領取收入支援的人士，可能成為引用 Centrelink 或殘疾資料的詐騙目標。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake Centrelink or MatchWorks calls",
+        "zh-hant": "冒充 Centrelink 或 MatchWorks 的來電"
+      },
+      "sign": {
+        "en": "Someone claims your payment will stop unless you share a password, code or remote access.",
+        "zh-hant": "有人聲稱除非你提供密碼、驗證碼或遠端存取，否則付款會停止。"
+      },
+      "detail": {
+        "en": "Hang up and contact MatchWorks or Services Australia only through official published numbers.",
+        "zh-hant": "請掛線，只透過官方公布電話聯絡 MatchWorks 或 Services Australia。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Read any MatchWorks notice you received",
+        "zh-hant": "細閱你收到的任何 MatchWorks 通知"
+      },
+      "body": {
+        "en": "If you did not receive an email from MatchWorks about this incident, the organisation says your information was not involved.",
+        "zh-hant": "若你未收到 MatchWorks 就此事故發出的電郵，該機構表示你的資料未有牽涉。"
+      }
+    },
+    {
+      "title": {
+        "en": "Be alert to Centrelink and employment-service scams",
+        "zh-hant": "提防 Centrelink 及就業服務詐騙"
+      },
+      "body": {
+        "en": "MatchWorks says it will never ask for your passwords. Verify unexpected contacts using official websites or phone numbers.",
+        "zh-hant": "MatchWorks 表示絕不會索取你的密碼。請以官方網站或電話核實突如其來的聯絡。"
+      }
+    },
+    {
+      "title": {
+        "en": "Use the support options MatchWorks published",
+        "zh-hant": "使用 MatchWorks 公布的支援途徑"
+      },
+      "body": {
+        "en": "Counselling through Converge International (1300 687 327, mention MatchWorks) and IDCARE or Lifeline are available if you need help.",
+        "zh-hant": "如需協助，可經 Converge International（1300 687 327，提及 MatchWorks）取得輔導，亦可聯絡 IDCARE 或 Lifeline。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "text": {
+        "en": "MatchWorks published its data-breach notice and ABC News reported about 25,000 clients had been informed.",
+        "zh-hant": "MatchWorks 發布資料外洩公告，ABC News 報道約 25,000 名客戶已獲告知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from MatchWorks' official December 2026 breach notice and ABC News coverage.",
+        "zh-hant": "本頁根據 MatchWorks 2026 年 12 月官方事故公告及 ABC News 報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "MatchWorks",
+      "publisherZh": "MatchWorks",
+      "title": "Data Breach – December 2026",
+      "url": "https://www.matchworks.com.au/news/data-breach-december-2026/",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司",
+      "title": "Employment services provider MatchWorks targeted in cyber attack",
+      "url": "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Guardian",
+      "publisherZh": "衛報",
+      "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

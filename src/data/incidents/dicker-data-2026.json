@@ -1,0 +1,184 @@
+{
+  "slug": "dicker-data-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Dicker Data",
+  "aliases": [
+    "DDR",
+    "Microsoft CSP"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "unauthorised access to Microsoft CSP management environments used for partner tenancies on 19–20 December 2026",
+    "zh-hant": "2026 年 12 月 19 至 20 日，用於管理合作夥伴租用戶的 Microsoft CSP 管理環境遭未經授權存取"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Dicker Data",
+    "Microsoft",
+    "CSP"
+  ],
+  "title": {
+    "en": "Dicker Data — unauthorised access to Microsoft Cloud partner management environments",
+    "zh-hant": "Dicker Data — Microsoft 雲端合作夥伴管理環境遭未經授權存取"
+  },
+  "summary": {
+    "en": "Australian IT distributor Dicker Data said that on 19 and 20 December 2026 an unauthorised third party used stolen credentials to sign in to Microsoft Cloud Solution Provider (CSP) environments it uses to administer partners' Microsoft services. The attacker bypassed multi-factor authentication using Temporary Access Passes and used delegated administrative access to create accounts, assign privileges and reset passwords in affected tenancies. Dicker Data said 62 tenancies managed by 53 partners were targeted, several were accessed, and it had found no evidence that data was stolen. Its internal systems, billing platform and website were not accessed.",
+    "zh-hant": "澳洲 IT 分銷商 Dicker Data 表示，2026 年 12 月 19 及 20 日有未經授權第三方使用被盜憑證登入其用以管理合作夥伴 Microsoft 服務的雲端解決方案供應商（CSP）環境。攻擊者利用臨時存取密碼繞過多重認證，並使用委派管理權限在受影響租用戶中建立帳戶、賦予權限及重設密碼。Dicker Data 表示涉及 53 個合作夥伴管理的 62 個租用戶，其中數個曾被存取，暫時未發現資料被竊取；其內部系統、帳單平台及網站未遭存取。"
+  },
+  "known": [
+    {
+      "en": "Dicker Data published a partner notice describing the CSP intrusion, Temporary Access Pass abuse and remediation steps.",
+      "zh-hant": "Dicker Data 向合作夥伴發布公告，說明 CSP 入侵、臨時存取密碼被濫用及補救措施。"
+    },
+    {
+      "en": "The company said it revoked sessions, removed attacker-created accounts, rotated keys and tokens, restricted administrative access and contacted affected partners.",
+      "zh-hant": "公司表示已撤銷工作階段、移除攻擊者建立的帳戶、輪換金鑰及權杖、限制管理存取，並聯絡受影響合作夥伴。"
+    },
+    {
+      "en": "BleepingComputer reported the same company account of the incident on 22 December 2026.",
+      "zh-hant": "BleepingComputer 於 2026 年 12 月 22 日報道同一公司說明。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Dicker Data said it was still establishing the full extent of access inside affected tenancies and whether attackers left independent backdoors.",
+      "zh-hant": "Dicker Data 表示仍在釐清受影響租用戶內的存取範圍，以及攻擊者是否留下獨立後門。"
+    },
+    {
+      "en": "No customer personal-data types have been confirmed as copied; partners continue their own reviews.",
+      "zh-hant": "尚未確認有哪類客戶個人資料被複製；合作夥伴仍在自行審查。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Personal data theft",
+        "zh-hant": "個人資料竊取"
+      },
+      "detail": {
+        "en": "Dicker Data said that to date it had found no evidence that data was stolen or lost, while noting attackers may have created lasting access in some partner tenancies.",
+        "zh-hant": "Dicker Data 表示至今未發現資料被竊取或遺失的證據，同時指出攻擊者可能已在部分合作夥伴租用戶建立持續存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Organisations that use Dicker Data for Microsoft services may see follow-on account takeovers if leftover admin access remains.",
+    "zh-hant": "透過 Dicker Data 使用 Microsoft 服務的機構，若仍有遺留管理權限，可能出現後續帳戶被接管。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Unexpected Microsoft 365 admin changes",
+        "zh-hant": "Microsoft 365 管理設定異常變更"
+      },
+      "sign": {
+        "en": "New admin accounts, password resets or app registrations you did not authorise appear in your tenant.",
+        "zh-hant": "租用戶出現你未授權的新管理員帳戶、密碼重設或應用程式註冊。"
+      },
+      "detail": {
+        "en": "Review Entra ID sign-in and audit logs, remove unknown admins and apps, and follow Dicker Data's partner guidance.",
+        "zh-hant": "請檢查 Entra ID 登入及稽核紀錄，移除不明管理員與應用程式，並遵循 Dicker Data 的合作夥伴指引。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "If you are a Dicker Data Microsoft partner, follow its incident notice",
+        "zh-hant": "若你是 Dicker Data 的 Microsoft 合作夥伴，請按其事故通知行事"
+      },
+      "body": {
+        "en": "Reset or reconnect any credentials Dicker Data asks you to rotate, and check your tenant for unknown admin accounts, apps and Temporary Access Passes.",
+        "zh-hant": "請重設或重新連接 Dicker Data 要求輪換的憑證，並檢查租用戶是否有不明管理員帳戶、應用程式及臨時存取密碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Monitor Microsoft admin and sign-in logs",
+        "zh-hant": "監察 Microsoft 管理及登入紀錄"
+      },
+      "body": {
+        "en": "Look for unusual privileged activity around 19–20 December 2026 and afterwards. Remove anything you cannot verify.",
+        "zh-hant": "請留意 2026 年 12 月 19 至 20 日前後的異常高權限活動，並移除無法核實的項目。"
+      }
+    },
+    {
+      "title": {
+        "en": "Tell staff to expect targeted phishing",
+        "zh-hant": "提醒員工提防針對性釣魚"
+      },
+      "body": {
+        "en": "Attackers who know partner relationships may impersonate Dicker Data or Microsoft support. Check requests using contact details you already know and trust.",
+        "zh-hant": "知悉合作關係的攻擊者可能冒充 Dicker Data 或 Microsoft 支援。請用你已知並信任的聯絡方式核實要求。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-19",
+      "text": {
+        "en": "Unauthorised access to Dicker Data's Microsoft CSP management environments began.",
+        "zh-hant": "Dicker Data 的 Microsoft CSP 管理環境開始遭未經授權存取。"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "text": {
+        "en": "Unauthorised access continued; Dicker Data later said the window covered 19–20 December 2026.",
+        "zh-hant": "未經授權存取持續；Dicker Data 其後表示時段為 2026 年 12 月 19 至 20 日。"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Dicker Data published a cyber security incident update for partners describing the intrusion and containment steps.",
+        "zh-hant": "Dicker Data 向合作夥伴發布網絡保安事故更新，說明入侵及遏制措施。"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "text": {
+        "en": "BleepingComputer reported Dicker Data's confirmation that several partner tenancies were accessed.",
+        "zh-hant": "BleepingComputer 報道 Dicker Data 確認數個合作夥伴租用戶曾被存取。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from Dicker Data's partner notice and BleepingComputer's 22 December 2026 report.",
+        "zh-hant": "本頁根據 Dicker Data 合作夥伴公告及 BleepingComputer 2026 年 12 月 22 日報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Dicker Data",
+      "publisherZh": "Dicker Data",
+      "title": "Cyber Security Incident Update",
+      "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "BleepingComputer",
+      "publisherZh": "BleepingComputer",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "accessed": "2026-12-29"
+    }
+  ]
+}
