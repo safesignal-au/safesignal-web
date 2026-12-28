@@ -1,0 +1,156 @@
+{
+  "slug": "connectwise-australia-portal-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "US",
+  "country": "US",
+  "organisation": "ConnectWise",
+  "aliases": [
+    "ConnectWise Command",
+    "ConnectWise Portal"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "suspicious activity on Australian database servers; portal taken offline as a precaution, then restored; some partner API keys reset",
+    "zh-hant": "澳洲資料庫伺服器出現可疑活動；入口網站預防性暫停後已恢復；部分合作夥伴 API 金鑰已重設"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "ConnectWise",
+    "PSA Classic"
+  ],
+  "title": {
+    "en": "ConnectWise — Australian portal taken offline over suspicious activity, then restored",
+    "zh-hant": "ConnectWise — 因可疑活動暫停澳洲入口網站，其後已恢復"
+  },
+  "summary": {
+    "en": "ConnectWise said it investigated suspicious activity on certain database servers in Australia that support ConnectWise Command and took the Australian portal offline as a precaution on 26 December 2026. An update on 27 December said the activity was contained, the affected database was fixed and restored, and the portal was back. The investigation noted suspicious activity on a database backup containing encrypted API keys used by a limited number of partners' PSA integrations. ConnectWise said it found no evidence of downstream impact to those partners and reset the keys as a precaution. Products outside Australia and products accessed independently of the portal, such as PSA Manage, were not affected.",
+    "zh-hant": "ConnectWise 表示正調查支援 ConnectWise Command 的部分澳洲資料庫伺服器上的可疑活動，並於 2026 年 12 月 26 日預防性暫停澳洲入口網站。12 月 27 日更新指活動已遏制、受影響資料庫已修復並恢復，入口網站亦已重開。調查發現含合作夥伴 PSA Classic 整合所用加密 API 金鑰的資料庫備份出現可疑活動。ConnectWise 表示未發現對該等合作夥伴的下游影響，並已預防性重設金鑰。澳洲以外產品，以及可獨立於入口網站存取的產品（例如 PSA Manage）未受影響。"
+  },
+  "known": [
+    {
+      "en": "ConnectWise published Trust Center advisories for the original precautionary outage and the 27 December restoration update.",
+      "zh-hant": "ConnectWise 在 Trust Center 發布最初預防性停機及 12 月 27 日恢復更新的公告。"
+    },
+    {
+      "en": "Only a limited number of Australian partners whose PSA Classic integration API keys were reset needed follow-up action.",
+      "zh-hant": "僅少數被重設 PSA Classic 整合 API 金鑰的澳洲合作夥伴需要跟進。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "ConnectWise has not said whether the backup containing encrypted API keys was copied by an attacker.",
+      "zh-hant": "ConnectWise 未說明含加密 API 金鑰的備份是否被攻擊者複製。"
+    },
+    {
+      "en": "No personal-data exposure for end customers has been reported in the advisory.",
+      "zh-hant": "公告未報道最終客戶的個人資料外洩。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Partner API keys and downstream customer data",
+        "zh-hant": "合作夥伴 API 金鑰及下游客戶資料"
+      },
+      "detail": {
+        "en": "ConnectWise said encrypted API keys were on a backup that showed suspicious activity, keys were reset, and it found no evidence of downstream partner impact.",
+        "zh-hant": "ConnectWise 表示備份中的加密 API 金鑰出現可疑活動跡象，金鑰已重設，且未發現對下游合作夥伴的影響證據。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Managed service providers using the Australian portal may see follow-up phishing about reconnecting integrations.",
+    "zh-hant": "使用澳洲入口網站的託管服務供應商，可能收到有關重新連接整合的後續釣魚。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake ConnectWise support asking for API keys",
+        "zh-hant": "冒充 ConnectWise 支援索取 API 金鑰"
+      },
+      "sign": {
+        "en": "An unexpected message asks you to paste PSA API keys or grant remote access to 'finish restoration'.",
+        "zh-hant": "突如其來的訊息要求你貼上 PSA API 金鑰或允許遠端存取以「完成恢復」。"
+      },
+      "detail": {
+        "en": "Use only instructions from ConnectWise's Trust Center or a verified partner contact.",
+        "zh-hant": "請只遵循 ConnectWise Trust Center 或已核實合作夥伴聯絡人的指示。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "If ConnectWise contacted you about reset API keys, reconnect using official instructions",
+        "zh-hant": "若 ConnectWise 因重設 API 金鑰聯絡你，請按官方指示重新連接"
+      },
+      "body": {
+        "en": "Follow the PSA Classic integration setup process linked from the ConnectWise advisory.",
+        "zh-hant": "請按照 ConnectWise 公告所連的 PSA Classic 整合設定流程操作。"
+      }
+    },
+    {
+      "title": {
+        "en": "Other partners need no action unless you see unusual activity",
+        "zh-hant": "其他合作夥伴除非發現異常，否則無需行動"
+      },
+      "body": {
+        "en": "ConnectWise said no further action was required for partners whose keys were not reset.",
+        "zh-hant": "ConnectWise 表示金鑰未被重設的合作夥伴無需進一步行動。"
+      }
+    },
+    {
+      "title": {
+        "en": "Monitor your PSA and Microsoft environments for odd admin changes",
+        "zh-hant": "監察 PSA 及 Microsoft 環境的異常管理變更"
+      },
+      "body": {
+        "en": "Report unexpected integrations or privileged changes through your normal incident process.",
+        "zh-hant": "請按既有事故流程報告異常整合或高權限變更。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "text": {
+        "en": "ConnectWise took the Australian portal offline as a precaution while investigating suspicious activity (23:10 UTC advisory).",
+        "zh-hant": "ConnectWise 因調查可疑活動預防性暫停澳洲入口網站（UTC 23:10 公告）。"
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "text": {
+        "en": "ConnectWise said the activity was contained, the portal was restored, and affected partner API keys were reset as a precaution.",
+        "zh-hant": "ConnectWise 表示活動已遏制、入口網站已恢復，並預防性重設受影響合作夥伴 API 金鑰。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from ConnectWise Trust Center advisories dated 26–27 December 2026.",
+        "zh-hant": "本頁根據 ConnectWise Trust Center 2026 年 12 月 26 至 27 日公告加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "ConnectWise",
+      "publisherZh": "ConnectWise",
+      "title": "Trust Center | Advisories (ConnectWise Portal for Australia)",
+      "url": "https://www.connectwise.com/company/trust/advisories",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

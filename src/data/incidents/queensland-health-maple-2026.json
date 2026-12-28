@@ -1,0 +1,198 @@
+{
+  "slug": "queensland-health-maple-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Brisbane",
+  "organisation": "Queensland Health",
+  "aliases": [
+    "MAPLE",
+    "QLD Health"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "third-party MAPLE licensing platform breach affected 28,965 people and 6,841 businesses; no patient records accessed",
+    "zh-hant": "第三方 MAPLE 發牌平台遭入侵，影響 28,965 人及 6,841 間企業；病人紀錄未遭存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob"
+  ],
+  "keep": [
+    "Queensland Health",
+    "MAPLE"
+  ],
+  "title": {
+    "en": "Queensland Health — third-party MAPLE platform breach affects 28,965 people and 6,841 businesses",
+    "zh-hant": "Queensland Health — 第三方 MAPLE 平台遭入侵，影響 28,965 人及 6,841 間企業"
+  },
+  "summary": {
+    "en": "Queensland Health said on 22 December 2026 that a cybersecurity breach involving a third-party provider of its MAPLE licensing and regulatory compliance platform affected 28,965 individuals and 6,841 businesses. Names, dates of birth, addresses, phone numbers, emails and licence details were accessed. Queensland Health said there was no evidence its own network was breached and no patient or clinical records were accessed. The unauthorised access occurred between 7 and 10 December 2026.",
+    "zh-hant": "Queensland Health 於 2026 年 12 月 22 日表示，其 MAPLE 發牌及規管合規平台的第三方供應商發生網絡保安事故，影響 28,965 人及 6,841 間企業。姓名、出生日期、地址、電話、電郵及牌照資料曾被存取。Queensland Health 表示未發現其本身網絡遭入侵，亦無病人或臨床紀錄被存取。未經授權存取發生於 2026 年 12 月 7 日至 10 日。"
+  },
+  "known": [
+    {
+      "en": "Queensland Health published an official media statement confirming the MAPLE third-party breach and the counts of people and businesses notified.",
+      "zh-hant": "Queensland Health 發表官方新聞稿，確認 MAPLE 第三方事故及已通知的人數與企業數目。"
+    },
+    {
+      "en": "Accessed information included names, dates of birth, addresses, phone numbers, emails and licence details tied to public-health licensing functions such as radiation safety, tobacco, medicines and food.",
+      "zh-hant": "被存取資料包括姓名、出生日期、地址、電話、電郵，以及與輻射安全、煙草、藥物及食物等公共衞生發牌職能相關的牌照資料。"
+    },
+    {
+      "en": "Queensland Health said the incident was first assessed as a low-level threat and later revised, with notifications issued on 22 December 2026.",
+      "zh-hant": "Queensland Health 表示事故最初被評為低度威脅，其後修訂評估，並於 2026 年 12 月 22 日發出通知。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The name of the third-party MAPLE provider and whether any accessed details have been misused are not stated in the department's notice.",
+      "zh-hant": "部門公告未說明 MAPLE 第三方供應商名稱，亦未說明被存取資料是否已被濫用。"
+    },
+    {
+      "en": "Whether a threat group has claimed responsibility is not stated in the cited sources.",
+      "zh-hant": "引述來源未說明是否有威脅組織聲稱負責。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, dates of birth, contact details and licence details",
+        "zh-hant": "姓名、出生日期、聯絡資料及牌照資料"
+      },
+      "detail": {
+        "en": "Queensland Health said names, dates of birth, addresses, phone numbers, emails and licence details were accessed in the third-party breach.",
+        "zh-hant": "Queensland Health 表示，第三方事故中姓名、出生日期、地址、電話、電郵及牌照資料曾被存取。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Patient and clinical records",
+        "zh-hant": "病人及臨床紀錄"
+      },
+      "detail": {
+        "en": "Queensland Health said there was no evidence that patient or clinical records were accessed, and no evidence its own network was breached.",
+        "zh-hant": "Queensland Health 表示未發現病人或臨床紀錄被存取，亦無證據顯示其本身網絡遭入侵。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "People and businesses named in licensing records may receive scam emails or calls that quote those details.",
+    "zh-hant": "發牌紀錄中的人士及企業，可能收到引用該等資料的詐騙電郵或來電。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake Queensland Health or licensing messages",
+        "zh-hant": "冒充 Queensland Health 或發牌部門的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call asks you to verify a licence, pay a fee or open a link after mentioning your licence details.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及你的牌照資料，要求你核實牌照、付款或開啟連結。"
+      },
+      "detail": {
+        "en": "Contact Queensland Health or the relevant licensing area only through official government websites or published phone numbers.",
+        "zh-hant": "請只透過官方政府網站或公布電話聯絡 Queensland Health 或相關發牌單位。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Treat unexpected licensing or health-department messages with care",
+        "zh-hant": "小心對待突如其來的發牌或衞生部門訊息"
+      },
+      "body": {
+        "en": "Do not click links or share passwords, codes or payment details in reply to unsolicited contacts that mention this incident.",
+        "zh-hant": "切勿因提及此事的不明聯絡而點擊連結，或提供密碼、驗證碼或付款資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "Use official Queensland Health channels if you were notified",
+        "zh-hant": "如已接獲通知，請使用官方 Queensland Health 渠道"
+      },
+      "body": {
+        "en": "Follow guidance in any notice you received from Queensland Health and check updates on its official website rather than links in unexpected messages.",
+        "zh-hant": "請按照 Queensland Health 通知中的指引，並在其官方網站查閱更新，不要依賴突發訊息中的連結。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for identity or business-impersonation misuse",
+        "zh-hant": "留意身份或企業冒充濫用"
+      },
+      "body": {
+        "en": "If you run a licensed business, be alert to fake invoices or calls that use your business details. Report suspected scams to ReportCyber or Scamwatch.",
+        "zh-hant": "如你經營持牌業務，請提防使用你企業資料的假發票或來電。可疑詐騙可向 ReportCyber 或 Scamwatch 舉報。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-07",
+      "text": {
+        "en": "Unauthorised access to the MAPLE third-party platform began (Queensland Health).",
+        "zh-hant": "MAPLE 第三方平台開始出現未經授權存取（Queensland Health）。"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "Unauthorised access window ended, according to Queensland Health.",
+        "zh-hant": "按 Queensland Health 所述，未經授權存取時段結束。"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "text": {
+        "en": "Queensland Health published a media statement notifying affected users and confirming 28,965 individuals and 6,841 businesses were impacted.",
+        "zh-hant": "Queensland Health 發表新聞稿通知受影響使用者，確認 28,965 人及 6,841 間企業受影響。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from Queensland Health's 22 December 2026 media statement and Brisbane Times coverage.",
+        "zh-hant": "本頁根據 Queensland Health 2026 年 12 月 22 日新聞稿及《布里斯本時報》報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Queensland Health",
+      "publisherZh": "Queensland Health",
+      "title": "Queensland Health media statement",
+      "url": "https://www.health.qld.gov.au/newsroom/doh-media-releases/queensland-health-media-statement",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "Brisbane Times",
+      "publisherZh": "布里斯本時報",
+      "title": "Queensland Health confirms data hack, personal information breached",
+      "url": "https://www.brisbanetimes.com.au/national/queensland/queensland-health-confirms-data-hack-personal-information-breached-20261222-p61obv.html",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Guardian",
+      "publisherZh": "衛報",
+      "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

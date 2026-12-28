@@ -1,0 +1,169 @@
+{
+  "slug": "officeworks-fujifilm-photo-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Officeworks",
+  "aliases": [
+    "FUJIFILM Reimagine",
+    "Fujifilm"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "Fujifilm photo-printing supplier breach may have exposed some Officeworks customers' email addresses and phone numbers",
+    "zh-hant": "相片沖印供應商 Fujifilm 遭入侵，部分 Officeworks 顧客電郵及電話可能外洩"
+  },
+  "dataTypes": [
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "Officeworks",
+    "Fujifilm",
+    "FUJIFILM Reimagine",
+    "Big W",
+    "Harvey Norman"
+  ],
+  "title": {
+    "en": "Officeworks — Fujifilm photo-printing supplier breach may expose some customer emails and phone numbers",
+    "zh-hant": "Officeworks — 相片沖印供應商 Fujifilm 遭入侵，部分顧客電郵及電話可能外洩"
+  },
+  "summary": {
+    "en": "Officeworks published a media release stating it had been notified by FUJIFILM Reimagine of unauthorised third-party access to Fujifilm's systems. Fujifilm supports Officeworks and other businesses with photo printing. Fujifilm advised that information accessed may include some customers' email addresses and phone numbers, and that no customer credit card or other payment information was affected. SBS News earlier reported photo services at Officeworks, Big W and Harvey Norman were disrupted while Fujifilm investigated.",
+    "zh-hant": "Officeworks 發表新聞稿，表示接獲 FUJIFILM Reimagine 通知，指 Fujifilm 系統遭未經授權第三方存取。Fujifilm 為 Officeworks 及其他企業提供相片沖印支援。Fujifilm 表示被存取資料可能包括部分顧客電郵及電話，顧客信用卡或其他付款資料未受影響。SBS News 較早報道 Officeworks、Big W 及 Harvey Norman 的相片服務在 Fujifilm 調查期間中斷。"
+  },
+  "known": [
+    {
+      "en": "Officeworks' media release confirms the Fujifilm notification and that emails and phone numbers may have been accessed, with payment details unaffected.",
+      "zh-hant": "Officeworks 新聞稿確認 Fujifilm 通知，電郵及電話可能被存取，付款資料未受影響。"
+    },
+    {
+      "en": "SBS News reported the multi-retailer photo-service disruption linked to Fujifilm in mid-December 2026.",
+      "zh-hant": "SBS News 報道 2026 年 12 月中與 Fujifilm 相關的多零售商相片服務中斷。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "How many Officeworks customers are affected and the exact intrusion date window are not stated in the Officeworks release.",
+      "zh-hant": "Officeworks 新聞稿未說明受影響顧客人數及確切入侵時段。"
+    },
+    {
+      "en": "Officeworks said Fujifilm supports many other businesses, but its release does not say whether customers of other retailers were affected.",
+      "zh-hant": "Officeworks 表示 Fujifilm 亦支援許多其他企業，但其新聞稿未說明其他零售商的顧客是否受影響。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Some email addresses and phone numbers",
+        "zh-hant": "部分電郵地址及電話號碼"
+      },
+      "detail": {
+        "en": "Officeworks said Fujifilm advised that accessed information may include some customers' email addresses and phone numbers; payment information was not affected.",
+        "zh-hant": "Officeworks 表示 Fujifilm 指被存取資料可能包括部分顧客電郵及電話；付款資料未受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Photo-printing customers may get phishing texts or emails that already know their phone or email.",
+    "zh-hant": "相片沖印顧客可能收到已知其電話或電郵的釣魚短訊或電郵。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake photo-order or parcel messages",
+        "zh-hant": "假冒相片訂單或包裹訊息"
+      },
+      "sign": {
+        "en": "An unexpected SMS or email about prints being ready asks you to pay a fee or open a link.",
+        "zh-hant": "突如其來有關相片已備妥的短訊或電郵，要求你付款或開啟連結。"
+      },
+      "detail": {
+        "en": "Check order status in the official Officeworks app or website instead.",
+        "zh-hant": "請改在官方 Officeworks 應用程式或網站查詢訂單狀態。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be cautious of unexpected photo-printing messages",
+        "zh-hant": "小心突如其來的相片沖印訊息"
+      },
+      "body": {
+        "en": "Officeworks urged customers to treat unexpected emails, texts or calls that request personal or financial information with care.",
+        "zh-hant": "Officeworks 呼籲顧客小心對待要求個人或財務資料的突發電郵、短訊或來電。"
+      }
+    },
+    {
+      "title": {
+        "en": "Do not share passwords or codes from cold contacts",
+        "zh-hant": "不要因陌生聯絡而提供密碼或驗證碼"
+      },
+      "body": {
+        "en": "Avoid clicking unfamiliar links or sharing verification codes with unverified sources.",
+        "zh-hant": "避免點擊陌生連結，或向未核實來源提供驗證碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch Officeworks' official channels for updates",
+        "zh-hant": "留意 Officeworks 官方渠道的更新"
+      },
+      "body": {
+        "en": "Prefer information published by Officeworks or Fujifilm over forwards and social posts.",
+        "zh-hant": "請優先相信 Officeworks 或 Fujifilm 公布的資訊，而非轉發或社交貼文。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "SBS News reported photo printing services at Officeworks, Big W and Harvey Norman were unavailable while Fujifilm investigated a disruption.",
+        "zh-hant": "SBS News 報道 Officeworks、Big W 及 Harvey Norman 相片沖印服務在 Fujifilm 調查中斷期間暫停。"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "text": {
+        "en": "Officeworks' media release on the FUJIFILM Reimagine incident stated some customer emails and phone numbers may have been accessed.",
+        "zh-hant": "Officeworks 就 FUJIFILM Reimagine 事故的新聞稿表示，部分顧客電郵及電話可能被存取。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from Officeworks' Fujifilm media release and SBS News coverage of the photo-service disruption.",
+        "zh-hant": "本頁根據 Officeworks 有關 Fujifilm 的新聞稿及 SBS News 對相片服務中斷的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Officeworks",
+      "publisherZh": "Officeworks",
+      "title": "Officeworks statement on FUJIFILM Reimagine IT Security Incident",
+      "url": "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/media_release_fujifilm.pdf",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "SBS News",
+      "publisherZh": "SBS 新聞",
+      "title": "Officeworks, Big W and Harvey Norman photo services down as Fujifilm investigates",
+      "url": "https://www.sbs.com.au/news/article/fujifilm-officeworks-big-w-harvey-norman-photo-services-outage/w9dk2u8kg",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "slug": "supre-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Supré",
+  "aliases": [
+    "Supre",
+    "Cotton On Group"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "card-skimming via website analytics service from 10 November to 24 December 2026; 32,462 customers potentially impacted",
+    "zh-hant": "2026 年 11 月 10 日至 12 月 24 日經網站分析服務出現信用卡盜錄；32,462 名顧客可能受影響"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "financial-statement"
+  ],
+  "keep": [
+    "Supré",
+    "Cotton On Group",
+    "OAIC",
+    "ACSC"
+  ],
+  "title": {
+    "en": "Supré — card-skimming attack may have captured payment and personal details of 32,462 customers",
+    "zh-hant": "Supré — 信用卡盜錄攻擊可能竊取 32,462 名顧客的付款及個人資料"
+  },
+  "summary": {
+    "en": "Supré, part of Cotton On Group, told 7NEWS that on 24 December 2026 it identified unauthorised activity on supre.com.au via an external website analytics service that allowed capture of payment card details and personal information entered at checkout between 10 November and 24 December 2026. It said 32,462 customers were potentially impacted and were contacted the same day, that the analytics service was disabled, and that the OAIC and ACSC were notified. ABC News reported researchers had detected fake checkout fields harvesting card data.",
+    "zh-hant": "屬 Cotton On Group 的 Supré 向 7NEWS 表示，於 2026 年 12 月 24 日發現 supre.com.au 經外部網站分析服務出現未經授權活動，令 2026 年 11 月 10 日至 12 月 24 日在結帳輸入的付款卡資料及個人資料可能被擷取。該公司表示 32,462 名顧客可能受影響並已於同日接獲聯絡，已停用該分析服務，並已通知 OAIC 及 ACSC。ABC News 報道研究人員發現假結帳欄位用於竊取卡資料。"
+  },
+  "known": [
+    {
+      "en": "7NEWS published Supré's statement with the 32,462 figure, date window and regulator notifications.",
+      "zh-hant": "7NEWS 刊出 Supré 聲明，包括 32,462 人數字、時段及監管機構通知。"
+    },
+    {
+      "en": "ABC News reported the six-week skimming period. A security researcher quoted by ABC said the malicious code was built to collect full card numbers, expiry dates and security codes, as well as customers' names, email addresses, phone numbers and postal addresses.",
+      "zh-hant": "ABC News 報道為期六週的盜錄時段。ABC 引述一名保安研究人員指，惡意程式專門收集完整卡號、到期日及保安碼，以及顧客的姓名、電郵、電話及郵寄地址。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Supré's own statement refers to payment card details and personal information without listing each field.",
+      "zh-hant": "Supré 本身的聲明只提及付款卡資料及個人資料，未逐項列出欄位。"
+    },
+    {
+      "en": "Whether stolen card data has been used for fraud is not confirmed in the cited coverage.",
+      "zh-hant": "引述報道未確認被竊卡資料是否已用於欺詐。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Payment card details and personal information at checkout",
+        "zh-hant": "結帳時的付款卡資料及個人資料"
+      },
+      "detail": {
+        "en": "Supré said an unauthorised party could capture payment card details and personal information entered during checkout in the stated window.",
+        "zh-hant": "Supré 表示未經授權一方可在所述時段擷取結帳時輸入的付款卡資料及個人資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Affected shoppers may see fraudulent card charges or phishing about a Supré order.",
+    "zh-hant": "受影響顧客可能遇到欺詐卡交易或有關 Supré 訂單的釣魚。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Unexpected card transactions",
+        "zh-hant": "異常卡交易"
+      },
+      "sign": {
+        "en": "Charges you do not recognise appear on a card used on supre.com.au between 10 November and 24 December 2026.",
+        "zh-hant": "你在 2026 年 11 月 10 日至 12 月 24 日於 supre.com.au 使用的信用卡出現不明帳項。"
+      },
+      "detail": {
+        "en": "Contact your bank or card issuer and ask about freezing or replacing the card.",
+        "zh-hant": "請聯絡銀行或發卡機構，並考慮凍結或更換該卡。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Check cards used on Supré's website in the attack window",
+        "zh-hant": "檢查攻擊時段內曾在 Supré 網站使用的信用卡"
+      },
+      "body": {
+        "en": "Review statements from 10 November to 24 December 2026 and report suspicious transactions to your bank.",
+        "zh-hant": "請檢查 2026 年 11 月 10 日至 12 月 24 日的結單，並向銀行報告可疑交易。"
+      }
+    },
+    {
+      "title": {
+        "en": "Treat unexpected Supré refund or security messages cautiously",
+        "zh-hant": "小心對待突如其來的 Supré 退款或保安訊息"
+      },
+      "body": {
+        "en": "Do not click links or share one-time codes from unsolicited emails or texts about this incident.",
+        "zh-hant": "切勿點擊與此事故有關的不明電郵或短訊中的連結，亦不要提供一次性驗證碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Follow any notice Supré sent you on 24 December",
+        "zh-hant": "遵從 Supré 於 12 月 24 日發出的通知"
+      },
+      "body": {
+        "en": "Use contact details from Supré's or Cotton On Group's official websites if you need to follow up.",
+        "zh-hant": "如需跟進，請使用 Supré 或 Cotton On Group 官方網站上的聯絡方式。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-10",
+      "text": {
+        "en": "Supré said the unauthorised capture window on its website began.",
+        "zh-hant": "Supré 表示網站上的未經授權擷取時段開始。"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "text": {
+        "en": "Supré identified the activity, disabled the analytics service, contacted 32,462 potentially impacted customers and notified the OAIC and ACSC.",
+        "zh-hant": "Supré 發現該活動、停用分析服務、聯絡 32,462 名可能受影響顧客，並通知 OAIC 及 ACSC。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from 7NEWS and ABC News reports of Supré's 24 December 2026 statement.",
+        "zh-hant": "本頁根據 7NEWS 及 ABC News 對 Supré 2026 年 12 月 24 日聲明的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "7NEWS",
+      "publisherZh": "7NEWS",
+      "title": "More than 30,000 Supré customers caught up in card-skimming cyberattack",
+      "url": "https://7news.com.au/news/cyber-attack/more-than-30000-supr-customers-caught-up-in-card-skimming-cyberattack-c-23339727",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司",
+      "title": "Supré customers' card details stolen by hackers in six-week mass skimming attack",
+      "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

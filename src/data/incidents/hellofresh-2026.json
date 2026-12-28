@@ -1,0 +1,183 @@
+{
+  "slug": "hellofresh-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "DE",
+  "country": "DE",
+  "organisation": "HelloFresh",
+  "aliases": [
+    "HelloFresh Group"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "company says unauthorised actors used AI-powered methods to access some customer information across its brands",
+    "zh-hant": "公司表示未經授權人士以 AI 方法存取旗下品牌部分顧客資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "HelloFresh"
+  ],
+  "title": {
+    "en": "HelloFresh — unauthorised access to some customer information across its brands",
+    "zh-hant": "HelloFresh — 旗下品牌部分顧客資料遭未經授權存取"
+  },
+  "summary": {
+    "en": "HelloFresh told customers it discovered on 21 December 2026 that unauthorised actors used AI-powered methods to gain access to information about its customers, and it issued a group statement on 24 December. Australian customers received emails on 26 December listing names, postal or billing addresses, email addresses, phone numbers and order information as possibly involved. HelloFresh said full payment details and passwords were not exposed and there was no indication customer accounts were accessed. It has not published an affected-customer count.",
+    "zh-hant": "HelloFresh 告知顧客，其於 2026 年 12 月 21 日發現未經授權人士以 AI 方法取得顧客資料，並於 12 月 24 日發表集團聲明。澳洲顧客於 12 月 26 日收到電郵，列出姓名、郵寄或帳單地址、電郵、電話及訂單資料可能涉及。HelloFresh 表示完整付款資料及密碼未有外洩，亦無跡象顯示顧客帳戶被登入。公司未公布受影響人數。"
+  },
+  "known": [
+    {
+      "en": "HelloFresh Group's statement of 24 December 2026 said unauthorised actors used AI-powered methods to gain access to some information about customers across its brands, and that full payment information and passwords were not exposed.",
+      "zh-hant": "HelloFresh Group 2026 年 12 月 24 日的聲明表示，未經授權人士以 AI 方法取得旗下品牌部分顧客資料，並確認完整付款資料及密碼未有外洩。"
+    },
+    {
+      "en": "Grocery & Convenience Magazine quoted the Australian customer email and summarised the 24 December group statement.",
+      "zh-hant": "《Grocery & Convenience Magazine》引述澳洲顧客電郵，並概述 12 月 24 日集團聲明。"
+    },
+    {
+      "en": "Notebookcheck and other outlets reported the same discovery date, AI-powered methods wording, and that full payment details and passwords were not exposed.",
+      "zh-hant": "Notebookcheck 等媒體報道相同發現日期、「AI 方法」措辭，以及完整付款資料與密碼未有外洩。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "How many customers are affected, which countries are included, and how AI tools were used have not been stated.",
+      "zh-hant": "受影響顧客人數、涉及國家，以及 AI 工具如何被使用均未說明。"
+    },
+    {
+      "en": "Whether partial payment details (such as last digits) were visible is not clear from the public wording.",
+      "zh-hant": "公開措辭未清楚說明部分付款資料（例如卡號末幾位）是否可見。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Names, addresses, emails, phones and order information",
+        "zh-hant": "姓名、地址、電郵、電話及訂單資料"
+      },
+      "detail": {
+        "en": "Customer emails reported in the media said those fields may have been involved; HelloFresh said full payment details and passwords were not exposed.",
+        "zh-hant": "傳媒報道的顧客電郵稱上述欄位可能涉及；HelloFresh 表示完整付款資料及密碼未有外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Meal-kit customers may receive phishing that quotes a real-looking order or delivery detail.",
+    "zh-hant": "膳食盒顧客可能收到引用看似真實訂單或送貨細節的釣魚訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake HelloFresh delivery or refund messages",
+        "zh-hant": "冒充 HelloFresh 送貨或退款訊息"
+      },
+      "sign": {
+        "en": "An unexpected text or email mentions your order and asks for a password, payment update or one-time code.",
+        "zh-hant": "突如其來的短訊或電郵提及你的訂單，並要求密碼、更新付款或一次性驗證碼。"
+      },
+      "detail": {
+        "en": "Open the HelloFresh app or website yourself instead of using links in the message.",
+        "zh-hant": "請自行開啟 HelloFresh 應用程式或網站，不要使用訊息中的連結。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Stay alert to messages that mention your HelloFresh orders",
+        "zh-hant": "提防提及你 HelloFresh 訂單的訊息"
+      },
+      "body": {
+        "en": "HelloFresh asked customers not to click suspicious links or provide passwords or payment details in response to unsolicited requests.",
+        "zh-hant": "HelloFresh 呼籲顧客不要點擊可疑連結，亦不要因不明要求而提供密碼或付款資料。"
+      }
+    },
+    {
+      "title": {
+        "en": "You do not need to change your HelloFresh password solely because of this notice",
+        "zh-hant": "無需僅因本通知而更改 HelloFresh 密碼"
+      },
+      "body": {
+        "en": "The company said passwords were not exposed and accounts were not accessed. Still change reused passwords on other sites if the same password was used elsewhere.",
+        "zh-hant": "公司表示密碼未有外洩、帳戶未被登入。若同一密碼用於其他網站，仍應更改那些網站的密碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for identity-related scams using your address or phone",
+        "zh-hant": "留意利用你地址或電話的身份詐騙"
+      },
+      "body": {
+        "en": "Be cautious of unexpected parcel, census or bank messages that already know your contact details.",
+        "zh-hant": "對已知你聯絡資料的突發包裹、普查或銀行訊息保持警惕。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "HelloFresh said it discovered the unauthorised access.",
+        "zh-hant": "HelloFresh 表示發現未經授權存取。"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "text": {
+        "en": "HelloFresh Group issued a public statement about unauthorised actors using AI-powered methods.",
+        "zh-hant": "HelloFresh Group 發表公開聲明，指未經授權人士使用 AI 方法。"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "text": {
+        "en": "Australian customers received notification emails describing the data types that may be involved.",
+        "zh-hant": "澳洲顧客收到通知電郵，說明可能涉及的資料類型。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from HelloFresh Group's 24 December 2026 statement and Grocery & Convenience Magazine and Notebookcheck reports of its customer notices.",
+        "zh-hant": "本頁根據 HelloFresh Group 2026 年 12 月 24 日聲明，以及 Grocery & Convenience Magazine 及 Notebookcheck 對其顧客通知的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "HelloFresh Group",
+      "publisherZh": "HelloFresh Group",
+      "title": "Update on a recent security incident (24 December 2026)",
+      "url": "https://assets.ctfassets.net/irplh84t0tdt/5IqvmwH3znoiuCm2Vc7ynj/5ff6ce674dfc5f5de3d575637c4a8c01/Security_Incident_-_Group_Page__3_.pdf",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "Grocery & Convenience Magazine",
+      "publisherZh": "Grocery & Convenience Magazine",
+      "title": "HelloFresh Joins Growing List of Brands Hit by Hackers",
+      "url": "https://gcmag.com.au/hellofresh-joins-growing-list-of-brands-hit-by-hackers/",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "Notebookcheck",
+      "publisherZh": "Notebookcheck",
+      "title": "HelloFresh data breach: What was exposed and what to do now",
+      "url": "https://www.notebookcheck.net/HelloFresh-data-breach-What-was-exposed-and-what-to-do-now.1489216.0.html",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "slug": "mistral-ai-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "FR",
+  "country": "FR",
+  "organisation": "Mistral AI",
+  "aliases": [
+    "Mistral",
+    "Vibe"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised access to a limited number of Vibe sandboxes created on 3–4 November 2026; users asked to rotate credentials",
+    "zh-hant": "2026 年 11 月 3 至 4 日建立的部分 Vibe 沙盒遭未經授權存取；用戶被要求輪換憑證"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Mistral AI",
+    "Vibe",
+    "GitHub"
+  ],
+  "title": {
+    "en": "Mistral AI — unauthorised access to a limited number of Vibe sandboxes",
+    "zh-hant": "Mistral AI — 部分 Vibe 沙盒遭未經授權存取"
+  },
+  "summary": {
+    "en": "Paris-based Mistral AI told customers that an unidentified third party gained unauthorised access to a limited number of Vibe sandboxes created on 3 and 4 November 2026. Only sandboxes active during the attack could be reached. Mistral said it could not confirm precisely which data was present or copied; depending on usage this may include source code (including GitHub repositories), uploaded files and Vibe session content and history. It began emailing affected customers on 24 December 2026 asking them to revoke or rotate secrets and credentials stored in those environments. BleepingComputer and SecurityWeek reported the disclosure.",
+    "zh-hant": "總部在巴黎的 Mistral AI 告知顧客，不明第三方於 2026 年 11 月 3 及 4 日建立的部分 Vibe 沙盒取得未經授權存取；只有攻擊期間仍活躍的沙盒可被觸及。Mistral 表示無法確切確認各沙盒內存有或被複製的資料；視乎用途，可能包括原始碼（包括 GitHub 倉庫）、上載檔案及 Vibe 工作階段內容與歷史。公司於 2026 年 12 月 24 日開始電郵受影響顧客，要求撤銷或輪換存放於該等環境的密鑰及憑證。BleepingComputer 及 SecurityWeek 報道了此次披露。"
+  },
+  "known": [
+    {
+      "en": "BleepingComputer quoted Mistral's customer notice on the November sandbox access window and the December notification asking users to rotate credentials.",
+      "zh-hant": "BleepingComputer 引述 Mistral 顧客通知，說明 11 月沙盒存取時段及 12 月要求用戶輪換憑證的通知。"
+    },
+    {
+      "en": "SecurityWeek reported that Mistral confirmed the incident to AFP and said the unauthorised access was contained within a few hours.",
+      "zh-hant": "SecurityWeek 報道 Mistral 向法新社（AFP）確認事故，並表示未經授權存取在數小時內已被遏制。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Mistral said it cannot confirm precisely what data was present in each sandbox or what was copied.",
+      "zh-hant": "Mistral 表示無法確切確認各沙盒內存有或被複製的資料。"
+    },
+    {
+      "en": "How many customers or sandboxes were affected has not been published as a total.",
+      "zh-hant": "受影響顧客或沙盒總數尚未公布。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Sandbox contents such as code, files and session history",
+        "zh-hant": "沙盒內容例如程式碼、檔案及工作階段歷史"
+      },
+      "detail": {
+        "en": "Mistral listed possible content types but said it cannot confirm what was present or copied in each affected sandbox.",
+        "zh-hant": "Mistral 列出可能的內容類型，但表示無法確認每個受影響沙盒內存有或被複製的資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Developers who stored secrets in Vibe may see those credentials abused on GitHub or cloud accounts.",
+    "zh-hant": "曾在 Vibe 存放密鑰的開發者，可能見到該等憑證在 GitHub 或雲端帳戶被濫用。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Unexpected GitHub or cloud API activity",
+        "zh-hant": "GitHub 或雲端 API 異常活動"
+      },
+      "sign": {
+        "en": "New tokens, pushes or resource changes appear after you used secrets inside a November Vibe sandbox.",
+        "zh-hant": "你在 11 月 Vibe 沙盒使用密鑰後，出現新權杖、推送或資源變更。"
+      },
+      "detail": {
+        "en": "Revoke the related tokens and review audit logs on those services.",
+        "zh-hant": "請撤銷相關權杖，並檢查該等服務的稽核紀錄。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Rotate secrets that may have been in an affected Vibe sandbox",
+        "zh-hant": "輪換可能曾存放於受影響 Vibe 沙盒的密鑰"
+      },
+      "body": {
+        "en": "Revoke API keys, GitHub tokens, cloud credentials and other secrets you placed in sandboxes created on 3–4 November 2026.",
+        "zh-hant": "請撤銷你放進 2026 年 11 月 3 至 4 日建立之沙盒的 API 金鑰、GitHub 權杖、雲端憑證及其他密鑰。"
+      }
+    },
+    {
+      "title": {
+        "en": "Review GitHub and cloud audit logs",
+        "zh-hant": "檢查 GitHub 及雲端稽核紀錄"
+      },
+      "body": {
+        "en": "Look for unexpected access after early November and remove unknown apps or keys.",
+        "zh-hant": "請留意 11 月初之後的異常存取，並移除不明應用程式或金鑰。"
+      }
+    },
+    {
+      "title": {
+        "en": "Treat unexpected Mistral security emails cautiously",
+        "zh-hant": "小心對待突如其來的 Mistral 保安電郵"
+      },
+      "body": {
+        "en": "Prefer guidance on Mistral's official site or app over links in unsolicited messages.",
+        "zh-hant": "請優先相信 Mistral 官方網站或應用程式上的指引，而非不明訊息中的連結。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-03",
+      "text": {
+        "en": "Mistral said some Vibe sandboxes created on 3–4 November 2026 were later found to have been accessible to an unauthorised party.",
+        "zh-hant": "Mistral 表示 2026 年 11 月 3 至 4 日建立的部分 Vibe 沙盒其後被發現可被未經授權一方存取。"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "text": {
+        "en": "Mistral began emailing affected customers asking them to rotate credentials.",
+        "zh-hant": "Mistral 開始電郵受影響顧客，要求輪換憑證。"
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "text": {
+        "en": "SecurityWeek reported that Mistral confirmed the incident to AFP.",
+        "zh-hant": "SecurityWeek 報道 Mistral 向法新社（AFP）確認事故。"
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "text": {
+        "en": "BleepingComputer published details from Mistral's customer notice.",
+        "zh-hant": "BleepingComputer 刊出 Mistral 顧客通知細節。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from BleepingComputer and SecurityWeek reports of Mistral AI's December 2026 disclosure.",
+        "zh-hant": "本頁根據 BleepingComputer 及 SecurityWeek 對 Mistral AI 2026 年 12 月披露的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "BleepingComputer",
+      "publisherZh": "BleepingComputer",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "SecurityWeek",
+      "publisherZh": "SecurityWeek",
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "accessed": "2026-12-29"
+    }
+  ]
+}
