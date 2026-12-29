@@ -1,0 +1,148 @@
+{
+  "slug": "queensland-health-optml-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Brisbane",
+  "organisation": "Queensland Health",
+  "aliases": [
+    "OpTML"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "incident at provider of OpTML patient and staff travel system; extraction of information not definitively excluded",
+    "zh-hant": "OpTML 病人及職員交通系統供應商發生事故；未能完全排除資料被抽取"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Queensland Health",
+    "OpTML"
+  ],
+  "title": {
+    "en": "Queensland Health — incident at provider of OpTML travel system",
+    "zh-hant": "Queensland Health — OpTML 交通系統供應商發生事故"
+  },
+  "summary": {
+    "en": "The Queensland Government said Queensland Health was notified on 18 December 2026 of a cybersecurity incident affecting the external provider of OpTML, a third-party patient and staff travel management system used by Cairns and Hinterland and Torres and Cape Hospital and Health Services. As at 22 December 2026, the vendor advised there was no evidence patient records had been obtained, but extraction of patient or staff information had not been definitively excluded. On 24 December 2026 the Queensland Government said the impacted service had found no breaches that required notification, and OpTML remained offline as a precaution.",
+    "zh-hant": "昆士蘭政府表示，Queensland Health 於 2026 年 12 月 18 日獲通知，第三方病人及職員交通管理系統 OpTML 的外部供應商發生網絡保安事故。該系統由 Cairns and Hinterland 及 Torres and Cape 醫院及健康服務使用。截至 2026 年 12 月 22 日，供應商表示沒有證據顯示病人記錄被取得，但未能完全排除病人或職員資料被抽取。2026 年 12 月 24 日，昆士蘭政府表示受影響的服務經檢視後未發現須依法通報的外洩，OpTML 仍作為預防措施保持離線。"
+  },
+  "known": [
+    {
+      "en": "The Queensland Government said alternative processes were being used to arrange patient and staff travel, and patient travel had not been affected.",
+      "zh-hant": "昆士蘭政府表示正以其他程序安排病人及職員交通，病人交通未受影響。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The Queensland Government has not named the provider or said what information, if any, was taken.",
+      "zh-hant": "昆士蘭政府未有公開供應商名稱，亦未說明是否有資料被取走。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Patient and staff information",
+        "zh-hant": "病人及職員資料"
+      },
+      "detail": {
+        "en": "The vendor advised there was no evidence patient records were obtained, but extraction of patient or staff information had not been definitively excluded.",
+        "zh-hant": "供應商表示沒有證據顯示病人記錄被取得，但未能完全排除病人或職員資料被抽取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "People who use patient travel services may receive unexpected messages about travel arrangements.",
+    "zh-hant": "使用病人交通服務的人士可能收到有關交通安排的突發訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "text": {
+        "en": "Queensland Health was notified of a cybersecurity incident affecting the OpTML provider.",
+        "zh-hant": "Queensland Health 獲通知 OpTML 供應商發生網絡保安事故。"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "text": {
+        "en": "The Queensland Government said no breaches requiring notification were found and OpTML remained offline as a precaution.",
+        "zh-hant": "昆士蘭政府表示未發現須通報的外洩，OpTML 仍作為預防措施保持離線。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from the Queensland Government's cyber response updates of 23 and 24 December 2026 on the OpTML provider incident.",
+        "zh-hant": "本頁根據昆士蘭政府 2026 年 12 月 23 日及 24 日網絡事故應對更新中有關 OpTML 供應商事故的內容加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Queensland Government (Department of Customer Services, Open Data and Small and Family Business)",
+      "publisherZh": "昆士蘭政府客戶服務、開放數據及小型及家族企業部",
+      "title": "Cyber response",
+      "url": "https://www.cdsb.qld.gov.au/news/cyber-response",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

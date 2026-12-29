@@ -1,0 +1,168 @@
+{
+  "slug": "petbarn-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Petbarn",
+  "aliases": [
+    "Greencross Pet Wellness Company"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised access to a customer database between 18 and 19 December 2026; contact, order and partial payment details may be involved",
+    "zh-hant": "2026 年 12 月 18 日至 19 日客戶資料庫遭未經授權存取；可能涉及聯絡、訂單及部分付款資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob"
+  ],
+  "keep": [
+    "Petbarn"
+  ],
+  "title": {
+    "en": "Petbarn — customer database accessed; contact, order and partial payment details may be involved",
+    "zh-hant": "Petbarn — 客戶資料庫被存取；可能涉及聯絡、訂單及部分付款資料"
+  },
+  "summary": {
+    "en": "ABC News reported on 23 December 2026 that Petbarn had alerted customers to a cyber breach it said occurred between 18 and 19 December 2026. Petbarn said it detected unauthorised access to a single customer database containing certain customer data. It said the information that could have been accessed included contact details, order details, IP addresses, gender, date of birth, and incomplete payment card or PayPal details, and that no complete card numbers, card security codes or PayPal passwords were accessed.",
+    "zh-hant": "ABC News 於 2026 年 12 月 23 日報道，Petbarn 通知客戶一宗其表示發生於 2026 年 12 月 18 日至 19 日的網絡事故。Petbarn 表示發現一個載有若干客戶資料的客戶資料庫遭未經授權存取。它表示可能被存取的資料包括聯絡資料、訂單資料、IP 地址、性別、出生日期，以及不完整的付款卡或 PayPal 資料，並表示沒有完整卡號、信用卡安全碼或 PayPal 密碼被存取。"
+  },
+  "known": [
+    {
+      "en": "Petbarn said there had been no wider impact to its systems and that online and in-store systems continued to operate as normal, according to ABC News.",
+      "zh-hant": "據 ABC News 報道，Petbarn 表示其系統沒有受到更廣泛影響，網上及門市系統照常運作。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The number of affected customers is not stated in the ABC report.",
+      "zh-hant": "ABC 報道未有說明受影響客戶人數。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Contact details, order details, dates of birth and partial payment details",
+        "zh-hant": "聯絡資料、訂單資料、出生日期及部分付款資料"
+      },
+      "detail": {
+        "en": "Petbarn said these could have been accessed.",
+        "zh-hant": "Petbarn 表示這些資料可能被存取。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Full card numbers, security codes and PayPal passwords",
+        "zh-hant": "完整卡號、安全碼及 PayPal 密碼"
+      },
+      "detail": {
+        "en": "Petbarn said these were not accessed.",
+        "zh-hant": "Petbarn 表示這些資料沒有被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Customers may receive phishing messages that refer to orders.",
+    "zh-hant": "客戶可能收到提及訂單的釣魚訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "text": {
+        "en": "The breach window began, according to Petbarn as reported by ABC News.",
+        "zh-hant": "據 ABC News 引述 Petbarn，事故時段於當日開始。"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "text": {
+        "en": "ABC News reported Petbarn's customer alert.",
+        "zh-hant": "ABC News 報道 Petbarn 向客戶發出的通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from ABC News' live blog report of 23 December 2026 quoting Petbarn's customer email, and 7NEWS' report of the same day.",
+        "zh-hant": "本頁根據 ABC News 2026 年 12 月 23 日引述 Petbarn 客戶電郵的直播報道，以及 7NEWS 同日的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司新聞",
+      "title": "Petbarn has reported a cyber breach, with parts of card details accessed",
+      "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044#live-blog-post-370814",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "7NEWS",
+      "publisherZh": "7NEWS",
+      "title": "Australian Petbarn customers sent warning after data breach involving PayPal and IP addresses",
+      "url": "https://7news.com.au/news/cyber-attack/australian-petbarn-customers-sent-warning-after-data-breach-involving-paypal-and-ip-addresses-c-23335441",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

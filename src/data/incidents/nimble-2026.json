@@ -1,0 +1,141 @@
+{
+  "slug": "nimble-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Nimble",
+  "aliases": [
+    "Nimble Australia"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised external party accessed systems holding customer information, including ID, Medicare and bank details",
+    "zh-hant": "未經授權的外部人士進入存有客戶資料的系統，涉及身份證明、Medicare 及銀行資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "id-document",
+    "financial-statement",
+    "health"
+  ],
+  "keep": [
+    "Nimble"
+  ],
+  "title": {
+    "en": "Nimble — customer information accessed, including identity, Medicare and bank details",
+    "zh-hant": "Nimble — 客戶資料被存取，包括身份證明、Medicare 及銀行資料"
+  },
+  "summary": {
+    "en": "Nimble, a small loans lender, said on its website that it recently experienced a cyber incident in which an unauthorised external party accessed some of its systems that held customer information. It said affected information may include basic personal and contact details, passport information, driver licence or photo card information, Medicare card scans or numbers, bank account information, financial information such as salary or loans, and for some customers health information relating to hardship requests.",
+    "zh-hant": "小型貸款機構 Nimble 在網站表示最近發生網絡事故，未經授權的外部人士進入其部分存有客戶資料的系統。它表示受影響資料可能包括基本個人及聯絡資料、護照資料、駕駛執照或相片證件資料、Medicare 卡掃描或號碼、銀行帳戶資料、薪金或貸款等財務資料，部分客戶亦涉及與困難援助申請有關的健康資料。"
+  },
+  "known": [
+    {
+      "en": "Nimble said independent cyber security experts had not identified evidence that information had been published online or misused, and that it had notified the OAIC.",
+      "zh-hant": "Nimble 表示獨立網絡保安專家未發現資料被發布到網上或被濫用的證據，並已通知 OAIC。"
+    },
+    {
+      "en": "Nimble said it had already contacted some customers whose information its investigation confirmed was affected, and published the notice for all customers as a precaution.",
+      "zh-hant": "Nimble 表示已聯絡部分經調查確認資料受影響的客戶，並以防範性質向所有客戶發布通知。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The number of affected customers and the date of the incident are not stated in the notice.",
+      "zh-hant": "通知未有說明受影響客戶數目及事故日期。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Identity documents, Medicare, bank and financial details",
+        "zh-hant": "身份證明文件、Medicare、銀行及財務資料"
+      },
+      "detail": {
+        "en": "Nimble listed these among information that may have been affected.",
+        "zh-hant": "Nimble 將這些資料列為可能受影響的資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Customers may receive scam calls that quote loan or identity details.",
+    "zh-hant": "客戶可能收到引用貸款或身份資料的詐騙來電。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from Nimble's notice on its website about a recent cyber incident.",
+        "zh-hant": "本頁根據 Nimble 網站上有關近期網絡事故的通知加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Nimble",
+      "publisherZh": "Nimble 官方",
+      "title": "Important information about a cyber incident",
+      "url": "https://nimble.com.au/incident/cyber/web.html/",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

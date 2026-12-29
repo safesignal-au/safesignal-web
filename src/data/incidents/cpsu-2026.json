@@ -1,0 +1,160 @@
+{
+  "slug": "cpsu-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Community and Public Sector Union (CPSU)",
+  "aliases": [
+    "CPSU"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "third-party tool used to access part of internal systems; member contact details involved",
+    "zh-hant": "第三方工具被用於進入部分內部系統；涉及會員聯絡資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "CPSU",
+    "Community and Public Sector Union"
+  ],
+  "title": {
+    "en": "Community and Public Sector Union (CPSU) — member contact details involved in incident via external provider",
+    "zh-hant": "Community and Public Sector Union (CPSU) — 經外部供應商發生的事故涉及會員聯絡資料"
+  },
+  "summary": {
+    "en": "The CPSU said it had been made aware of a cyber incident affecting an external technology provider it uses. It said an unauthorised party gained access to a limited part of the CPSU's internal systems between 8 and 11 December 2026 through the provider's tool, and that the incident was part of a wider cyber incident affecting several unions across Australia. It said the member information involved appeared limited to contact details: first and last names, phone numbers and email addresses.",
+    "zh-hant": "CPSU 表示得悉其使用的外部科技供應商發生網絡事故。它表示 2026 年 12 月 8 日至 11 日期間，未經授權人士透過該供應商的工具進入 CPSU 內部系統的有限部分，而事件屬影響澳洲多個工會的較大型網絡事故的一部分。它表示涉及的會員資料看來限於聯絡資料：姓名、電話號碼及電郵地址。"
+  },
+  "known": [
+    {
+      "en": "The CPSU said there had not been any access to its membership system iMIS or to member financial details.",
+      "zh-hant": "CPSU 表示其會員系統 iMIS 及會員財務資料未有被存取。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The number of affected members is not stated.",
+      "zh-hant": "受影響會員人數未有說明。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Member names, phone numbers and email addresses",
+        "zh-hant": "會員姓名、電話號碼及電郵地址"
+      },
+      "detail": {
+        "en": "The CPSU said the member information involved appeared limited to these contact details.",
+        "zh-hant": "CPSU 表示涉及的會員資料看來限於這些聯絡資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Membership system and financial details",
+        "zh-hant": "會員系統及財務資料"
+      },
+      "detail": {
+        "en": "The CPSU said there had been no access to iMIS or member financial details.",
+        "zh-hant": "CPSU 表示 iMIS 及會員財務資料未有被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Members may receive unexpected messages that mention the CPSU.",
+    "zh-hant": "會員可能收到提及 CPSU 的突發訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "text": {
+        "en": "Unauthorised access to part of CPSU internal systems began, according to the CPSU.",
+        "zh-hant": "據 CPSU 所述，其部分內部系統於當日開始遭未經授權存取。"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "The access window ended, according to the CPSU.",
+        "zh-hant": "據 CPSU 所述，未經授權存取時段於當日結束。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from the CPSU's notice and FAQ on the cyber incident affecting its external technology provider.",
+        "zh-hant": "本頁根據 CPSU 就其外部科技服務供應商網絡事故發出的通知及常見問題加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Community and Public Sector Union",
+      "publisherZh": "澳洲公務員工會 CPSU",
+      "title": "Cyber incident affecting the CPSU",
+      "url": "https://www.cpsu.org.au/CPSU/Content/Info_pages/Cyber_incident_affecting_the_CPSU.aspx",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

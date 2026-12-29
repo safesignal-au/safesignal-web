@@ -1,0 +1,191 @@
+{
+  "slug": "everlight-radiology-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Canberra",
+  "organisation": "Everlight Radiology",
+  "aliases": [
+    "Everlight"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "help-desk impersonation at imaging provider exposed patient information held for Canberra and Queensland health services",
+    "zh-hant": "影像服務供應商遭假冒服務台入侵，坎培拉及昆士蘭衞生服務的病人資料外洩"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "health",
+    "id-document"
+  ],
+  "keep": [
+    "Everlight Radiology",
+    "Canberra Health Services",
+    "Queensland Health",
+    "380"
+  ],
+  "title": {
+    "en": "Everlight Radiology — patient information held for Canberra and Queensland health services accessed",
+    "zh-hant": "Everlight Radiology — 為坎培拉及昆士蘭衞生服務保存的病人資料被存取"
+  },
+  "summary": {
+    "en": "Canberra Health Services said on 24 December 2026 that it had been notified of a cyber security incident on 7 December 2026 involving Everlight Radiology, an external medical imaging provider, in which a single Everlight staff account was accessed without authorisation. It said the incident involved access to some personal and clinical information of medical imaging patients at Canberra Hospital and North Canberra Hospital between 2019 and 2025. The Canberra Times reported on 25 December 2026 that investigators had identified unauthorised access to information about more than 380 patients. The Queensland Government said Everlight notified the Sunshine Coast and Gold Coast hospital and health services that patient details held by them had been identified in a data breach.",
+    "zh-hant": "Canberra Health Services 於 2026 年 12 月 24 日表示，獲通知外部醫學影像服務供應商 Everlight Radiology 於 2026 年 12 月 7 日發生網絡保安事故，一個 Everlight 職員帳戶遭未經授權存取。它表示事故涉及坎培拉醫院及北坎培拉醫院 2019 年至 2025 年間醫學影像病人的部分個人及臨床資料被存取。《坎培拉時報》於 2026 年 12 月 25 日報道，調查人員發現超過 380 名病人的資料遭未經授權存取。Queensland Health 所屬的昆士蘭政府表示，Everlight 通知陽光海岸及黃金海岸醫院及健康服務，它們的病人資料在一宗資料外洩中被發現。"
+  },
+  "known": [
+    {
+      "en": "The Canberra Times reported that an impostor telephoned an Everlight staff member on 7 December 2026 posing as an IT helpdesk worker and persuaded them to provide access.",
+      "zh-hant": "《坎培拉時報》報道，一名冒認者於 2026 年 12 月 7 日假扮 IT 服務台人員致電一名 Everlight 職員，誘使對方提供存取權限。"
+    },
+    {
+      "en": "The Queensland Government said on 23 December 2026 that affected Queensland patient details included names, addresses, dates of birth and Medicare details, with a total of 15 patients impacted at that time; on 24 December 2026 it said affected patients were being contacted directly.",
+      "zh-hant": "昆士蘭政府於 2026 年 12 月 23 日表示，受影響的昆士蘭病人資料包括姓名、地址、出生日期及 Medicare 資料，當時共有 15 名病人受影響；2026 年 12 月 24 日表示正直接聯絡受影響病人。"
+    },
+    {
+      "en": "Canberra Health Services said Everlight advised the incident had been contained, and that affected patients would be contacted by Canberra Health Services, not by Everlight.",
+      "zh-hant": "Canberra Health Services 表示 Everlight 告知事故已受控，受影響病人會由 Canberra Health Services 聯絡，而非 Everlight。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The final number of affected patients in Canberra and Queensland, and whether the information has been misused, is not stated.",
+      "zh-hant": "坎培拉及昆士蘭最終受影響病人數目，以及資料是否已被濫用，來源未有說明。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Patient personal and clinical information",
+        "zh-hant": "病人個人及臨床資料"
+      },
+      "detail": {
+        "en": "Canberra Health Services said some personal and clinical information of medical imaging patients was accessed. The Canberra Times said this could include clinical information in referrals and reports, or names and dates of birth.",
+        "zh-hant": "Canberra Health Services 表示醫學影像病人的部分個人及臨床資料被存取。《坎培拉時報》指可能包括轉介信及報告內的臨床資料，或姓名及出生日期。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Patients may be targeted by scammers claiming to have information about the hack.",
+    "zh-hant": "病人可能成為騙徒目標，騙徒聲稱掌握有關事故的資料。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake follow-up calls about the breach",
+        "zh-hant": "假冒跟進事故的來電"
+      },
+      "sign": {
+        "en": "Someone contacts you claiming to be from a health service or Everlight about the breach and asks for personal, Medicare or payment details.",
+        "zh-hant": "有人自稱衞生服務或 Everlight 人員就事故聯絡你，並要求提供個人、Medicare 或付款資料。"
+      },
+      "detail": {
+        "en": "Canberra Health Services said patients would be contacted by Canberra Health Services, and warned of scammers claiming to have information about the hack.",
+        "zh-hant": "Canberra Health Services 表示會由該機構聯絡病人，並提醒慎防聲稱掌握事故資料的騙徒。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-07",
+      "text": {
+        "en": "The incident involving a single Everlight staff account occurred, according to Canberra Health Services.",
+        "zh-hant": "據 Canberra Health Services 所述，涉及一個 Everlight 職員帳戶的事故於當日發生。"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "text": {
+        "en": "The Queensland Government said Everlight had notified the Sunshine Coast and Gold Coast hospital and health services.",
+        "zh-hant": "昆士蘭政府表示 Everlight 已通知陽光海岸及黃金海岸醫院及健康服務。"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "text": {
+        "en": "Canberra Health Services said Everlight had provided details of the affected information.",
+        "zh-hant": "Canberra Health Services 表示 Everlight 已提供受影響資料的詳情。"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "text": {
+        "en": "The Canberra Times reported unauthorised access to information about more than 380 Canberra patients.",
+        "zh-hant": "《坎培拉時報》報道超過 380 名坎培拉病人的資料遭未經授權存取。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from Canberra Health Services' statement of 24 December 2026, the Queensland Government's cyber response updates, and The Canberra Times' report of 25 December 2026.",
+        "zh-hant": "本頁根據 Canberra Health Services 2026 年 12 月 24 日的聲明、昆士蘭政府的網絡事故應對更新，以及《坎培拉時報》2026 年 12 月 25 日的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Canberra Health Services",
+      "publisherZh": "坎培拉衞生服務",
+      "title": "Everlight Radiology Cyber Security Incident",
+      "url": "https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 1,
+      "publisher": "Queensland Government (Department of Customer Services, Open Data and Small and Family Business)",
+      "publisherZh": "昆士蘭政府客戶服務、開放數據及小型及家族企業部",
+      "title": "Cyber response",
+      "url": "https://www.cdsb.qld.gov.au/news/cyber-response",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Canberra Times",
+      "publisherZh": "坎培拉時報",
+      "title": "Hundreds of patient records stolen: the follow-up scam you must avoid",
+      "url": "https://www.canberratimes.com.au/story/9414071/everlight-radiology-breach-affects-over-380-canberra-patients/",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

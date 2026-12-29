@@ -1,0 +1,150 @@
+{
+  "slug": "queensland-health-iag-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Brisbane",
+  "organisation": "Queensland Health",
+  "aliases": [
+    "IAG"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "help-desk impersonation at advisory provider IAG exposed work contact details of fewer than 20 staff",
+    "zh-hant": "顧問服務供應商 IAG 遭假冒服務台入侵，少於 20 名職員的工作聯絡資料外洩"
+  },
+  "dataTypes": [
+    "email",
+    "phone",
+    "employment"
+  ],
+  "keep": [
+    "Queensland Health",
+    "IAG"
+  ],
+  "title": {
+    "en": "Queensland Health — staff contact details accessed through advisory provider IAG",
+    "zh-hant": "Queensland Health — 職員聯絡資料經顧問服務供應商 IAG 被存取"
+  },
+  "summary": {
+    "en": "The Queensland Government said that on 12 December 2026 IAG, a third-party infrastructure advisory service, identified that an unauthorised person had accessed its Microsoft SharePoint following a cyber attack involving someone impersonating its IT help desk. Some of the files accessed contained Queensland Health staff contact details, including work email addresses and phone numbers. Fewer than 20 staff were affected and all had been notified.",
+    "zh-hant": "昆士蘭政府表示，第三方基建顧問服務 IAG 於 2026 年 12 月 12 日發現，有未經授權人士在一宗涉及假冒其 IT 服務台的網絡攻擊後，存取其 Microsoft SharePoint。部分被存取的檔案載有 Queensland Health 職員聯絡資料，包括工作電郵地址及電話號碼。少於 20 名職員受影響，全部已獲通知。"
+  },
+  "known": [
+    {
+      "en": "The Queensland Government listed the IAG incident among several separate Queensland Health incidents on 23 December 2026.",
+      "zh-hant": "昆士蘭政府於 2026 年 12 月 23 日將 IAG 事故列為 Queensland Health 多宗獨立事故之一。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Whether the contact details have been misused is not stated.",
+      "zh-hant": "有關聯絡資料是否已被濫用，來源未有說明。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Work email addresses and phone numbers of fewer than 20 staff",
+        "zh-hant": "少於 20 名職員的工作電郵地址及電話號碼"
+      },
+      "detail": {
+        "en": "Some accessed files contained Queensland Health staff contact details.",
+        "zh-hant": "部分被存取的檔案載有 Queensland Health 職員聯絡資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Affected staff may receive messages that appear to come from colleagues or suppliers.",
+    "zh-hant": "受影響職員可能收到看似來自同事或供應商的訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-12",
+      "text": {
+        "en": "IAG identified unauthorised access to its Microsoft SharePoint.",
+        "zh-hant": "IAG 發現其 Microsoft SharePoint 遭未經授權存取。"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "text": {
+        "en": "The Queensland Government described the IAG incident and said affected staff had been notified.",
+        "zh-hant": "昆士蘭政府說明 IAG 事故，並表示受影響職員已獲通知。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from the Queensland Government's cyber response update of 23 December 2026 on the IAG incident.",
+        "zh-hant": "本頁根據昆士蘭政府 2026 年 12 月 23 日網絡事故應對更新中有關 IAG 事故的內容加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Queensland Government (Department of Customer Services, Open Data and Small and Family Business)",
+      "publisherZh": "昆士蘭政府客戶服務、開放數據及小型及家族企業部",
+      "title": "Cyber response",
+      "url": "https://www.cdsb.qld.gov.au/news/cyber-response",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

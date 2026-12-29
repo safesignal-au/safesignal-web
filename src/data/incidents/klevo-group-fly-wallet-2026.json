@@ -1,0 +1,154 @@
+{
+  "slug": "klevo-group-fly-wallet-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Klevo Group",
+  "aliases": [
+    "Fly Wallet",
+    "KLV"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "potential data breach at a third-party provider may have exposed contact details and card tokens of about 1,800 Fly Wallet customers",
+    "zh-hant": "第三方服務供應商可能發生資料外洩，約 1,800 名 Fly Wallet 客戶的聯絡資料及卡 token 或受影響"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Klevo Group",
+    "Fly Wallet",
+    "1,800"
+  ],
+  "title": {
+    "en": "Klevo Group — potential data breach at Fly Wallet provider may affect about 1,800 customers",
+    "zh-hant": "Klevo Group — Fly Wallet 服務供應商可能發生資料外洩，約 1,800 名客戶或受影響"
+  },
+  "summary": {
+    "en": "Klevo Group told the ASX on 17 December 2026 of a potential data breach at a third-party service provider to its wholly owned subsidiary Fly Wallet. It said the incident may have exposed contact details and card tokens of approximately 1,800 customers in Australia, and that the affected card tokens had been replaced. It said no card numbers, PINs, passwords or identity documents were involved, and that the systems of Klevo and Fly Wallet were not affected.",
+    "zh-hant": "Klevo Group 於 2026 年 12 月 17 日向 ASX 表示，其全資附屬公司 Fly Wallet 的第三方服務供應商可能發生資料外洩。它表示事件可能令約 1,800 名澳洲客戶的聯絡資料及卡 token 外洩，受影響的卡 token 已更換。它表示事件不涉及卡號、PIN、密碼或身份證明文件，Klevo 及 Fly Wallet 的系統亦未受影響。"
+  },
+  "known": [
+    {
+      "en": "Klevo said affected customers and the relevant regulator had been notified, and that Fly Wallet card programmes continued to operate as normal.",
+      "zh-hant": "Klevo 表示已通知受影響客戶及相關監管機構，Fly Wallet 的卡計劃照常運作。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Klevo has not named the third-party provider or said whether the exposed details have been misused.",
+      "zh-hant": "Klevo 未有公開第三方服務供應商的名稱，亦未說明外洩資料是否被濫用。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Contact details and card tokens of about 1,800 customers",
+        "zh-hant": "約 1,800 名客戶的聯絡資料及卡 token"
+      },
+      "detail": {
+        "en": "Klevo said these may have been exposed. The affected card tokens have been replaced.",
+        "zh-hant": "Klevo 表示這些資料可能外洩，受影響的卡 token 已更換。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Card numbers, PINs, passwords and identity documents",
+        "zh-hant": "卡號、PIN、密碼及身份證明文件"
+      },
+      "detail": {
+        "en": "Klevo said none of these were involved.",
+        "zh-hant": "Klevo 表示這些資料均不涉及。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Customers may receive unexpected messages that mention Fly Wallet or this incident.",
+    "zh-hant": "客戶可能收到提及 Fly Wallet 或此事的突發訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "text": {
+        "en": "Klevo Group released an ASX announcement on the potential data breach.",
+        "zh-hant": "Klevo Group 就可能發生的資料外洩發布 ASX 公告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from Klevo Group's ASX announcement of 17 December 2026.",
+        "zh-hant": "本頁根據 Klevo Group 2026 年 12 月 17 日的 ASX 公告加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Klevo Group (ASX announcement)",
+      "publisherZh": "Klevo Group（ASX 公告）",
+      "title": "Notification of potential data breach",
+      "url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03176087-6A1361116",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "city": "Sydney"
+}

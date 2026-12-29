@@ -1,0 +1,178 @@
+{
+  "slug": "regal-hotels-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Regal Hotels",
+  "organisationZh": "Regal Hotels",
+  "aliases": [
+    "Regal Hotels International",
+    "富豪酒店",
+    "iclub"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised access to hotel booking system; names, phone numbers, emails and some passport and identity card numbers may be affected",
+    "zh-hant": "酒店訂房系統遭未經授權存取；姓名、電話、電郵及部分護照和身份證號碼可能受影響"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "id-document"
+  ],
+  "keep": [
+    "Regal Hotels",
+    "Regal",
+    "富豪酒店"
+  ],
+  "title": {
+    "en": "Regal Hotels — unauthorised access to room booking system may affect guest information",
+    "zh-hant": "Regal Hotels — 訂房系統遭未經授權存取，客人資料可能受影響"
+  },
+  "summary": {
+    "en": "Regal Hotels International said it had identified unauthorised access to its hotel booking system. It said personal information that may have been affected includes names, phone numbers, email addresses, passport numbers and identity card numbers, while findings to date indicated passwords, bank account details and payment card information had not been affected. UNWIRE reported that the group said it found abnormalities in the booking system on 12 December 2026.",
+    "zh-hant": "富豪酒店國際控股有限公司表示，發現其酒店訂房系統遭未經授權存取。它表示可能受影響的個人資料包括姓名、電話號碼、電郵地址、護照號碼及身份證號碼，而目前調查結果顯示密碼、銀行帳戶資料及付款卡資料未受影響。UNWIRE 報道，集團表示於 2026 年 12 月 12 日發現訂房系統出現異常。"
+  },
+  "known": [
+    {
+      "en": "Regal Hotels said it had appointed a cybersecurity specialist for a forensic investigation and would contact affected guests once it had further information.",
+      "zh-hant": "富豪酒店表示已委聘網絡保安專家進行鑑證調查，並會在有進一步資料後聯絡受影響客人。"
+    },
+    {
+      "en": "The notice lists Regal and iclub hotels in Hong Kong, including Regal Airport Hotel, Regal Hongkong Hotel, Regal Kowloon Hotel and Regal Riverside Hotel.",
+      "zh-hant": "公告列出香港的富豪及 iclub 酒店，包括富豪機場酒店、富豪香港酒店、富豪九龍酒店及富豪海灣酒店。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The number of affected guests is not stated.",
+      "zh-hant": "受影響客人數未有說明。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, phone numbers, email addresses and some passport and identity card numbers",
+        "zh-hant": "姓名、電話號碼、電郵地址及部分護照和身份證號碼"
+      },
+      "detail": {
+        "en": "Regal Hotels said these may have been affected.",
+        "zh-hant": "富豪酒店表示這些資料可能受影響。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Passwords, bank accounts and payment cards",
+        "zh-hant": "密碼、銀行帳戶及付款卡"
+      },
+      "detail": {
+        "en": "Regal Hotels said findings to date indicated these had not been affected.",
+        "zh-hant": "富豪酒店表示目前調查結果顯示這些資料未受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Guests may receive fake messages about refunds or booking changes.",
+    "zh-hant": "客人可能收到有關退款或更改訂房的假訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake hotel refund or booking messages",
+        "zh-hant": "假冒酒店退款或訂房訊息"
+      },
+      "sign": {
+        "en": "A message claiming to be from a hotel asks you to verify a refund, pay a room charge or provide identity documents.",
+        "zh-hant": "自稱酒店的訊息要求你核實退款、補付房費或提供身份證明文件。"
+      },
+      "detail": {
+        "en": "Verify such messages by contacting the hotel through its official website or published reservations number.",
+        "zh-hant": "請透過酒店官方網站或公布的訂房電話核實此類訊息。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links or share passwords, one-time codes or payment details with callers or messages claiming to be from the organisation. Check through the organisation's official channels.",
+        "zh-hant": "切勿向自稱機構的來電或訊息點擊連結，或提供密碼、一次性驗證碼或付款資料。請透過機構官方渠道核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check suspicious numbers on Scameter",
+        "zh-hant": "在防騙視伏器查核可疑電話"
+      },
+      "body": {
+        "en": "Verify suspicious phone numbers, links and accounts on the Hong Kong Police Scameter before responding.",
+        "zh-hant": "回覆前，可在香港警務處「防騙視伏器」查核可疑電話號碼、連結及帳戶。"
+      }
+    },
+    {
+      "title": {
+        "en": "Call 18222 if you need help",
+        "zh-hant": "如需協助請致電 18222"
+      },
+      "body": {
+        "en": "If you shared information or lost money, contact your bank and the Police Anti-Deception Coordination Centre on 18222.",
+        "zh-hant": "如已提供資料或損失金錢，請聯絡銀行及警方反詐騙協調中心熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-12",
+      "text": {
+        "en": "Regal Hotels found abnormalities in its booking system, according to UNWIRE.",
+        "zh-hant": "據 UNWIRE 報道，富豪酒店於當日發現訂房系統出現異常。"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "text": {
+        "en": "UNWIRE reported the group's notice of unauthorised access.",
+        "zh-hant": "UNWIRE 報道集團有關未經授權存取的公告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from Regal Hotels International's notice of unauthorised access to its room booking system, and UNWIRE's report of 23 December 2026.",
+        "zh-hant": "本頁根據富豪酒店國際有關訂房系統遭未經授權存取的通知，以及 UNWIRE 2026 年 12 月 23 日的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Regal Hotels International",
+      "publisherZh": "富豪酒店國際官方",
+      "title": "Notice of Unauthorised Access to Room Booking System",
+      "url": "https://www.regalhotel.com/en/notice-unauthorised-access-to-room-booking-system",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "UNWIRE.HK",
+      "publisherZh": "UNWIRE.HK",
+      "title": "富豪酒店訂房系統遭入侵 收到退款或補房費訊息先核實",
+      "url": "https://unwire.hk/2026/12/23/regal-hotels-booking-system-breach-scam-warning/tech-secure/",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

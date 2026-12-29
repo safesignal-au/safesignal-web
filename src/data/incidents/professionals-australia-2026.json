@@ -1,0 +1,163 @@
+{
+  "slug": "professionals-australia-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Professionals Australia",
+  "aliases": [],
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised third party accessed documents in Microsoft 365 between 8 and 11 December 2026; some files may have been downloaded",
+    "zh-hant": "未經授權的第三方於 2026 年 12 月 8 日至 11 日期間存取 Microsoft 365 內的文件；部分檔案可能被下載"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Professionals Australia"
+  ],
+  "title": {
+    "en": "Professionals Australia — documents in Microsoft 365 accessed; some files may have been downloaded",
+    "zh-hant": "Professionals Australia — Microsoft 365 內文件被存取；部分檔案可能被下載"
+  },
+  "summary": {
+    "en": "Cyber Daily reported on 17 December 2026 that Professionals Australia, a union for engineers, scientists and technology workers, emailed members about a cyber incident. It quoted the union as saying an unauthorised third party accessed documents stored in its Microsoft 365 environment between 8 and 11 December 2026, and that some files may have been downloaded. The union said the incident was part of a wider cyber incident affecting several unions across Australia, linked to a vulnerability in a third-party tool that connects union membership systems with Microsoft 365.",
+    "zh-hant": "Cyber Daily 於 2026 年 12 月 17 日報道，代表工程師、科學家及科技業人員的工會 Professionals Australia 向會員發出電郵，說明一宗網絡事故。報道引述工會表示，未經授權的第三方於 2026 年 12 月 8 日至 11 日期間存取存放在其 Microsoft 365 環境內的文件，部分檔案可能被下載。工會表示事件屬影響澳洲多個工會的較大型網絡事故一部分，與一個連接工會會員系統和 Microsoft 365 的第三方工具漏洞有關。"
+  },
+  "known": [
+    {
+      "en": "The union said it believed the incident had not affected its membership database, and that it was working to confirm what information was held in the affected documents and which members may be affected, according to Cyber Daily.",
+      "zh-hant": "據 Cyber Daily 報道，工會表示相信事件沒有影響其會員資料庫，並正確認受影響文件所載的資料，以及哪些會員可能受影響。"
+    },
+    {
+      "en": "AJP reported on 18 December 2026 that a union spokesperson said cyber security experts were looking into a breach of the union's Microsoft 365 environment.",
+      "zh-hant": "AJP 於 2026 年 12 月 18 日報道，工會發言人表示網絡保安專家正調查工會 Microsoft 365 環境的入侵事件。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "What information was in the affected documents, and how many members may be affected, is not yet known.",
+      "zh-hant": "受影響文件載有甚麼資料，以及可能有多少會員受影響，目前仍未知道。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Documents stored in Microsoft 365",
+        "zh-hant": "存放在 Microsoft 365 的文件"
+      },
+      "detail": {
+        "en": "The union said documents were accessed and some files may have been downloaded, according to Cyber Daily.",
+        "zh-hant": "據 Cyber Daily 報道，工會表示文件被存取，部分檔案可能被下載。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Members may receive phishing messages that mention the union or this incident.",
+    "zh-hant": "會員可能收到提及工會或此事的釣魚訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "text": {
+        "en": "The period of unauthorised access to documents began, according to the union as quoted by Cyber Daily.",
+        "zh-hant": "據 Cyber Daily 引述工會所述，文件遭未經授權存取的期間於當日開始。"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "The period of unauthorised access ended, according to the union.",
+        "zh-hant": "據工會所述，未經授權存取的期間於當日結束。"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "text": {
+        "en": "Cyber Daily reported the union's email to members.",
+        "zh-hant": "Cyber Daily 報道工會向會員發出的電郵。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from Cyber Daily's report of 17 December 2026 and AJP's report of 18 December 2026.",
+        "zh-hant": "本頁根據 Cyber Daily 2026 年 12 月 17 日及 AJP 2026 年 12 月 18 日的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Cyber Daily",
+      "publisherZh": "Cyber Daily",
+      "title": "Exclusive: STEM union Professionals Australia informs members of data breach",
+      "url": "https://www.cyberdaily.au/security/14603-exclusive-stem-union-professionals-australia-informs-members-of-data-breach",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "AJP",
+      "publisherZh": "AJP",
+      "title": "Data breach contained: union",
+      "url": "https://ajp.com.au/news/data-breach-contained-union/",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "slug": "australian-services-union-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Australian Services Union",
+  "aliases": [
+    "ASU"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "website and membership portal taken offline as a precaution during a cyber incident; member contact details reported compromised",
+    "zh-hant": "網絡事故期間以防範性質關閉網站及會員平台；報道指會員聯絡資料受影響"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "Australian Services Union",
+    "ASU",
+    "CPSU"
+  ],
+  "title": {
+    "en": "Australian Services Union — cyber incident; member contact details reported compromised",
+    "zh-hant": "Australian Services Union — ASU：網絡事故；報道指會員聯絡資料受影響"
+  },
+  "summary": {
+    "en": "The Australian Services Union said on its website that it was temporarily taking its website and membership portal offline as a precaution while it investigated a recent cyber incident with cybersecurity specialists. The Canberra Times reported on 17 December 2026 that first and last names, email addresses and phone numbers were compromised at the CPSU, the Australian Services Union and the Media, Entertainment and Arts Alliance, in a hack affecting multiple unions connected through software systems used by the ACTU.",
+    "zh-hant": "Australian Services Union 在網站表示，正與網絡保安專家調查最近一宗網絡事故，期間以防範性質暫時關閉網站及會員平台。《坎培拉時報》於 2026 年 12 月 17 日報道，在一宗影響多個透過 ACTU 所用軟件系統相連的工會的入侵事件中，CPSU、Australian Services Union 及 Media, Entertainment and Arts Alliance 的會員名字、姓氏、電郵地址及電話號碼受到影響。"
+  },
+  "known": [
+    {
+      "en": "The union said members who needed support should contact their branch directly.",
+      "zh-hant": "工會表示需要支援的會員應直接聯絡所屬分會。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The union has not said on its website what information, if any, was affected or how many members are involved.",
+      "zh-hant": "工會未有在網站說明是否有資料受影響，以及涉及多少會員。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Member names, email addresses and phone numbers",
+        "zh-hant": "會員姓名、電郵地址及電話號碼"
+      },
+      "detail": {
+        "en": "The Canberra Times reported that these details were compromised at the Australian Services Union.",
+        "zh-hant": "《坎培拉時報》報道，Australian Services Union 的這些資料受到影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Members may receive unexpected messages that mention the union or this incident.",
+    "zh-hant": "會員可能收到提及工會或此事的突發訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "text": {
+        "en": "The Canberra Times reported that member contact details were compromised at the union.",
+        "zh-hant": "《坎培拉時報》報道工會會員聯絡資料受到影響。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from the Australian Services Union's notice on its website and The Canberra Times' report of 17 December 2026.",
+        "zh-hant": "本頁根據 Australian Services Union 網站上的通知，以及《坎培拉時報》2026 年 12 月 17 日的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Australian Services Union",
+      "publisherZh": "Australian Services Union 官方",
+      "title": "Services Temporarily Offline",
+      "url": "https://www.asu.com.au/",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Canberra Times",
+      "publisherZh": "《坎培拉時報》",
+      "title": "Public servants' details exposed in Australian union hack",
+      "url": "https://www.canberratimes.com.au/story/9410896/public-servants-details-exposed-in-australian-union-hack/",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

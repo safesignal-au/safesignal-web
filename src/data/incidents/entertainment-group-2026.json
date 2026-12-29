@@ -1,0 +1,160 @@
+{
+  "slug": "entertainment-group-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "The Entertainment Group",
+  "aliases": [
+    "Entertainment",
+    "Entertainment Rewards",
+    "Entertainment membership"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised activity caused platform outage; membership, contact details, order history and some dates of birth affected",
+    "zh-hant": "未經授權活動導致平台中斷；會員、聯絡資料、訂單記錄及部分出生日期受影響"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob"
+  ],
+  "keep": [
+    "The Entertainment Group",
+    "Entertainment"
+  ],
+  "title": {
+    "en": "The Entertainment Group — membership, contact and order details affected by cyber incident",
+    "zh-hant": "The Entertainment Group — 網絡事故影響會員、聯絡及訂單資料"
+  },
+  "summary": {
+    "en": "The Entertainment Group said, in an update last updated on 24 December 2026, that the recent outage of the Entertainment platform was caused by unauthorised activity affecting its systems. It said its investigation was near completion and that the information involved included membership details, contact information, date of birth where provided, and order history. It said there was no evidence that payment card details or account passwords were impacted, and that the app was back online.",
+    "zh-hant": "The Entertainment Group 在最後更新於 2026 年 12 月 24 日的公告中表示，Entertainment 平台早前的服務中斷是由影響其系統的未經授權活動造成。它表示調查接近完成，涉及的資料包括會員資料、聯絡資料、有提供的出生日期，以及訂單記錄。它表示沒有證據顯示付款卡資料或帳戶密碼受影響，應用程式亦已恢復運作。"
+  },
+  "known": [
+    {
+      "en": "Membership details included membership number, membership type and membership start and expiry dates; contact information included name, email address, phone number and postal address.",
+      "zh-hant": "會員資料包括會員號碼、會員類別及會籍開始和到期日；聯絡資料包括姓名、電郵地址、電話號碼及郵寄地址。"
+    },
+    {
+      "en": "The company said it was notifying impacted individuals directly by email, and that those emails would not ask recipients to click a link to log in or provide personal or payment information.",
+      "zh-hant": "公司表示正以電郵直接通知受影響人士，並表示該些電郵不會要求收件人點擊連結登入或提供個人或付款資料。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The number of affected members is not stated in the notice.",
+      "zh-hant": "公告未有說明受影響會員人數。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Membership, contact details, order history and some dates of birth",
+        "zh-hant": "會員、聯絡資料、訂單記錄及部分出生日期"
+      },
+      "detail": {
+        "en": "The company identified this information as impacted.",
+        "zh-hant": "公司確認這些資料受影響。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Payment card details and passwords",
+        "zh-hant": "付款卡資料及密碼"
+      },
+      "detail": {
+        "en": "The company said there was no evidence payment card details or account passwords were impacted.",
+        "zh-hant": "公司表示沒有證據顯示付款卡資料或帳戶密碼受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Members may receive fake Entertainment emails about memberships or rewards.",
+    "zh-hant": "會員可能收到假冒 Entertainment 有關會籍或獎賞的電郵。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "text": {
+        "en": "The Entertainment Group's updated notice said membership, contact, date of birth and order history information was impacted.",
+        "zh-hant": "The Entertainment Group 的更新公告表示會員、聯絡、出生日期及訂單記錄資料受影響。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from The Entertainment Group's cyber incident notice, last updated 24 December 2026.",
+        "zh-hant": "本頁根據 The Entertainment Group 的網絡事故通知（最後更新於 2026 年 12 月 24 日）加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "The Entertainment Group",
+      "publisherZh": "The Entertainment Group 官方",
+      "title": "Cyber Incident - What You Need to Know",
+      "url": "https://www.entertainment.com.au/cyber-incident",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

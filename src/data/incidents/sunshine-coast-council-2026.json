@@ -1,0 +1,157 @@
+{
+  "slug": "sunshine-coast-council-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Sunshine Coast Council",
+  "aliases": [],
+  "category": "network-intrusion",
+  "line": {
+    "en": "scammer posing as IT help desk staff tricked an employee and accessed about 3,000 files; no personal information found accessed",
+    "zh-hant": "騙徒假扮 IT 服務台職員誘使員工提供存取權，存取約 3,000 個檔案；未發現個人資料被存取"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Sunshine Coast Council",
+    "3,000"
+  ],
+  "title": {
+    "en": "Sunshine Coast Council — help desk impersonation scam led to access to about 3,000 files",
+    "zh-hant": "Sunshine Coast Council — 假冒服務台騙案導致約 3,000 個檔案被存取"
+  },
+  "summary": {
+    "en": "The Brisbane Times reported on 18 December 2026 that Sunshine Coast Council confirmed a scammer using voice phishing called an employee, impersonated an IT help desk representative and tricked the employee into providing access to their device, enabling the scammer to access approximately 3,000 council files. A council representative said officers had reviewed the files and confirmed there was no evidence that any personal or sensitive information had been accessed. ABC News reported on 20 December 2026 that the council said the scammer was only able to access internal process instructions.",
+    "zh-hant": "《布里斯本時報》於 2026 年 12 月 18 日報道，Sunshine Coast Council 確認一名騙徒以語音釣魚方式致電一名員工，假扮 IT 服務台代表，誘使該員工提供其裝置的存取權，令騙徒得以存取約 3,000 個議會檔案。議會代表表示，人員已審閱檔案，確認沒有證據顯示任何個人或敏感資料被存取。ABC News 於 2026 年 12 月 20 日報道，議會表示騙徒只能存取內部程序指引。"
+  },
+  "known": [
+    {
+      "en": "A council representative said most of the files were internal process instructions that do not contain sensitive information, and that the breach did not affect any databases, according to the Brisbane Times.",
+      "zh-hant": "據《布里斯本時報》報道，議會代表表示大部分檔案為不含敏感資料的內部程序指引，事故亦沒有影響任何資料庫。"
+    },
+    {
+      "en": "Chief executive John Baker said the incident had been contained and was an isolated attack, and that the council had reported it to the Queensland Police Service.",
+      "zh-hant": "行政總裁 John Baker 表示事故已被控制，屬個別攻擊，議會已向昆士蘭警務處報告。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The council has not said when the call took place.",
+      "zh-hant": "議會未有說明該來電發生的日期。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Personal or sensitive information",
+        "zh-hant": "個人或敏感資料"
+      },
+      "detail": {
+        "en": "The council said there was no evidence that any personal or sensitive information had been accessed.",
+        "zh-hant": "議會表示沒有證據顯示任何個人或敏感資料被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "People dealing with the council may receive calls from someone claiming to be IT support.",
+    "zh-hant": "與議會有往來的人士可能收到自稱 IT 支援的來電。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "text": {
+        "en": "The Brisbane Times reported the council's confirmation of the incident.",
+        "zh-hant": "《布里斯本時報》報道議會確認事故。"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "text": {
+        "en": "ABC News reported the council's statement.",
+        "zh-hant": "ABC News 報道議會的聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from the Brisbane Times' report of 18 December 2026 and ABC News' report of 20 December 2026.",
+        "zh-hant": "本頁根據《布里斯本時報》2026 年 12 月 18 日及 ABC News 2026 年 12 月 20 日的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "Brisbane Times",
+      "publisherZh": "《布里斯本時報》",
+      "title": "Sunshine Coast Council confirms hack, thousands of files accessed",
+      "url": "https://www.brisbanetimes.com.au/national/queensland/sunshine-coast-council-confirms-hack-thousands-of-files-accessed-20261218-p61nnw.html",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司新聞",
+      "title": "Sunshine Coast Council hit by vishing scam as caller impersonates IT help staff",
+      "url": "https://www.abc.net.au/news/2026-12-20/sunshine-coast-council-cyber-vishing-scam/107519864",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

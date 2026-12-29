@@ -1,0 +1,157 @@
+{
+  "slug": "praemium-powerwrap-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Praemium",
+  "aliases": [
+    "Powerwrap",
+    "Praemium Limited"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised access to secondary data environment for Powerwrap; names, contact details, dates of birth and account information may be involved",
+    "zh-hant": "Powerwrap 的次要數據環境遭未經授權存取；可能涉及姓名、聯絡資料、出生日期及帳戶資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "dob",
+    "financial-statement"
+  ],
+  "keep": [
+    "Praemium",
+    "Powerwrap"
+  ],
+  "title": {
+    "en": "Praemium — Powerwrap secondary data environment accessed without authorisation",
+    "zh-hant": "Praemium — Powerwrap 次要數據環境遭未經授權存取"
+  },
+  "summary": {
+    "en": "Praemium told the ASX on 24 December 2026 that it had addressed a security incident involving a secondary data environment hosted by Amazon Web Services for its Powerwrap solution. It said the information involved may include names, contact details, dates of birth and account information, and that it had reported the incident to the OAIC. It said the affected environment is separate from its primary investment platform and does not provide direct access to client funds.",
+    "zh-hant": "Praemium 於 2026 年 12 月 24 日向澳洲證券交易所表示，已處理一宗涉及其 Powerwrap 方案、由 Amazon Web Services 託管的次要數據環境的保安事故。它表示涉及的資料可能包括姓名、聯絡資料、出生日期及帳戶資料，並已向 OAIC 報告事故。它表示受影響環境與其主要投資平台分開，不能直接接觸客戶資金。"
+  },
+  "known": [
+    {
+      "en": "Praemium said compromised access credentials were revoked and it had found no evidence that client funds had been accessed.",
+      "zh-hant": "Praemium 表示已撤銷被盜用的存取憑證，亦未發現客戶資金被存取的證據。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The number of affected people and when the access occurred are not stated.",
+      "zh-hant": "受影響人數及存取發生時間未有說明。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, contact details, dates of birth and account information",
+        "zh-hant": "姓名、聯絡資料、出生日期及帳戶資料"
+      },
+      "detail": {
+        "en": "Praemium said the information involved may include these details.",
+        "zh-hant": "Praemium 表示涉及的資料可能包括這些內容。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Client funds",
+        "zh-hant": "客戶資金"
+      },
+      "detail": {
+        "en": "Praemium said it found no evidence client funds had been accessed.",
+        "zh-hant": "Praemium 表示未發現客戶資金被存取的證據。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Investors may receive messages that refer to their account details.",
+    "zh-hant": "投資者可能收到提及其帳戶資料的訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "text": {
+        "en": "Praemium released an ASX update on the Powerwrap security incident.",
+        "zh-hant": "Praemium 就 Powerwrap 保安事故發布澳洲證券交易所公告。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from Praemium's ASX release of 24 December 2026 on the Powerwrap security incident.",
+        "zh-hant": "本頁根據 Praemium 2026 年 12 月 24 日就 Powerwrap 保安事故發出的 ASX 公告加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Praemium (ASX announcement)",
+      "publisherZh": "Praemium（澳洲證券交易所公告）",
+      "title": "Important update regarding security incident for Powerwrap",
+      "url": "https://announcements.asx.com.au/asxpdf/20261224/pdf/07874wzcxy61sx.pdf",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

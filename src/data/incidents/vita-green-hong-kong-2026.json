@@ -1,0 +1,184 @@
+{
+  "slug": "vita-green-hong-kong-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Vita Green",
+  "organisationZh": "Vita Green",
+  "aliases": [
+    "維特健靈",
+    "Triple Whale"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "Triple Whale supplier incident may affect about 145,472 customers' names, contact details, addresses and spending",
+    "zh-hant": "Triple Whale 供應商事故可能影響約 145,472 名客戶的姓名、聯絡資料、地址及消費額"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "Vita Green",
+    "維特健靈",
+    "Triple Whale",
+    "145,472"
+  ],
+  "title": {
+    "en": "Vita Green — Triple Whale supplier incident may affect about 145,472 customers",
+    "zh-hant": "Vita Green — Triple Whale 供應商事故可能影響約 145,472 名客戶"
+  },
+  "summary": {
+    "en": "HK01 reported on 23 December 2026 that Vita Green said it was notified by a third-party service provider earlier in the month that some data had been accessed without authorisation. The Privacy Commissioner for Personal Data told HK01 that the incident, involving unauthorised access to the systems of third-party data analytics provider Triple Whale discovered on 31 October, may affect the personal data of about 145,472 customers, possibly including names, email addresses, phone numbers, addresses, spending amounts and order details.",
+    "zh-hant": "香港01 於 2026 年 12 月 23 日報道，維特健靈表示本月初接獲第三方服務供應商通知，確認其系統早前曾遭未經授權人士存取部分資料。個人資料私隱專員公署回覆香港01 指，事故涉及第三方數據分析服務供應商 Triple Whale 系統於 10 月 31 日被發現遭未經授權存取，可能影響約 145,472 名客戶的個人資料，當中可能包括姓名、電郵地址、電話號碼、地址、消費金額及訂單詳情等。"
+  },
+  "known": [
+    {
+      "en": "Vita Green said there was currently no evidence that customers' credit card details, payment details or login passwords had been accessed without authorisation, according to HK01.",
+      "zh-hant": "據香港01 報道，維特健靈表示目前未有證據顯示客戶的信用卡資料、付款資料或登入密碼曾被未經授權存取。"
+    },
+    {
+      "en": "The PCPD said the incident may also affect the email addresses of 5 staff members.",
+      "zh-hant": "私隱專員公署表示，事故亦可能影響 5 名員工的電郵地址。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Vita Green has not said how many customers have been notified.",
+      "zh-hant": "維特健靈未有說明已通知多少名客戶。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, contact details, addresses, spending amounts and order details",
+        "zh-hant": "姓名、聯絡資料、地址、消費金額及訂單詳情"
+      },
+      "detail": {
+        "en": "The PCPD said these may be included among affected personal data.",
+        "zh-hant": "私隱專員公署表示受影響個人資料可能包括這些內容。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Credit card, payment details and passwords",
+        "zh-hant": "信用卡、付款資料及密碼"
+      },
+      "detail": {
+        "en": "Vita Green said there was no evidence these had been accessed.",
+        "zh-hant": "維特健靈表示未有證據顯示這些資料被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Customers may receive fake messages that refer to purchases.",
+    "zh-hant": "客戶可能收到提及購物的假訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links or share passwords, one-time codes or payment details with callers or messages claiming to be from the organisation. Check through the organisation's official channels.",
+        "zh-hant": "切勿向自稱機構的來電或訊息點擊連結，或提供密碼、一次性驗證碼或付款資料。請透過機構官方渠道核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check suspicious numbers on Scameter",
+        "zh-hant": "在防騙視伏器查核可疑電話"
+      },
+      "body": {
+        "en": "Verify suspicious phone numbers, links and accounts on the Hong Kong Police Scameter before responding.",
+        "zh-hant": "回覆前，可在香港警務處「防騙視伏器」查核可疑電話號碼、連結及帳戶。"
+      }
+    },
+    {
+      "title": {
+        "en": "Call 18222 if you need help",
+        "zh-hant": "如需協助請致電 18222"
+      },
+      "body": {
+        "en": "If you shared information or lost money, contact your bank and the Police Anti-Deception Coordination Centre on 18222.",
+        "zh-hant": "如已提供資料或損失金錢，請聯絡銀行及警方反詐騙協調中心熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-10-31",
+      "text": {
+        "en": "Unauthorised access to Triple Whale systems was discovered, according to the PCPD as reported by HK01.",
+        "zh-hant": "據香港01 引述私隱專員公署，Triple Whale 系統於當日被發現遭未經授權存取。"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "The PCPD received the organisation's breach notification.",
+        "zh-hant": "私隱專員公署接獲涉事機構的資料外洩通報。"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "text": {
+        "en": "HK01 reported Vita Green's statement and the PCPD's response.",
+        "zh-hant": "香港01 報道維特健靈的聲明及私隱專員公署的回覆。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from HK01's and Sing Tao Headline's reports of 23 December 2026 on Vita Green's statement and the Privacy Commissioner's response.",
+        "zh-hant": "本頁根據香港01 及《星島頭條》2026 年 12 月 23 日對維特健靈聲明及私隱專員公署回覆的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "HK01",
+      "publisherZh": "香港01",
+      "title": "維特健靈資料外泄　私隱公署︰涉14.5萬客戶姓名、電話及消費額等",
+      "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425242/%E7%B6%AD%E7%89%B9%E5%81%A5%E9%9D%88%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-%E7%A7%81%E9%9A%B1%E5%85%AC%E7%BD%B2-%E6%B6%8914-5%E8%90%AC%E5%AE%A2%E6%88%B6%E5%A7%93%E5%90%8D-%E9%9B%BB%E8%A9%B1%E5%8F%8A%E6%B6%88%E8%B2%BB%E9%A1%8D%E7%AD%89",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "Sing Tao Headline",
+      "publisherZh": "《星島頭條》",
+      "title": "維特健靈遭未授權人士存取資料 涉14.5萬客戶個人資料外洩 包括姓名、電話",
+      "url": "https://www.stheadline.com/society/3651305/",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

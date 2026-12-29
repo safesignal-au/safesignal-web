@@ -1,0 +1,143 @@
+{
+  "slug": "hearing-australia-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Hearing Australia",
+  "category": "network-intrusion",
+  "line": {
+    "en": "cyber security incident identified on 11 December 2026; impact on client information still being assessed",
+    "zh-hant": "2026 年 12 月 11 日發現網絡保安事故；對客戶資料的影響仍在評估"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Hearing Australia"
+  ],
+  "title": {
+    "en": "Hearing Australia — cyber security incident identified on 11 December 2026",
+    "zh-hant": "Hearing Australia — 2026 年 12 月 11 日發現網絡保安事故"
+  },
+  "summary": {
+    "en": "Hearing Australia said on 18 December 2026 that it was responding to a cyber security incident identified on 11 December 2026, with support from external cyber security specialists. It said investigations were continuing to determine the extent of the incident and the impact on affected individuals, and that it had reported the incident to the OAIC.",
+    "zh-hant": "Hearing Australia 於 2026 年 12 月 18 日表示，正處理 2026 年 12 月 11 日發現的網絡保安事故，並得到外部網絡保安專家支援。它表示調查仍在進行，以確定事故範圍及對受影響人士的影響，並已向 OAIC 報告事故。"
+  },
+  "known": [
+    {
+      "en": "Hearing Australia said its hearing services were continuing as usual.",
+      "zh-hant": "Hearing Australia 表示其聽力服務照常運作。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Hearing Australia has not said what client information was accessed or how many people are affected.",
+      "zh-hant": "Hearing Australia 未有說明哪些客戶資料被存取，亦未說明受影響人數。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Client information",
+        "zh-hant": "客戶資料"
+      },
+      "detail": {
+        "en": "Hearing Australia said it was continuing to analyse what information had been accessed.",
+        "zh-hant": "Hearing Australia 表示仍在分析哪些資料被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Clients may receive unexpected calls or emails claiming to be from Hearing Australia.",
+    "zh-hant": "客戶可能收到自稱 Hearing Australia 的突發來電或電郵。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "Hearing Australia identified a cyber security incident.",
+        "zh-hant": "Hearing Australia 發現一宗網絡保安事故。"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "text": {
+        "en": "Hearing Australia published a statement to clients.",
+        "zh-hant": "Hearing Australia 向客戶發表聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from Hearing Australia's statement to clients of 18 December 2026.",
+        "zh-hant": "本頁根據 Hearing Australia 2026 年 12 月 18 日向客戶發出的聲明加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Hearing Australia",
+      "publisherZh": "Hearing Australia 官方",
+      "title": "Hearing Australia Cyber Security Incident",
+      "url": "https://www.hearing.com.au/news-and-articles/cyber-security-statement_december-2026",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

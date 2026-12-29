@@ -1,0 +1,159 @@
+{
+  "slug": "blue-cross-hong-kong-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Blue Cross (Asia-Pacific) Insurance",
+  "organisationZh": "Blue Cross (Asia-Pacific) Insurance",
+  "aliases": [
+    "Blue Cross",
+    "藍十字",
+    "Blue Cross HK"
+  ],
+  "category": "service-outage",
+  "line": {
+    "en": "cyberattack detected on 16 December 2026; all digital platforms and apps suspended; no customer data found accessed",
+    "zh-hant": "2026 年 12 月 16 日發現網絡攻擊；所有電子平台及應用程式暫停；未發現客戶資料被存取"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Blue Cross",
+    "藍十字"
+  ],
+  "title": {
+    "en": "Blue Cross (Asia-Pacific) Insurance — cyberattack leads to suspension of digital platforms and apps",
+    "zh-hant": "Blue Cross (Asia-Pacific) Insurance — 網絡攻擊導致電子平台及應用程式暫停服務"
+  },
+  "summary": {
+    "en": "RTHK reported on 18 December 2026 that Blue Cross Insurance said it discovered on Wednesday 16 December 2026 that its computer systems had been hit by a cyberattack, and that all its digital platforms and apps were suspended until safety was confirmed. The company said it had not found any unauthorised access to customer data.",
+    "zh-hant": "香港電台於 2026 年 12 月 18 日報道，藍十字保險表示於 2026 年 12 月 16 日星期三發現電腦系統遭受網絡攻擊，所有電子平台及應用程式暫停服務，待確認安全後恢復。公司表示目前未有發現客戶資料遭到未經授權存取。"
+  },
+  "known": [
+    {
+      "en": "Sing Tao reported that the suspended services included the customer online platform and the Blue Cross HK mobile app.",
+      "zh-hant": "《星島》報道，暫停的服務包括客戶網上平台及「Blue Cross HK」流動應用程式。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The form of the attack and the systems affected have not been disclosed.",
+      "zh-hant": "攻擊形式及受影響系統範圍未有公布。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Customer data",
+        "zh-hant": "客戶資料"
+      },
+      "detail": {
+        "en": "Blue Cross said it had not found any unauthorised access to customer data.",
+        "zh-hant": "藍十字表示目前未有發現客戶資料遭到未經授權存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Customers may receive fake messages about services being restored.",
+    "zh-hant": "客戶可能收到有關恢復服務的假訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links or share passwords, one-time codes or payment details with callers or messages claiming to be from the organisation. Check through the organisation's official channels.",
+        "zh-hant": "切勿向自稱機構的來電或訊息點擊連結，或提供密碼、一次性驗證碼或付款資料。請透過機構官方渠道核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check suspicious numbers on Scameter",
+        "zh-hant": "在防騙視伏器查核可疑電話"
+      },
+      "body": {
+        "en": "Verify suspicious phone numbers, links and accounts on the Hong Kong Police Scameter before responding.",
+        "zh-hant": "回覆前，可在香港警務處「防騙視伏器」查核可疑電話號碼、連結及帳戶。"
+      }
+    },
+    {
+      "title": {
+        "en": "Call 18222 if you need help",
+        "zh-hant": "如需協助請致電 18222"
+      },
+      "body": {
+        "en": "If you shared information or lost money, contact your bank and the Police Anti-Deception Coordination Centre on 18222.",
+        "zh-hant": "如已提供資料或損失金錢，請聯絡銀行及警方反詐騙協調中心熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Blue Cross discovered the cyberattack.",
+        "zh-hant": "藍十字發現網絡攻擊。"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "text": {
+        "en": "RTHK reported Blue Cross's statement.",
+        "zh-hant": "香港電台報道藍十字的聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from RTHK's and Sing Tao Headline's reports of 18 December 2026 on Blue Cross's statement about the cyberattack.",
+        "zh-hant": "本頁根據香港電台及《星島頭條》2026 年 12 月 18 日對藍十字保險網絡攻擊聲明的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTHK News",
+      "publisherZh": "香港電台新聞（RTHK）",
+      "title": "藍十字保險稱電腦系統遭受網絡攻擊 電子平台及應用程式暫停服務",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881954-20261218.htm",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "Sing Tao Headline",
+      "publisherZh": "星島頭條",
+      "title": "藍十字保險遭網絡攻擊 所有電子平台及應用程式暫停服務",
+      "url": "https://www.stheadline.com/society/3649218/",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

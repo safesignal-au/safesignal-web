@@ -1,0 +1,152 @@
+{
+  "slug": "sydney-eye-hospital-foundation-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Sydney",
+  "organisation": "Sydney Eye Hospital Foundation",
+  "aliases": [
+    "Funraisin",
+    "SEHF"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "Funraisin donation platform incident may have exposed card details, names, phone numbers and emails of 22 donors",
+    "zh-hant": "Funraisin 捐款平台事故可能令 22 名捐款人的信用卡資料、姓名、電話及電郵外洩"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone",
+    "financial-statement"
+  ],
+  "keep": [
+    "Sydney Eye Hospital Foundation",
+    "Funraisin"
+  ],
+  "title": {
+    "en": "Sydney Eye Hospital Foundation — donation platform incident may have exposed details of 22 donors",
+    "zh-hant": "Sydney Eye Hospital Foundation — 捐款平台事故可能令 22 名捐款人資料外洩"
+  },
+  "summary": {
+    "en": "Sydney Eye Hospital Foundation said on 15 December 2026 that Funraisin, a platform used for online donations, was investigating a cybersecurity incident. It said it had been notified the incident may have exposed the card details, names, phone numbers and email addresses of donors who gave by card between 20 and 29 November or between 3 and 5 December 2026, and that it had contacted the 22 donors directly affected.",
+    "zh-hant": "Sydney Eye Hospital Foundation 於 2026 年 12 月 15 日表示，網上捐款平台 Funraisin 正調查一宗網絡保安事故。它表示獲通知事故可能令 11 月 20 日至 29 日或 2026 年 12 月 3 日至 5 日期間以信用卡捐款的捐款人的信用卡資料、姓名、電話號碼及電郵地址外洩，並已聯絡 22 名直接受影響的捐款人。"
+  },
+  "known": [
+    {
+      "en": "The foundation said it could not be confirmed at that stage whether any details were taken or misused.",
+      "zh-hant": "基金會表示當時未能確認是否有資料被取走或濫用。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Whether card details were actually taken is not confirmed.",
+      "zh-hant": "信用卡資料是否確實被取走，尚未確認。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Donor card details, names, phone numbers and emails",
+        "zh-hant": "捐款人信用卡資料、姓名、電話及電郵"
+      },
+      "detail": {
+        "en": "The foundation said the incident may have exposed these details.",
+        "zh-hant": "基金會表示事故可能令這些資料外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Donors may receive fake messages about donations.",
+    "zh-hant": "捐款人可能收到有關捐款的假訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-20",
+      "text": {
+        "en": "First period of donations that may have been affected began.",
+        "zh-hant": "可能受影響的第一段捐款期間開始。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "Sydney Eye Hospital Foundation published a cyber security alert.",
+        "zh-hant": "Sydney Eye Hospital Foundation 發布網絡保安警示。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from Sydney Eye Hospital Foundation's cyber security alert of 15 December 2026.",
+        "zh-hant": "本頁根據 Sydney Eye Hospital Foundation 2026 年 12 月 15 日的網絡保安警示加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Sydney Eye Hospital Foundation",
+      "publisherZh": "Sydney Eye Hospital Foundation 官方",
+      "title": "Cyber Security Alert",
+      "url": "https://www.sydneyeyehospitalfoundation.org.au/blog/cyber-security-alert",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

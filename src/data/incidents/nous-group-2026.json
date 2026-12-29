@@ -1,0 +1,155 @@
+{
+  "slug": "nous-group-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Nous Group",
+  "aliases": [
+    "Nous"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "unauthorised access to IT environment involving third-party provider Dicker Data",
+    "zh-hant": "涉及第三方供應商 Dicker Data 的 IT 環境未經授權存取"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Nous Group",
+    "Dicker Data"
+  ],
+  "title": {
+    "en": "Nous Group — unauthorised access to IT environment involving Dicker Data",
+    "zh-hant": "Nous Group — 涉及 Dicker Data 的 IT 環境遭未經授權存取"
+  },
+  "summary": {
+    "en": "Nous Group said, in an update as of 26 December 2026, that it recently became aware of unauthorised access to its IT environment involving Dicker Data, a third-party provider in its technology supply chain. It said its assessment was that the situation had been contained, investigations were ongoing, and it continued to inform and support a small number of impacted clients. The Queensland Government said on 23 December 2026 that Nous Group had advised Queensland Health of a data breach.",
+    "zh-hant": "Nous Group 在截至 2026 年 12 月 26 日的更新中表示，最近得悉其 IT 環境遭未經授權存取，涉及技術供應鏈中的第三方供應商 Dicker Data。它表示評估認為情況已受控，調查仍在進行，並繼續通知及支援少數受影響客戶。昆士蘭政府於 2026 年 12 月 23 日表示，Nous Group 已告知 Queensland Health 一宗資料外洩。"
+  },
+  "known": [
+    {
+      "en": "The Queensland Government said there was no evidence to suggest Queensland Government systems were impacted.",
+      "zh-hant": "昆士蘭政府表示沒有證據顯示昆士蘭政府系統受影響。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Nous Group has not said what information, if any, was accessed or how many people are affected.",
+      "zh-hant": "Nous Group 未有說明是否有資料被存取，亦未說明受影響人數。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Information held by Nous Group",
+        "zh-hant": "Nous Group 持有的資料"
+      },
+      "detail": {
+        "en": "Nous Group has not said whether information was taken.",
+        "zh-hant": "Nous Group 未有說明是否有資料被取走。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Clients of Nous Group may receive messages referring to the incident.",
+    "zh-hant": "Nous Group 的客戶可能收到提及此事的訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "text": {
+        "en": "Nous Group published an operational update on the cyber security incident.",
+        "zh-hant": "Nous Group 就網絡保安事故發布營運更新。"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "text": {
+        "en": "Nous Group's update said the situation appeared contained and investigations were ongoing.",
+        "zh-hant": "Nous Group 的更新表示情況已受控，調查仍在進行。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from Nous Group's operational update, as of 26 December 2026, and the Queensland Government's cyber response updates.",
+        "zh-hant": "本頁根據 Nous Group 截至 2026 年 12 月 26 日的營運更新，以及昆士蘭政府的網絡事故應對更新加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Nous Group",
+      "publisherZh": "Nous Group 官方",
+      "title": "Operational update: Cyber security",
+      "url": "https://nousgroup.com/news-media/operational-update-cyber-security",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 1,
+      "publisher": "Queensland Government (Department of Customer Services, Open Data and Small and Family Business)",
+      "publisherZh": "昆士蘭政府客戶服務、開放數據及小型及家族企業部",
+      "title": "Cyber response",
+      "url": "https://www.cdsb.qld.gov.au/news/cyber-response",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

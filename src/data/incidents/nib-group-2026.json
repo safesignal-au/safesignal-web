@@ -1,0 +1,169 @@
+{
+  "slug": "nib-group-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "nib",
+  "aliases": [
+    "nib Group",
+    "GU Health",
+    "nib holdings"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "two cyber incidents: internal storage held data on 60,000 policyholders; GU Health ticketing system affected fewer than 50",
+    "zh-hant": "兩宗網絡事故：內部儲存系統載有 60,000 名保單持有人資料；GU Health 支援系統影響少於 50 人"
+  },
+  "dataTypes": [
+    "name-address",
+    "dob",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "nib",
+    "GU Health",
+    "60,000"
+  ],
+  "title": {
+    "en": "nib — two cyber incidents affect policyholder data, including 60,000 policyholders from 2020 and 2021",
+    "zh-hant": "nib — 兩宗網絡事故影響保單持有人資料，包括 2020 年及 2021 年的 60,000 名保單持有人"
+  },
+  "summary": {
+    "en": "iTnews reported on 22 December 2026 that health insurer nib Group had disclosed a pair of cyberattacks. One hit an internal document storage system containing data on 60,000 policyholders from 2020 and 2021, comprising name, date of birth, customer number and contact information, and the threat actor also accessed some corporate nib records. In a separate incident, a third-party support ticketing system used for GU Health, which nib owns, was breached, affecting fewer than 50 GU Health policyholders from 2017 to 2022, and claims or banking information may have been accessed.",
+    "zh-hant": "iTnews 於 2026 年 12 月 22 日報道，醫療保險公司 nib Group 披露兩宗網絡攻擊。其中一宗涉及內部文件儲存系統，載有 2020 年及 2021 年 60,000 名保單持有人的資料，包括姓名、出生日期、客戶號碼及聯絡資料，攻擊者亦存取了部分 nib 公司記錄。另一宗獨立事故中，nib 旗下 GU Health 使用的第三方支援票務系統被入侵，影響 2017 年至 2022 年間少於 50 名 GU Health 保單持有人，索償或銀行資料可能被存取。"
+  },
+  "known": [
+    {
+      "en": "nib said the two incidents were discrete and isolated, both contained, and that it did not expect a material impact on operations or financial performance, according to iTnews.",
+      "zh-hant": "據 iTnews 報道，nib 表示兩宗事故屬獨立及個別事件，均已受控，預計不會對營運或財務表現造成重大影響。"
+    },
+    {
+      "en": "iTnews noted the disclosures came a week after nib confirmed another incident affecting a travel insurance business it had sold but still operates.",
+      "zh-hant": "iTnews 指出，是次披露距離 nib 確認另一宗影響其已出售但仍營運的旅遊保險業務的事故相隔一星期。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "nib has not said how the attackers gained access.",
+      "zh-hant": "nib 未有說明攻擊者如何取得存取權限。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, dates of birth, customer numbers and contact details",
+        "zh-hant": "姓名、出生日期、客戶號碼及聯絡資料"
+      },
+      "detail": {
+        "en": "iTnews reported these were held in the internal storage system accessed.",
+        "zh-hant": "iTnews 報道被存取的內部儲存系統載有這些資料。"
+      }
+    },
+    {
+      "level": "partial",
+      "title": {
+        "en": "GU Health claims or banking information",
+        "zh-hant": "GU Health 索償或銀行資料"
+      },
+      "detail": {
+        "en": "nib said claims or banking information may have been accessed in the GU Health incident.",
+        "zh-hant": "nib 表示 GU Health 事故中索償或銀行資料可能被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Policyholders may receive fake messages claiming to be from nib or GU Health.",
+    "zh-hant": "保單持有人可能收到假冒 nib 或 GU Health 的訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "text": {
+        "en": "nib disclosed two cyber incidents, reported by iTnews.",
+        "zh-hant": "nib 披露兩宗網絡事故，由 iTnews 報道。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from nib Group's ASX announcement of 22 December 2026 and iTnews' report of the same day.",
+        "zh-hant": "本頁根據 nib Group 2026 年 12 月 22 日的 ASX 公告及 iTnews 同日的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "nib Group (ASX announcement)",
+      "publisherZh": "nib Group（澳洲證券交易所公告）",
+      "title": "Cyber Update",
+      "url": "https://asx.api.cmfyapp.com/asx-research/1.0/file/2924-03177817-2A1718478",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "iTnews",
+      "publisherZh": "iTnews",
+      "title": "nib breach hits \"internal document storage system\"",
+      "url": "https://www.itnews.com.au/news/nib-breach-hits-internal-document-storage-system-631240",
+      "accessed": "2026-12-29"
+    }
+  ]
+}
