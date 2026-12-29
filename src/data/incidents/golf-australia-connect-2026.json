@@ -1,0 +1,167 @@
+{
+  "slug": "golf-australia-connect-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Golf Australia",
+  "aliases": [
+    "GA CONNECT",
+    "MiClub"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "MiClub connection credentials used to access details of 4,405 golfers from 38 clubs in GA CONNECT",
+    "zh-hant": "MiClub 連接憑證被用於存取 GA CONNECT 內 38 個球會 4,405 名高爾夫球手的資料"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "dob"
+  ],
+  "keep": [
+    "Golf Australia",
+    "MiClub",
+    "GA CONNECT",
+    "4,405"
+  ],
+  "title": {
+    "en": "Golf Australia — MiClub credentials used to access details of 4,405 golfers in GA CONNECT",
+    "zh-hant": "Golf Australia — MiClub 憑證被用於存取 GA CONNECT 內 4,405 名高爾夫球手資料"
+  },
+  "summary": {
+    "en": "Golf Australia said in a media release on 22 December 2026 that information relating to 4,405 golfers from 38 clubs and facilities was accessed via MiClub's connection to its handicapping system, GA CONNECT. It said initial findings indicated the attack involved the connection credentials of MiClub, an independent third-party golf club software provider. The information varied for each golfer and included a combination of names, email addresses, dates of birth and, in an extremely small number of cases, home addresses.",
+    "zh-hant": "Golf Australia 在 2026 年 12 月 22 日的新聞稿中表示，38 個球會及設施的 4,405 名高爾夫球手的資料，經 MiClub 與其差點系統 GA CONNECT 的連接被存取。它表示初步調查顯示，攻擊涉及獨立第三方高爾夫球會軟件供應商 MiClub 的連接憑證。每名球手涉及的資料不一，包括姓名、電郵地址、出生日期，極少數個案亦包括住址。"
+  },
+  "known": [
+    {
+      "en": "Golf Australia said it shut down all third-party software connections on the evening of Friday 18 December 2026, stopping the attack, and that no passwords, payment or financial information was accessed.",
+      "zh-hant": "Golf Australia 表示於 2026 年 12 月 18 日星期五晚上關閉所有第三方軟件連接，制止了攻擊，亦沒有密碼、付款或財務資料被存取。"
+    },
+    {
+      "en": "Golf Australia said it would contact affected golfers directly.",
+      "zh-hant": "Golf Australia 表示會直接聯絡受影響球手。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The full extent of MiClub's own incident and outage is not described in the Golf Australia release.",
+      "zh-hant": "Golf Australia 的新聞稿未有說明 MiClub 本身事故及服務中斷的全部情況。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Golfers' names, email addresses, dates of birth and some home addresses",
+        "zh-hant": "球手姓名、電郵地址、出生日期及部分住址"
+      },
+      "detail": {
+        "en": "Golf Australia said the information accessed varied and included these details.",
+        "zh-hant": "Golf Australia 表示被存取的資料不一，包括這些內容。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Passwords and financial information",
+        "zh-hant": "密碼及財務資料"
+      },
+      "detail": {
+        "en": "Golf Australia said no passwords, payment or financial information was accessed.",
+        "zh-hant": "Golf Australia 表示沒有密碼、付款或財務資料被存取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Golfers may receive messages that refer to their club or handicap.",
+    "zh-hant": "高爾夫球手可能收到提及其球會或差點的訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "text": {
+        "en": "Golf Australia shut down third-party software connections to GA CONNECT.",
+        "zh-hant": "Golf Australia 關閉第三方軟件與 GA CONNECT 的連接。"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "text": {
+        "en": "Golf Australia published preliminary investigation findings.",
+        "zh-hant": "Golf Australia 公布初步調查結果。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from Golf Australia's media release of 22 December 2026 on the preliminary findings of its GA CONNECT cyber incident investigation.",
+        "zh-hant": "本頁根據 Golf Australia 2026 年 12 月 22 日就 GA CONNECT 網絡事故初步調查結果發出的新聞稿加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Golf Australia",
+      "publisherZh": "Golf Australia 官方",
+      "title": "Golf Australia CONNECT cyber-incident preliminary investigation findings",
+      "url": "https://www.golfaustralia.com.au/news/golf-australia-connect-cyber-incident-preliminary-investigation-findings-631243",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

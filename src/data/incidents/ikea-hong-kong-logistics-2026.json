@@ -1,0 +1,183 @@
+{
+  "slug": "ikea-hong-kong-logistics-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "IKEA Hong Kong",
+  "organisationZh": "IKEA Hong Kong",
+  "aliases": [
+    "IKEA",
+    "香港宜家家居",
+    "宜家"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "logistics provider's delivery system accessed; order details of about 16,328 delivery customers may be exposed",
+    "zh-hant": "物流供應商送貨系統被存取；約 16,328 名送貨顧客的訂單資料可能外洩"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone"
+  ],
+  "keep": [
+    "IKEA Hong Kong",
+    "IKEA",
+    "16,328"
+  ],
+  "title": {
+    "en": "IKEA Hong Kong — logistics provider system accessed; about 16,328 delivery customers may be affected",
+    "zh-hant": "IKEA Hong Kong — 物流供應商系統被存取；約 16,328 名送貨顧客可能受影響"
+  },
+  "summary": {
+    "en": "RTHK reported on 24 December 2026 that IKEA Hong Kong said a third-party logistics service provider's delivery and fleet management system had been accessed without authorisation. The company said about 16,328 customers who placed orders with delivery between 30 November and 15 December 2026 may be affected, and that the information may include names, phone numbers, delivery addresses, order numbers and products purchased. It said the incident did not involve bank accounts or credit card details. This is a separate disclosure from the earlier scam warnings covered on SafeSignal's IKEA Hong Kong impersonation page.",
+    "zh-hant": "香港電台於 2026 年 12 月 24 日報道，香港宜家家居表示第三方物流服務供應商的送貨及車隊管理系統曾遭未經授權存取。公司表示，約 16,328 名於 2026 年 11 月 30 日至 12 月 15 日期間下單並安排送貨的顧客可能受影響，資料可能包括姓名、電話號碼、送貨地址、訂單編號及所購買的產品。它表示事件不涉及銀行帳戶或信用卡資料。此披露與 SafeSignal 香港 IKEA 冒充事故頁面所載較早的騙案警告屬不同事件。"
+  },
+  "known": [
+    {
+      "en": "IKEA Hong Kong said it confirmed the unauthorised access on 15 December 2026 and suspended use of the provider's services from 16 December 2026, according to RTHK.",
+      "zh-hant": "據香港電台報道，香港宜家家居於 2026 年 12 月 15 日確認未經授權存取，並由 2026 年 12 月 16 日起暫停使用該供應商的服務。"
+    },
+    {
+      "en": "IKEA Hong Kong said it had found no evidence that its own systems had been accessed without authorisation.",
+      "zh-hant": "香港宜家家居表示沒有發現其自身系統曾遭未經授權存取的證據。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The logistics provider has not been named in the reports.",
+      "zh-hant": "報道未有公開物流供應商名稱。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, phone numbers, delivery addresses and order details",
+        "zh-hant": "姓名、電話號碼、送貨地址及訂單資料"
+      },
+      "detail": {
+        "en": "IKEA Hong Kong said these may be involved.",
+        "zh-hant": "香港宜家家居表示這些資料可能涉及其中。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Bank accounts and credit card details",
+        "zh-hant": "銀行帳戶及信用卡資料"
+      },
+      "detail": {
+        "en": "IKEA Hong Kong said the incident did not involve these.",
+        "zh-hant": "香港宜家家居表示事件不涉及這些資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Customers may receive calls or messages quoting accurate order details.",
+    "zh-hant": "顧客可能收到能準確說出訂單資料的來電或訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake IKEA staff calls quoting your order",
+        "zh-hant": "假冒 IKEA 職員並說出你訂單的來電"
+      },
+      "sign": {
+        "en": "A caller or message quotes your order details and asks you to click a link, download an app or provide payment details.",
+        "zh-hant": "來電或訊息說出你的訂單資料，要求你點擊連結、下載應用程式或提供付款資料。"
+      },
+      "detail": {
+        "en": "IKEA Hong Kong says its staff will not ask customers to click links or download apps. Verify through its customer support centre.",
+        "zh-hant": "香港宜家家居表示職員不會要求顧客點擊連結或下載應用程式。請透過其客戶支援中心核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links or share passwords, one-time codes or payment details with callers or messages claiming to be from the organisation. Check through the organisation's official channels.",
+        "zh-hant": "切勿向自稱機構的來電或訊息點擊連結，或提供密碼、一次性驗證碼或付款資料。請透過機構官方渠道核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check suspicious numbers on Scameter",
+        "zh-hant": "在防騙視伏器查核可疑電話"
+      },
+      "body": {
+        "en": "Verify suspicious phone numbers, links and accounts on the Hong Kong Police Scameter before responding.",
+        "zh-hant": "回覆前，可在香港警務處「防騙視伏器」查核可疑電話號碼、連結及帳戶。"
+      }
+    },
+    {
+      "title": {
+        "en": "Call 18222 if you need help",
+        "zh-hant": "如需協助請致電 18222"
+      },
+      "body": {
+        "en": "If you shared information or lost money, contact your bank and the Police Anti-Deception Coordination Centre on 18222.",
+        "zh-hant": "如已提供資料或損失金錢，請聯絡銀行及警方反詐騙協調中心熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-30",
+      "text": {
+        "en": "Start of the order period for potentially affected delivery customers.",
+        "zh-hant": "可能受影響送貨顧客的下單期間開始。"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "en": "IKEA Hong Kong confirmed the logistics provider's system had been accessed without authorisation.",
+        "zh-hant": "香港宜家家居確認物流供應商系統曾遭未經授權存取。"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "text": {
+        "en": "IKEA Hong Kong announced the incident, reported by RTHK.",
+        "zh-hant": "香港宜家家居公布事故，由香港電台報道。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from RTHK's and PCM's reports of 24 December 2026 on IKEA Hong Kong's announcement about its logistics provider.",
+        "zh-hant": "本頁根據香港電台及 PCM 2026 年 12 月 24 日對香港宜家家居就其物流服務供應商所作公布的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTHK News",
+      "publisherZh": "香港電台新聞（RTHK）",
+      "title": "IKEA：送貨及車隊管理系統遭未經授權存取或涉1.6萬名顧客",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882720-20261224.htm",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "PCM",
+      "publisherZh": "PCM",
+      "title": "IKEA：送貨及車隊管理系統遭未經授權存取　約 1.6 萬名顧客訂單資料或外洩",
+      "url": "https://www.pcmarket.com.hk/ikea-hong-kong-logistics-data-breach-16000-customers/",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

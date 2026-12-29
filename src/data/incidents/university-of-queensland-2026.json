@@ -1,0 +1,189 @@
+{
+  "slug": "university-of-queensland-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Brisbane",
+  "organisation": "University of Queensland",
+  "aliases": [
+    "UQ",
+    "昆士蘭大學"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "social engineering attack via a Microsoft Teams call led to 14,861 records being extracted from one staff account",
+    "zh-hant": "社交工程攻擊透過 Microsoft Teams 通話，從一個職員帳戶抽取了 14,861 筆記錄"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "University of Queensland",
+    "UQ",
+    "Microsoft Teams",
+    "14,861"
+  ],
+  "title": {
+    "en": "University of Queensland — social engineering attack extracts 14,861 records from one staff account",
+    "zh-hant": "University of Queensland — 社交工程攻擊從一個職員帳戶抽取 14,861 筆記錄"
+  },
+  "summary": {
+    "en": "The University of Queensland said on 22 December 2026 that it was investigating an alleged cyber security breach. On 23 December 2026 it confirmed a social engineering attack in which attackers impersonated University IT staff during a Microsoft Teams call, gained unauthorised access to one staff account and extracted 14,861 records. In its latest update, as at 1.45pm on 24 December 2026, UQ said external cyber security experts were still analysing the extracted records and that affected staff and students would be contacted directly where appropriate. This incident is separate from the Blackboard outage that made Learn.UQ unavailable from 26 December 2026.",
+    "zh-hant": "University of Queensland 於 2026 年 12 月 22 日表示正調查一宗涉嫌網絡保安入侵事件。2026 年 12 月 23 日，大學確認事件屬社交工程攻擊：攻擊者在 Microsoft Teams 通話中假扮大學 IT 職員，未經授權進入一個職員帳戶，並抽取了 14,861 筆記錄。在截至 2026 年 12 月 24 日下午 1.45 的最新更新中，UQ 表示外部網絡保安專家仍在分析被抽取的記錄，並會在適當情況下直接聯絡受影響的職員及學生。此事故與 2026 年 12 月 26 日起令 Learn.UQ 無法使用的 Blackboard 服務中斷屬不同事件。"
+  },
+  "known": [
+    {
+      "en": "UQ said the incident was limited to a single staff account, which has been secured, and that there is no evidence other University accounts, systems or operations have been affected.",
+      "zh-hant": "UQ 表示事件只涉及一個職員帳戶，該帳戶已被保護，亦沒有證據顯示大學其他帳戶、系統或運作受到影響。"
+    },
+    {
+      "en": "UQ said analysis of the extracted records would continue over the break and likely into the New Year, to establish what information they contain and identify staff or students whose information may be involved.",
+      "zh-hant": "UQ 表示會在假期期間繼續分析被抽取的記錄，並可能延續至新年，以確定記錄內容，以及識別資料可能涉及的職員或學生。"
+    },
+    {
+      "en": "UQ strengthened its Microsoft Teams settings so that external organisations and individuals can no longer start direct Teams chats or audio or video calls with UQ staff, and staff can no longer start them with people outside UQ.",
+      "zh-hant": "UQ 加強了 Microsoft Teams 設定，外部機構及人士不能再主動與 UQ 職員開始直接的 Teams 對話或語音、視像通話，職員亦不能再主動與 UQ 以外人士開始此類對話或通話。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "UQ has not said what information the 14,861 records contain, whose records they are, or when the Teams call took place.",
+      "zh-hant": "UQ 未有說明 14,861 筆記錄包含甚麼資料、屬於誰，以及該 Teams 通話何時發生。"
+    },
+    {
+      "en": "Whether any extracted information has been misused is not stated.",
+      "zh-hant": "被抽取的資料是否已被濫用，來源未有說明。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Records extracted from one staff account",
+        "zh-hant": "從一個職員帳戶抽取的記錄"
+      },
+      "detail": {
+        "en": "UQ said attackers extracted 14,861 records. It has not yet said what information the records contain.",
+        "zh-hant": "UQ 表示攻擊者抽取了 14,861 筆記錄，但尚未說明記錄包含甚麼資料。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Other University accounts and systems",
+        "zh-hant": "大學其他帳戶及系統"
+      },
+      "detail": {
+        "en": "UQ said there is no evidence that other University accounts, systems or operations have been affected.",
+        "zh-hant": "UQ 表示沒有證據顯示大學其他帳戶、系統或運作受到影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "People linked to UQ may receive fake IT support calls or messages that refer to the incident.",
+    "zh-hant": "與 UQ 有關的人士可能收到提及此事的假冒 IT 支援來電或訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake UQ IT support calls",
+        "zh-hant": "假冒 UQ IT 支援來電"
+      },
+      "sign": {
+        "en": "An unexpected caller claims to be from UQ IT and asks you to share your screen, install software or allow remote access.",
+        "zh-hant": "突如其來的來電者自稱 UQ IT 人員，要求你分享畫面、安裝軟件或允許遙距存取。"
+      },
+      "detail": {
+        "en": "UQ advises staff never to allow an unexpected caller to access their computer, even if the caller claims to be from UQ, and to verify requests with the IT Service Desk.",
+        "zh-hant": "UQ 建議職員切勿讓突如其來的來電者存取電腦，即使對方自稱來自 UQ，並應向 IT Service Desk 核實要求。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "text": {
+        "en": "UQ said it became aware of an alleged cyber security breach that morning and began investigating.",
+        "zh-hant": "UQ 表示當日早上得悉一宗涉嫌網絡保安入侵事件，並展開調查。"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "text": {
+        "en": "UQ confirmed a social engineering attack through a Microsoft Teams call and said 14,861 records were extracted from one staff account.",
+        "zh-hant": "UQ 確認事件為透過 Microsoft Teams 通話進行的社交工程攻擊，並表示一個職員帳戶有 14,861 筆記錄被抽取。"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "text": {
+        "en": "UQ's update as at 1.45pm said analysis of the extracted records was continuing and affected staff and students would be contacted directly where appropriate.",
+        "zh-hant": "UQ 截至下午 1.45 的更新表示仍在分析被抽取的記錄，並會在適當情況下直接聯絡受影響的職員及學生。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from the University of Queensland's cyber security incident response page, latest update 24 December 2026, and The Aussie Corporate's report of 23 December 2026.",
+        "zh-hant": "本頁根據昆士蘭大學（University of Queensland）的網絡保安事故應對頁面（最新更新為 2026 年 12 月 24 日），以及 The Aussie Corporate 2026 年 12 月 23 日的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "The University of Queensland",
+      "publisherZh": "昆士蘭大學官方",
+      "title": "Cyber security incident response",
+      "url": "https://about.uq.edu.au/safety-and-security/incident-response",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Aussie Corporate",
+      "publisherZh": "The Aussie Corporate",
+      "title": "University of Queensland confirms data breach of 14,861 records after a fake IT call on Teams",
+      "url": "https://theaussiecorporate.com/blogs/pickandscrollnews/university-of-queensland-data-breach-14861-records",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

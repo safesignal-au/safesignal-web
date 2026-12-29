@@ -1,0 +1,142 @@
+{
+  "slug": "ms-plus-funraisin-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "MS Plus",
+  "aliases": [
+    "Funraisin",
+    "MS Gong Ride"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "Funraisin fundraising platform incident; 17 MS Gong Ride supporters potentially affected",
+    "zh-hant": "Funraisin 籌款平台事故；17 名 MS Gong Ride 支持者可能受影響"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "MS Plus",
+    "Funraisin",
+    "MS Gong Ride"
+  ],
+  "title": {
+    "en": "MS Plus — Funraisin fundraising platform incident may affect 17 supporters",
+    "zh-hant": "MS Plus — Funraisin 籌款平台事故可能影響 17 名支持者"
+  },
+  "summary": {
+    "en": "MS Plus said it was responding to a cybersecurity incident involving Funraisin, the external platform used for some of its fundraising. It said Funraisin confirmed unauthorised changes were made to software used to process online donations through a donation page associated with the MS Gong Ride. It said 17 MS Gong Ride supporters had been identified as potentially affected, relating to transactions between 20 and 29 November 2026 and 3 and 5 December 2026.",
+    "zh-hant": "MS Plus 表示正處理涉及其部分籌款所用外部平台 Funraisin 的網絡保安事故。它表示 Funraisin 確認，用於處理 MS Gong Ride 相關捐款頁面網上捐款的軟件被未經授權更改。它表示已識別 17 名 MS Gong Ride 支持者可能受影響，涉及 2026 年 11 月 20 日至 29 日及 12 月 3 日至 5 日的交易。"
+  },
+  "known": [
+    {
+      "en": "MS Plus said Funraisin had not confirmed that supporters' personal or payment information was accessed or misused, but this could not be ruled out, and there was no evidence MS Plus's own systems were compromised.",
+      "zh-hant": "MS Plus 表示 Funraisin 未有確認支持者的個人或付款資料被存取或濫用，但不能排除此可能，亦沒有證據顯示 MS Plus 本身系統受入侵。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Whether personal or payment information was accessed is not confirmed.",
+      "zh-hant": "個人或付款資料是否被存取，尚未確認。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Supporter personal and payment information",
+        "zh-hant": "支持者個人及付款資料"
+      },
+      "detail": {
+        "en": "MS Plus said access or misuse had not been confirmed but could not be ruled out.",
+        "zh-hant": "MS Plus 表示尚未確認資料被存取或濫用，但不能排除。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Donors may receive fake messages about donations.",
+    "zh-hant": "捐款人可能收到有關捐款的假訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-11-20",
+      "text": {
+        "en": "First period of potentially affected transactions began.",
+        "zh-hant": "可能受影響交易的第一段期間開始。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from MS Plus's statement on the cybersecurity incident involving its third-party fundraising platform Funraisin.",
+        "zh-hant": "本頁根據 MS Plus 就其第三方籌款平台 Funraisin 網絡保安事故發出的聲明加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "MS Plus",
+      "publisherZh": "MS Plus 官方",
+      "title": "MS Plus responds to cybersecurity incident involving third-party fundraising platform",
+      "url": "https://www.msplus.org.au/funraisin",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

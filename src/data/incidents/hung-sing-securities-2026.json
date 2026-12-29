@@ -1,0 +1,179 @@
+{
+  "slug": "hung-sing-securities-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Hung Sing Securities",
+  "organisationZh": "Hung Sing Securities",
+  "aliases": [
+    "鴻昇證券",
+    "Hung Sing Securities Limited"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "trading system intruded on 17 December 2026; unauthorised purchases made through 44 client accounts",
+    "zh-hant": "2026 年 12 月 17 日交易系統被入侵；44 個客戶帳戶被未經授權買入股票"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Hung Sing Securities",
+    "鴻昇證券",
+    "Global Strategic Group",
+    "44"
+  ],
+  "title": {
+    "en": "Hung Sing Securities — trading system intrusion led to unauthorised trades in 44 client accounts",
+    "zh-hant": "Hung Sing Securities — 交易系統被入侵，44 個客戶帳戶出現未經授權交易"
+  },
+  "summary": {
+    "en": "RTHK reported on 21 December 2026 that Hung Sing Securities said its trading system had suffered an unauthorised third-party intrusion and that it had suspended online account operations and all online trading platforms and mobile app functions. The Witness reported that, in a High Court writ filed on 21 December 2026, Hung Sing said unknown persons accessed 44 client accounts without authorisation on 17 December 2026 and bought 23,990,000 shares of Global Strategic Group for HK$16,605,200.",
+    "zh-hant": "香港電台於 2026 年 12 月 21 日報道，鴻昇證券表示其交易系統遭未經授權的第三方入侵，並已暫停網上帳戶操作及所有網上交易平台和流動應用程式功能。《法庭線》報道，鴻昇於 2026 年 12 月 21 日入稟高等法院，指不知名人士於 2026 年 12 月 17 日未經授權存取其 44 個客戶帳戶，買入環球戰略集團（Global Strategic Group） 23,990,000 股，涉款 16,605,200 港元。"
+  },
+  "known": [
+    {
+      "en": "The Witness reported that the exchange cancelled unauthorised trades worth HK$4,245,000 the next day, and that Hung Sing paid HK$12,360,200 on 21 December 2026 for the remaining shares.",
+      "zh-hant": "《法庭線》報道，聯交所翌日撤銷涉款 4,245,000 港元的未經授權交易，鴻昇於 2026 年 12 月 21 日就餘下股份支付 12,360,200 港元。"
+    },
+    {
+      "en": "Sing Tao reported that all 44 clients confirmed the relevant trades were unauthorised, and that on 24 December 2026 the High Court continued an injunction and granted a disclosure order.",
+      "zh-hant": "《星島》報道，44 名客戶均確認相關交易未經授權，高等法院於 2026 年 12 月 24 日延續強制令並批准披露令。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Whether client personal data was taken is not stated in the reports.",
+      "zh-hant": "報道未有說明客戶個人資料是否被取走。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Client personal data",
+        "zh-hant": "客戶個人資料"
+      },
+      "detail": {
+        "en": "The reports describe unauthorised trades but do not say whether personal data was taken.",
+        "zh-hant": "報道描述未經授權交易，但未有說明個人資料是否被取走。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Brokerage clients may receive fake messages about trades or account restoration.",
+    "zh-hant": "券商客戶可能收到有關交易或恢復帳戶的假訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links or share passwords, one-time codes or payment details with callers or messages claiming to be from the organisation. Check through the organisation's official channels.",
+        "zh-hant": "切勿向自稱機構的來電或訊息點擊連結，或提供密碼、一次性驗證碼或付款資料。請透過機構官方渠道核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check suspicious numbers on Scameter",
+        "zh-hant": "在防騙視伏器查核可疑電話"
+      },
+      "body": {
+        "en": "Verify suspicious phone numbers, links and accounts on the Hong Kong Police Scameter before responding.",
+        "zh-hant": "回覆前，可在香港警務處「防騙視伏器」查核可疑電話號碼、連結及帳戶。"
+      }
+    },
+    {
+      "title": {
+        "en": "Call 18222 if you need help",
+        "zh-hant": "如需協助請致電 18222"
+      },
+      "body": {
+        "en": "If you shared information or lost money, contact your bank and the Police Anti-Deception Coordination Centre on 18222.",
+        "zh-hant": "如已提供資料或損失金錢，請聯絡銀行及警方反詐騙協調中心熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "text": {
+        "en": "Unknown persons accessed 44 client accounts without authorisation, according to Hung Sing's writ.",
+        "zh-hant": "據鴻昇的入稟狀，不知名人士於當日未經授權存取 44 個客戶帳戶。"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "text": {
+        "en": "Hung Sing filed a High Court writ and RTHK reported the intrusion.",
+        "zh-hant": "鴻昇入稟高等法院，香港電台報道入侵事件。"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "text": {
+        "en": "The High Court continued an injunction and granted a disclosure order.",
+        "zh-hant": "高等法院延續強制令並批准披露令。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from reports by RTHK on 21 December 2026, The Witness on 22 December 2026 and Sing Tao Headline on 24 December 2026.",
+        "zh-hant": "本頁根據香港電台 2026 年 12 月 21 日、《法庭線》2026 年 12 月 22 日及《星島頭條》2026 年 12 月 24 日的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "RTHK News",
+      "publisherZh": "香港電台新聞（RTHK）",
+      "title": "HKEX monitoring hack, rogue trades at brokerage",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1882312-20261221.htm",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Witness",
+      "publisherZh": "法庭線",
+      "title": "鴻昇證券稱交易系統遭不知名人士入侵　買入近2400萬股環球戰略股票",
+      "url": "https://thewitnesshk.com/%e9%b4%bb%e6%98%87%e8%ad%89%e5%88%b8%e7%a8%b1%e4%ba%a4%e6%98%93%e7%b3%bb%e7%b5%b1%e9%81%ad%e4%b8%8d%e7%9f%a5%e5%90%8d%e4%ba%ba%e5%a3%ab%e5%85%a5%e4%be%b5-%e8%b2%b7%e5%85%a5%e8%bf%912400%e8%90%ac/",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "Sing Tao Headline",
+      "publisherZh": "星島頭條",
+      "title": "鴻昇證券遭黑客入侵索償逾1236萬 44名客戶確認未經授權交易",
+      "url": "https://www.stheadline.com/society/3651457/",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "slug": "ipc-health-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "IPC Health",
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised access on 10 December 2026; some files containing personal information were downloaded",
+    "zh-hant": "2026 年 12 月 10 日遭未經授權存取；部分載有個人資料的檔案被下載"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "IPC Health"
+  ],
+  "title": {
+    "en": "IPC Health — some files containing personal information downloaded in cyber incident",
+    "zh-hant": "IPC Health — 網絡事故中部分載有個人資料的檔案被下載"
+  },
+  "summary": {
+    "en": "IPC Health, a community health provider in Melbourne's west, said it was responding to a cyber security incident involving unauthorised access to internal information on 10 December 2026. It said its electronic records and client information systems had not been compromised, but its investigation found that some files containing personal information were downloaded, and it was working to identify the individuals involved.",
+    "zh-hant": "墨爾本西部的社區健康服務機構 IPC Health 表示，正處理一宗涉及 2026 年 12 月 10 日內部資料遭未經授權存取的網絡保安事故。它表示其電子記錄及客戶資料系統未受入侵，但調查發現部分載有個人資料的檔案被下載，正努力識別涉及的人士。"
+  },
+  "known": [
+    {
+      "en": "IPC Health said there had been no disruption to client care or service delivery, and that it would contact individuals directly if notification was required.",
+      "zh-hant": "IPC Health 表示客戶護理或服務沒有受阻，如需通知，會直接聯絡有關人士。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "IPC Health has not said what kinds of personal information were in the downloaded files or how many people are affected.",
+      "zh-hant": "IPC Health 未有說明被下載檔案載有哪類個人資料，亦未說明受影響人數。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Some files containing personal information",
+        "zh-hant": "部分載有個人資料的檔案"
+      },
+      "detail": {
+        "en": "IPC Health said some files containing personal information were downloaded.",
+        "zh-hant": "IPC Health 表示部分載有個人資料的檔案被下載。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Electronic records and client information systems",
+        "zh-hant": "電子記錄及客戶資料系統"
+      },
+      "detail": {
+        "en": "IPC Health said these systems had not been compromised.",
+        "zh-hant": "IPC Health 表示這些系統未受入侵。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Clients may receive unexpected calls claiming to be IT support.",
+    "zh-hant": "客戶可能收到自稱 IT 支援的突發來電。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake IT support calls",
+        "zh-hant": "假冒 IT 支援來電"
+      },
+      "sign": {
+        "en": "Someone claiming to be IT support or from IPC Health asks to access your computer.",
+        "zh-hant": "有人自稱 IT 支援或 IPC Health 人員，要求存取你的電腦。"
+      },
+      "detail": {
+        "en": "IPC Health advises not to allow such callers access and not to supply personal information.",
+        "zh-hant": "IPC Health 建議不要讓此類來電者存取電腦，亦不要提供個人資料。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "text": {
+        "en": "Unauthorised access to internal information occurred, according to IPC Health.",
+        "zh-hant": "據 IPC Health 所述，內部資料於當日遭未經授權存取。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from IPC Health's cyber security incident notice on its website.",
+        "zh-hant": "本頁根據 IPC Health 網站上的網絡保安事故通知加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "IPC Health",
+      "publisherZh": "IPC Health 官方",
+      "title": "Cyber security incident",
+      "url": "https://www.ipchealth.com.au/",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

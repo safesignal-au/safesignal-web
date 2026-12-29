@@ -1,0 +1,156 @@
+{
+  "slug": "anmf-wa-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Australian Nursing and Midwifery Federation WA",
+  "aliases": [
+    "ANMF WA"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "cyber incident at an external provider supporting the membership system; extent of personal data accessed not yet known",
+    "zh-hant": "支援會員系統的外部供應商發生網絡事故；個人資料被存取的程度仍未知道"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Australian Nursing and Midwifery Federation WA",
+    "ANMF WA"
+  ],
+  "title": {
+    "en": "Australian Nursing and Midwifery Federation WA — cyber incident at provider supporting membership system",
+    "zh-hant": "Australian Nursing and Midwifery Federation WA — ANMF WA：支援會員系統的供應商發生網絡事故"
+  },
+  "summary": {
+    "en": "The West Australian reported on 17 December 2026 that the Australian Nursing and Midwifery Federation WA emailed members on Wednesday 16 December to say it was investigating a cyber security incident involving an external technology provider that supports its membership system. It reported that the union confirmed the incident was affecting its membership system, but that the extent of personal data accessed or stolen was not yet known, and that access to the technology provider's systems had been switched off. The Canberra Times reported the same day that the WA branch had warned members to update passwords and watch for unauthorised bank transactions.",
+    "zh-hant": "《西澳人報》於 2026 年 12 月 17 日報道，Australian Nursing and Midwifery Federation WA 於 12 月 16 日星期三向會員發出電郵，表示正調查一宗涉及支援其會員系統的外部科技服務供應商的網絡保安事故。報道指工會確認事故影響其會員系統，但個人資料被存取或盜取的程度仍未知道，並已關閉該科技服務供應商系統的存取。《坎培拉時報》同日報道，該西澳分會提醒會員更新密碼，並留意未經授權的銀行交易。"
+  },
+  "known": [
+    {
+      "en": "The union said it would contact affected members directly if it confirmed their personal information was affected, according to The West Australian.",
+      "zh-hant": "據《西澳人報》報道，工會表示如確認會員的個人資料受影響，會直接聯絡受影響會員。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Whether members' personal information was accessed, and how many members may be affected, is not yet known.",
+      "zh-hant": "會員的個人資料是否被存取，以及可能有多少會員受影響，目前仍未知道。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Members' personal information",
+        "zh-hant": "會員個人資料"
+      },
+      "detail": {
+        "en": "The extent of personal data accessed or stolen was not yet known, The West Australian reported.",
+        "zh-hant": "《西澳人報》報道，個人資料被存取或盜取的程度仍未知道。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Members may receive unexpected messages that mention the union or this incident.",
+    "zh-hant": "會員可能收到提及工會或此事的突發訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "The union emailed members about the incident, according to The West Australian.",
+        "zh-hant": "據《西澳人報》報道，工會於當日向會員發出有關事故的電郵。"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "text": {
+        "en": "The West Australian and The Canberra Times reported the incident.",
+        "zh-hant": "《西澳人報》及《坎培拉時報》報道事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from The West Australian's and The Canberra Times' reports of 17 December 2026.",
+        "zh-hant": "本頁根據《西澳人報》及《坎培拉時報》2026 年 12 月 17 日的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "The West Australian",
+      "publisherZh": "《西澳人報》",
+      "title": "Australian Nursing and Midwifery Federation WA latest to be caught up in cyber attack wave",
+      "url": "https://thewest.com.au/technology/cyber-security/australian-nursing-and-midwifery-federation-wa-latest-to-be-caught-up-in-cyber-attack-wave-c-23310008",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Canberra Times",
+      "publisherZh": "《坎培拉時報》",
+      "title": "Public servants' details exposed in Australian union hack",
+      "url": "https://www.canberratimes.com.au/story/9410896/public-servants-details-exposed-in-australian-union-hack/",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "city": "Perth"
+}

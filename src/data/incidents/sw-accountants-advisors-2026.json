@@ -1,0 +1,136 @@
+{
+  "slug": "sw-accountants-advisors-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "SW Accountants & Advisors",
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised access to a single staff account; some tax file numbers involved",
+    "zh-hant": "一個職員帳戶遭未經授權存取；涉及部分稅務檔案號碼"
+  },
+  "dataTypes": [
+    "id-document"
+  ],
+  "keep": [
+    "SW Accountants & Advisors"
+  ],
+  "title": {
+    "en": "SW Accountants & Advisors — staff account accessed and some tax file numbers involved",
+    "zh-hant": "SW Accountants & Advisors — 職員帳戶被存取，涉及部分稅務檔案號碼"
+  },
+  "summary": {
+    "en": "SW Accountants & Advisors said on 23 December 2026 that it had identified a cyber incident involving unauthorised access to a single staff account. It said that as part of its initial investigation it had identified that some tax file numbers were involved, and that it had notified the Australian Taxation Office so protective measures could be put in place on the relevant accounts. It said there had been no disruption to its services.",
+    "zh-hant": "SW Accountants & Advisors 於 2026 年 12 月 23 日表示，發現一宗涉及一個職員帳戶遭未經授權存取的網絡事故。它表示初步調查發現涉及部分稅務檔案號碼（TFN），並已通知澳洲稅務局，以便在相關帳戶採取保護措施。它表示服務沒有受阻。"
+  },
+  "known": [
+    {
+      "en": "The firm said it had notified the OAIC and the Australian Cyber Security Centre, and would contact affected clients as appropriate.",
+      "zh-hant": "該公司表示已通知 OAIC 及 Australian Cyber Security Centre，並會在適當時候聯絡受影響客戶。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The firm has not said how many people are affected or what other information is involved.",
+      "zh-hant": "該公司未有說明受影響人數，亦未說明涉及哪些其他資料。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Some tax file numbers",
+        "zh-hant": "部分稅務檔案號碼"
+      },
+      "detail": {
+        "en": "The firm said some tax file numbers were involved.",
+        "zh-hant": "該公司表示涉及部分稅務檔案號碼。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "People linked to the firm may receive messages that refer to tax details.",
+    "zh-hant": "與該公司有關的人士可能收到提及稅務資料的訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "text": {
+        "en": "SW Accountants & Advisors published its statement on the cyber incident.",
+        "zh-hant": "SW Accountants & Advisors 就網絡事故發表聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from SW Accountants & Advisors' statement of 23 December 2026, last updated 24 December 2026.",
+        "zh-hant": "本頁根據 SW Accountants & Advisors 2026 年 12 月 23 日的聲明（最後更新於 2026 年 12 月 24 日）加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "SW Accountants & Advisors",
+      "publisherZh": "SW Accountants & Advisors 官方",
+      "title": "SW responds to cyber incident",
+      "url": "https://www.sw-au.com/insights/firm-news-insights/sw-responds-to-cyber-incident/",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

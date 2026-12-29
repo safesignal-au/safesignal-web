@@ -1,0 +1,147 @@
+{
+  "slug": "berri-barmera-council-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Berri Barmera Council",
+  "aliases": [
+    "Berri-Barmera Council"
+  ],
+  "category": "ransomware",
+  "line": {
+    "en": "ransomware attack contained by IT provider; some files accessed, and council says there was no risk to individuals",
+    "zh-hant": "勒索軟件攻擊已被 IT 供應商控制；部分檔案被存取，議會表示對個人沒有風險"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Berri Barmera Council"
+  ],
+  "title": {
+    "en": "Berri Barmera Council — ransomware attack accessed some files, with no risk to individuals reported",
+    "zh-hant": "Berri Barmera Council — 勒索軟件攻擊令部分檔案被存取，議會表示對個人沒有風險"
+  },
+  "summary": {
+    "en": "Berri Barmera Council in South Australia said on 16 December 2026 that it recently experienced a ransomware cyber attack, which was swiftly contained following an immediate response by its IT service provider. It said a thorough investigation confirmed some files were accessed, and that a privacy assessment in accordance with the OAIC determined there was no risk to individuals as a result of the incident. ABC News also reported the council's statement.",
+    "zh-hant": "南澳洲的 Berri Barmera Council 於 2026 年 12 月 16 日表示，最近遭受勒索軟件網絡攻擊，其 IT 服務供應商即時應對，迅速控制事件。它表示深入調查確認部分檔案被存取，而按照 OAIC 要求進行的私隱評估判定事件對個人沒有風險。ABC News 亦報道了議會的聲明。"
+  },
+  "known": [
+    {
+      "en": "The council said the incident was reported to the Australian Cyber Security Centre and that it had implemented additional security measures.",
+      "zh-hant": "議會表示已向 Australian Cyber Security Centre 報告事件，並已實施額外保安措施。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The council has not said what the accessed files contained or when the attack occurred.",
+      "zh-hant": "議會未有說明被存取檔案的內容及攻擊發生的日期。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Information in accessed files",
+        "zh-hant": "被存取檔案內的資料"
+      },
+      "detail": {
+        "en": "The council said some files were accessed, but that its privacy assessment found no risk to individuals.",
+        "zh-hant": "議會表示部分檔案被存取，但其私隱評估認為對個人沒有風險。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "People dealing with the council should still be careful with unexpected messages.",
+    "zh-hant": "與議會有往來的人士仍應小心突發訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "text": {
+        "en": "Berri Barmera Council published its update on the cyber incident.",
+        "zh-hant": "Berri Barmera Council 發布網絡事故更新。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from Berri Barmera Council's update of 16 December 2026 and ABC News' Riverland news briefing of the same day.",
+        "zh-hant": "本頁根據 Berri Barmera Council 2026 年 12 月 16 日的更新，以及 ABC News 同日的 Riverland 新聞簡報加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Berri Barmera Council",
+      "publisherZh": "Berri Barmera Council 官方",
+      "title": "Important update regarding cyber incident",
+      "url": "https://www.berribarmera.sa.gov.au/your-council/latest-news/important-update-regarding-cyber-incident",
+      "accessed": "2026-12-29"
+    },
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司新聞",
+      "title": "Riverland local news briefing",
+      "url": "https://www.abc.net.au/news/2026-12-16/riverland-local-news-briefing/107504874",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

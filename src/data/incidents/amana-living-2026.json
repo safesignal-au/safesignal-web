@@ -1,0 +1,144 @@
+{
+  "slug": "amana-living-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "city": "Perth",
+  "organisation": "Amana Living",
+  "category": "data-breach",
+  "line": {
+    "en": "external party accessed a computer system on 11 December 2026 and copied a limited amount of information",
+    "zh-hant": "外部人士於 2026 年 12 月 11 日進入電腦系統，複製了少量資料"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Amana Living"
+  ],
+  "title": {
+    "en": "Amana Living — limited amount of information copied in cyber security incident",
+    "zh-hant": "Amana Living — 網絡保安事故中少量資料被複製"
+  },
+  "summary": {
+    "en": "Western Australian aged care provider Amana Living said on 18 December 2026 that it was responding to a cyber security incident on 11 December 2026, in which an external third party gained unauthorised access to a computer system and copied a limited amount of information. It said personal information relating to a small number of individuals had been affected and those individuals would be contacted directly.",
+    "zh-hant": "西澳長者護理機構 Amana Living 於 2026 年 12 月 18 日表示，正處理 2026 年 12 月 11 日的網絡保安事故，一名外部第三方未經授權進入一個電腦系統，並複製了少量資料。它表示少數人士的個人資料受影響，會直接聯絡這些人士。"
+  },
+  "known": [
+    {
+      "en": "Amana Living said it was aware of threats to publish the information and that claims about the volume of information obtained were inconsistent with its investigation findings to date.",
+      "zh-hant": "Amana Living 表示知悉有人威脅發布資料，並指有關取得資料數量的聲稱與其至今的調查結果不符。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Amana Living has not said what kinds of personal information were affected.",
+      "zh-hant": "Amana Living 未有說明受影響的個人資料類別。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Personal information of a small number of individuals",
+        "zh-hant": "少數人士的個人資料"
+      },
+      "detail": {
+        "en": "Amana Living said personal information relating to a small number of individuals had been affected.",
+        "zh-hant": "Amana Living 表示少數人士的個人資料受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Affected people may receive messages referring to the incident.",
+    "zh-hant": "受影響人士可能收到提及此事的訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "text": {
+        "en": "The cyber security incident occurred, according to Amana Living.",
+        "zh-hant": "據 Amana Living 所述，網絡保安事故於當日發生。"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "text": {
+        "en": "Amana Living published its statement.",
+        "zh-hant": "Amana Living 發表聲明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from Amana Living's statement of 18 December 2026 on its cyber security incident.",
+        "zh-hant": "本頁根據 Amana Living 2026 年 12 月 18 日就其網絡保安事故發出的聲明加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Amana Living",
+      "publisherZh": "Amana Living 官方",
+      "title": "Statement Regarding Recent Cyber Security Incident",
+      "url": "https://www.amanaliving.com.au/about-us/news-and-events/cyber-security-incident",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "slug": "nteu-2026",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "medium",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "National Tertiary Education Union (NTEU)",
+  "aliases": [
+    "NTEU"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "one of several unions affected by a cyber incident at a third-party provider; whether member information is involved is still being established",
+    "zh-hant": "受第三方供應商網絡事故影響的其中一個工會；會員資料是否涉及仍在查明"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "NTEU",
+    "National Tertiary Education Union"
+  ],
+  "title": {
+    "en": "National Tertiary Education Union (NTEU) — affected by cyber incident at third-party provider",
+    "zh-hant": "National Tertiary Education Union (NTEU) — 受第三方供應商網絡事故影響"
+  },
+  "summary": {
+    "en": "The NTEU said, in FAQs last updated on 18 December 2026, that it is one of several unions affected by a cyber incident experienced by a third-party technology provider that supports some of the systems it uses. It said this was not a cyber incident involving the NTEU's own systems. It said it was working to establish what information may be involved, including whether any members' personal information is involved, and that it did not believe the NTEU membership database had been affected.",
+    "zh-hant": "NTEU 在最後更新於 2026 年 12 月 18 日的常見問題中表示，它是受第三方科技服務供應商網絡事故影響的其中一個工會，該供應商支援 NTEU 使用的部分系統。它表示這並非涉及 NTEU 自身系統的網絡事故。它表示正查明可能涉及哪些資料，包括是否涉及任何會員的個人資料，並認為 NTEU 會員資料庫未受影響。"
+  },
+  "known": [
+    {
+      "en": "The NTEU said access to the member portal had been temporarily paused as a precaution while further security checks were completed, and that this did not mean an individual account had been affected.",
+      "zh-hant": "NTEU 表示，作為預防措施，會員平台的存取已暫時暫停，以完成進一步保安檢查，這並不代表個別帳戶受到影響。"
+    },
+    {
+      "en": "The NTEU said it anticipated being in a better position to provide an update in the new year.",
+      "zh-hant": "NTEU 表示預計在新年後能提供進一步更新。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Whether any members' personal information was involved, and how many members may be affected, is not yet known.",
+      "zh-hant": "是否有會員的個人資料涉及其中，以及可能有多少會員受影響，目前仍未知道。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Members' personal information",
+        "zh-hant": "會員個人資料"
+      },
+      "detail": {
+        "en": "The NTEU said it was still working to establish whether any members' personal information is involved.",
+        "zh-hant": "NTEU 表示仍在查明是否有會員的個人資料涉及其中。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Members may receive unexpected messages that mention the NTEU or this incident.",
+    "zh-hant": "會員可能收到提及 NTEU 或此事的突發訊息。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake messages quoting the incident",
+        "zh-hant": "冒充機構並提及事故的訊息"
+      },
+      "sign": {
+        "en": "An unexpected email, text or call mentions the incident and asks you to confirm details, click a link or make a payment.",
+        "zh-hant": "突如其來的電郵、短訊或來電提及此事，要求你確認資料、點擊連結或付款。"
+      },
+      "detail": {
+        "en": "Treat such contacts as suspicious and verify them through official channels only.",
+        "zh-hant": "請將此類聯絡視為可疑，只透過官方渠道核實。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Be wary of unexpected messages that mention this incident",
+        "zh-hant": "小心提及此事的突發訊息"
+      },
+      "body": {
+        "en": "Do not click links, open attachments or share passwords, codes or payment details in reply to unexpected emails, texts or calls. Contact the organisation through its official website or a published phone number.",
+        "zh-hant": "切勿因突如其來的電郵、短訊或來電而點擊連結、開啟附件，或提供密碼、驗證碼或付款資料。請透過機構官方網站或公布的電話聯絡機構。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch your accounts and personal details",
+        "zh-hant": "留意帳戶及個人資料"
+      },
+      "body": {
+        "en": "Check bank and online accounts for activity you do not recognise, and turn on multi-factor authentication where you can.",
+        "zh-hant": "檢查銀行及網上帳戶有否不明活動，並盡可能啟用多重認證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspected scams",
+        "zh-hant": "舉報可疑詐騙"
+      },
+      "body": {
+        "en": "Report suspected scams to Scamwatch. If you think your identity is at risk, IDCARE offers free support.",
+        "zh-hant": "可疑詐騙可向 Scamwatch 舉報。如擔心身份被盜用，可聯絡 IDCARE 尋求免費支援。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "text": {
+        "en": "The NTEU's cyber incident FAQs were last updated.",
+        "zh-hant": "NTEU 的網絡事故常見問題最後更新。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Page added from the NTEU's cyber incident FAQs, last updated 18 December 2026.",
+        "zh-hant": "本頁根據 NTEU 的網絡事故常見問題（最後更新於 2026 年 12 月 18 日）加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "National Tertiary Education Union",
+      "publisherZh": "NTEU 官方",
+      "title": "Cyber Incident Frequently Asked Questions",
+      "url": "https://www.nteu.au/NTEU/FAQs/Cyber_Incident.aspx",
+      "accessed": "2026-12-29"
+    }
+  ]
+}
