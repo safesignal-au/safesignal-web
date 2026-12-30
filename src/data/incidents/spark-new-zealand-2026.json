@@ -1,0 +1,181 @@
+{
+  "slug": "spark-new-zealand-2026",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "NZ",
+  "country": "NZ",
+  "organisation": "Spark New Zealand",
+  "aliases": [
+    "Spark",
+    "Skinny"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "about 85,000 customers' personal details accessed after suspicious activity found on Boxing Day 2026",
+    "zh-hant": "2026 年 12 月 26 日發現可疑活動後，約 85,000 名客戶的個人資料遭存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "email",
+    "phone"
+  ],
+  "keep": [
+    "Spark",
+    "Skinny"
+  ],
+  "title": {
+    "en": "Spark New Zealand — about 85,000 customers' personal details accessed",
+    "zh-hant": "Spark New Zealand — 約 85,000 名客戶的個人資料遭存取"
+  },
+  "summary": {
+    "en": "New Zealand telecom company Spark said it took the Spark and Skinny websites offline on Boxing Day 2026 as a precaution after suspicious activity, restored them the same evening, and later found that information from about 85,000 customers had been accessed without authorisation. Spark said the information included names, email addresses, phone numbers and Spark account numbers, and physical addresses for about 2,000 customers. It said credit card and banking details, passwords and identification documents were not involved, that core systems were not compromised, and that it was notifying affected customers and the Office of the Privacy Commissioner.",
+    "zh-hant": "紐西蘭電訊公司 Spark 表示於 2026 年 12 月 26 日因發現可疑活動而預防性關閉 Spark 及 Skinny 網站，當晚恢復，其後發現約 85,000 名客戶的資料遭未經授權存取。Spark 表示資料包括姓名、電郵、電話及 Spark 帳戶號碼，約 2,000 名客戶亦包括實體地址；不含信用卡或銀行資料、密碼或身份證明文件；核心系統未受損，並正通知受影響客戶及紐西蘭私隱專員公署。"
+  },
+  "known": [
+    {
+      "en": "1News published Spark's statement describing the Boxing Day precautionary outage, the about-85,000 figure, and the data types.",
+      "zh-hant": "1News 刊出 Spark 聲明，說明 12 月 26 日的預防性停機、約 85,000 人數字及資料類型。"
+    },
+    {
+      "en": "RNZ's list of recent New Zealand breaches repeated the same company account of names, emails, phones, account numbers and addresses for about 2,000 users.",
+      "zh-hant": "RNZ 整理的紐西蘭近期資料外洩事故列表，亦載有同一公司說明，包括姓名、電郵、電話、帳戶號碼及約 2,000 名用戶的地址。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "How the unauthorised access was obtained, and whether any accessed details have been misused, are not stated in the cited sources.",
+      "zh-hant": "引述來源未說明未經授權存取如何取得，以及被存取資料是否已被濫用。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, emails, phone numbers, account numbers and some addresses",
+        "zh-hant": "姓名、電郵、電話、帳戶號碼及部分地址"
+      },
+      "detail": {
+        "en": "Spark said about 85,000 customers were affected, including physical addresses for about 2,000 of them.",
+        "zh-hant": "Spark 表示約 85,000 名客戶受影響，當中約 2,000 人包括實體地址。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Payment details, passwords and identity documents",
+        "zh-hant": "付款資料、密碼及身份證明文件"
+      },
+      "detail": {
+        "en": "Spark said credit card and banking details, passwords and identification documents were not involved.",
+        "zh-hant": "Spark 表示不涉及信用卡或銀行資料、密碼或身份證明文件。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your Spark account details has not proved who sent it.",
+    "zh-hant": "已經知道你 Spark 帳戶資料的訊息，並未證明發送者是誰。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake Spark or Skinny support contact",
+        "zh-hant": "冒充 Spark 或 Skinny 支援"
+      },
+      "sign": {
+        "en": "An unexpected call, text or email names Spark and asks you to open a link, read a code, or confirm payment details.",
+        "zh-hant": "突然來電、短訊或電郵提及 Spark，並要你打開連結、讀出驗證碼或確認付款資料。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact Spark using a number from its official website or app.",
+        "zh-hant": "不要使用該連結。請用官方網站或 App 的電話聯絡 Spark。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Read any notice from Spark carefully",
+        "zh-hant": "仔細閱讀 Spark 發出的通知"
+      },
+      "body": {
+        "en": "If Spark contacted you about this incident, follow only that notice. Do not use links from unexpected messages that claim to be Spark or Skinny.",
+        "zh-hant": "如 Spark 已就此事聯絡你，只按該通知行事。不要使用聲稱來自 Spark 或 Skinny 的陌生訊息中的連結。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for phishing that uses your details",
+        "zh-hant": "提防利用你資料的釣魚"
+      },
+      "body": {
+        "en": "Treat callers who already know your name, phone number or account number as unproven. Hang up and use a number you look up.",
+        "zh-hant": "即使對方已知道你的姓名、電話或帳戶號碼，亦未證明其身分。請掛線，改用你自己查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Use official Spark channels if you need help",
+        "zh-hant": "如需協助，使用 Spark 官方渠道"
+      },
+      "body": {
+        "en": "Open Spark's website or app yourself, or use a store or call-centre number published by Spark, not a number from an unexpected message.",
+        "zh-hant": "請自己打開 Spark 網站或 App，或使用 Spark 公布的門市或顧客服務中心電話，不要用陌生訊息提供的號碼。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "text": {
+        "en": "Spark said it took the Spark and Skinny websites offline as a precaution after suspicious activity and restored them the same evening.",
+        "zh-hant": "Spark 表示因可疑活動預防性關閉 Spark 及 Skinny 網站，並於當晚恢復。"
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "text": {
+        "en": "Spark published a statement saying about 85,000 customers' information was accessed; 1News reported the statement, and RNZ's list of recent breaches carried the same account.",
+        "zh-hant": "Spark 發表聲明，表示約 85,000 名客戶的資料遭存取；1News 報道該聲明，RNZ 整理的近期事故列表亦載有同一說明。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-30",
+      "text": {
+        "en": "Page added from Spark's own statement on the about-85,000-customer incident, with 1News and RNZ reports of the same statement.",
+        "zh-hant": "本頁根據 Spark 就約 85,000 名客戶事故發表的聲明加入，並參考 1News 及 RNZ 對同一聲明的報道。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Spark New Zealand",
+      "publisherZh": "Spark New Zealand",
+      "title": "An important update",
+      "url": "https://www.spark.co.nz/help/privacy-and-safety/an-important-update",
+      "accessed": "2026-12-30"
+    },
+    {
+      "tier": 2,
+      "publisher": "1News",
+      "publisherZh": "1News",
+      "title": "Spark says 85,000 customers' data accessed in cyber-attack",
+      "url": "https://www.1news.co.nz/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/",
+      "accessed": "2026-12-30"
+    },
+    {
+      "tier": 2,
+      "publisher": "RNZ",
+      "publisherZh": "RNZ",
+      "title": "New Zealand cybersecurity breaches: Tracking the hacks",
+      "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

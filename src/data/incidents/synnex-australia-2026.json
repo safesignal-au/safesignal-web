@@ -1,0 +1,190 @@
+{
+  "slug": "synnex-australia-2026",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "city": "Melbourne",
+  "organisation": "Synnex Australia",
+  "aliases": [
+    "Synnex Australia Pty Ltd",
+    "TD Synnex Australia",
+    "CSP Synnex"
+  ],
+  "category": "network-intrusion",
+  "line": {
+    "en": "unauthorised access to environments used to administer partners' Microsoft services, identified 28 December 2026",
+    "zh-hant": "2026 年 12 月 28 日發現用於管理合作夥伴 Microsoft 服務的環境遭未經授權存取"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "Synnex",
+    "Microsoft",
+    "CSP",
+    "GDAP",
+    "Huntress"
+  ],
+  "title": {
+    "en": "Synnex Australia — unauthorised access to Microsoft Cloud partner administration environments",
+    "zh-hant": "Synnex Australia — Microsoft 雲端合作夥伴管理環境遭未經授權存取"
+  },
+  "summary": {
+    "en": "Australian IT distributor Synnex Australia said on 29 December 2026 that on 28 December it identified unauthorised access to sign-in environments it uses to administer partners' Microsoft services, and that its investigation indicated the incident occurred on 27 December 2026. It said an unauthorised account gained access to some customer tenants, including access to Azure Key Vault and Azure Resource Manager, and that it had emailed affected resellers. Security firm Huntress separately said a Synnex Australia technician login obtained Azure tokens in Microsoft 365 tenants it protects through delegated partner access.",
+    "zh-hant": "澳洲 IT 分銷商 Synnex Australia 於 2026 年 12 月 29 日表示，12 月 28 日發現其用以管理合作夥伴 Microsoft 服務的登入環境遭未經授權存取，調查顯示事故發生於 12 月 27 日。公司表示未經授權帳戶進入部分客戶租用戶，包括存取 Azure Key Vault 及 Azure Resource Manager，並已電郵通知受影響經銷商。保安公司 Huntress 另行表示，有人利用 Synnex Australia 技術人員的登入，透過委派的合作夥伴存取權限，在 Huntress 保護的 Microsoft 365 租用戶取得 Azure 權杖。"
+  },
+  "known": [
+    {
+      "en": "Synnex said it secured affected internal systems, revoked sessions and users created or used by the unauthorised party, audited accounts and permissions, removed Microsoft GDAP access to customer tenancies for all partners, and planned for its cloud portal to return online on 31 December 2026.",
+      "zh-hant": "Synnex 表示已加固受影響內部系統、撤銷未經授權一方建立或使用的工作階段及用戶、稽核帳戶及權限、移除所有合作夥伴對客戶租用戶的 Microsoft GDAP 存取，並計劃於 2026 年 12 月 31 日恢復雲端入口。"
+    },
+    {
+      "en": "Huntress published partner guidance on 27 December 2026 describing Azure Resource Manager and Key Vault token activity linked to Synnex Australia's home tenant and recommending partners block or remove Synnex delegated access while they review Azure activity.",
+      "zh-hant": "Huntress 於 2026 年 12 月 27 日發布合作夥伴指引，描述與 Synnex Australia 主租用戶相關的 Azure Resource Manager 及 Key Vault 權杖活動，並建議合作夥伴在審查 Azure 活動時封鎖或移除 Synnex 委派存取。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Synnex's public notice does not state how many customer tenants were accessed or whether personal data was copied from those tenants.",
+      "zh-hant": "Synnex 公開公告未說明有多少客戶租用戶被存取，亦未說明是否有個人資料從該等租用戶被複製。"
+    },
+    {
+      "en": "Huntress said it could not see what was opened or changed inside Azure for the tenants it monitors, and did not know how the access was obtained.",
+      "zh-hant": "Huntress 表示未能看見其監察租用戶內 Azure 被打開或更改的內容，亦不知道存取如何取得。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Personal data theft from partner or customer tenants",
+        "zh-hant": "從合作夥伴或客戶租用戶竊取個人資料"
+      },
+      "detail": {
+        "en": "Synnex confirmed unauthorised tenant access including Azure Key Vault and Azure Resource Manager activity, but its notice does not confirm that personal data was stolen.",
+        "zh-hant": "Synnex 確認租用戶遭未經授權存取，包括 Azure Key Vault 及 Azure Resource Manager 活動，但其公告未確認個人資料被竊取。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "Organisations that buy Microsoft services through Synnex Australia may see follow-on admin changes if leftover partner access remains.",
+    "zh-hant": "透過 Synnex Australia 購買 Microsoft 服務的機構，若仍有遺留合作夥伴權限，可能出現後續管理設定變更。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Unexpected Microsoft or Azure admin activity",
+        "zh-hant": "Microsoft 或 Azure 管理活動異常"
+      },
+      "sign": {
+        "en": "New admin accounts, role assignments, Key Vault changes or partner relationships you did not authorise appear around 27 December 2026.",
+        "zh-hant": "在 2026 年 12 月 27 日前後出現你未授權的新管理員帳戶、角色指派、Key Vault 變更或合作夥伴關係。"
+      },
+      "detail": {
+        "en": "Review Entra and Azure logs, remove access you cannot verify, and follow Synnex's partner notice.",
+        "zh-hant": "請檢查 Entra 及 Azure 紀錄，移除無法核實的存取，並遵循 Synnex 的合作夥伴公告。"
+      }
+    },
+    {
+      "title": {
+        "en": "Support impersonation",
+        "zh-hant": "冒充支援"
+      },
+      "sign": {
+        "en": "Someone claiming to be Synnex or Microsoft asks you to approve admin access or share credentials.",
+        "zh-hant": "有人聲稱是 Synnex 或 Microsoft，要求你批准管理存取或提供憑證。"
+      },
+      "detail": {
+        "en": "Check the request using contact details you already know and trust.",
+        "zh-hant": "請用你已知並信任的聯絡方式核實要求。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "If you are a Synnex Microsoft partner, follow its incident notice",
+        "zh-hant": "若你是 Synnex 的 Microsoft 合作夥伴，請按其事故通知行事"
+      },
+      "body": {
+        "en": "Act on any direct email from Synnex, export relevant logs from 27 December 2026, and review unrecognised users, admin roles, password resets and app registrations.",
+        "zh-hant": "請按 Synnex 的直接電郵行事，匯出 2026 年 12 月 27 日起的相關紀錄，並檢查不明用戶、管理員角色、密碼重設及應用程式註冊。"
+      }
+    },
+    {
+      "title": {
+        "en": "Review Microsoft partner and Azure access",
+        "zh-hant": "檢查 Microsoft 合作夥伴及 Azure 存取"
+      },
+      "body": {
+        "en": "Check Partner relationships for Synnex Australia, review Azure role assignments and Key Vault activity, and remove access you cannot verify.",
+        "zh-hant": "請檢查合作夥伴關係中的 Synnex Australia、審查 Azure 角色指派及 Key Vault 活動，並移除無法核實的存取。"
+      }
+    },
+    {
+      "title": {
+        "en": "Tell staff to expect targeted phishing",
+        "zh-hant": "提醒員工提防針對性釣魚"
+      },
+      "body": {
+        "en": "Attackers who know partner relationships may impersonate Synnex or Microsoft support. Verify requests using contact details you already know and trust.",
+        "zh-hant": "知悉合作關係的攻擊者可能冒充 Synnex 或 Microsoft 支援。請用你已知並信任的聯絡方式核實要求。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "text": {
+        "en": "Synnex said its investigation indicated the unauthorised access occurred on this date. Huntress published partner guidance the same day describing related Azure token activity.",
+        "zh-hant": "Synnex 表示調查顯示未經授權存取發生於當日。Huntress 同日發布合作夥伴指引，描述相關 Azure 權杖活動。"
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "text": {
+        "en": "Synnex said it identified the unauthorised sign-in access and began containment.",
+        "zh-hant": "Synnex 表示發現未經授權登入存取並開始遏制。"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "Synnex published a security update for CSP partners describing the incident and recommended partner actions.",
+        "zh-hant": "Synnex 向 CSP 合作夥伴發布保安更新，說明事故及建議行動。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-30",
+      "text": {
+        "en": "Page added from Synnex Australia's 29 December 2026 CSP partner notice and Huntress's December 2026 Synnex guidance.",
+        "zh-hant": "本頁根據 Synnex Australia 2026 年 12 月 29 日 CSP 合作夥伴公告及 Huntress 2026 年 12 月 Synnex 指引加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Synnex Australia",
+      "publisherZh": "Synnex Australia",
+      "title": "Important security update for all CSP Synnex partners: cyber incident and the actions we have taken",
+      "url": "https://synnex.com.au/en/Public/Menu/News/News--Events/synnex-cyber-security",
+      "accessed": "2026-12-30"
+    },
+    {
+      "tier": 2,
+      "publisher": "Huntress",
+      "publisherZh": "Huntress",
+      "title": "2026 - December - Synnex Vulnerability",
+      "url": "https://support.huntress.io/hc/en-us/articles/59012511408787-2026-December-Synnex-Vulnerability",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

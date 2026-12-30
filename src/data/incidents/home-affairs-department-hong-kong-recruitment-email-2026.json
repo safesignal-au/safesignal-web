@@ -1,0 +1,162 @@
+{
+  "slug": "home-affairs-department-hong-kong-recruitment-email-2026",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "medium",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Home Affairs Department",
+  "organisationZh": "民政事務總署",
+  "aliases": [
+    "HAD",
+    "民政總署"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "recruitment confirmation emails showed other applicants' email addresses on 22 December 2026",
+    "zh-hant": "2026 年 12 月 22 日招聘確認電郵顯示其他申請人的電郵地址"
+  },
+  "dataTypes": [
+    "email"
+  ],
+  "keep": [
+    "民政事務總署",
+    "PCPD"
+  ],
+  "title": {
+    "en": "Home Affairs Department — recruitment emails exposed other applicants' email addresses",
+    "zh-hant": "民政事務總署 — 招聘電郵暴露其他申請人的電郵地址"
+  },
+  "summary": {
+    "en": "Hong Kong media reported that on 22 December 2026 the Home Affairs Department sent recruitment confirmation emails for non-civil service contract administrative assistant posts in a way that showed other recipients' email addresses. The department told HK01 the emails contained no other applicant details, that it had notified affected people and the Privacy Commissioner's Office, and that it would follow disciplinary procedures. The Privacy Commissioner's Office told media the incident was human error and may have affected about 1,800 people's email addresses.",
+    "zh-hant": "香港媒體報道，民政事務總署於 2026 年 12 月 22 日就非公務員合約制行政助理招聘發送確認電郵時，不當顯示其他收件人的電郵地址。署方向《香港 01》表示，電郵不含申請人其他資料，已通知受影響人士及私隱專員公署（PCPD），並會按紀律程序跟進。私隱專員公署向媒體表示事故屬人為錯誤，可能影響約 1,800 人的電郵地址。"
+  },
+  "known": [
+    {
+      "en": "am730 and HK01 reported the department's apology email asking recipients to delete the message and stay alert to suspicious email.",
+      "zh-hant": "am730 及《香港 01》報道署方道歉電郵要求收件人刪除該訊息，並對可疑電郵保持警覺。"
+    },
+    {
+      "en": "The Privacy Commissioner's Office said the department had reduced group-email recipient numbers, introduced dual review, and reminded staff about handling personal data, and that a compliance check had begun.",
+      "zh-hant": "私隱專員公署（PCPD）表示署方已減少群發電郵收件人數、實施雙人覆核、提醒員工妥善處理個人資料，並已展開循規審查。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Whether any of the exposed email addresses have been misused is not stated in the cited sources.",
+      "zh-hant": "引述來源未說明被暴露的電郵地址是否已被濫用。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Email addresses of about 1,800 applicants",
+        "zh-hant": "約 1,800 名申請人的電郵地址"
+      },
+      "detail": {
+        "en": "Media reports of the department and the Privacy Commissioner's Office say other recipients' email addresses were visible; no other applicant details were included in the messages.",
+        "zh-hant": "媒體引述署方及私隱專員公署指其他收件人電郵地址可見；訊息不含申請人其他資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "An unexpected message that already knows you applied for a Home Affairs Department job has not proved who sent it.",
+    "zh-hant": "已經知道你曾申請民政事務總署職位的陌生訊息，並未證明發送者是誰。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Recruitment or department phishing",
+        "zh-hant": "招聘或部門釣魚"
+      },
+      "sign": {
+        "en": "An email or message names the Home Affairs Department recruitment and asks you to open a link, send documents, or pay a fee.",
+        "zh-hant": "電郵或訊息提及民政事務總署招聘，並要你打開連結、傳送文件或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact the department using details from its official website.",
+        "zh-hant": "不要使用該連結。請用官方網站的聯絡方法聯絡署方。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Delete the exposed recruitment email if you still have it",
+        "zh-hant": "如仍保留涉事招聘電郵，請刪除"
+      },
+      "body": {
+        "en": "The department asked recipients to remove the message from their email system and to stay alert to suspicious mail.",
+        "zh-hant": "署方要求收件人從電郵系統刪除該訊息，並對可疑郵件保持警覺。"
+      }
+    },
+    {
+      "title": {
+        "en": "Treat follow-up recruitment messages with care",
+        "zh-hant": "謹慎處理後續招聘訊息"
+      },
+      "body": {
+        "en": "Do not open unexpected links or send identity documents in reply to an unsolicited message about the administrative assistant recruitment.",
+        "zh-hant": "不要打開陌生連結，亦不要回覆有關行政助理招聘的主動訊息而傳送身份證明文件。"
+      }
+    },
+    {
+      "title": {
+        "en": "Use official Home Affairs Department channels",
+        "zh-hant": "使用民政事務總署官方渠道"
+      },
+      "body": {
+        "en": "If you need to check your application, use contact details from the department's own website, not from an unexpected email.",
+        "zh-hant": "如需查詢申請，請用署方官方網站的聯絡方法，不要用陌生電郵提供的方式。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "text": {
+        "en": "The Home Affairs Department sent recruitment confirmation emails that showed other recipients' email addresses, then notified affected people and the Privacy Commissioner's Office.",
+        "zh-hant": "民政事務總署發送的招聘確認電郵顯示其他收件人的電郵地址，其後通知受影響人士及私隱專員公署。"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "text": {
+        "en": "am730 and HK01 reported the department's response and the Privacy Commissioner's Office statement that about 1,800 email addresses may have been affected by human error.",
+        "zh-hant": "am730 及《香港 01》報道署方回應，以及私隱專員公署指約 1,800 個電郵地址可能因人為錯誤受影響。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-30",
+      "text": {
+        "en": "Page added from am730 and HK01 reports of the Home Affairs Department response and Privacy Commissioner details.",
+        "zh-hant": "本頁根據 am730 及《香港 01》報道的民政事務總署回應及私隱專員公署細節加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "am730",
+      "publisherZh": "am730",
+      "title": "民政事務總署招聘誤洩求職者電郵涉約1800人　署方︰按紀律程序跟進",
+      "url": "https://www.am730.com.hk/article/1070672",
+      "accessed": "2026-12-30"
+    },
+    {
+      "tier": 2,
+      "publisher": "HK01",
+      "publisherZh": "香港 01",
+      "title": "民政總署招聘誤泄求職者電郵地址　私隱署：涉人為錯誤影響1800人",
+      "url": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425148/%E6%B0%91%e6%94%bf%e7%b8%bd%e7%bd%b2%e6%8b%9b%e8%81%98%e8%aa%a4%e6%b3%84%e6%b1%82%e8%81%b7%e8%80%85%e9%9b%bb%e9%83%b5%e5%9c%b0%e5%9d%80-%e7%a7%81%e9%9a%b1%e7%bd%b2-%e6%b6%89%e4%ba%ba%e7%82%ba%e9%8c%af%e8%aa%a4%e5%bd%b1%e9%9f%bf1800%e4%ba%ba",
+      "accessed": "2026-12-30"
+    }
+  ]
+}
