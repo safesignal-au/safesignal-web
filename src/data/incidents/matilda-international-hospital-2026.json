@@ -1,0 +1,223 @@
+{
+  "slug": "matilda-international-hospital-2026",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Matilda International Hospital",
+  "organisationZh": "明德國際醫院",
+  "aliases": [
+    "Matilda and War Memorial Hospital",
+    "明德醫院"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised access to patient personal data on the hospital website on 27 December 2026",
+    "zh-hant": "2026 年 12 月 27 日醫院網站上的病人個人資料遭未經授權存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "phone",
+    "id-document",
+    "dob",
+    "email"
+  ],
+  "keep": [
+    "明德",
+    "PCPD",
+    "衞生署"
+  ],
+  "title": {
+    "en": "Matilda International Hospital — patient personal data accessed on hospital website",
+    "zh-hant": "明德國際醫院 — 醫院網站上的病人個人資料遭存取"
+  },
+  "summary": {
+    "en": "Hong Kong's Department of Health said on 29 December 2026 that Matilda International Hospital had reported unauthorised access to personal data on its website. The hospital said the access happened on 27 December 2026 and involved names, identity-card numbers and telephone numbers. Hong Kong media reported that the Privacy Commissioner's Office said about 1,170 people may be affected, and that data may also include passport numbers, dates of birth, addresses and email addresses. The hospital told Hong Kong Economic Times that a third-party IT system was involved, that medical records and payment data were not affected, and that affected patients had been notified.",
+    "zh-hant": "香港衞生署於 2026 年 12 月 29 日表示，明德國際醫院已通報其網站內個人資料遭未經授權存取。院方表示事故發生於 12 月 27 日，涉及姓名、身份證號碼及電話號碼。香港媒體報道，私隱專員公署（PCPD）表示可能影響約 1,170 人，資料亦可能包括護照號碼、出生日期、地址及電郵地址。醫院回覆《香港經濟日報》指涉及第三方資訊科技系統，醫療紀錄及付款資料未受影響，並已通知受影響病人。"
+  },
+  "known": [
+    {
+      "en": "The Department of Health said it received the hospital's report on the afternoon of 28 December 2026, launched an investigation, and asked for a detailed report within four weeks.",
+      "zh-hant": "衞生署表示於 2026 年 12 月 28 日下午接獲醫院通報，已展開調查，並要求院方於四星期內提交詳細報告。"
+    },
+    {
+      "en": "RTHK reported that the hospital is on Mount Kellett Road and that affected patients and relevant authorities had been notified.",
+      "zh-hant": "香港電台報道，醫院位於加列山道，並已通知受影響病人及相關當局。"
+    },
+    {
+      "en": "Hong Kong Economic Times reported that the hospital's eHealth connection had been suspended, and that the Privacy Commissioner's Office had received a breach notification.",
+      "zh-hant": "《香港經濟日報》報道，醫院與醫健通的連接已被暫停，私隱專員公署（PCPD）亦已接獲資料外洩通報。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The Department of Health's notice did not state how many people were affected; the about-1,170 figure comes from media reports of the Privacy Commissioner's Office.",
+      "zh-hant": "衞生署公告未說明受影響人數；約 1,170 人的數字來自媒體引述私隱專員公署（PCPD）。"
+    },
+    {
+      "en": "Whether any accessed details have been misused is not stated in the cited sources.",
+      "zh-hant": "引述來源未說明被存取資料是否已被濫用。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Names, identity numbers, contact details and related registration fields",
+        "zh-hant": "姓名、身份證明號碼、聯絡資料及相關登記欄位"
+      },
+      "detail": {
+        "en": "The hospital and Department of Health said names, identity-card numbers and phone numbers were accessed. Media reports of the Privacy Commissioner's Office also listed passport numbers, dates of birth, addresses and emails among possible fields for about 1,170 people.",
+        "zh-hant": "醫院及衞生署表示姓名、身份證號碼及電話曾被存取。媒體引述私隱專員公署亦列出護照號碼、出生日期、地址及電郵等可能欄位，涉及約 1,170 人。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Medical records and payment data",
+        "zh-hant": "醫療紀錄及付款資料"
+      },
+      "detail": {
+        "en": "The hospital told Hong Kong Economic Times that medical records and payment data were not affected, and that the system was separate from its hospital management system.",
+        "zh-hant": "醫院回覆《香港經濟日報》指醫療紀錄及付款資料未受影響，該系統獨立於院內醫院管理系統。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that already knows your name or ID number has not proved who sent it.",
+    "zh-hant": "已經知道你姓名或身份證明號碼的訊息，並未證明發送者是誰。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake hospital or Department of Health messages",
+        "zh-hant": "冒充醫院或衞生署的訊息"
+      },
+      "sign": {
+        "en": "An unexpected call, text or email names Matilda International Hospital and asks you to open a link, read a code, or pay a fee.",
+        "zh-hant": "突然來電、短訊或電郵提及明德國際醫院，並要你打開連結、讀出驗證碼或付款。"
+      },
+      "detail": {
+        "en": "Do not use the link or pay. Contact the hospital or Department of Health using a number you look up yourself.",
+        "zh-hant": "不要使用該連結或付款。請用你自己查到的電話聯絡醫院或衞生署。"
+      }
+    },
+    {
+      "title": {
+        "en": "Identity misuse",
+        "zh-hant": "身份被盜用"
+      },
+      "sign": {
+        "en": "You see applications, accounts or medical-related requests you did not make.",
+        "zh-hant": "你發現有你未申請的帳戶、申請或醫療相關要求。"
+      },
+      "detail": {
+        "en": "Report suspicious use to the police and consider contacting the Privacy Commissioner for Personal Data for advice.",
+        "zh-hant": "請向警方報告可疑用途，並可向個人資料私隱專員公署查詢意見。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Read any notice from the hospital carefully",
+        "zh-hant": "仔細閱讀醫院發出的通知"
+      },
+      "body": {
+        "en": "If Matilda International Hospital contacted you, follow only the guidance in that notice. Do not use links from unexpected messages that claim to be the hospital.",
+        "zh-hant": "如明德國際醫院已聯絡你，只按其通知行事。不要使用聲稱來自醫院的陌生訊息中的連結。"
+      }
+    },
+    {
+      "title": {
+        "en": "Watch for phishing that uses your details",
+        "zh-hant": "提防利用你資料的釣魚"
+      },
+      "body": {
+        "en": "Treat callers or messages that already know your name, phone number or ID number as unproven. Hang up and use a number you look up.",
+        "zh-hant": "即使對方已知道你的姓名、電話或身份證明號碼，亦未證明其身分。請掛線，改用你自己查到的號碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask the hospital or Department of Health if you are unsure",
+        "zh-hant": "如有疑問，向醫院或衞生署查詢"
+      },
+      "body": {
+        "en": "Use contact details from the hospital's own website or the Department of Health, not from an unexpected message.",
+        "zh-hant": "請使用醫院官方網站或衞生署的聯絡方法，不要用陌生訊息提供的聯絡方式。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "text": {
+        "en": "Matilda International Hospital said personal data on its website was accessed without authorisation.",
+        "zh-hant": "明德國際醫院表示其網站上的個人資料遭未經授權存取。"
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "text": {
+        "en": "The hospital reported the incident to the Department of Health in the afternoon; media later reported a Privacy Commissioner notification the same day.",
+        "zh-hant": "醫院於下午向衞生署通報；媒體其後報道私隱專員公署同日接獲通報。"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "text": {
+        "en": "The Department of Health published a statement and said it had opened an investigation; RTHK and Hong Kong Economic Times reported further hospital and Privacy Commissioner details.",
+        "zh-hant": "衞生署發布聲明並表示已展開調查；香港電台及《香港經濟日報》報道更多醫院及私隱專員公署細節。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-30",
+      "text": {
+        "en": "Page added from the Department of Health statement, RTHK's 29 December 2026 report, and Hong Kong Economic Times coverage of the hospital and Privacy Commissioner details.",
+        "zh-hant": "本頁根據衞生署聲明、香港電台 2026 年 12 月 29 日報道，以及《香港經濟日報》有關醫院及私隱專員公署細節的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Hong Kong Department of Health",
+      "publisherZh": "香港衞生署",
+      "title": "衞生署正跟進明德醫院網絡安全事件",
+      "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900471.htm",
+      "accessed": "2026-12-30"
+    },
+    {
+      "tier": 1,
+      "publisher": "news.gov.hk",
+      "publisherZh": "香港政府新聞網",
+      "title": "Health dept eyes hospital data leak",
+      "url": "https://www.news.gov.hk/eng/2026/12/20261229/20261229_172937_639.html",
+      "accessed": "2026-12-30"
+    },
+    {
+      "tier": 2,
+      "publisher": "RTHK",
+      "publisherZh": "香港電台",
+      "title": "DH probes Matilda hospital data breach",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883298-20261229.htm",
+      "accessed": "2026-12-30"
+    },
+    {
+      "tier": 2,
+      "publisher": "Hong Kong Economic Times",
+      "publisherZh": "香港經濟日報",
+      "title": "資料外洩｜明德醫院網站周日遭未經授權存取　涉逾千病人姓名、身份證及電話等資料",
+      "url": "https://news.hket.com/article/4247900/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%EF%BD%9C%E6%98%8E%E5%BE%B7%E9%86%AB%E9%99%A2%E7%B6%B2%E7%AB%99%E5%91%A8%E6%97%A5%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96%E3%80%80%E6%B6%89%E9%80%BE%E5%8D%83%E7%97%85%E4%BA%BA%E5%A7%93%E5%90%8D%E3%80%81%E8%BA%AB%E4%BB%BD%E8%AD%89%E5%8F%8A%E9%9B%BB%E8%A9%B1%E7%AD%89%E8%B3%87%E6%96%99",
+      "accessed": "2026-12-30"
+    }
+  ]
+}
