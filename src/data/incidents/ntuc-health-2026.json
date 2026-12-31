@@ -1,0 +1,196 @@
+{
+  "slug": "ntuc-health-2026",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "SG",
+  "country": "SG",
+  "city": "Singapore",
+  "organisation": "NTUC Health",
+  "organisationZh": "NTUC Health",
+  "aliases": [
+    "職總保健"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised access to the visitor management system at six nursing homes",
+    "zh-hant": "六間療養院的訪客管理系統遭未經授權存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "id-document",
+    "phone",
+    "dob"
+  ],
+  "keep": [
+    "NTUC Health"
+  ],
+  "title": {
+    "en": "NTUC Health — visitor management system incident may affect about 4,000 profiles",
+    "zh-hant": "NTUC Health — 訪客管理系統事故可能影響約 4,000 筆資料"
+  },
+  "summary": {
+    "en": "CNA and The Straits Times reported on 30 December 2026 that Singapore eldercare provider NTUC Health said about 4,000 profiles of clients, visitors and staff may have been exposed after unauthorised access to its visitor management system. The information may include names, national identity numbers, phone numbers and dates of birth. NTUC Health said the system did not store clinical, medical or financial records and there was no indication that such records were compromised.",
+    "zh-hant": "CNA 及《海峽時報》於 2026 年 12 月 30 日報道，新加坡安老服務機構 NTUC Health 表示，其訪客管理系統遭未經授權存取，約 4,000 筆客戶、訪客及職員的資料可能外洩。資料可能包括姓名、國民登記號碼、電話號碼及出生日期。NTUC Health 表示，該系統沒有儲存臨床、醫療或財務紀錄，亦沒有跡象顯示這類紀錄受到影響。"
+  },
+  "known": [
+    {
+      "en": "Both outlets reported that NTUC Health learned of the incident on 18 December 2026 and that it was limited to six nursing homes and the care centres located at those sites.",
+      "zh-hant": "兩間媒體報道，NTUC Health 於 2026 年 12 月 18 日得悉事故，範圍限於六間療養院及設於該等院址的護理中心。"
+    },
+    {
+      "en": "NTUC Health said it took the visitor self-registration portal offline and notified authorities, including the Ministry of Health, the Cyber Security Agency of Singapore and the Personal Data Protection Commission.",
+      "zh-hant": "NTUC Health 表示，已將訪客自助登記平台關閉，並通知衞生部、新加坡網絡安全局及個人資料保護委員會等當局。"
+    },
+    {
+      "en": "NTUC Health said it would contact affected individuals over the following weeks.",
+      "zh-hant": "NTUC Health 表示會在未來數星期聯絡受影響人士。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The cited reports did not say who accessed the system or how access was obtained. CNA reported that forensic investigations were ongoing.",
+      "zh-hant": "所引述報道沒有說明是誰存取系統或如何取得存取權。CNA 報道，數碼鑑證調查仍在進行。"
+    },
+    {
+      "en": "The reports did not say whether any of the information had been misused.",
+      "zh-hant": "報道沒有說明有關資料是否已被濫用。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Visitor registration details",
+        "zh-hant": "訪客登記資料"
+      },
+      "detail": {
+        "en": "NTUC Health said about 4,000 profiles may have been exposed, potentially including names, national identity numbers, phone numbers and dates of birth.",
+        "zh-hant": "NTUC Health 表示，約 4,000 筆資料可能外洩，可能包括姓名、國民登記號碼、電話號碼及出生日期。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Clinical, medical and financial records",
+        "zh-hant": "臨床、醫療及財務紀錄"
+      },
+      "detail": {
+        "en": "NTUC Health said the visitor system is separate from its care systems and stores none of these records, and that there was no indication they had been compromised.",
+        "zh-hant": "NTUC Health 表示，訪客系統獨立於其護理系統，沒有儲存上述紀錄，亦沒有跡象顯示這些紀錄受到影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that contains your real details does not prove who sent it.",
+    "zh-hant": "訊息即使載有你的真實資料，也不能證明發送者的身份。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake calls to families of nursing home residents",
+        "zh-hant": "假冒來電聯絡療養院院友家屬"
+      },
+      "sign": {
+        "en": "A caller mentions a resident, visitor or staff member and asks for payment or identity documents.",
+        "zh-hant": "來電者提及院友、訪客或職員，並要求付款或提供身份證明文件。"
+      },
+      "detail": {
+        "en": "Hang up and call the nursing home on a number you find yourself.",
+        "zh-hant": "請掛線，並自行查找療養院的電話號碼致電查詢。"
+      }
+    },
+    {
+      "title": {
+        "en": "Fake incident updates",
+        "zh-hant": "假冒事故跟進通知"
+      },
+      "sign": {
+        "en": "An email or text claims to be an NTUC Health update and asks you to confirm personal details through a link.",
+        "zh-hant": "電郵或短訊自稱是 NTUC Health 的更新通知，要求你透過連結確認個人資料。"
+      },
+      "detail": {
+        "en": "Do not use the link. Contact NTUC Health through its official website.",
+        "zh-hant": "不要使用該連結。請透過 NTUC Health 官方網站聯絡該機構。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Verify contact claiming to be from NTUC Health",
+        "zh-hant": "核實聲稱來自 NTUC Health 的聯絡"
+      },
+      "body": {
+        "en": "Contact NTUC Health using details from its official website before sharing personal information in response to an unexpected message.",
+        "zh-hant": "如突然收到訊息要求提供個人資料，請先使用 NTUC Health 官方網站的聯絡方法向該機構查證。"
+      }
+    },
+    {
+      "title": {
+        "en": "Warn relatives who may be affected",
+        "zh-hant": "提醒可能受影響的家人"
+      },
+      "body": {
+        "en": "If a family member is a client or visitor at one of the nursing homes, let them or their carers know to be careful with unexpected calls.",
+        "zh-hant": "如家人是相關療養院的客戶或訪客，可提醒他們或其照顧者小心處理突然接到的來電。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report suspicious activity",
+        "zh-hant": "舉報可疑活動"
+      },
+      "body": {
+        "en": "In Singapore, check suspicious messages with ScamShield or call 1799. If money or banking details are involved, contact your bank immediately.",
+        "zh-hant": "在新加坡，可透過 ScamShield 或致電 1799 核實可疑訊息。如涉及金錢或銀行資料，請立即聯絡銀行。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "text": {
+        "en": "NTUC Health said it became aware of unauthorised access to its visitor management system.",
+        "zh-hant": "NTUC Health 表示，當日得悉其訪客管理系統遭未經授權存取。"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "text": {
+        "en": "NTUC Health announced the incident, as reported by CNA and The Straits Times.",
+        "zh-hant": "NTUC Health 公布事故，CNA 及《海峽時報》作出報道。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-31",
+      "text": {
+        "en": "Page added from CNA and The Straits Times reports of 30 December 2026.",
+        "zh-hant": "本頁根據 CNA 及《海峽時報》2026 年 12 月 30 日的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "CNA",
+      "publisherZh": "CNA",
+      "title": "4,000 NTUC Health profiles potentially exposed in cybersecurity incident",
+      "url": "https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681",
+      "accessed": "2026-12-31"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Straits Times",
+      "publisherZh": "海峽時報",
+      "title": "NTUC Health hit by cybersecurity incident; 4,000 profiles potentially exposed",
+      "url": "https://www.straitstimes.com/singapore/ntuc-health-hit-by-cybersecurity-incident-4000-profiles-potentially-exposed",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

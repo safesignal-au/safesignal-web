@@ -1,0 +1,190 @@
+{
+  "slug": "princess-cruises-phishing-2026-12",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "US",
+  "country": "US",
+  "organisation": "Princess Cruises",
+  "organisationZh": "公主郵輪",
+  "aliases": [],
+  "category": "scam-impersonation",
+  "line": {
+    "en": "phishing emails use real booking details to demand payment",
+    "zh-hant": "釣魚電郵使用真實預訂資料要求乘客付款"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "公主郵輪"
+  ],
+  "title": {
+    "en": "Princess Cruises — phishing emails use real booking details to seek card information",
+    "zh-hant": "公主郵輪 — 釣魚電郵利用真實預訂資料騙取信用卡資料"
+  },
+  "summary": {
+    "en": "BleepingComputer reported on 30 December 2026 that Princess Cruises customers had been receiving phishing emails since 27 December 2026. The emails contained accurate booking details, such as names, booking references, sailing dates and cabin numbers, and threatened to cancel trips unless recipients updated their payment information. Princess Cruises told BleepingComputer and USA TODAY that it was aware of people impersonating the company and contacting guests about payments or refunds.",
+    "zh-hant": "BleepingComputer 於 2026 年 12 月 30 日報道，公主郵輪顧客自 2026 年 12 月 27 日起收到釣魚電郵。電郵載有姓名、預訂編號、啟航日期及客艙號碼等準確預訂資料，並威脅收件人如不更新付款資料，行程將被取消。公主郵輪回覆 BleepingComputer 及《今日美國》時表示，已知悉有人冒充公司聯絡乘客，談及付款或退款。"
+  },
+  "known": [
+    {
+      "en": "BleepingComputer reported that the emails linked to a fake website seeking credit card information and that the site had since been taken down.",
+      "zh-hant": "BleepingComputer 報道，電郵連結至一個收集信用卡資料的假網站，該網站其後已被移除。"
+    },
+    {
+      "en": "BleepingComputer reported that the emails it examined passed checks showing they were sent through email infrastructure authorised for the company's domain.",
+      "zh-hant": "BleepingComputer 報道，其檢查的電郵通過驗證，顯示這些訊息經獲授權使用該公司網域的電郵系統發出。"
+    },
+    {
+      "en": "Princess Cruises said it would never call, email or text to demand immediate payment, and would never send unsolicited links asking for payment information.",
+      "zh-hant": "公主郵輪表示，公司絕不會致電、發電郵或短訊要求立即付款，亦絕不會主動發送連結索取付款資料。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "It is not known how the senders obtained customers' booking details. The cited reports do not say that Princess Cruises confirmed a new data breach.",
+      "zh-hant": "目前未知發送者如何取得顧客的預訂資料。所引述的報道沒有指公主郵輪確認發生新的資料外洩。"
+    },
+    {
+      "en": "BleepingComputer reported that it was unclear whether this campaign was related to an earlier Princess Cruises data breach in April 2026. The number of people targeted was not stated.",
+      "zh-hant": "BleepingComputer 報道，未清楚這次釣魚活動是否與公主郵輪 2026 年 4 月的資料外洩事件有關。報道亦未說明有多少人收到這些電郵。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Booking details quoted in phishing emails",
+        "zh-hant": "釣魚電郵引述的預訂資料"
+      },
+      "detail": {
+        "en": "BleepingComputer reported that the phishing emails included customers' full names, booking references, sailing dates, cabin numbers, number of guests and cruise costs. Where the senders got these details is unknown.",
+        "zh-hant": "BleepingComputer 報道，釣魚電郵載有顧客全名、預訂編號、啟航日期、客艙號碼、乘客數目及郵輪費用。發送者從何處取得這些資料仍未明。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Whether a new data breach occurred",
+        "zh-hant": "是否發生新的資料外洩"
+      },
+      "detail": {
+        "en": "The cited reports do not confirm a new breach of Princess Cruises systems.",
+        "zh-hant": "所引述報道沒有確認公主郵輪系統再次發生資料外洩。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that contains your real details does not prove who sent it.",
+    "zh-hant": "訊息即使載有你的真實資料，也不能證明發送者的身份。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Threat to cancel your cruise",
+        "zh-hant": "威脅取消郵輪行程"
+      },
+      "sign": {
+        "en": "An email quoting your real cruise details says your booking will be cancelled unless you update your payment method immediately.",
+        "zh-hant": "一封載有你真實郵輪行程資料的電郵聲稱，如不立即更新付款方式，你的預訂將被取消。"
+      },
+      "detail": {
+        "en": "Do not click the link. Open the official Princess Cruises app or website yourself, or contact your travel agent.",
+        "zh-hant": "不要點擊連結。請自行開啟公主郵輪官方應用程式或網站，或聯絡你的旅行社。"
+      }
+    },
+    {
+      "title": {
+        "en": "Fake refund contact",
+        "zh-hant": "假冒退款聯絡"
+      },
+      "sign": {
+        "en": "Someone claiming to be from Princess Cruises contacts you about a refund and asks for card details.",
+        "zh-hant": "有人自稱公主郵輪職員，就退款事宜聯絡你並索取信用卡資料。"
+      },
+      "detail": {
+        "en": "End the conversation and use contact details from the cruise line's official website.",
+        "zh-hant": "請停止與對方交談，改用郵輪公司官方網站列出的聯絡方法。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Check your booking directly",
+        "zh-hant": "直接查核你的預訂"
+      },
+      "body": {
+        "en": "If you receive an unexpected payment request, check your booking by typing the official Princess Cruises website address or using its app.",
+        "zh-hant": "如收到突如其來的付款要求，請自行輸入公主郵輪官方網址，或使用其應用程式查核預訂。"
+      }
+    },
+    {
+      "title": {
+        "en": "Contact your card issuer if you entered details",
+        "zh-hant": "如已輸入資料，請聯絡發卡機構"
+      },
+      "body": {
+        "en": "If you entered card details on a suspicious website, call the number on your card, ask about replacing the card, and watch for transactions you do not recognise.",
+        "zh-hant": "如曾在可疑網站輸入信用卡資料，請致電卡上的電話號碼，查詢是否需要更換信用卡，並留意不明交易。"
+      }
+    },
+    {
+      "title": {
+        "en": "Report the message",
+        "zh-hant": "舉報可疑訊息"
+      },
+      "body": {
+        "en": "You can report the message to the cruise line using contact details from its official website. In Australia, you can also report it to Scamwatch; in Hong Kong, call the police anti-scam hotline on 18222.",
+        "zh-hant": "你可透過郵輪公司官方網站的聯絡方法向公司舉報。在澳洲亦可向 Scamwatch 舉報；在香港可致電警方防騙熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "text": {
+        "en": "BleepingComputer reported that the phishing campaign began.",
+        "zh-hant": "BleepingComputer 報道，這次釣魚活動於當日開始。"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "text": {
+        "en": "BleepingComputer and USA TODAY reported the campaign and the cruise line's response.",
+        "zh-hant": "BleepingComputer 及《今日美國》報道這次釣魚活動及郵輪公司的回應。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-31",
+      "text": {
+        "en": "Page added from BleepingComputer and USA TODAY reports of 30 December 2026.",
+        "zh-hant": "本頁根據 BleepingComputer 及《今日美國》2026 年 12 月 30 日的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "BleepingComputer",
+      "publisherZh": "BleepingComputer",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "tier": 2,
+      "publisher": "USA TODAY",
+      "publisherZh": "今日美國",
+      "title": "Princess Cruises customers targeted in apparent scam. How to spot them",
+      "url": "https://www.usatoday.com/story/travel/cruises/2026/12/30/princess-cruises-travel-scam/93413882007/",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

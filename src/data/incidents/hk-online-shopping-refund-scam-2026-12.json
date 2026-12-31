@@ -1,0 +1,187 @@
+{
+  "slug": "hk-online-shopping-refund-scam-2026-12",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Hong Kong Police Force",
+  "organisationZh": "香港警務處",
+  "aliases": [
+    "CyberDefender",
+    "守網者"
+  ],
+  "category": "scam-impersonation",
+  "line": {
+    "en": "police warn of fake online-shop refund messages that use real order details",
+    "zh-hant": "警方提醒市民慎防利用真實訂單資料的假冒網購退款訊息"
+  },
+  "dataTypes": [
+    "not-stated"
+  ],
+  "keep": [
+    "守網者"
+  ],
+  "title": {
+    "en": "Hong Kong Police Force — fake online-shopping refund messages use real order details",
+    "zh-hant": "香港警務處 — 假冒網購退款短訊利用真實訂單資料行騙"
+  },
+  "summary": {
+    "en": "TVB News and Hong Kong Economic Journal reported on 30 December 2026 that Hong Kong Police had warned about a targeted refund scam on its CyberDefender page. According to the police, a shopper who had bought headphones online for HK$1,000 received a text the day after delivery saying there was a quality problem and offering a refund. The senders knew the shopper's order details. The shopper sent photos of both sides of a credit card and a one-time code, and lost more than HK$40,000.",
+    "zh-hant": "無綫新聞及《信報》於 2026 年 12 月 30 日報道，香港警方在「守網者」專頁提醒市民慎防一類針對性的退款騙案。據警方所述，一名顧客以 1,000 港元在網上購買耳機，收貨翌日收到短訊，訛稱貨品有質量問題並安排退款。騙徒掌握該名顧客的訂單資料。事主向對方傳送信用卡正反兩面的照片及一次性驗證碼，損失超過 40,000 港元。"
+  },
+  "known": [
+    {
+      "en": "Both outlets reported that the shopper contacted the sender and then dealt with someone posing as customer service, who asked for personal photos and bank details to verify a bank account before making the refund.",
+      "zh-hant": "兩間媒體報道，事主聯絡發送者後，由另一名冒充客服的人跟進，對方要求提交個人相片及銀行資料，以在退款前驗證銀行戶口。"
+    },
+    {
+      "en": "TVB News reported that police said giving someone a bank's one-time code amounts to authorising a payment.",
+      "zh-hant": "無綫新聞報道，警方表示交出銀行發出的一次性驗證碼，等同授權付款。"
+    },
+    {
+      "en": "Police said that knowing a person's details, order number or purchase history does not prove that someone is genuine customer service.",
+      "zh-hant": "警方表示，即使對方能說出個人資料、訂單號碼或購買紀錄，亦不能證明對方是真正的客服人員。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The reports did not name the online shop or say how the scammers obtained the order details.",
+      "zh-hant": "報道沒有透露涉事網店名稱，亦沒有說明騙徒如何取得訂單資料。"
+    },
+    {
+      "en": "The reports did not say whether police had linked this case to a new data breach.",
+      "zh-hant": "報道沒有說明警方是否發現此個案與新的資料外洩事件有關。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "partial",
+      "title": {
+        "en": "Credit card images and a one-time code sent by the shopper",
+        "zh-hant": "事主向騙徒傳送的信用卡照片及一次性驗證碼"
+      },
+      "detail": {
+        "en": "TVB News and Hong Kong Economic Journal reported that the shopper sent the scammers photos of both sides of a credit card and a one-time code.",
+        "zh-hant": "無綫新聞及《信報》報道，事主把信用卡正反兩面的照片及一次性驗證碼傳送給騙徒。"
+      }
+    },
+    {
+      "level": "not-reported",
+      "title": {
+        "en": "Source of the order details",
+        "zh-hant": "訂單資料的來源"
+      },
+      "detail": {
+        "en": "The scammers knew the order details, but neither report said where those details came from.",
+        "zh-hant": "騙徒掌握訂單資料，但兩篇報道均未說明這些資料的來源。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that contains your real details does not prove who sent it.",
+    "zh-hant": "訊息即使載有你的真實資料，也不能證明發送者的身份。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake refund after a delivery",
+        "zh-hant": "收貨後的假退款通知"
+      },
+      "sign": {
+        "en": "A text says a recent purchase is faulty and offers a refund. The sender then asks for card photos, bank details or a one-time code.",
+        "zh-hant": "短訊聲稱你剛購買的貨品有問題並提出退款，其後發送者索取信用卡照片、銀行資料或一次性驗證碼。"
+      },
+      "detail": {
+        "en": "Stop replying. Open the shop's official app or website yourself and ask about the order there.",
+        "zh-hant": "請停止回覆，自行開啟網店的官方應用程式或網站查詢訂單。"
+      }
+    },
+    {
+      "title": {
+        "en": "Unexpected card transactions",
+        "zh-hant": "信用卡出現不明交易"
+      },
+      "sign": {
+        "en": "Your bank sends alerts about payments you did not make.",
+        "zh-hant": "銀行發來通知，顯示有你沒有進行的付款。"
+      },
+      "detail": {
+        "en": "Call your bank immediately using the number on your card and ask it to block the card.",
+        "zh-hant": "請立即使用信用卡上的電話號碼聯絡銀行，要求停止使用該卡。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Check refunds with the shop itself",
+        "zh-hant": "直接向網店核實退款"
+      },
+      "body": {
+        "en": "Do not use links or phone numbers in an unexpected refund message. Contact the shop through its official app or website.",
+        "zh-hant": "不要使用突然收到的退款訊息中的連結或電話號碼。請透過網店的官方應用程式或網站聯絡網店。"
+      }
+    },
+    {
+      "title": {
+        "en": "Keep card details and codes private",
+        "zh-hant": "不要交出信用卡資料及驗證碼"
+      },
+      "body": {
+        "en": "Never send photos of your credit card or share a one-time banking code with someone offering you a refund.",
+        "zh-hant": "如有人向你提出退款，切勿向對方發送信用卡照片或提供銀行一次性驗證碼。"
+      }
+    },
+    {
+      "title": {
+        "en": "Call your bank and report to police",
+        "zh-hant": "聯絡銀行並向警方舉報"
+      },
+      "body": {
+        "en": "If you have shared card details or a code, call your bank straight away. You can also call the Hong Kong Police anti-scam hotline on 18222.",
+        "zh-hant": "如已交出信用卡資料或驗證碼，請立即致電銀行，亦可致電香港警方防騙熱線 18222。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "text": {
+        "en": "Hong Kong Economic Journal and TVB News reported the police warning published on CyberDefender.",
+        "zh-hant": "《信報》及無綫新聞報道警方在「守網者」發布的警示。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-31",
+      "text": {
+        "en": "Page added from Hong Kong Economic Journal and TVB News reports of 30 December 2026.",
+        "zh-hant": "本頁根據《信報》及無綫新聞 2026 年 12 月 30 日的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "TVB News",
+      "publisherZh": "無綫新聞",
+      "title": "女子網購耳機遇假客服損失逾四萬　警方提醒官方不會透過電話要求轉帳",
+      "url": "https://news.tvb.com/tc/1214618-%E5%A5%B3%E5%AD%90%E7%B6%B2%E8%B3%BC%E8%80%B3%E6%A9%9F%E9%81%87%E5%81%87%E5%AE%A2%E6%9C%8D%E6%90%8D%E5%A4%B1%E9%80%BE%E5%9B%9B%E8%90%AC%E8%AD%A6%E6%96%B9%E6%8F%90%E9%86%92%E5%AE%98%E6%96%B9%E4%B8%8D%E6%9C%83%E9%80%8F%E9%81%8E%E9%9B%BB%E8%A9%B1%E8%A6%81%E6%B1%82%E8%BD%89%E5%B8%B3",
+      "accessed": "2026-12-31"
+    },
+    {
+      "tier": 2,
+      "publisher": "Hong Kong Economic Journal",
+      "publisherZh": "信報",
+      "title": "精準詐騙丨網購遇假客服 女子交銀行資料及OTP失逾4萬",
+      "url": "https://www.hkej.com/instantnews/current/article/4603573/",
+      "accessed": "2026-12-31"
+    }
+  ]
+}
