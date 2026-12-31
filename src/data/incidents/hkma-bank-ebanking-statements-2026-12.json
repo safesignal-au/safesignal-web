@@ -1,0 +1,185 @@
+{
+  "slug": "hkma-bank-ebanking-statements-2026-12",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "status": "published",
+  "tag": "officially-confirmed",
+  "risk": "high",
+  "region": "HK",
+  "country": "HK",
+  "city": "Hong Kong",
+  "organisation": "Hong Kong Monetary Authority",
+  "organisationZh": "香港金融管理局",
+  "aliases": [
+    "HKMA",
+    "金管局"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "regulator reports that a bank lost several past electronic banking statements",
+    "zh-hant": "監管機構披露有銀行數份過往電子銀行帳單外洩"
+  },
+  "dataTypes": [
+    "financial-statement"
+  ],
+  "keep": [
+    "金管局",
+    "HKMA"
+  ],
+  "title": {
+    "en": "Hong Kong Monetary Authority — bank reports theft of past electronic banking statements",
+    "zh-hant": "香港金融管理局 — 有銀行通報過往電子銀行帳單被盜"
+  },
+  "summary": {
+    "en": "On 30 December 2026, the Hong Kong Monetary Authority (HKMA) published an article by its Deputy Chief Executive saying that one bank had reported the theft of a few historical e-banking statements. The bank had contacted the affected customers and advised them to stay alert. The HKMA did not name the bank. It also said that, since mid-December, it had received around a dozen reports of cybersecurity incidents, about 80% of which first targeted banks' systems.",
+    "zh-hant": "2026 年 12 月 30 日，香港金融管理局（金管局，HKMA）發表副總裁的文章，表示有一間銀行通報數份過往電子銀行帳單被盜，並已聯絡受影響客戶，提醒他們提高警覺。金管局沒有點名該銀行。金管局亦表示，自 12 月中以來收到十多宗網絡安全事故通報，當中約 80% 首先針對銀行系統。"
+  },
+  "known": [
+    {
+      "en": "The HKMA asked all banks in Hong Kong in mid-December 2026 to scan their internet-accessible systems. That work is still ongoing.",
+      "zh-hant": "金管局於 2026 年 12 月中要求全港銀行掃描可經互聯網接觸的系統，有關工作仍在進行。"
+    },
+    {
+      "en": "The HKMA said banks detected two cases of unauthorised transactions and either fully reversed them or began recovering the funds. In a separate case, a corporate customer lost money after its own system was breached.",
+      "zh-hant": "金管局表示，銀行發現兩宗未經授權交易，並已全數撤回交易或展開追討資金。另一宗個案涉及一間公司客戶本身的系統被入侵，該客戶因此蒙受財務損失。"
+    },
+    {
+      "en": "The HKMA said banks may need to pause some services at short notice to fix weaknesses or contain unauthorised access.",
+      "zh-hant": "金管局表示，銀行為修補漏洞或遏止未經授權存取，可能需要在短時間內暫停部分服務。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The HKMA did not name the bank, give the number of affected customers, or describe the information on the stolen statements.",
+      "zh-hant": "金管局沒有透露涉事銀行名稱、受影響客戶人數，亦沒有說明被盜帳單載有哪些資料。"
+    },
+    {
+      "en": "The HKMA did not say when or how the statements were taken, or whether they have been misused.",
+      "zh-hant": "金管局沒有說明帳單何時被盜、如何被盜，或是否已被濫用。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "A few past electronic banking statements",
+        "zh-hant": "數份過往電子銀行帳單"
+      },
+      "detail": {
+        "en": "The HKMA said a bank reported that hackers had taken a few historical e-banking statements and that the affected customers had been contacted.",
+        "zh-hant": "金管局表示，有銀行通報黑客盜取了數份過往電子銀行帳單，受影響客戶已接獲通知。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that contains your real details does not prove who sent it.",
+    "zh-hant": "訊息即使載有你的真實資料，也不能證明發送者的身份。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake bank calls",
+        "zh-hant": "假冒銀行來電"
+      },
+      "sign": {
+        "en": "Someone claiming to be from your bank mentions account or statement details and asks for a transfer, personal information or a one-time password.",
+        "zh-hant": "有人自稱銀行職員，提及你的戶口或帳單資料，並要求你轉帳、提供個人資料或一次性密碼。"
+      },
+      "detail": {
+        "en": "End the call and contact your bank through its official app or the number on your card.",
+        "zh-hant": "請結束通話，再透過銀行官方應用程式或銀行卡上的電話聯絡銀行。"
+      }
+    },
+    {
+      "title": {
+        "en": "Fake service-suspension notices",
+        "zh-hant": "假冒銀行服務暫停通知"
+      },
+      "sign": {
+        "en": "An unexpected message says your banking service is paused and asks you to sign in through a link.",
+        "zh-hant": "你突然收到訊息，聲稱銀行服務暫停，並要求你透過連結登入。"
+      },
+      "detail": {
+        "en": "Do not use the link. Check for notices in the bank's official app.",
+        "zh-hant": "不要使用該連結。請在銀行官方應用程式查看通知。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Review your bank transactions",
+        "zh-hant": "查閱銀行交易紀錄"
+      },
+      "body": {
+        "en": "Check your accounts regularly in your bank's official app and report any transaction you do not recognise to the bank.",
+        "zh-hant": "請定期透過銀行官方應用程式查閱戶口，如發現不明交易，請向銀行報告。"
+      }
+    },
+    {
+      "title": {
+        "en": "Follow verified notices from your bank",
+        "zh-hant": "遵從經核實的銀行通知"
+      },
+      "body": {
+        "en": "If your bank says your information may have been exposed, verify the notice through its official app and follow the bank's instructions.",
+        "zh-hant": "如銀行通知你的資料可能外洩，請先透過官方應用程式核實通知，再按銀行指示處理。"
+      }
+    },
+    {
+      "title": {
+        "en": "Secure your online banking",
+        "zh-hant": "加強網上銀行保安"
+      },
+      "body": {
+        "en": "Use a different password for each account and turn on multi-factor authentication. Report suspected scams to the Hong Kong Police anti-scam hotline on 18222.",
+        "zh-hant": "請為不同帳戶設定不同密碼，並啟用多重認證。如懷疑遇到騙案，可致電香港警方防騙熱線 18222 舉報。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "text": {
+        "en": "The HKMA published an article disclosing the theft of past e-banking statements reported by a bank, along with other recent banking cybersecurity incidents.",
+        "zh-hant": "金管局發表文章，披露有銀行通報過往電子銀行帳單被盜，以及其他近期銀行網絡安全事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-31",
+      "text": {
+        "en": "Page added from the HKMA article of 30 December 2026 and reports by HK01 and Hong Kong Economic Times.",
+        "zh-hant": "本頁根據金管局 2026 年 12 月 30 日的文章，以及香港01和《香港經濟日報》的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 1,
+      "publisher": "Hong Kong Monetary Authority",
+      "publisherZh": "香港金融管理局",
+      "title": "Arthur Yuen on Navigating the Evolving Cyber Risk Landscape",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/insight/2026/12/20261230/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "tier": 2,
+      "publisher": "HK01",
+      "publisherZh": "香港01",
+      "title": "金管局收逾10宗網安通報　八成直攻銀行系統　兩宗未經授權交易",
+      "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60427440/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "tier": 2,
+      "publisher": "Hong Kong Economic Times",
+      "publisherZh": "香港經濟日報",
+      "title": "【網絡安全】金管局阮國恒：收十多宗事故通報八成針對銀行系統 一宗涉及電子帳單外洩",
+      "url": "https://inews.hket.com/article/4248545/hkma-arthur-yuen-cyber-incidents-80-percent-banking-systems-e-statement-leak",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

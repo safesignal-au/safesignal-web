@@ -1,0 +1,214 @@
+{
+  "slug": "singapore-police-e-services-2026",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "SG",
+  "country": "SG",
+  "city": "Singapore",
+  "organisation": "Singapore Police Force",
+  "organisationZh": "新加坡警察部隊",
+  "aliases": [
+    "SPF",
+    "EDDIES",
+    "SONAR"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised access to personal information on two police e-services",
+    "zh-hant": "警方兩項電子服務的個人資料遭未經授權存取"
+  },
+  "dataTypes": [
+    "name-address",
+    "id-document",
+    "dob",
+    "email"
+  ],
+  "keep": [
+    "EDDIES",
+    "SONAR",
+    "ScamShield"
+  ],
+  "title": {
+    "en": "Singapore Police Force — personal information accessed on two police e-services",
+    "zh-hant": "新加坡警察部隊 — 兩項警方電子服務的個人資料遭存取"
+  },
+  "summary": {
+    "en": "CNA and The Straits Times reported on 30 December 2026 that the Singapore Police Force said personal information of more than 200 people had been accessed without authorisation through two e-services: its Electronic Driver Data Information and Enquiry System (EDDIES) and the SONAR reporting platform of the Suspicious Transaction Reporting Office. Police said a system vendor had misconfigured the two services and that the weakness had been fixed.",
+    "zh-hant": "CNA 及《海峽時報》於 2026 年 12 月 30 日報道，新加坡警察部隊表示，有人未經授權透過兩項電子服務存取超過 200 人的個人資料。兩項服務分別是電子駕駛資料資訊及查詢系統（EDDIES），以及可疑交易報告辦公室的 SONAR 報告平台。警方表示，系統供應商對兩項服務的設定有誤，而有關漏洞已被修補。"
+  },
+  "known": [
+    {
+      "en": "Both outlets reported that police detected the incident on 26 December 2026 after an unusually high number of requests and stopped those requests.",
+      "zh-hant": "兩間媒體報道，警方於 2026 年 12 月 26 日發現異常大量的請求，因而察覺事故，並已停止這些請求。"
+    },
+    {
+      "en": "Police said EDDIES was accessed on 5 October and on 3, 25 and 26 December 2026, and SONAR on 25 and 26 December 2026.",
+      "zh-hant": "警方表示，EDDIES 於 2026 年 10 月 5 日、12 月 3 日、25 日及 26 日遭存取，SONAR 則於 2026 年 12 月 25 日及 26 日遭存取。"
+    },
+    {
+      "en": "Police said they were contacting affected people by email and text message, and that all police e-services continued to operate normally.",
+      "zh-hant": "警方表示正透過電郵及短訊聯絡受影響人士，所有警方電子服務繼續正常運作。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "The reports did not say who accessed the information or whether it has since been misused.",
+      "zh-hant": "報道沒有說明是誰存取資料，亦沒有說明資料其後是否被濫用。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Driving records on EDDIES",
+        "zh-hant": "EDDIES 內的駕駛紀錄"
+      },
+      "detail": {
+        "en": "Police said the accessed information included names, national identity or foreign identification numbers, dates of birth, driving licence details, and records such as suspensions, disqualifications and revocations.",
+        "zh-hant": "警方表示，被存取的資料包括姓名、國民登記或外國人身分號碼、出生日期、駕駛執照資料，以及停牌、取消資格和吊銷執照等紀錄。"
+      }
+    },
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Personal and company details on SONAR",
+        "zh-hant": "SONAR 內的個人及公司資料"
+      },
+      "detail": {
+        "en": "Police said names, dates of birth, national identity numbers, email addresses and company addresses were among the information accessed on SONAR.",
+        "zh-hant": "警方表示，SONAR 被存取的資料包括姓名、出生日期、國民登記號碼、電郵地址及公司地址。"
+      }
+    },
+    {
+      "level": "not-accessed",
+      "title": {
+        "en": "Other data and other police e-services",
+        "zh-hant": "其他資料及其他警方電子服務"
+      },
+      "detail": {
+        "en": "Police said other data on the two platforms was not compromised and no other police e-service was affected.",
+        "zh-hant": "警方表示，兩個平台上的其他資料未受影響，其他警方電子服務亦未受影響。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A message that contains your real details does not prove who sent it.",
+    "zh-hant": "訊息即使載有你的真實資料，也不能證明發送者的身份。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake notification about the incident",
+        "zh-hant": "假冒事件通知"
+      },
+      "sign": {
+        "en": "An email, text or call claims to be from Singapore Police about this incident and asks you to open a link or provide identity details.",
+        "zh-hant": "電郵、短訊或來電自稱來自新加坡警方，談及這次事件，並要求你開啟連結或提供身份資料。"
+      },
+      "detail": {
+        "en": "Do not provide details through that message. Verify it using contact information on the official police website.",
+        "zh-hant": "不要透過該訊息提供資料。請使用警方官方網站的聯絡資料核實。"
+      }
+    },
+    {
+      "title": {
+        "en": "Identity misuse",
+        "zh-hant": "身份被盜用"
+      },
+      "sign": {
+        "en": "You notice applications, accounts or transactions that you do not recognise.",
+        "zh-hant": "你發現自己不認識的申請、帳戶或交易。"
+      },
+      "detail": {
+        "en": "Tell the relevant bank or provider and report the activity to police.",
+        "zh-hant": "請通知相關銀行或服務提供者，並向警方舉報。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Stay alert to messages that know your details",
+        "zh-hant": "提防知道你資料的訊息"
+      },
+      "body": {
+        "en": "Police advised affected people not to assume a caller or sender is genuine just because that person knows their personal information or transactions.",
+        "zh-hant": "警方提醒受影響人士，不要因為來電者或發送者知道其個人資料或交易紀錄，便認定對方是真的。"
+      }
+    },
+    {
+      "title": {
+        "en": "Check suspicious communications",
+        "zh-hant": "核實可疑通訊"
+      },
+      "body": {
+        "en": "In Singapore, use the ScamShield website or call its helpline on 1799 to check whether a message is a scam. Elsewhere, contact the relevant organisation using details you look up yourself.",
+        "zh-hant": "在新加坡，可使用 ScamShield 網站或致電其熱線 1799，核實訊息是否騙案。在其他地方，請自行查找相關機構的聯絡方法並直接查詢。"
+      }
+    },
+    {
+      "title": {
+        "en": "Use official channels if you received a notice",
+        "zh-hant": "如收到通知，請使用官方渠道"
+      },
+      "body": {
+        "en": "If you need help, use the contact details on the Singapore Police Force's official website rather than links in an unexpected message.",
+        "zh-hant": "如需要協助，請使用新加坡警察部隊官方網站列出的聯絡方法，不要使用突然收到的訊息中的連結。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-10-05",
+      "text": {
+        "en": "Police said the first unauthorised access to EDDIES occurred on this date; further access to the two services occurred in December.",
+        "zh-hant": "警方表示，EDDIES 於當日首次遭未經授權存取；兩項服務其後於 12 月再遭存取。"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "text": {
+        "en": "Police detected an unusually high volume of requests through the two e-services.",
+        "zh-hant": "警方發現兩項電子服務出現異常大量的請求。"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "text": {
+        "en": "CNA and The Straits Times reported the police announcement.",
+        "zh-hant": "CNA 及《海峽時報》報道警方的公布。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-31",
+      "text": {
+        "en": "Page added from CNA and The Straits Times reports of 30 December 2026.",
+        "zh-hant": "本頁根據 CNA 及《海峽時報》2026 年 12 月 30 日的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "CNA",
+      "publisherZh": "CNA",
+      "title": "Two SPF e-services hit by cybersecurity incident; personal information of more than 200 people accessed",
+      "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491",
+      "accessed": "2026-12-31"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Straits Times",
+      "publisherZh": "海峽時報",
+      "title": "Personal data of more than 200 people compromised in police e-services breach",
+      "url": "https://www.straitstimes.com/singapore/personal-data-of-more-than-200-people-compromised-in-police-e-services-breach",
+      "accessed": "2026-12-31"
+    }
+  ]
+}
