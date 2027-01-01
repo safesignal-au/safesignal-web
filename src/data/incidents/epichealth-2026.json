@@ -1,0 +1,190 @@
+{
+ "slug": "epichealth-2026",
+ "published": "2027-01-01",
+ "updated": "2027-01-01",
+ "status": "published",
+ "tag": "media-reported",
+ "risk": "high",
+ "region": "AU",
+ "country": "AU",
+ "organisation": "Epichealth Medical Clinics",
+ "organisationZh": "Epichealth Medical Clinics",
+ "aliases": [
+  "Epichealth"
+ ],
+ "category": "ransomware",
+ "line": {
+  "en": "patient health and personal information may have been accessed",
+  "zh-hant": "病人健康及個人資料可能已被存取"
+ },
+ "dataTypes": [
+  "health",
+  "name-address",
+  "email",
+  "phone",
+  "dob",
+  "id-document"
+ ],
+ "keep": [
+  "Epichealth"
+ ],
+ "title": {
+  "en": "Epichealth Medical Clinics — patient health and personal information may have been accessed",
+  "zh-hant": "Epichealth Medical Clinics — 病人健康及個人資料可能已被存取"
+ },
+ "summary": {
+  "en": "Cyber Daily reported on 5 November 2026 that an Epichealth spokesman confirmed the Victorian medical group was responding to a cyber incident in which an unauthorised third party accessed part of its IT systems. The Standard reported on 9 November 2026 that a statement from 4 November 2026 said medical records, including health information and personal details, may have been accessed.",
+  "zh-hant": "Cyber Daily 於 2026 年 11 月 5 日報道，Epichealth 發言人確認這間維多利亞州醫療機構正處理一宗網絡事故，期間未經授權的第三方存取其部分資訊科技系統。《Standard》於 2026 年 11 月 9 日報道，2026 年 11 月 4 日的聲明表示，包括健康資料及個人資料在內的病歷可能已被存取。"
+ },
+ "known": [
+  {
+   "en": "The Standard reported that the statement said the medical records may include health information, names, dates of birth, email addresses, phone numbers, home addresses, Medicare card numbers, Centrelink customer reference numbers and Veteran card numbers.",
+   "zh-hant": "《Standard》報道，聲明表示病歷可能包括健康資料、姓名、出生日期、電郵地址、電話號碼、住址、Medicare 卡號碼、Centrelink 客戶參考號碼及退伍軍人卡號碼。"
+  },
+  {
+   "en": "The Standard reported that the statement said independent cyber experts contained the incident and restored access to systems, with limited impact on operations.",
+   "zh-hant": "《Standard》報道，聲明表示獨立網絡專家已控制事故並恢復系統存取，對運作的影響有限。"
+  },
+  {
+   "en": "The Standard reported that a spokesman said Epichealth does not typically collect copies of patient identity documents and does not hold patient bank or credit card details.",
+   "zh-hant": "《Standard》報道，發言人表示 Epichealth 一般不會收集病人身份證明文件副本，亦不持有病人的銀行或信用卡資料。"
+  }
+ ],
+ "unknown": [
+  {
+   "en": "The readable parts of the reports do not say how many patients were affected.",
+   "zh-hant": "報道中可閱讀的部分沒有說明受影響病人人數。"
+  },
+  {
+   "en": "The readable parts of the reports do not say whether the accessed data was published.",
+   "zh-hant": "報道中可閱讀的部分沒有說明被存取的資料是否已被公開。"
+  }
+ ],
+ "exposure": [
+  {
+   "level": "partial",
+   "title": {
+    "en": "Health and personal information",
+    "zh-hant": "健康及個人資料"
+   },
+   "detail": {
+    "en": "The statement said medical records, including health information and personal details, may have been accessed.",
+    "zh-hant": "聲明表示，包括健康資料及個人資料在內的病歷可能已被存取。"
+   }
+  },
+  {
+   "level": "not-accessed",
+   "title": {
+    "en": "Bank and credit card details",
+    "zh-hant": "銀行及信用卡資料"
+   },
+   "detail": {
+    "en": "A spokesman said Epichealth does not hold patient bank or credit card details.",
+    "zh-hant": "發言人表示 Epichealth 不持有病人的銀行或信用卡資料。"
+   }
+  }
+ ],
+ "forecastIntro": {
+  "en": "Health and identity details can be used in targeted scam messages.",
+  "zh-hant": "健康及身份資料可被用於針對性的詐騙訊息。"
+ },
+ "forecast": [
+  {
+   "title": {
+    "en": "A message about your medical records",
+    "zh-hant": "有關病歷的訊息"
+   },
+   "sign": {
+    "en": "An unexpected message mentions your clinic or medical records and asks for personal or payment details.",
+    "zh-hant": "一則突如其來的訊息提及你的診所或病歷，並要求提供個人或付款資料。"
+   },
+   "detail": {
+    "en": "Do not use its links. Contact the clinic using details you find yourself.",
+    "zh-hant": "不要使用訊息內的連結。請使用自行查找的聯絡方法聯絡診所。"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": {
+    "en": "Treat unexpected messages with care",
+    "zh-hant": "小心處理突如其來的訊息"
+   },
+   "body": {
+    "en": "Do not click links or open attachments in unexpected emails, text messages or calls that mention Epichealth. If you are unsure, contact Epichealth using details you find yourself.",
+    "zh-hant": "不要點擊提及Epichealth的突如其來電郵、短訊或來電中的連結或附件。如有懷疑，請使用自行查找的聯絡方法聯絡Epichealth。"
+   }
+  },
+  {
+   "title": {
+    "en": "Never share passwords or codes",
+    "zh-hant": "不要透露密碼或驗證碼"
+   },
+   "body": {
+    "en": "Do not give passwords, one-time codes or copies of identity documents to anyone who contacts you unexpectedly.",
+    "zh-hant": "不要向突然聯絡你的人提供密碼、一次性驗證碼或身份證明文件副本。"
+   }
+  },
+  {
+   "title": {
+    "en": "Report suspected scams",
+    "zh-hant": "舉報懷疑詐騙"
+   },
+   "body": {
+    "en": "In Australia, you can report suspected scams to Scamwatch.",
+    "zh-hant": "在澳洲，你可向 Scamwatch 舉報懷疑詐騙。"
+   }
+  }
+ ],
+ "technical": [],
+ "timeline": [
+  {
+   "date": "2026-11-04",
+   "text": {
+    "en": "Epichealth issued a statement on the cyber incident, as reported by The Standard.",
+    "zh-hant": "據《Standard》報道，Epichealth 就網絡事故發出聲明。"
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "text": {
+    "en": "Cyber Daily reported the spokesman's confirmation.",
+    "zh-hant": "Cyber Daily 報道發言人的確認。"
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "text": {
+    "en": "The Standard reported the statement and the types of patient information that may have been accessed.",
+    "zh-hant": "《Standard》報道該聲明，以及可能被存取的病人資料類別。"
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2027-01-01",
+   "text": {
+    "en": "Page added in the monthly sweep from Cyber Daily's report of 5 November 2026 and The Standard's report of 9 November 2026.",
+    "zh-hant": "本頁在每月深入檢查中，根據 Cyber Daily 2026 年 11 月 5 日及《Standard》2026 年 11 月 9 日的報道加入。"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "tier": 2,
+   "publisher": "Cyber Daily",
+   "publisherZh": "Cyber Daily",
+   "title": "Exclusive: Epichealth Medical Clinics confirms ransomware-related data breach",
+   "url": "https://www.cyberdaily.au/security/14406-exclusive-epichealth-medical-clinics-confirms-ransomware-related-data-breach",
+   "accessed": "2027-01-01"
+  },
+  {
+   "tier": 2,
+   "publisher": "The Standard (Warrnambool)",
+   "publisherZh": "《Standard》（華南布爾）",
+   "title": "'We sincerely apologise': patient information stolen in clinic hacking attack",
+   "url": "https://www.standard.net.au/story/9387905/patient-information-stolen-in-warrnambool-clinic-hacking-attack/",
+   "accessed": "2027-01-01"
+  }
+ ]
+}

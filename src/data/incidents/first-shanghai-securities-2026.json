@@ -1,0 +1,166 @@
+{
+ "slug": "first-shanghai-securities-2026",
+ "published": "2027-01-01",
+ "updated": "2027-01-01",
+ "status": "published",
+ "tag": "media-reported",
+ "risk": "medium",
+ "region": "HK",
+ "country": "HK",
+ "city": "Hong Kong",
+ "organisation": "First Shanghai Securities",
+ "organisationZh": "第一上海證券",
+ "aliases": [],
+ "category": "data-breach",
+ "line": {
+  "en": "client accounts may have been accessed through the securities trading system",
+  "zh-hant": "客戶帳戶可能經證券交易系統被未經授權存取"
+ },
+ "dataTypes": [
+  "name-address",
+  "phone",
+  "email"
+ ],
+ "keep": [],
+ "title": {
+  "en": "First Shanghai Securities — client accounts may have been accessed through the trading system",
+  "zh-hant": "第一上海證券 — 客戶帳戶可能經交易系統被未經授權存取"
+ },
+ "summary": {
+  "en": "HK01 and unwire reported on 18 December 2026 that First Shanghai Securities issued a personal data security incident notice saying that on 12 December 2026 it found unauthorised persons may have accessed client accounts through its computer securities trading system. The personal data possibly involved included names, telephone numbers, email addresses and correspondence addresses.",
+  "zh-hant": "香港01 及 unwire 於 2026 年 12 月 18 日報道，第一上海證券發出個人資料保安事故通知，表示於 2026 年 12 月 12 日發現未經授權人士可能透過其電腦證券交易系統存取客戶帳戶。可能涉及的個人資料包括姓名、電話號碼、電郵地址及通訊地址。"
+ },
+ "known": [
+  {
+   "en": "The company said the incident had not affected trading services and that the relevant systems were operating normally. It said it was contacting affected clients directly.",
+   "zh-hant": "公司表示事故沒有影響交易服務，相關系統運作正常，並正直接聯絡受影響客戶。"
+  },
+  {
+   "en": "The company said it had notified its system supplier, blocked malicious traffic, suspended affected functions, updated system credentials and strengthened access controls and account monitoring, and had notified the relevant regulators.",
+   "zh-hant": "公司表示已通知系統供應商、封鎖惡意流量、暫停受影響功能、更新系統憑證，並加強存取控制及帳戶監察，亦已向相關監管機構通報。"
+  },
+  {
+   "en": "The company asked clients to change their login passwords and watch for unusual activity or unauthorised changes to their account information.",
+   "zh-hant": "公司呼籲客戶更改登入密碼，並留意帳戶有否異常活動或未經授權的資料變更。"
+  }
+ ],
+ "unknown": [
+  {
+   "en": "The reports do not say how many clients were affected.",
+   "zh-hant": "報道沒有說明受影響客戶人數。"
+  },
+  {
+   "en": "The notice said unauthorised persons may have accessed client accounts, and the reports do not say whether this was confirmed for every affected account.",
+   "zh-hant": "通知表示未經授權人士可能曾存取客戶帳戶，報道沒有說明是否每個受影響帳戶都已確認。"
+  }
+ ],
+ "exposure": [
+  {
+   "level": "partial",
+   "title": {
+    "en": "Client contact details",
+    "zh-hant": "客戶聯絡資料"
+   },
+   "detail": {
+    "en": "Personal data possibly involved included names, telephone numbers, email addresses and correspondence addresses.",
+    "zh-hant": "可能涉及的個人資料包括姓名、電話號碼、電郵地址及通訊地址。"
+   }
+  }
+ ],
+ "forecastIntro": {
+  "en": "Brokerage clients may receive messages that appear to come from their broker.",
+  "zh-hant": "證券客戶可能收到看似來自其證券行的訊息。"
+ },
+ "forecast": [
+  {
+   "title": {
+    "en": "A request to verify your trading account",
+    "zh-hant": "要求核實交易帳戶"
+   },
+   "sign": {
+    "en": "An unexpected message asks you to log in through a link or share your password.",
+    "zh-hant": "一則突如其來的訊息要求你經連結登入或提供密碼。"
+   },
+   "detail": {
+    "en": "Do not use its links. Open the broker's official app or website yourself.",
+    "zh-hant": "不要使用訊息內的連結。請自行開啟證券行的官方應用程式或網站。"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": {
+    "en": "Change your login password",
+    "zh-hant": "更改登入密碼"
+   },
+   "body": {
+    "en": "Change your login password through the broker's official app or website, and do not reuse the password elsewhere.",
+    "zh-hant": "請透過證券行的官方應用程式或網站更改登入密碼，不要在其他地方重複使用該密碼。"
+   }
+  },
+  {
+   "title": {
+    "en": "Check your account",
+    "zh-hant": "檢查帳戶"
+   },
+   "body": {
+    "en": "Look for unusual activity or unauthorised changes to your account information, and contact the broker directly if you see any.",
+    "zh-hant": "留意帳戶有否異常活動或未經授權的資料變更；如有，請直接聯絡證券行。"
+   }
+  },
+  {
+   "title": {
+    "en": "Be careful with unexpected contact",
+    "zh-hant": "小心突如其來的聯絡"
+   },
+   "body": {
+    "en": "Do not share passwords or codes in response to unexpected messages. In Hong Kong, you can call the police anti-scam hotline on 18222.",
+    "zh-hant": "不要因應突如其來的訊息提供密碼或驗證碼。在香港，你可致電警方防騙熱線 18222。"
+   }
+  }
+ ],
+ "technical": [],
+ "timeline": [
+  {
+   "date": "2026-12-12",
+   "text": {
+    "en": "The company discovered that unauthorised persons may have accessed client accounts.",
+    "zh-hant": "公司發現未經授權人士可能曾存取客戶帳戶。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "text": {
+    "en": "The company issued its notice, and HK01 and unwire reported it.",
+    "zh-hant": "公司發出通知，香港01 及 unwire 作出報道。"
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2027-01-01",
+   "text": {
+    "en": "Page added in the monthly sweep from HK01 and unwire reports of 18 December 2026.",
+    "zh-hant": "本頁在每月深入檢查中，根據香港01 及 unwire 2026 年 12 月 18 日的報道加入。"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "tier": 2,
+   "publisher": "HK01",
+   "publisherZh": "香港01",
+   "title": "港券商接連遭黑客入侵 第一上海客戶資料恐外洩 鴻昇停線上交易",
+   "url": "https://www.hk01.com/財經快訊/60423497/",
+   "accessed": "2027-01-01"
+  },
+  {
+   "tier": 2,
+   "publisher": "unwire",
+   "publisherZh": "unwire",
+   "title": "第一上海證券及鴻昇證券接連公布交易系統保安事故",
+   "url": "https://unwire.hk/2026/12/18/first-shanghai-hong-shing-securities-cyber-incidents/tech-secure/",
+   "accessed": "2027-01-01"
+  }
+ ]
+}

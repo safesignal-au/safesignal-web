@@ -1,0 +1,162 @@
+{
+ "slug": "cma-testing-2026",
+ "published": "2027-01-01",
+ "updated": "2027-01-01",
+ "status": "published",
+ "tag": "media-reported",
+ "risk": "medium",
+ "region": "HK",
+ "country": "HK",
+ "city": "Hong Kong",
+ "organisation": "CMA Testing",
+ "organisationZh": "廠商會CMA檢定中心",
+ "aliases": [
+  "CMA檢定中心",
+  "香港中華廠商聯合會工業發展基金"
+ ],
+ "category": "data-breach",
+ "line": {
+  "en": "some customer data may have been accessed after computer systems were accessed without authorisation",
+  "zh-hant": "電腦系統遭未經授權存取，部分客戶資料可能已被存取"
+ },
+ "dataTypes": [
+  "name-address",
+  "phone",
+  "email"
+ ],
+ "keep": [],
+ "title": {
+  "en": "CMA Testing — some customer data may have been accessed after systems were accessed without authorisation",
+  "zh-hant": "廠商會CMA檢定中心 — 系統遭未經授權存取，部分客戶資料可能已被存取"
+ },
+ "summary": {
+  "en": "HK01 and Commercial Radio reported on 16 December 2026 that the Chinese Manufacturers' Association's Industrial Development Fund announced a cyber security incident in which the computer systems of CMA Testing were accessed without authorisation, and that some customer data may have been accessed.",
+  "zh-hant": "香港01 及商業電台於 2026 年 12 月 16 日報道，廠商會旗下的工業發展基金有限公司公布一宗網絡安全事故，廠商會「CMA檢定中心」的電腦系統設施遭未經授權存取，部分客戶資料可能已被存取。"
+ },
+ "known": [
+  {
+   "en": "The company said it had acted immediately to stop the intrusion, was notifying possibly affected customers, had engaged three external cybersecurity companies to check its systems, and had notified the relevant regulators.",
+   "zh-hant": "公司表示發現事故後已立即採取行動遏止入侵，正向可能受影響的客戶發出通知，已委託三間外部網絡安全公司檢驗系統，並已通報相關監管機關。"
+  },
+  {
+   "en": "Commercial Radio reported that the PCPD said a staff member's account had been misused by an unknown person, that many files in the system had been deleted and some data had been encrypted, and that affected personal data might include names, telephone numbers, email addresses, addresses and company information.",
+   "zh-hant": "商業電台報道，個人資料私隱專員公署表示，一名職員的帳戶被不明人士盜用，系統中大量文件被刪除，部分資料被加密；受影響的個人資料可能包括姓名、電話號碼、電郵地址、地址及公司資料。"
+  },
+  {
+   "en": "The company said it would never ask, through unverified channels, for changes to bank account details or payment instructions.",
+   "zh-hant": "公司強調，絕不會透過未經核實的渠道，要求變更銀行帳戶資料或付款指示。"
+  }
+ ],
+ "unknown": [
+  {
+   "en": "The number of affected people was still being confirmed.",
+   "zh-hant": "受影響人士數目仍在確認中。"
+  },
+  {
+   "en": "The reports do not say whether the accessed data was published.",
+   "zh-hant": "報道沒有說明被存取的資料是否已被公開。"
+  }
+ ],
+ "exposure": [
+  {
+   "level": "partial",
+   "title": {
+    "en": "Customer contact details",
+    "zh-hant": "客戶聯絡資料"
+   },
+   "detail": {
+    "en": "Some customer data may have been accessed. It might include names, telephone numbers, email addresses, addresses and company information.",
+    "zh-hant": "部分客戶資料可能已被存取，可能包括姓名、電話號碼、電郵地址、地址及公司資料。"
+   }
+  }
+ ],
+ "forecastIntro": {
+  "en": "Customers may receive messages that appear to come from CMA Testing.",
+  "zh-hant": "客戶可能收到看似來自 CMA 檢定中心的訊息。"
+ },
+ "forecast": [
+  {
+   "title": {
+    "en": "A request to change payment details",
+    "zh-hant": "要求更改付款資料"
+   },
+   "sign": {
+    "en": "A message asks you to change bank account details or payment instructions.",
+    "zh-hant": "一則訊息要求你更改銀行帳戶資料或付款指示。"
+   },
+   "detail": {
+    "en": "Do not act on it. Check with the company using contact details you find yourself.",
+    "zh-hant": "不要照做。請使用自行查找的聯絡方法向公司查核。"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": {
+    "en": "Treat unexpected messages with care",
+    "zh-hant": "小心處理突如其來的訊息"
+   },
+   "body": {
+    "en": "Do not click links or open attachments in unexpected emails, text messages or calls that mention CMA Testing. If you are unsure, contact CMA Testing using details you find yourself.",
+    "zh-hant": "不要點擊提及廠商會CMA檢定中心的突如其來電郵、短訊或來電中的連結或附件。如有懷疑，請使用自行查找的聯絡方法聯絡廠商會CMA檢定中心。"
+   }
+  },
+  {
+   "title": {
+    "en": "Never share passwords or codes",
+    "zh-hant": "不要透露密碼或驗證碼"
+   },
+   "body": {
+    "en": "Do not give passwords, one-time codes or copies of identity documents to anyone who contacts you unexpectedly.",
+    "zh-hant": "不要向突然聯絡你的人提供密碼、一次性驗證碼或身份證明文件副本。"
+   }
+  },
+  {
+   "title": {
+    "en": "Report suspected scams",
+    "zh-hant": "舉報懷疑詐騙"
+   },
+   "body": {
+    "en": "In Hong Kong, you can call the police anti-scam hotline on 18222.",
+    "zh-hant": "在香港，你可致電警方防騙熱線 18222。"
+   }
+  }
+ ],
+ "technical": [],
+ "timeline": [
+  {
+   "date": "2026-12-16",
+   "text": {
+    "en": "The company announced the incident, and HK01 and Commercial Radio reported it.",
+    "zh-hant": "公司公布事故，香港01 及商業電台作出報道。"
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2027-01-01",
+   "text": {
+    "en": "Page added in the monthly sweep from HK01 and Commercial Radio reports of 16 December 2026.",
+    "zh-hant": "本頁在每月深入檢查中，根據香港01 及商業電台 2026 年 12 月 16 日的報道加入。"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "tier": 2,
+   "publisher": "HK01",
+   "publisherZh": "香港01",
+   "title": "廠商會 CMA檢定中心電腦系統近日遭入侵 部份客戶資料或已外泄",
+   "url": "https://www.hk01.com/社會新聞/60422654/",
+   "accessed": "2027-01-01"
+  },
+  {
+   "tier": 2,
+   "publisher": "Commercial Radio Hong Kong",
+   "publisherZh": "商業電台",
+   "title": "廠商會CMA檢定中心系統被入侵 洩部分客戶資料",
+   "url": "https://www.881903.com/news/local/2664710",
+   "accessed": "2027-01-01"
+  }
+ ]
+}

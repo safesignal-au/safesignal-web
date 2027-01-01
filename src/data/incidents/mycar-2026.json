@@ -1,0 +1,202 @@
+{
+ "slug": "mycar-2026",
+ "published": "2027-01-01",
+ "updated": "2027-01-01",
+ "status": "published",
+ "tag": "media-reported",
+ "risk": "medium",
+ "region": "AU",
+ "country": "AU",
+ "organisation": "mycar",
+ "organisationZh": "mycar",
+ "aliases": [
+  "mycar Tyre & Auto"
+ ],
+ "category": "data-breach",
+ "line": {
+  "en": "some online booking customers' contact and partial card details accessed",
+  "zh-hant": "部分網上預約顧客的聯絡資料及部分信用卡資料被存取"
+ },
+ "dataTypes": [
+  "name-address",
+  "email",
+  "phone"
+ ],
+ "keep": [
+  "mycar",
+  "WhichCar"
+ ],
+ "title": {
+  "en": "mycar — some online booking customers' contact and partial card details accessed",
+  "zh-hant": "mycar — 部分網上預約顧客的聯絡資料及部分信用卡資料被存取"
+ },
+ "summary": {
+  "en": "WhichCar reported on 1 January 2027, and news.com.au reported on 31 December 2026, that mycar confirmed a cyber security incident involving unauthorised access to information of some people who booked or shared information through its website. The reports said the information included names, contact details and partial payment card details, and that no full payment card numbers were accessed.",
+  "zh-hant": "WhichCar 於 2027 年 1 月 1 日、news.com.au 於 2026 年 12 月 31 日報道，mycar 確認發生網絡安全事故，部分曾透過其網站預約或提交資料的人士的資料被未經授權存取。報道指，資料包括姓名、聯絡資料及部分付款卡資料，完整的付款卡號碼未被存取。"
+ },
+ "known": [
+  {
+   "en": "WhichCar reported that mycar identified the incident on 23 December 2026 and temporarily shut down its website and online booking platform. news.com.au quoted mycar as saying the incident has since been contained.",
+   "zh-hant": "WhichCar 報道，mycar 於 2026 年 12 月 23 日發現事故，並暫時關閉網站及網上預約平台。news.com.au 引述 mycar 表示事故其後已被控制。"
+  },
+  {
+   "en": "WhichCar reported that the compromised information potentially includes names, phone numbers, email addresses, payment card expiry dates, and the first six or last four digits of some card numbers, and that no card security codes were accessed.",
+   "zh-hant": "WhichCar 報道，被存取的資料可能包括姓名、電話號碼、電郵地址、付款卡到期日，以及部分卡號的首六位或最後四位數字，而信用卡保安碼未被存取。"
+  },
+  {
+   "en": "Both reports said mycar's investigations indicated that customers who only booked in store or through the contact centre were not affected. mycar has not disclosed how many customers were affected.",
+   "zh-hant": "兩篇報道均指，mycar 的調查顯示只在門市或透過電話聯絡中心預約的顧客不受影響。mycar 未有披露受影響顧客人數。"
+  }
+ ],
+ "unknown": [
+  {
+   "en": "mycar has not disclosed how many customers were affected.",
+   "zh-hant": "mycar 未有披露受影響顧客人數。"
+  },
+  {
+   "en": "The reports do not say how the unauthorised access happened.",
+   "zh-hant": "報道沒有說明未經授權存取如何發生。"
+  }
+ ],
+ "exposure": [
+  {
+   "level": "exposed",
+   "title": {
+    "en": "Names and contact details",
+    "zh-hant": "姓名及聯絡資料"
+   },
+   "detail": {
+    "en": "Names, phone numbers and email addresses of some people who booked or submitted details through the website.",
+    "zh-hant": "部分曾透過網站預約或提交資料的人士的姓名、電話號碼及電郵地址。"
+   }
+  },
+  {
+   "level": "partial",
+   "title": {
+    "en": "Partial payment card details",
+    "zh-hant": "部分付款卡資料"
+   },
+   "detail": {
+    "en": "Payment card expiry dates and the first six or last four digits of some card numbers. Full card numbers and card security codes were not accessed.",
+    "zh-hant": "付款卡到期日，以及部分卡號的首六位或最後四位數字。完整卡號及信用卡保安碼未被存取。"
+   }
+  }
+ ],
+ "forecastIntro": {
+  "en": "Contact details and partial card details can be used to make scam calls or messages look genuine.",
+  "zh-hant": "聯絡資料及部分信用卡資料可被用來令詐騙電話或訊息看似真實。"
+ },
+ "forecast": [
+  {
+   "title": {
+    "en": "A message about your booking",
+    "zh-hant": "有關預約的訊息"
+   },
+   "sign": {
+    "en": "An unexpected message mentions a mycar booking and asks you to click a link or confirm payment details.",
+    "zh-hant": "一則突如其來的訊息提及 mycar 預約，並要求你點擊連結或確認付款資料。"
+   },
+   "detail": {
+    "en": "Do not use its links. Contact mycar using details you find yourself.",
+    "zh-hant": "不要使用訊息內的連結。請使用自行查找的聯絡方法聯絡 mycar。"
+   }
+  },
+  {
+   "title": {
+    "en": "A caller who knows partial card details",
+    "zh-hant": "知道部分信用卡資料的來電者"
+   },
+   "sign": {
+    "en": "A caller quotes part of your card number or its expiry date to appear genuine.",
+    "zh-hant": "來電者說出你部分卡號或到期日，以顯得可信。"
+   },
+   "detail": {
+    "en": "End the call and contact your bank using the number on your card.",
+    "zh-hant": "請掛斷電話，並使用卡上的電話號碼聯絡銀行。"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": {
+    "en": "Contact mycar directly if needed",
+    "zh-hant": "如有需要，直接聯絡 mycar"
+   },
+   "body": {
+    "en": "news.com.au reported that mycar asked customers with questions to contact its Customer Care team on 1800 065 010 or at careteam@mycar.com.au.",
+    "zh-hant": "news.com.au 報道，mycar 請有疑問的顧客致電 1800 065 010 或電郵 careteam@mycar.com.au 聯絡其客戶服務團隊。"
+   }
+  },
+  {
+   "title": {
+    "en": "Watch your card statements",
+    "zh-hant": "留意信用卡結單"
+   },
+   "body": {
+    "en": "Check card statements for transactions you do not recognise, and contact your bank if you see any.",
+    "zh-hant": "查看信用卡結單，留意不明交易；如發現，請聯絡銀行。"
+   }
+  },
+  {
+   "title": {
+    "en": "Be careful with unexpected contact",
+    "zh-hant": "小心突如其來的聯絡"
+   },
+   "body": {
+    "en": "Do not share passwords, codes or full card details in response to unexpected messages. In Australia, you can report suspected scams to Scamwatch.",
+    "zh-hant": "不要因應突如其來的訊息提供密碼、驗證碼或完整信用卡資料。在澳洲，你可向 Scamwatch 舉報懷疑詐騙。"
+   }
+  }
+ ],
+ "technical": [],
+ "timeline": [
+  {
+   "date": "2026-12-23",
+   "text": {
+    "en": "mycar identified the incident, as reported by WhichCar and news.com.au.",
+    "zh-hant": "據 WhichCar 及 news.com.au 報道，mycar 發現事故。"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "text": {
+    "en": "news.com.au reported mycar's statement.",
+    "zh-hant": "news.com.au 報道 mycar 的聲明。"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "text": {
+    "en": "WhichCar reported the incident and the customer letter.",
+    "zh-hant": "WhichCar 報道事故及致顧客的信件。"
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2027-01-01",
+   "text": {
+    "en": "Page added from news.com.au's report of 31 December 2026 and WhichCar's report of 1 January 2027.",
+    "zh-hant": "本頁根據 news.com.au 2026 年 12 月 31 日及 WhichCar 2027 年 1 月 1 日的報道加入。"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "tier": 2,
+   "publisher": "news.com.au",
+   "publisherZh": "news.com.au",
+   "title": "Major auto chain mycar customer details compromised after being hit by cyber attack",
+   "url": "https://www.news.com.au/technology/online/hacking/major-auto-chain-mycar-customer-details-compromised-after-being-hit-by-cyber-attack/news-story/cb3788728dcd7c42fb500910c014cbb3",
+   "accessed": "2027-01-01"
+  },
+  {
+   "tier": 2,
+   "publisher": "WhichCar",
+   "publisherZh": "WhichCar",
+   "title": "Mycar latest to be hit by cyber attack, customer details compromised",
+   "url": "https://www.whichcar.com.au/news/mycar-hit-cyber-attack-customer-details-compromised",
+   "accessed": "2027-01-01"
+  }
+ ]
+}

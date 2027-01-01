@@ -1,0 +1,194 @@
+{
+ "slug": "mybudget-2026",
+ "published": "2027-01-01",
+ "updated": "2027-01-01",
+ "status": "published",
+ "tag": "media-reported",
+ "risk": "medium",
+ "region": "AU",
+ "country": "AU",
+ "organisation": "MyBudget",
+ "organisationZh": "MyBudget",
+ "aliases": [],
+ "category": "service-outage",
+ "line": {
+  "en": "app and online client portal taken offline after suspicious activity later confirmed as cyber related",
+  "zh-hant": "發現可疑活動後暫停應用程式及網上客戶平台，其後確認與網絡安全有關"
+ },
+ "dataTypes": [
+  "not-stated"
+ ],
+ "keep": [
+  "MyBudget"
+ ],
+ "title": {
+  "en": "MyBudget — customers locked out of accounts for more than a week during cyber incident",
+  "zh-hant": "MyBudget — 網絡事故期間顧客逾一星期無法登入帳戶"
+ },
+ "summary": {
+  "en": "The Australian Financial Review reported on 30 December 2026 that thousands of customers of the money-management service MyBudget had been unable to access their accounts for more than a week. 7NEWS reported on 31 December 2026 that MyBudget confirmed on 29 December 2026 that suspicious activity first detected on 20 December 2026 was cyber security related and limited to its older customer-facing mobile app and online Client Portal.",
+  "zh-hant": "《澳洲金融評論報》於 2026 年 12 月 30 日報道，理財服務 MyBudget 有數千名顧客超過一個星期無法存取帳戶。7NEWS 於 2026 年 12 月 31 日報道，MyBudget 於 2026 年 12 月 29 日確認，2026 年 12 月 20 日首次發現的可疑活動與網絡安全有關，並限於其較舊的客戶手機應用程式及網上客戶平台。"
+ },
+ "known": [
+  {
+   "en": "The Australian Financial Review reported that customers had called the company in large numbers and posted complaints on its Facebook page about a lack of communication and being locked out.",
+   "zh-hant": "《澳洲金融評論報》報道，大量顧客致電該公司，並在其 Facebook 專頁留言投訴，不滿公司缺乏溝通及自己無法使用服務。"
+  },
+  {
+   "en": "7NEWS reported that both services were taken offline as a precaution while the company investigated with external cyber security experts, and that the company's founder said the incident had not affected its core budgeting platform or the processing of customer payments.",
+   "zh-hant": "7NEWS 報道，兩項服務在公司聯同外部網絡安全專家調查期間，作為預防措施暫停；公司創辦人表示，事故沒有影響其核心理財平台或顧客付款處理。"
+  },
+  {
+   "en": "7NEWS reported that the founder said restoring the app had taken longer than expected, and that customers needing to update their budgets or transfer funds could contact the company on 1300 300 922. MyBudget warned customers to be wary of unexpected calls, emails or text messages claiming to be from MyBudget, and said it would never ask for passwords or verification codes.",
+   "zh-hant": "7NEWS 報道，創辦人表示恢復應用程式所需時間比預期長；需要更新預算或轉帳的顧客可致電 1300 300 922 聯絡公司。MyBudget 提醒顧客提防自稱來自 MyBudget 的突如其來電郵、短訊或來電，並表示絕不會索取密碼或驗證碼。"
+  }
+ ],
+ "unknown": [
+  {
+   "en": "7NEWS reported that it had not been confirmed whether customer information was accessed.",
+   "zh-hant": "7NEWS 報道，尚未確認是否有顧客資料被存取。"
+  },
+  {
+   "en": "The reports do not give a date for the online Client Portal to be restored.",
+   "zh-hant": "報道沒有提供網上客戶平台恢復服務的日期。"
+  }
+ ],
+ "exposure": [
+  {
+   "level": "not-reported",
+   "title": {
+    "en": "Customer information",
+    "zh-hant": "顧客資料"
+   },
+   "detail": {
+    "en": "7NEWS reported that it had not been confirmed whether customer information was accessed.",
+    "zh-hant": "7NEWS 報道，尚未確認是否有顧客資料被存取。"
+   }
+  }
+ ],
+ "forecastIntro": {
+  "en": "If you cannot access your account, use contact details that you find yourself.",
+  "zh-hant": "如無法存取帳戶，請自行查找官方聯絡方法。"
+ },
+ "forecast": [
+  {
+   "title": {
+    "en": "Unable to open your account",
+    "zh-hant": "無法開啟帳戶"
+   },
+   "sign": {
+    "en": "The MyBudget app or online portal does not let you access your account.",
+    "zh-hant": "MyBudget 應用程式或網上平台無法讓你存取帳戶。"
+   },
+   "detail": {
+    "en": "Look for updates on MyBudget's official website, or contact the company using details you find there.",
+    "zh-hant": "請在 MyBudget 官方網站查看最新消息，或使用該網站上的聯絡方法聯絡公司。"
+   }
+  },
+  {
+   "title": {
+    "en": "An unexpected message about the outage",
+    "zh-hant": "有關服務中斷的突發訊息"
+   },
+   "sign": {
+    "en": "An unexpected message offers to restore access or asks you to verify your account.",
+    "zh-hant": "一則突如其來的訊息表示可協助恢復帳戶，或要求你核實帳戶。"
+   },
+   "detail": {
+    "en": "Do not use its links or share passwords or codes. Check with the company directly.",
+    "zh-hant": "不要使用訊息內的連結，亦不要提供密碼或驗證碼。請直接向公司查核。"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": {
+    "en": "Check official information",
+    "zh-hant": "查看官方資訊"
+   },
+   "body": {
+    "en": "Type MyBudget's official website address yourself to look for updates about the service.",
+    "zh-hant": "請自行輸入 MyBudget 的官方網址，查看有關服務的最新消息。"
+   }
+  },
+  {
+   "title": {
+    "en": "Contact the company about urgent needs",
+    "zh-hant": "如有緊急需要，請聯絡公司"
+   },
+   "body": {
+    "en": "If you need to manage your money while the service is unavailable, contact MyBudget using contact details from its official website.",
+    "zh-hant": "如在服務停止期間需要處理財務事宜，請使用 MyBudget 官方網站上的聯絡方法聯絡公司。"
+   }
+  },
+  {
+   "title": {
+    "en": "Keep account details private",
+    "zh-hant": "不要透露帳戶資料"
+   },
+   "body": {
+    "en": "Do not give passwords or verification codes to anyone who contacts you unexpectedly. In Australia, you can report suspected scams to Scamwatch.",
+    "zh-hant": "不要向突然聯絡你的人提供密碼或驗證碼。在澳洲，你可向 Scamwatch 舉報懷疑詐騙。"
+   }
+  }
+ ],
+ "technical": [],
+ "timeline": [
+  {
+   "date": "2026-12-20",
+   "text": {
+    "en": "MyBudget first detected suspicious activity, as reported by 7NEWS.",
+    "zh-hant": "據 7NEWS 報道，MyBudget 首次發現可疑活動。"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "text": {
+    "en": "MyBudget confirmed the suspicious activity was cyber security related, as reported by 7NEWS.",
+    "zh-hant": "據 7NEWS 報道，MyBudget 確認可疑活動與網絡安全有關。"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "text": {
+    "en": "The Australian Financial Review reported that thousands of MyBudget customers had been unable to access their accounts for more than a week.",
+    "zh-hant": "《澳洲金融評論報》報道，數千名 MyBudget 顧客超過一個星期無法存取帳戶。"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "text": {
+    "en": "7NEWS reported the company's account of the incident and customers' difficulties reaching support.",
+    "zh-hant": "7NEWS 報道公司對事故的說明，以及顧客難以聯絡客戶支援的情況。"
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2027-01-01",
+   "text": {
+    "en": "Page added from the Australian Financial Review report of 30 December 2026 and the 7NEWS report of 31 December 2026.",
+    "zh-hant": "本頁根據《澳洲金融評論報》2026 年 12 月 30 日及 7NEWS 2026 年 12 月 31 日的報道加入。"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "tier": 2,
+   "publisher": "Australian Financial Review",
+   "publisherZh": "《澳洲金融評論報》",
+   "title": "Cyber incident leaves MyBudget clients locked out for more than a week",
+   "url": "https://www.afr.com/companies/financial-services/cyber-incident-leaves-mybudget-clients-locked-out-for-more-than-a-week-20261230-p61pc8",
+   "accessed": "2026-12-31"
+  },
+  {
+   "tier": 2,
+   "publisher": "7NEWS",
+   "publisherZh": "7NEWS",
+   "title": "MyBudget customers locked out of finances amid cyber crisis",
+   "url": "https://7news.com.au/business/money/mybudget-customers-locked-out-of-finances-amid-cybercrisis-c-23355457",
+   "accessed": "2027-01-01"
+  }
+ ],
+ "city": "Adelaide"
+}

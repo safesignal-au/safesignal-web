@@ -1,0 +1,143 @@
+{
+ "slug": "epd-waste-reduction-website-impersonation-2026-12",
+ "published": "2027-01-01",
+ "updated": "2027-01-01",
+ "status": "published",
+ "tag": "officially-confirmed",
+ "risk": "medium",
+ "region": "HK",
+ "country": "HK",
+ "city": "Hong Kong",
+ "organisation": "Environmental Protection Department",
+ "organisationZh": "環境保護署",
+ "aliases": [
+  "Hong Kong Waste Reduction Website"
+ ],
+ "category": "scam-impersonation",
+ "line": {
+  "en": "fake website impersonates the Hong Kong Waste Reduction Website",
+  "zh-hant": "假網站假冒香港減廢網站"
+ },
+ "dataTypes": [
+  "not-stated"
+ ],
+ "keep": [],
+ "title": {
+  "en": "Environmental Protection Department — fake website impersonates the Hong Kong Waste Reduction Website",
+  "zh-hant": "環境保護署 — 假網站假冒香港減廢網站"
+ },
+ "summary": {
+  "en": "On 28 December 2026, the Environmental Protection Department urged the public to beware of a fraudulent website impersonating its Hong Kong Waste Reduction Website. It said the fraudulent website provides registration and login functions and may attempt to deceive people into providing personal information through fraudulent SMS messages or emails.",
+  "zh-hant": "環境保護署於 2026 年 12 月 28 日呼籲市民提防一個假冒其「香港減廢網站」的詐騙網站。署方表示，該詐騙網站提供「註冊」及「登入」功能，可能透過詐騙短訊或電郵誘騙市民提供個人資料。"
+ },
+ "known": [
+  {
+   "en": "The department said the fraudulent website is not an official website and has no connection with the department or the Hong Kong Waste Reduction Website.",
+   "zh-hant": "署方表示，該詐騙網站並非官方網站，與環境保護署或香港減廢網站沒有任何關係。"
+  },
+  {
+   "en": "The department said the official website address ends with .gov.hk, and that the Hong Kong Waste Reduction Website will never require members of the public to register an account or log in.",
+   "zh-hant": "署方表示，官方網址以 .gov.hk 結尾，而香港減廢網站絕不會要求市民註冊帳戶或登入系統。"
+  }
+ ],
+ "unknown": [
+  {
+   "en": "The department did not say how many people had received messages linking to the fraudulent website or whether anyone had provided personal information.",
+   "zh-hant": "署方沒有說明有多少人收到連結至該詐騙網站的訊息，亦沒有說明是否有人提供了個人資料。"
+  }
+ ],
+ "exposure": [
+  {
+   "level": "not-reported",
+   "title": {
+    "en": "Personal information collected by the fake website",
+    "zh-hant": "假網站收集的個人資料"
+   },
+   "detail": {
+    "en": "The department warned that the fake website may try to collect personal information. It did not report that information had been collected.",
+    "zh-hant": "署方警告假網站可能試圖收集個人資料，但沒有表示已有資料被收集。"
+   }
+  }
+ ],
+ "forecastIntro": {
+  "en": "A website that asks you to register or log in for the Hong Kong Waste Reduction Website is not the official site.",
+  "zh-hant": "如網站要求你為香港減廢網站註冊或登入，該網站並非官方網站。"
+ },
+ "forecast": [
+  {
+   "title": {
+    "en": "A registration or login request",
+    "zh-hant": "註冊或登入要求"
+   },
+   "sign": {
+    "en": "An SMS or email links to a waste reduction website that asks you to register or log in.",
+    "zh-hant": "短訊或電郵連結至一個要求你註冊或登入的減廢網站。"
+   },
+   "detail": {
+    "en": "Do not log in or provide personal information. Type the official address yourself if you want to visit the site.",
+    "zh-hant": "不要登入或提供個人資料。如要瀏覽網站，請自行輸入官方網址。"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": {
+    "en": "Check the website address",
+    "zh-hant": "檢查網址"
+   },
+   "body": {
+    "en": "The department said the official address of the Hong Kong Waste Reduction Website ends with .gov.hk.",
+    "zh-hant": "署方表示，香港減廢網站的官方網址以 .gov.hk 結尾。"
+   }
+  },
+  {
+   "title": {
+    "en": "Do not register or log in",
+    "zh-hant": "不要註冊或登入"
+   },
+   "body": {
+    "en": "The official website never requires registration or login. Do not enter personal information on a site that asks for it.",
+    "zh-hant": "官方網站絕不會要求註冊或登入。不要在要求這些資料的網站輸入個人資料。"
+   }
+  },
+  {
+   "title": {
+    "en": "Ask or report",
+    "zh-hant": "查詢或舉報"
+   },
+   "body": {
+    "en": "For enquiries, the department listed its hotline 2838 3111. In Hong Kong, you can call the police anti-scam hotline on 18222.",
+    "zh-hant": "如有查詢，署方列出熱線 2838 3111。在香港，你可致電警方防騙熱線 18222。"
+   }
+  }
+ ],
+ "technical": [],
+ "timeline": [
+  {
+   "date": "2026-12-28",
+   "text": {
+    "en": "The Environmental Protection Department issued its warning.",
+    "zh-hant": "環境保護署發出警告。"
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2027-01-01",
+   "text": {
+    "en": "Page added in the monthly sweep from the government press release of 28 December 2026.",
+    "zh-hant": "本頁在每月深入檢查中，根據 2026 年 12 月 28 日的政府新聞公報加入。"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "tier": 1,
+   "publisher": "Environmental Protection Department",
+   "publisherZh": "環境保護署",
+   "title": "EPD urges public to stay vigilant against fake Hong Kong Waste Reduction Website",
+   "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800560.htm",
+   "accessed": "2027-01-01"
+  }
+ ]
+}

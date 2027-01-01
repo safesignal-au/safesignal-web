@@ -1,0 +1,172 @@
+{
+ "slug": "vcaa-website-2026",
+ "published": "2027-01-01",
+ "updated": "2027-01-01",
+ "status": "published",
+ "tag": "media-reported",
+ "risk": "medium",
+ "region": "AU",
+ "country": "AU",
+ "city": "Melbourne",
+ "organisation": "Victorian Curriculum and Assessment Authority",
+ "organisationZh": "維多利亞課程及評估局",
+ "aliases": [
+  "VCAA"
+ ],
+ "category": "network-intrusion",
+ "line": {
+  "en": "public website hacked during the exam period",
+  "zh-hant": "公開網站在考試期間被入侵"
+ },
+ "dataTypes": [
+  "not-stated"
+ ],
+ "keep": [
+  "VCAA"
+ ],
+ "title": {
+  "en": "Victorian Curriculum and Assessment Authority — public website hacked during the exam period",
+  "zh-hant": "維多利亞課程及評估局 — 公開網站在考試期間被入侵"
+ },
+ "summary": {
+  "en": "ABC News and The Age reported on 11 November 2026 that the Victorian Curriculum and Assessment Authority confirmed its website had been hacked on the evening of Wednesday 11 November 2026, during the exam period. The authority said it was confident no exam papers were accessed or released, and that it was conducting a forensic investigation.",
+  "zh-hant": "ABC News 及《時代報》於 2026 年 11 月 11 日報道，維多利亞課程及評估局（VCAA）確認其網站於 2026 年 11 月 11 日星期三晚上、即考試期間被入侵。該局表示有信心沒有試卷被存取或外洩，並正進行電腦鑑證調查。"
+ },
+ "known": [
+  {
+   "en": "ABC News reported that a message on the compromised website claimed that exam papers had been downloaded and distributed. The authority's chief executive said there was no evidence that the exams had been leaked.",
+   "zh-hant": "ABC News 報道，被入侵的網站上出現訊息，聲稱試卷已被下載及分發。該局行政總裁表示，沒有證據顯示試卷外洩。"
+  },
+  {
+   "en": "The Age reported that the message claimed the exams had been downloaded from the authority's external printing providers. The chief executive said those claims did not stand up at that stage.",
+   "zh-hant": "《時代報》報道，該訊息聲稱試卷是從該局的外判印刷商處下載。行政總裁表示，那些說法在當時並不成立。"
+  },
+  {
+   "en": "ABC News reported that a spokesperson said there was no indication that exam papers from that day or previous weeks had been accessed.",
+   "zh-hant": "ABC News 報道，發言人表示沒有跡象顯示當日或之前數星期的試卷曾被存取。"
+  }
+ ],
+ "unknown": [
+  {
+   "en": "The reports do not say whether any personal information was accessed through the website.",
+   "zh-hant": "報道沒有說明是否有個人資料經網站被存取。"
+  },
+  {
+   "en": "The outcome of the forensic investigation was not reported in these articles.",
+   "zh-hant": "這些報道沒有交代電腦鑑證調查的結果。"
+  }
+ ],
+ "exposure": [
+  {
+   "level": "not-reported",
+   "title": {
+    "en": "Personal information",
+    "zh-hant": "個人資料"
+   },
+   "detail": {
+    "en": "The reports describe a hack of the public website and do not say that personal information was accessed.",
+    "zh-hant": "報道描述公開網站被入侵，沒有說明個人資料被存取。"
+   }
+  },
+  {
+   "level": "not-accessed",
+   "title": {
+    "en": "Exam papers",
+    "zh-hant": "試卷"
+   },
+   "detail": {
+    "en": "The authority said there was no indication that exam papers had been accessed.",
+    "zh-hant": "該局表示沒有跡象顯示試卷曾被存取。"
+   }
+  }
+ ],
+ "forecastIntro": {
+  "en": "Messages claiming that exam material has leaked can be used to target students and families.",
+  "zh-hant": "聲稱考試資料外洩的訊息，可能被用來針對學生及家庭。"
+ },
+ "forecast": [
+  {
+   "title": {
+    "en": "An offer of leaked exam papers",
+    "zh-hant": "提供外洩試卷"
+   },
+   "sign": {
+    "en": "Someone offers to sell or share exam papers said to have been taken from the authority.",
+    "zh-hant": "有人提出出售或分享據稱從該局取得的試卷。"
+   },
+   "detail": {
+    "en": "Do not pay or share personal details. The authority said there was no evidence the exams had been leaked.",
+    "zh-hant": "不要付款或提供個人資料。該局表示沒有證據顯示試卷外洩。"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": {
+    "en": "Use official information",
+    "zh-hant": "使用官方資訊"
+   },
+   "body": {
+    "en": "Check exam information on the authority's official website rather than through links sent to you.",
+    "zh-hant": "請在該局官方網站查看考試資訊，不要經由別人傳送的連結查看。"
+   }
+  },
+  {
+   "title": {
+    "en": "Do not pay for claimed leaked papers",
+    "zh-hant": "不要為聲稱外洩的試卷付款"
+   },
+   "body": {
+    "en": "Do not pay anyone who offers exam papers said to have been leaked.",
+    "zh-hant": "不要向任何提供據稱外洩試卷的人付款。"
+   }
+  },
+  {
+   "title": {
+    "en": "Report suspected scams",
+    "zh-hant": "舉報懷疑詐騙"
+   },
+   "body": {
+    "en": "In Australia, you can report suspected scams to Scamwatch.",
+    "zh-hant": "在澳洲，你可向 Scamwatch 舉報懷疑詐騙。"
+   }
+  }
+ ],
+ "technical": [],
+ "timeline": [
+  {
+   "date": "2026-11-11",
+   "text": {
+    "en": "The authority's website was hacked in the evening, and ABC News and The Age reported the authority's response.",
+    "zh-hant": "該局網站於晚上被入侵，ABC News 及《時代報》報道該局的回應。"
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2027-01-01",
+   "text": {
+    "en": "Page added in the monthly sweep from ABC News and The Age reports of 11 November 2026.",
+    "zh-hant": "本頁在每月深入檢查中，根據 ABC News 及《時代報》2026 年 11 月 11 日的報道加入。"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "tier": 2,
+   "publisher": "ABC News",
+   "publisherZh": "ABC News",
+   "title": "VCAA investigating after website hacked during student exam period",
+   "url": "https://www.abc.net.au/news/2026-11-11/vcaa-website-hacked-during-exam-period/107375210",
+   "accessed": "2027-01-01"
+  },
+  {
+   "tier": 2,
+   "publisher": "The Age",
+   "publisherZh": "《時代報》",
+   "title": "VCE website hack: Authority denies claims that exam papers were accessed on VCAA website",
+   "url": "https://www.theage.com.au/national/victoria/vcaa-confirms-website-hacked-says-vce-exam-papers-not-accessed-20261111-p61df1.html",
+   "accessed": "2027-01-01"
+  }
+ ]
+}

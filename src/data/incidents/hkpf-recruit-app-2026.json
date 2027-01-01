@@ -1,0 +1,168 @@
+{
+ "slug": "hkpf-recruit-app-2026",
+ "published": "2027-01-01",
+ "updated": "2027-01-01",
+ "status": "published",
+ "tag": "officially-confirmed",
+ "risk": "medium",
+ "region": "HK",
+ "country": "HK",
+ "city": "Hong Kong",
+ "organisation": "Hong Kong Police Force",
+ "organisationZh": "香港警務處",
+ "aliases": [
+  "HKPF Recruit"
+ ],
+ "category": "network-intrusion",
+ "line": {
+  "en": "about 540 accounts on the police recruitment app accessed without authorisation",
+  "zh-hant": "警察招募應用程式約 540 個帳戶遭未經授權登入"
+ },
+ "dataTypes": [
+  "not-stated"
+ ],
+ "keep": [
+  "HKPF Recruit"
+ ],
+ "title": {
+  "en": "Hong Kong Police Force — about 540 accounts on the HKPF Recruit app accessed without authorisation",
+  "zh-hant": "香港警務處 — 香港警察招募應用程式約 540 個帳戶遭未經授權登入"
+ },
+ "summary": {
+  "en": "The Hong Kong Government's news website reported on 31 December 2026 that the Police Force had discovered the previous afternoon that accounts on its mobile recruitment application, HKPF Recruit, had been accessed without authorisation, and had suspended the app. Initial investigations found that the incident involved about 540 accounts.",
+  "zh-hant": "香港政府新聞網於 2026 年 12 月 31 日報道，警務處前一天下午發現其手機招募應用程式「香港警察招募 App」（HKPF Recruit）有帳戶遭未經授權登入，並已暫停該應用程式。初步調查顯示，事故涉及約 540 個帳戶。"
+ },
+ "known": [
+  {
+   "en": "Police are contacting the affected users individually to verify the authenticity of the personal data in their accounts, and reminding them to remain vigilant against suspicious phone calls or messages.",
+   "zh-hant": "警方正逐一聯絡受影響用家，核實其帳戶內個人資料是否真實，並提醒他們提防可疑電話或訊息。"
+  },
+  {
+   "en": "The Police Force said it had not found any other systems to have been affected. The Cyber Security and Technology Crime Bureau is investigating the cause and reviewing the system's security measures.",
+   "zh-hant": "警務處表示，目前未發現有其他系統受影響。網絡安全及科技罪案調查科正追查事件起因，並檢視系統的保安措施。"
+  },
+  {
+   "en": "People who wish to apply to join the force can still apply through the Civil Service Bureau website, and selection processes continue as usual.",
+   "zh-hant": "有意投考警隊的人士仍可透過公務員事務局網站遞交申請，遴選程序亦如常進行。"
+  }
+ ],
+ "unknown": [
+  {
+   "en": "The Police Force has not said what personal data the accounts contained or how the accounts were accessed.",
+   "zh-hant": "警務處沒有說明帳戶載有哪些個人資料，亦沒有說明帳戶如何被登入。"
+  },
+  {
+   "en": "The cause of the incident has not been announced.",
+   "zh-hant": "事件起因尚未公布。"
+  }
+ ],
+ "exposure": [
+  {
+   "level": "exposed",
+   "title": {
+    "en": "Recruitment app accounts",
+    "zh-hant": "招募應用程式帳戶"
+   },
+   "detail": {
+    "en": "About 540 accounts were accessed without authorisation. The personal data held in the accounts has not been described.",
+    "zh-hant": "約 540 個帳戶遭未經授權登入。帳戶內的個人資料內容未有說明。"
+   }
+  }
+ ],
+ "forecastIntro": {
+  "en": "People contacted about a recruitment account should check who is contacting them.",
+  "zh-hant": "如有人就招募帳戶聯絡你，應先核實對方身份。"
+ },
+ "forecast": [
+  {
+   "title": {
+    "en": "A call about your recruitment account",
+    "zh-hant": "有關招募帳戶的來電"
+   },
+   "sign": {
+    "en": "Someone says they are calling about your HKPF Recruit account and asks for personal details or codes.",
+    "zh-hant": "有人自稱就你的香港警察招募帳戶來電，並要求提供個人資料或驗證碼。"
+   },
+   "detail": {
+    "en": "Do not share details. Contact the Police Recruitment Division using details from the official website.",
+    "zh-hant": "不要提供資料。請使用官方網站的聯絡方法聯絡警察招募組。"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": {
+    "en": "Treat unexpected messages with care",
+    "zh-hant": "小心處理突如其來的訊息"
+   },
+   "body": {
+    "en": "Do not click links or open attachments in unexpected emails, text messages or calls that mention the Hong Kong Police Force. If you are unsure, contact the Hong Kong Police Force using details you find yourself.",
+    "zh-hant": "不要點擊提及香港警務處的突如其來電郵、短訊或來電中的連結或附件。如有懷疑，請使用自行查找的聯絡方法聯絡香港警務處。"
+   }
+  },
+  {
+   "title": {
+    "en": "Never share passwords or codes",
+    "zh-hant": "不要透露密碼或驗證碼"
+   },
+   "body": {
+    "en": "Do not give passwords, one-time codes or copies of identity documents to anyone who contacts you unexpectedly.",
+    "zh-hant": "不要向突然聯絡你的人提供密碼、一次性驗證碼或身份證明文件副本。"
+   }
+  },
+  {
+   "title": {
+    "en": "Report suspected scams",
+    "zh-hant": "舉報懷疑詐騙"
+   },
+   "body": {
+    "en": "In Hong Kong, you can call the police anti-scam hotline on 18222.",
+    "zh-hant": "在香港，你可致電警方防騙熱線 18222。"
+   }
+  }
+ ],
+ "technical": [],
+ "timeline": [
+  {
+   "date": "2026-12-30",
+   "text": {
+    "en": "The Police Force discovered the unauthorised access and suspended the app.",
+    "zh-hant": "警務處發現未經授權登入，並暫停該應用程式。"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "text": {
+    "en": "The Hong Kong Government's news website reported the incident.",
+    "zh-hant": "香港政府新聞網報道事故。"
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2027-01-01",
+   "text": {
+    "en": "Page added from the Hong Kong Government news report of 31 December 2026.",
+    "zh-hant": "本頁根據香港政府新聞網 2026 年 12 月 31 日的報道加入。"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "tier": 1,
+   "publisher": "news.gov.hk",
+   "publisherZh": "香港政府新聞網",
+   "title": "Police recruitment app suspended",
+   "url": "https://www.news.gov.hk/eng/2026/12/20261231/20261231_222520_725.html",
+   "accessed": "2027-01-01"
+  },
+  {
+   "tier": 2,
+   "publisher": "HK01",
+   "publisherZh": "香港01",
+   "title": "警察招募App遭未授權登入 涉540個帳戶已暫停運作 網罪科正調查",
+   "url": "https://www.hk01.com/社會新聞/60427910/",
+   "accessed": "2027-01-01"
+  }
+ ]
+}

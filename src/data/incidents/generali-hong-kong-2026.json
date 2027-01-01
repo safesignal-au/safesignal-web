@@ -1,0 +1,164 @@
+{
+ "slug": "generali-hong-kong-2026",
+ "published": "2027-01-01",
+ "updated": "2027-01-01",
+ "status": "published",
+ "tag": "media-reported",
+ "risk": "medium",
+ "region": "HK",
+ "country": "HK",
+ "city": "Hong Kong",
+ "organisation": "Generali Hong Kong",
+ "organisationZh": "香港忠意保險",
+ "aliases": [
+  "忠意保險",
+  "BRAVO",
+  "GenBRAVO"
+ ],
+ "category": "data-breach",
+ "line": {
+  "en": "some customers' data accessed without authorisation on online platforms",
+  "zh-hant": "部分客戶資料在網上平台遭未經授權存取"
+ },
+ "dataTypes": [
+  "not-stated"
+ ],
+ "keep": [
+  "BRAVO",
+  "GenBRAVO"
+ ],
+ "title": {
+  "en": "Generali Hong Kong — some customers' data accessed without authorisation",
+  "zh-hant": "香港忠意保險 — 部分客戶資料遭未經授權存取"
+ },
+ "summary": {
+  "en": "HK01 and unwire reported on 23 December 2026 that Generali Hong Kong said on its website that it had recently discovered an information security incident involving its online platforms, and that some customers' data had been accessed without authorisation. The company temporarily suspended some platforms, including BRAVO and GenBRAVO.",
+  "zh-hant": "香港01 及 unwire 於 2026 年 12 月 23 日報道，香港忠意保險在網站表示，近日發現一宗涉及網上平台的資訊保安事故，部分客戶資料曾遭未經授權存取。公司暫時停用包括 BRAVO 及 GenBRAVO 在內的部分平台。"
+ },
+ "known": [
+  {
+   "en": "The company said it had taken steps to stop further unauthorised access and strengthen security of the affected systems. It said business and policy services continued as normal and existing policy benefits were not affected.",
+   "zh-hant": "公司表示已採取措施阻止進一步的未經授權存取，並加強受影響系統的保安。公司表示業務及保單服務運作如常，現有保單的權益及保障不受影響。"
+  },
+  {
+   "en": "The company said it had notified the regulator and reported the incident to the Hong Kong Police Force, and was contacting affected people.",
+   "zh-hant": "公司表示已通報監管機構並向香港警務處報案，並正聯絡受影響人士。"
+  },
+  {
+   "en": "The company reminded customers to be alert to suspicious calls, messages or emails, and said it would not ask customers for passwords or one-time passwords by phone, message or email.",
+   "zh-hant": "公司提醒客戶提防可疑來電、短訊或電郵，並表示不會透過電話、短訊或電郵要求客戶提供密碼或一次性密碼。"
+  }
+ ],
+ "unknown": [
+  {
+   "en": "unwire reported that the notice did not say which types of data were involved or how many people were affected.",
+   "zh-hant": "unwire 報道，通告沒有說明涉及哪些類別的資料，亦沒有公布受影響人數。"
+  },
+  {
+   "en": "The reports do not say how the unauthorised access happened.",
+   "zh-hant": "報道沒有說明未經授權存取如何發生。"
+  }
+ ],
+ "exposure": [
+  {
+   "level": "exposed",
+   "title": {
+    "en": "Some customers' data",
+    "zh-hant": "部分客戶資料"
+   },
+   "detail": {
+    "en": "The company said some customers' data had been accessed without authorisation. The types of data were not stated.",
+    "zh-hant": "公司表示部分客戶資料曾遭未經授權存取。資料類別未有說明。"
+   }
+  }
+ ],
+ "forecastIntro": {
+  "en": "Insurance customers may receive messages that appear to come from their insurer.",
+  "zh-hant": "保險客戶可能收到看似來自其保險公司的訊息。"
+ },
+ "forecast": [
+  {
+   "title": {
+    "en": "A request to resubmit documents or pay",
+    "zh-hant": "要求補交文件或付款"
+   },
+   "sign": {
+    "en": "A message claiming to be from an insurer asks you to click a link, resubmit identity documents or make a payment.",
+    "zh-hant": "一則自稱來自保險公司的訊息要求你點擊連結、補交身份證明文件或付款。"
+   },
+   "detail": {
+    "en": "Do not use its links. Contact the insurer using details you find yourself.",
+    "zh-hant": "不要使用訊息內的連結。請使用自行查找的聯絡方法聯絡保險公司。"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": {
+    "en": "Treat unexpected messages with care",
+    "zh-hant": "小心處理突如其來的訊息"
+   },
+   "body": {
+    "en": "Do not click links or open attachments in unexpected emails, text messages or calls that mention Generali Hong Kong. If you are unsure, contact Generali Hong Kong using details you find yourself.",
+    "zh-hant": "不要點擊提及香港忠意保險的突如其來電郵、短訊或來電中的連結或附件。如有懷疑，請使用自行查找的聯絡方法聯絡香港忠意保險。"
+   }
+  },
+  {
+   "title": {
+    "en": "Never share passwords or codes",
+    "zh-hant": "不要透露密碼或驗證碼"
+   },
+   "body": {
+    "en": "Do not give passwords, one-time codes or copies of identity documents to anyone who contacts you unexpectedly.",
+    "zh-hant": "不要向突然聯絡你的人提供密碼、一次性驗證碼或身份證明文件副本。"
+   }
+  },
+  {
+   "title": {
+    "en": "Report suspected scams",
+    "zh-hant": "舉報懷疑詐騙"
+   },
+   "body": {
+    "en": "In Hong Kong, you can call the police anti-scam hotline on 18222.",
+    "zh-hant": "在香港，你可致電警方防騙熱線 18222。"
+   }
+  }
+ ],
+ "technical": [],
+ "timeline": [
+  {
+   "date": "2026-12-23",
+   "text": {
+    "en": "HK01 and unwire reported the company's website notice.",
+    "zh-hant": "香港01 及 unwire 報道公司的網站通告。"
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2027-01-01",
+   "text": {
+    "en": "Page added in the monthly sweep from HK01 and unwire reports of 23 December 2026.",
+    "zh-hant": "本頁在每月深入檢查中，根據香港01 及 unwire 2026 年 12 月 23 日的報道加入。"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "tier": 2,
+   "publisher": "HK01",
+   "publisherZh": "香港01",
+   "title": "忠意保險部份客戶資料外泄 停用兩個網上平台 保單服務運作如常",
+   "url": "https://www.hk01.com/社會新聞/60425241/",
+   "accessed": "2027-01-01"
+  },
+  {
+   "tier": 2,
+   "publisher": "unwire",
+   "publisherZh": "unwire",
+   "title": "香港忠意保險公布網上平台資訊保安事故",
+   "url": "https://unwire.hk/2026/12/23/generali-hk-customer-data-unauthorized-access-bravo/tech-secure/",
+   "accessed": "2027-01-01"
+  }
+ ]
+}

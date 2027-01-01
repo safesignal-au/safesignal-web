@@ -1,0 +1,217 @@
+{
+ "slug": "commsec-au10tix-2026",
+ "published": "2027-01-01",
+ "updated": "2027-01-01",
+ "status": "published",
+ "tag": "media-reported",
+ "risk": "high",
+ "region": "AU",
+ "country": "AU",
+ "city": "Sydney",
+ "organisation": "CommSec",
+ "organisationZh": "CommSec",
+ "aliases": [
+  "AU10TIX",
+  "Commonwealth Bank"
+ ],
+ "category": "data-breach",
+ "line": {
+  "en": "international trading customers' identity documents and selfies stolen from an ID verification provider",
+  "zh-hant": "國際交易客戶的身份證明文件及自拍照在身份驗證服務供應商處被盜"
+ },
+ "dataTypes": [
+  "id-document"
+ ],
+ "keep": [
+  "CommSec",
+  "AU10TIX",
+  "ABC News"
+ ],
+ "title": {
+  "en": "CommSec — international trading customers' identity documents and selfies stolen in a third-party breach",
+  "zh-hant": "CommSec — 國際交易客戶的身份證明文件及自拍照在第三方事故中被盜"
+ },
+ "summary": {
+  "en": "ABC News and news.com.au reported on 31 December 2026 that CommSec, owned by Commonwealth Bank, had been notifying some customers with international trading accounts that copies of their passports or other photo identity documents, and the selfies submitted with them, were stolen in November 2026 from AU10TIX, an identity verification provider. CommSec declined to say how many customers were affected.",
+  "zh-hant": "ABC News 及 news.com.au 於 2026 年 12 月 31 日報道，澳洲聯邦銀行旗下的 CommSec 已通知部分國際交易帳戶客戶，他們的護照或其他附相片身份證明文件副本，以及一併提交的自拍照，於 2026 年 11 月在身份驗證服務供應商 AU10TIX 處被盜。CommSec 拒絕透露受影響客戶人數。"
+ },
+ "known": [
+  {
+   "en": "news.com.au reported that the notice sent to affected customers said the image of the identity document, including the personal information it contains, and the selfie were accessed and taken by the unauthorised party, and that affected documents included driver's licences.",
+   "zh-hant": "news.com.au 報道，發給受影響客戶的通知指，身份證明文件的影像（包括文件上的個人資料）及自拍照曾被未經授權人士存取及取走，受影響文件包括駕駛執照。"
+  },
+  {
+   "en": "ABC News reported that AU10TIX first disclosed the breach on 5 December 2026 and said it had fixed the vulnerability after identifying the breach on 25 November 2026. ABC News reported that CommSec said it was informed of its exposure on 21 December 2026.",
+   "zh-hant": "ABC News 報道，AU10TIX 於 2026 年 12 月 5 日首次披露事故，並表示在 2026 年 11 月 25 日發現事故後已修補漏洞。ABC News 報道，CommSec 表示於 2026 年 12 月 21 日獲告知受影響。"
+  },
+  {
+   "en": "ABC News reported that CommSec's message recommended affected customers contact the Australian Passport Office. news.com.au reported that customers whose driver's licence was affected were urged to alert their state or territory driver licensing authority.",
+   "zh-hant": "ABC News 報道，CommSec 的訊息建議受影響客戶聯絡澳洲護照辦事處。news.com.au 報道，駕駛執照受影響的客戶獲促請通知所屬州或領地的駕駛執照簽發機構。"
+  }
+ ],
+ "unknown": [
+  {
+   "en": "CommSec has not disclosed how many customers were affected. ABC News reported that it understands a subset of customers with international trading accounts was affected.",
+   "zh-hant": "CommSec 未有披露受影響客戶人數。ABC News 報道，據了解受影響的是部分持有國際交易帳戶的客戶。"
+  },
+  {
+   "en": "The reports do not say whether any affected customer's identity has been misused.",
+   "zh-hant": "報道沒有說明是否有受影響客戶的身份已被盜用。"
+  }
+ ],
+ "exposure": [
+  {
+   "level": "exposed",
+   "title": {
+    "en": "Identity document images and selfies",
+    "zh-hant": "身份證明文件影像及自拍照"
+   },
+   "detail": {
+    "en": "The customer notice quoted by news.com.au said the image of the identity document and the selfie were accessed and taken. Documents included passports and driver's licences.",
+    "zh-hant": "news.com.au 引述的客戶通知指，身份證明文件的影像及自拍照曾被存取及取走。文件包括護照及駕駛執照。"
+   }
+  },
+  {
+   "level": "not-reported",
+   "title": {
+    "en": "Number of affected customers",
+    "zh-hant": "受影響客戶人數"
+   },
+   "detail": {
+    "en": "CommSec declined to reveal how many customers were affected.",
+    "zh-hant": "CommSec 拒絕透露受影響客戶人數。"
+   }
+  }
+ ],
+ "forecastIntro": {
+  "en": "Identity documents can be misused in identity theft or convincing scam messages.",
+  "zh-hant": "身份證明文件可能被用於盜用身份，或製作令人信以為真的詐騙訊息。"
+ },
+ "forecast": [
+  {
+   "title": {
+    "en": "A message about your passport or licence",
+    "zh-hant": "有關護照或駕駛執照的訊息"
+   },
+   "sign": {
+    "en": "An unexpected message says your identity document was compromised and asks you to confirm details or click a link.",
+    "zh-hant": "一則突如其來的訊息聲稱你的身份證明文件外洩，並要求你確認資料或點擊連結。"
+   },
+   "detail": {
+    "en": "Do not use its links. Contact the organisation using details you find yourself.",
+    "zh-hant": "不要使用訊息內的連結。請使用自行查找的聯絡方法聯絡有關機構。"
+   }
+  },
+  {
+   "title": {
+    "en": "An account you did not open",
+    "zh-hant": "並非由你開立的帳戶"
+   },
+   "sign": {
+    "en": "You receive a notice about an account, loan or service you did not apply for.",
+    "zh-hant": "你收到有關自己沒有申請的帳戶、貸款或服務的通知。"
+   },
+   "detail": {
+    "en": "Contact the organisation directly and consider checking your credit report.",
+    "zh-hant": "請直接聯絡該機構，並考慮查閱自己的信貸報告。"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": {
+    "en": "Tell the document issuer",
+    "zh-hant": "通知簽發機構"
+   },
+   "body": {
+    "en": "If CommSec told you your passport or driver's licence was affected, contact the Australian Passport Office or your state or territory driver licensing authority, as the notice recommended, to discuss options to protect your identity.",
+    "zh-hant": "如 CommSec 通知你的護照或駕駛執照受影響，請按通知建議聯絡澳洲護照辦事處或所屬州或領地的駕駛執照簽發機構，商討保護身份的方法。"
+   }
+  },
+  {
+   "title": {
+    "en": "Watch for identity misuse",
+    "zh-hant": "留意身份被盜用"
+   },
+   "body": {
+    "en": "Check bank and account statements for activity you do not recognise, and consider checking your credit report.",
+    "zh-hant": "查看銀行及帳戶結單，留意不明活動，並考慮查閱自己的信貸報告。"
+   }
+  },
+  {
+   "title": {
+    "en": "Be careful with unexpected contact",
+    "zh-hant": "小心突如其來的聯絡"
+   },
+   "body": {
+    "en": "Do not share identity documents, passwords or codes in response to unexpected messages. In Australia, you can report suspected scams to Scamwatch.",
+    "zh-hant": "不要因應突如其來的訊息提供身份證明文件、密碼或驗證碼。在澳洲，你可向 Scamwatch 舉報懷疑詐騙。"
+   }
+  }
+ ],
+ "technical": [],
+ "timeline": [
+  {
+   "date": "2026-11-25",
+   "text": {
+    "en": "AU10TIX detected unauthorised access, as reported by news.com.au.",
+    "zh-hant": "據 news.com.au 報道，AU10TIX 發現未經授權存取。"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "text": {
+    "en": "AU10TIX first disclosed the breach, as reported by ABC News.",
+    "zh-hant": "據 ABC News 報道，AU10TIX 首次披露事故。"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "text": {
+    "en": "CommSec said it was informed of its exposure, as reported by ABC News.",
+    "zh-hant": "據 ABC News 報道，CommSec 表示獲告知受影響。"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "text": {
+    "en": "CommSec began notifying affected international trading customers, as reported by news.com.au.",
+    "zh-hant": "據 news.com.au 報道，CommSec 開始通知受影響的國際交易客戶。"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "text": {
+    "en": "ABC News and news.com.au reported the incident.",
+    "zh-hant": "ABC News 及 news.com.au 報道事故。"
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2027-01-01",
+   "text": {
+    "en": "Page added from ABC News and news.com.au reports of 31 December 2026.",
+    "zh-hant": "本頁根據 ABC News 及 news.com.au 2026 年 12 月 31 日的報道加入。"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "tier": 2,
+   "publisher": "ABC News",
+   "publisherZh": "ABC News",
+   "title": "CommSec clients have passport and ID details stolen in third-party cyber attack",
+   "url": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210",
+   "accessed": "2027-01-01"
+  },
+  {
+   "tier": 2,
+   "publisher": "news.com.au",
+   "publisherZh": "news.com.au",
+   "title": "CommSec: Driver's licences, passports, and selfies stolen in third-party hack",
+   "url": "https://www.news.com.au/finance/commsec-drivers-licences-passports-and-selfies-stolen-in-thirdparty-hack/news-story/0690d862d512e2ac23636af61a1ba114",
+   "accessed": "2027-01-01"
+  }
+ ]
+}
