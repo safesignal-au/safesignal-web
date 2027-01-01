@@ -1,0 +1,171 @@
+{
+ "slug": "hkfi-training-portal-2026",
+ "published": "2027-01-01",
+ "updated": "2027-01-01",
+ "status": "published",
+ "tag": "media-reported",
+ "risk": "medium",
+ "region": "HK",
+ "country": "HK",
+ "city": "Hong Kong",
+ "organisation": "Hong Kong Federation of Insurers",
+ "organisationZh": "香港保險業聯會",
+ "aliases": [
+  "HKFI",
+  "保聯"
+ ],
+ "category": "data-breach",
+ "line": {
+  "en": "training participants' records on an online registration portal accessed without authorisation",
+  "zh-hant": "網上培訓登記平台的參加者紀錄遭未經授權存取"
+ },
+ "dataTypes": [
+  "email",
+  "employment",
+  "id-document"
+ ],
+ "keep": [
+  "PCPD"
+ ],
+ "title": {
+  "en": "Hong Kong Federation of Insurers — training participants' records accessed without authorisation",
+  "zh-hant": "香港保險業聯會 — 培訓參加者紀錄遭未經授權存取"
+ },
+ "summary": {
+  "en": "Hong Kong Economic Times and Commercial Radio reported on 23 December 2026 that the Hong Kong Federation of Insurers detected unauthorised access to its online training registration portal in mid-December 2026. The federation said records of training participants had been accessed without authorisation, possibly including names, email addresses, job titles and company names, and possibly a small number of records containing Hong Kong identity card information.",
+  "zh-hant": "《香港經濟日報》及商業電台於 2026 年 12 月 23 日報道，香港保險業聯會於 2026 年 12 月中旬偵測到其網上培訓登記平台遭未經授權存取。聯會表示，培訓參加者的紀錄曾被未經授權存取，可能包括姓名、電郵地址、職銜及公司名稱，亦可能涉及小量載有香港身份證資料的紀錄。"
+ },
+ "known": [
+  {
+   "en": "The federation said it had temporarily suspended the platform and engaged cybersecurity experts to investigate and strengthen protection. It said it had found no evidence that personal data related to the incident had been misused.",
+   "zh-hant": "聯會表示已暫時停止平台服務，並委聘網絡安全專家調查及加強防護。聯會表示，目前未發現任何證據顯示與此事故相關的個人資料遭到濫用。"
+  },
+  {
+   "en": "The federation said it would notify all training participants and had reported the incident to the Insurance Authority, the PCPD and the police.",
+   "zh-hant": "聯會表示會通知所有培訓參加者，並已向保險業監管局、個人資料私隱專員公署（PCPD）及警方通報。"
+  },
+  {
+   "en": "Hong Kong Economic Times reported that the PCPD said it received the notification on 22 December 2026, and that the affected personal data might include names, Hong Kong identity card numbers, email addresses and telephone numbers.",
+   "zh-hant": "《香港經濟日報》報道，個人資料私隱專員公署表示於 2026 年 12 月 22 日接獲通報，受影響的個人資料可能包括姓名、香港身份證號碼、電郵地址及電話號碼。"
+  }
+ ],
+ "unknown": [
+  {
+   "en": "The number of affected participants had not been confirmed.",
+   "zh-hant": "受影響參加者人數尚未確認。"
+  },
+  {
+   "en": "The reports do not say how the unauthorised access happened.",
+   "zh-hant": "報道沒有說明未經授權存取如何發生。"
+  }
+ ],
+ "exposure": [
+  {
+   "level": "exposed",
+   "title": {
+    "en": "Training participant records",
+    "zh-hant": "培訓參加者紀錄"
+   },
+   "detail": {
+    "en": "Records may include names, email addresses, job titles and company names, and possibly a small number of records with Hong Kong identity card information.",
+    "zh-hant": "紀錄可能包括姓名、電郵地址、職銜及公司名稱，亦可能涉及小量載有香港身份證資料的紀錄。"
+   }
+  }
+ ],
+ "forecastIntro": {
+  "en": "Training participants may receive messages that appear to come from the federation or an insurer.",
+  "zh-hant": "培訓參加者可能收到看似來自聯會或保險公司的訊息。"
+ },
+ "forecast": [
+  {
+   "title": {
+    "en": "A request for passwords or codes",
+    "zh-hant": "要求提供密碼或驗證碼"
+   },
+   "sign": {
+    "en": "An unexpected email, message or call asks for a password, one-time password or other sensitive details.",
+    "zh-hant": "突如其來的電郵、訊息或來電要求提供密碼、一次性密碼或其他敏感資料。"
+   },
+   "detail": {
+    "en": "Do not share them. The federation asked participants not to disclose such details in response to unsolicited communications.",
+    "zh-hant": "不要提供。聯會呼籲參加者不要因應未經要求的通訊透露這些資料。"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": {
+    "en": "Treat unexpected messages with care",
+    "zh-hant": "小心處理突如其來的訊息"
+   },
+   "body": {
+    "en": "Do not click links or open attachments in unexpected emails, text messages or calls that mention the Hong Kong Federation of Insurers. If you are unsure, contact the Hong Kong Federation of Insurers using details you find yourself.",
+    "zh-hant": "不要點擊提及香港保險業聯會的突如其來電郵、短訊或來電中的連結或附件。如有懷疑，請使用自行查找的聯絡方法聯絡香港保險業聯會。"
+   }
+  },
+  {
+   "title": {
+    "en": "Never share passwords or codes",
+    "zh-hant": "不要透露密碼或驗證碼"
+   },
+   "body": {
+    "en": "Do not give passwords, one-time codes or copies of identity documents to anyone who contacts you unexpectedly.",
+    "zh-hant": "不要向突然聯絡你的人提供密碼、一次性驗證碼或身份證明文件副本。"
+   }
+  },
+  {
+   "title": {
+    "en": "Report suspected scams",
+    "zh-hant": "舉報懷疑詐騙"
+   },
+   "body": {
+    "en": "In Hong Kong, you can call the police anti-scam hotline on 18222.",
+    "zh-hant": "在香港，你可致電警方防騙熱線 18222。"
+   }
+  }
+ ],
+ "technical": [],
+ "timeline": [
+  {
+   "date": "2026-12-22",
+   "text": {
+    "en": "The PCPD received the notification, as reported by Hong Kong Economic Times.",
+    "zh-hant": "據《香港經濟日報》報道，個人資料私隱專員公署接獲通報。"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "text": {
+    "en": "Hong Kong Economic Times and Commercial Radio reported the federation's statement.",
+    "zh-hant": "《香港經濟日報》及商業電台報道聯會的聲明。"
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2027-01-01",
+   "text": {
+    "en": "Page added in the monthly sweep from Hong Kong Economic Times and Commercial Radio reports of 23 December 2026.",
+    "zh-hant": "本頁在每月深入檢查中，根據《香港經濟日報》及商業電台 2026 年 12 月 23 日的報道加入。"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "tier": 2,
+   "publisher": "Hong Kong Economic Times",
+   "publisherZh": "《香港經濟日報》",
+   "title": "保聯的網上培訓登記平台",
+   "url": "https://inews.hket.com/article/4245584/",
+   "accessed": "2027-01-01"
+  },
+  {
+   "tier": 2,
+   "publisher": "Commercial Radio Hong Kong",
+   "publisherZh": "商業電台",
+   "title": "保聯網上培訓登記平台洩參加者資料 已暫停服務及加強防護",
+   "url": "https://www.881903.com/news/local/2665729",
+   "accessed": "2027-01-01"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "slug": "southgobi-resources-2026",
+ "published": "2027-01-01",
+ "updated": "2027-01-01",
+ "status": "published",
+ "tag": "officially-confirmed",
+ "risk": "medium",
+ "region": "HK",
+ "country": "HK",
+ "city": "Hong Kong",
+ "organisation": "SouthGobi Resources",
+ "organisationZh": "南戈壁資源",
+ "aliases": [
+  "SouthGobi"
+ ],
+ "category": "ransomware",
+ "line": {
+  "en": "ransomware affected IT systems in Hong Kong and Ulaanbaatar",
+  "zh-hant": "勒索軟件影響香港及烏蘭巴托的資訊科技系統"
+ },
+ "dataTypes": [
+  "employment"
+ ],
+ "keep": [
+  "SouthGobi"
+ ],
+ "title": {
+  "en": "SouthGobi Resources — ransomware affected IT systems and confidential data was accessed",
+  "zh-hant": "南戈壁資源 — 勒索軟件影響資訊科技系統，機密資料被未經授權存取"
+ },
+ "summary": {
+  "en": "On 23 December 2026, SouthGobi Resources announced that on 15 December 2026 it detected a cybersecurity incident involving ransomware affecting certain IT systems in Hong Kong and Ulaanbaatar, Mongolia. It said private and confidential company data had been accessed without authorisation, and that some employee personal information may have been compromised.",
+  "zh-hant": "南戈壁資源（SouthGobi）於 2026 年 12 月 23 日公布，於 2026 年 12 月 15 日發現一宗涉及勒索軟件的網絡安全事故，影響其位於香港及蒙古烏蘭巴托的部分資訊科技系統。公司表示，公司的私人及機密資料被未經授權存取，部分員工的個人資料可能已受影響。"
+ },
+ "known": [
+  {
+   "en": "The company said certain electronic data relating to production, financial and corporate administrative information was encrypted, which inhibited its access to certain data.",
+   "zh-hant": "公司表示，部分與生產、財務及企業行政資料有關的電子數據被加密，令公司無法存取部分數據。"
+  },
+  {
+   "en": "The company said it isolated affected systems, took certain systems offline and activated incident response protocols, and was investigating the scope of the breach. It said it had notified Hong Kong law enforcement.",
+   "zh-hant": "公司表示已隔離受影響系統、將部分系統離線並啟動事故應變程序，並正調查事故範圍。公司表示已通知香港執法部門。"
+  },
+  {
+   "en": "The company said mining operations at the Ovoot Tolgoi mine were not affected, and that coal production and sales continued normally.",
+   "zh-hant": "公司表示，Ovoot Tolgoi 礦場的採礦作業不受影響，煤炭生產及銷售如常進行。"
+  }
+ ],
+ "unknown": [
+  {
+   "en": "The company said its investigation was ongoing and did not say how many employees may be affected.",
+   "zh-hant": "公司表示調查仍在進行，沒有說明可能受影響的員工數目。"
+  },
+  {
+   "en": "The company said it generally does not receive personal information from customers and suppliers, which are mainly business corporations.",
+   "zh-hant": "公司表示，由於客戶及供應商主要為企業，一般不會在日常業務中收取他們的個人資料。"
+  }
+ ],
+ "exposure": [
+  {
+   "level": "exposed",
+   "title": {
+    "en": "Company confidential data",
+    "zh-hant": "公司機密資料"
+   },
+   "detail": {
+    "en": "The company said private and confidential data belonging to the company was accessed without authorisation.",
+    "zh-hant": "公司表示，屬於公司的私人及機密資料被未經授權存取。"
+   }
+  },
+  {
+   "level": "partial",
+   "title": {
+    "en": "Employee personal information",
+    "zh-hant": "員工個人資料"
+   },
+   "detail": {
+    "en": "The company said some employee personal information may have been compromised.",
+    "zh-hant": "公司表示部分員工的個人資料可能已受影響。"
+   }
+  }
+ ],
+ "forecastIntro": {
+  "en": "Employees and business contacts may receive messages that refer to the incident.",
+  "zh-hant": "員工及業務夥伴可能收到提及事故的訊息。"
+ },
+ "forecast": [
+  {
+   "title": {
+    "en": "A message about the incident",
+    "zh-hant": "有關事故的訊息"
+   },
+   "sign": {
+    "en": "An unexpected message mentions the incident and asks for login details or payment.",
+    "zh-hant": "一則突如其來的訊息提及事故，並要求提供登入資料或付款。"
+   },
+   "detail": {
+    "en": "Do not use its links. Check with the company using details you find yourself.",
+    "zh-hant": "不要使用訊息內的連結。請使用自行查找的聯絡方法向公司查核。"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": {
+    "en": "Treat unexpected messages with care",
+    "zh-hant": "小心處理突如其來的訊息"
+   },
+   "body": {
+    "en": "Do not click links or open attachments in unexpected emails, text messages or calls that mention SouthGobi Resources. If you are unsure, contact SouthGobi Resources using details you find yourself.",
+    "zh-hant": "不要點擊提及南戈壁資源的突如其來電郵、短訊或來電中的連結或附件。如有懷疑，請使用自行查找的聯絡方法聯絡南戈壁資源。"
+   }
+  },
+  {
+   "title": {
+    "en": "Never share passwords or codes",
+    "zh-hant": "不要透露密碼或驗證碼"
+   },
+   "body": {
+    "en": "Do not give passwords, one-time codes or copies of identity documents to anyone who contacts you unexpectedly.",
+    "zh-hant": "不要向突然聯絡你的人提供密碼、一次性驗證碼或身份證明文件副本。"
+   }
+  },
+  {
+   "title": {
+    "en": "Report suspected scams",
+    "zh-hant": "舉報懷疑詐騙"
+   },
+   "body": {
+    "en": "In Hong Kong, you can call the police anti-scam hotline on 18222.",
+    "zh-hant": "在香港，你可致電警方防騙熱線 18222。"
+   }
+  }
+ ],
+ "technical": [],
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "text": {
+    "en": "The company detected the ransomware incident.",
+    "zh-hant": "公司發現勒索軟件事故。"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "text": {
+    "en": "The company announced the incident.",
+    "zh-hant": "公司公布事故。"
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2027-01-01",
+   "text": {
+    "en": "Page added in the monthly sweep from the company's announcement of 23 December 2026.",
+    "zh-hant": "本頁在每月深入檢查中，根據公司 2026 年 12 月 23 日的公布加入。"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "tier": 1,
+   "publisher": "SouthGobi Resources",
+   "publisherZh": "南戈壁資源",
+   "title": "SouthGobi Announces Cybersecurity Incident",
+   "url": "https://www.newswire.com/newsroom/en/metals-and-mining/southgobi-announces-cybersecurity-incident-1563989",
+   "accessed": "2027-01-01"
+  }
+ ]
+}

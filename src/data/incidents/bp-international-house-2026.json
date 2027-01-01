@@ -1,0 +1,176 @@
+{
+ "slug": "bp-international-house-2026",
+ "published": "2027-01-01",
+ "updated": "2027-01-01",
+ "status": "published",
+ "tag": "media-reported",
+ "risk": "medium",
+ "region": "HK",
+ "country": "HK",
+ "city": "Hong Kong",
+ "organisation": "BP International",
+ "organisationZh": "龍堡國際賓館",
+ "aliases": [
+  "Baden-Powell International Limited",
+  "貝登堡國際有限公司"
+ ],
+ "category": "ransomware",
+ "line": {
+  "en": "unauthorised third party viewed internal systems; data leak not confirmed by the company",
+  "zh-hant": "未經授權的第三方曾查閱內部系統；公司未確認資料外洩"
+ },
+ "dataTypes": [
+  "not-stated"
+ ],
+ "keep": [
+  "PCPD"
+ ],
+ "title": {
+  "en": "BP International — unauthorised third party viewed internal systems",
+  "zh-hant": "龍堡國際賓館 — 未經授權的第三方曾查閱內部系統"
+ },
+ "summary": {
+  "en": "HK01 and Sing Tao reported on 20 December 2026 that BP International in Tsim Sha Tsui said an unauthorised third party had viewed its internal systems. The company said it had notified the PCPD and referred the case to the police, and that, based on the evidence available to it, a data leak had not been confirmed.",
+  "zh-hant": "香港01 及《星島》於 2026 年 12 月 20 日報道，位於尖沙咀的龍堡國際賓館表示，有未獲授權的第三方曾查閱其內部系統。賓館表示已通報個人資料私隱專員公署（PCPD）並將案件交由警方跟進，按目前掌握的證據，暫未確認出現資料外洩情況。"
+ },
+ "known": [
+  {
+   "en": "The company said that after detecting unusual activity, its technical team activated response measures, strengthened the affected systems and engaged independent cybersecurity experts to investigate.",
+   "zh-hant": "賓館表示，察覺異常活動後，技術團隊已啟動應變措施、加固受影響系統，並委聘獨立網絡安全專家調查。"
+  },
+  {
+   "en": "Sing Tao reported that the PCPD said it received a notification on 22 November 2026 from Baden-Powell International Limited that its file server had been attacked by ransomware and files stored on the server had been encrypted. The PCPD said the number of affected people and the types of personal data involved were still to be confirmed.",
+   "zh-hant": "《星島》報道，個人資料私隱專員公署表示，於 2026 年 11 月 22 日接獲貝登堡國際有限公司的通報，指其檔案伺服器遭勒索軟件攻擊，伺服器內的檔案被加密。公署表示，受影響人數及涉及的個人資料種類仍有待確認。"
+  },
+  {
+   "en": "The company said its daily operations and customer services remained normal.",
+   "zh-hant": "賓館表示日常營運及客戶服務維持正常。"
+  }
+ ],
+ "unknown": [
+  {
+   "en": "The company said a data leak had not been confirmed. Media reported a later claim by a hacker group that it had stolen guest information; that claim has not been confirmed.",
+   "zh-hant": "賓館表示暫未確認出現資料外洩。傳媒報道其後有黑客組織聲稱竊取了住客資料；該聲稱尚未確認。"
+  },
+  {
+   "en": "The number of affected people and the types of personal data involved were still to be confirmed.",
+   "zh-hant": "受影響人數及涉及的個人資料種類仍有待確認。"
+  }
+ ],
+ "exposure": [
+  {
+   "level": "not-reported",
+   "title": {
+    "en": "Guest personal data",
+    "zh-hant": "住客個人資料"
+   },
+   "detail": {
+    "en": "The company said a data leak had not been confirmed.",
+    "zh-hant": "賓館表示暫未確認出現資料外洩。"
+   }
+  }
+ ],
+ "forecastIntro": {
+  "en": "Guests may receive messages that appear to come from the hotel.",
+  "zh-hant": "住客可能收到看似來自賓館的訊息。"
+ },
+ "forecast": [
+  {
+   "title": {
+    "en": "A message claiming to be from the hotel",
+    "zh-hant": "自稱來自賓館的訊息"
+   },
+   "sign": {
+    "en": "An unexpected call, message or email asks for personal details, account information or verification codes.",
+    "zh-hant": "突如其來的來電、短訊或電郵要求提供個人資料、帳戶資料或驗證碼。"
+   },
+   "detail": {
+    "en": "Do not share them. Contact the hotel using details you find yourself.",
+    "zh-hant": "不要提供。請使用自行查找的聯絡方法聯絡賓館。"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": {
+    "en": "Treat unexpected messages with care",
+    "zh-hant": "小心處理突如其來的訊息"
+   },
+   "body": {
+    "en": "Do not click links or open attachments in unexpected emails, text messages or calls that mention BP International. If you are unsure, contact BP International using details you find yourself.",
+    "zh-hant": "不要點擊提及龍堡國際賓館的突如其來電郵、短訊或來電中的連結或附件。如有懷疑，請使用自行查找的聯絡方法聯絡龍堡國際賓館。"
+   }
+  },
+  {
+   "title": {
+    "en": "Never share passwords or codes",
+    "zh-hant": "不要透露密碼或驗證碼"
+   },
+   "body": {
+    "en": "Do not give passwords, one-time codes or copies of identity documents to anyone who contacts you unexpectedly.",
+    "zh-hant": "不要向突然聯絡你的人提供密碼、一次性驗證碼或身份證明文件副本。"
+   }
+  },
+  {
+   "title": {
+    "en": "Report suspected scams",
+    "zh-hant": "舉報懷疑詐騙"
+   },
+   "body": {
+    "en": "In Hong Kong, you can call the police anti-scam hotline on 18222.",
+    "zh-hant": "在香港，你可致電警方防騙熱線 18222。"
+   }
+  }
+ ],
+ "technical": [],
+ "timeline": [
+  {
+   "date": "2026-11-22",
+   "text": {
+    "en": "The PCPD received the notification, as reported by Sing Tao.",
+    "zh-hant": "據《星島》報道，個人資料私隱專員公署接獲通報。"
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "text": {
+    "en": "The company issued a notice about unusual activity on some network systems.",
+    "zh-hant": "賓館就部分網絡系統的異常活動發出通知。"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "text": {
+    "en": "HK01 and Sing Tao reported the incident.",
+    "zh-hant": "香港01 及《星島》報道事故。"
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2027-01-01",
+   "text": {
+    "en": "Page added in the monthly sweep from HK01 and Sing Tao reports of 20 December 2026.",
+    "zh-hant": "本頁在每月深入檢查中，根據香港01 及《星島》2026 年 12 月 20 日的報道加入。"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "tier": 2,
+   "publisher": "HK01",
+   "publisherZh": "香港01",
+   "title": "尖沙咀龍堡國際疑遭黑客勒索公開房客資料 已報警及通報私隱署",
+   "url": "https://www.hk01.com/社會新聞/60424018/",
+   "accessed": "2027-01-01"
+  },
+  {
+   "tier": 2,
+   "publisher": "Sing Tao Headline",
+   "publisherZh": "星島頭條",
+   "title": "遭黑客勒索將房客資料公開 龍堡國際賓館已報警及通報私隱署",
+   "url": "https://www.stheadline.com/society/3650103/",
+   "accessed": "2027-01-01"
+  }
+ ]
+}

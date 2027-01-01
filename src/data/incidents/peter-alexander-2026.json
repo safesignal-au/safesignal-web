@@ -1,0 +1,186 @@
+{
+ "slug": "peter-alexander-2026",
+ "published": "2027-01-01",
+ "updated": "2027-01-01",
+ "status": "published",
+ "tag": "officially-confirmed",
+ "risk": "medium",
+ "region": "AU",
+ "country": "AU",
+ "organisation": "Peter Alexander",
+ "organisationZh": "Peter Alexander",
+ "aliases": [
+  "Premier Investments"
+ ],
+ "category": "data-breach",
+ "line": {
+  "en": "customer names, email addresses and some mobile numbers accessed",
+  "zh-hant": "顧客姓名、電郵地址及部分手提電話號碼被存取"
+ },
+ "dataTypes": [
+  "email",
+  "phone"
+ ],
+ "keep": [
+  "Peter Alexander"
+ ],
+ "title": {
+  "en": "Peter Alexander — customer names, email addresses and some mobile numbers accessed",
+  "zh-hant": "Peter Alexander — 顧客姓名、電郵地址及部分手提電話號碼被存取"
+ },
+ "summary": {
+  "en": "On 31 December 2026, Peter Alexander published a customer update saying it had identified unauthorised third-party access to systems containing personal information of Peter Alexander customers in Australia and New Zealand. It said first names and email addresses were accessed, and that last names and mobile phone numbers were accessed only where customers had provided them.",
+  "zh-hant": "Peter Alexander 於 2026 年 12 月 31 日發布顧客更新，表示發現未經授權的第三方存取其系統，系統內載有澳洲及新西蘭顧客的個人資料。公司表示，顧客的名字及電郵地址被存取；姓氏及手提電話號碼則只在顧客曾提供的情況下被存取。"
+ },
+ "known": [
+  {
+   "en": "Peter Alexander said passwords, dates of birth, credit card or payment details, delivery and billing addresses, and detailed order information were not accessed.",
+   "zh-hant": "Peter Alexander 表示，密碼、出生日期、信用卡或付款資料、送貨及帳單地址，以及詳細訂單資料均未被存取。"
+  },
+  {
+   "en": "Peter Alexander said it contacted customers whose information it believes was accessed by email, locked down its systems, engaged cybersecurity experts, and notified the relevant regulators in Australia and New Zealand.",
+   "zh-hant": "Peter Alexander 表示已透過電郵聯絡相信資料被存取的顧客，封鎖系統，委聘網絡安全專家，並通知澳洲及新西蘭的相關監管機構。"
+  },
+  {
+   "en": "Peter Alexander said it will never contact customers unexpectedly to ask for passwords, card or banking details, security codes, payments, remote access or copies of identity documents.",
+   "zh-hant": "Peter Alexander 表示絕不會突然聯絡顧客，要求提供密碼、信用卡或銀行資料、保安碼、付款、遙距存取裝置或身份證明文件副本。"
+  }
+ ],
+ "unknown": [
+  {
+   "en": "Peter Alexander did not say how many customers were affected or when the unauthorised access happened.",
+   "zh-hant": "Peter Alexander 沒有說明受影響顧客人數，亦沒有說明未經授權存取何時發生。"
+  },
+  {
+   "en": "Peter Alexander did not say how the unauthorised party gained access.",
+   "zh-hant": "Peter Alexander 沒有說明未經授權人士如何取得存取權限。"
+  }
+ ],
+ "exposure": [
+  {
+   "level": "exposed",
+   "title": {
+    "en": "Names and email addresses",
+    "zh-hant": "姓名及電郵地址"
+   },
+   "detail": {
+    "en": "First names and email addresses were accessed. Last names and mobile phone numbers were accessed only where customers had provided them.",
+    "zh-hant": "名字及電郵地址被存取。姓氏及手提電話號碼只在顧客曾提供的情況下被存取。"
+   }
+  },
+  {
+   "level": "not-accessed",
+   "title": {
+    "en": "Passwords, payment details and addresses",
+    "zh-hant": "密碼、付款資料及地址"
+   },
+   "detail": {
+    "en": "Peter Alexander said passwords, dates of birth, payment details, delivery and billing addresses, and detailed order information were not accessed.",
+    "zh-hant": "Peter Alexander 表示密碼、出生日期、付款資料、送貨及帳單地址，以及詳細訂單資料均未被存取。"
+   }
+  }
+ ],
+ "forecastIntro": {
+  "en": "Names, email addresses and phone numbers can be used to make scam messages look genuine.",
+  "zh-hant": "姓名、電郵地址及電話號碼可被用來令詐騙訊息看似真實。"
+ },
+ "forecast": [
+  {
+   "title": {
+    "en": "A message that appears to come from Peter Alexander",
+    "zh-hant": "看似來自 Peter Alexander 的訊息"
+   },
+   "sign": {
+    "en": "An unexpected email or text mentions Peter Alexander or Peter's Dreamers and asks you to click a link or confirm details.",
+    "zh-hant": "一封突如其來的電郵或短訊提及 Peter Alexander 或 Peter's Dreamers，並要求你點擊連結或確認資料。"
+   },
+   "detail": {
+    "en": "Do not use its links. Open the official website yourself if you want to check.",
+    "zh-hant": "不要使用訊息內的連結。如要查核，請自行開啟官方網站。"
+   }
+  },
+  {
+   "title": {
+    "en": "A request for a code or payment",
+    "zh-hant": "要求提供驗證碼或付款"
+   },
+   "sign": {
+    "en": "Someone asks for a password, verification code, payment or identity document to protect your account.",
+    "zh-hant": "有人要求你提供密碼、驗證碼、付款或身份證明文件，以保護帳戶。"
+   },
+   "detail": {
+    "en": "Peter Alexander said it will never ask for these in unexpected contact.",
+    "zh-hant": "Peter Alexander 表示絕不會在突然的聯絡中要求這些資料。"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": {
+    "en": "Treat unexpected messages with care",
+    "zh-hant": "小心處理突如其來的訊息"
+   },
+   "body": {
+    "en": "Do not click links or open attachments in unexpected emails, text messages or calls that mention Peter Alexander. If you are unsure, contact Peter Alexander using details you find yourself.",
+    "zh-hant": "不要點擊提及Peter Alexander的突如其來電郵、短訊或來電中的連結或附件。如有懷疑，請使用自行查找的聯絡方法聯絡Peter Alexander。"
+   }
+  },
+  {
+   "title": {
+    "en": "Never share passwords or codes",
+    "zh-hant": "不要透露密碼或驗證碼"
+   },
+   "body": {
+    "en": "Do not give passwords, one-time codes or copies of identity documents to anyone who contacts you unexpectedly.",
+    "zh-hant": "不要向突然聯絡你的人提供密碼、一次性驗證碼或身份證明文件副本。"
+   }
+  },
+  {
+   "title": {
+    "en": "Report suspected scams",
+    "zh-hant": "舉報懷疑詐騙"
+   },
+   "body": {
+    "en": "In Australia, you can report suspected scams to Scamwatch.",
+    "zh-hant": "在澳洲，你可向 Scamwatch 舉報懷疑詐騙。"
+   }
+  }
+ ],
+ "technical": [],
+ "timeline": [
+  {
+   "date": "2026-12-31",
+   "text": {
+    "en": "Peter Alexander published its customer update on the data security breach.",
+    "zh-hant": "Peter Alexander 發布有關資料保安事故的顧客更新。"
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2027-01-01",
+   "text": {
+    "en": "Page added from Peter Alexander's customer update of 31 December 2026.",
+    "zh-hant": "本頁根據 Peter Alexander 2026 年 12 月 31 日的顧客更新加入。"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "tier": 1,
+   "publisher": "Peter Alexander",
+   "publisherZh": "Peter Alexander",
+   "title": "Data security breach – Customer update",
+   "url": "https://help.peteralexander.com.au/hc/en-au/articles/51551030862733-Data-security-breach-Customer-update",
+   "accessed": "2027-01-01"
+  },
+  {
+   "tier": 2,
+   "publisher": "news.com.au",
+   "publisherZh": "news.com.au",
+   "title": "Peter Alexander data breach exposes customer names and email addresses in Australia and New Zealand",
+   "url": "https://www.news.com.au/finance/business/retail/peter-alexander-data-breach-exposes-customer-names-and-email-addresses-in-australia-and-new-zealand/news-story/97ae3d4b723664c0334bf66ac9a63863",
+   "accessed": "2027-01-01"
+  }
+ ]
+}

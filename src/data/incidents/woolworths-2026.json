@@ -1,7 +1,7 @@
 {
   "slug": "woolworths-2026",
   "published": "2026-12-04",
-  "updated": "2026-12-16",
+  "updated": "2027-01-01",
   "tag": "officially-confirmed",
   "risk": "high",
   "region": "AU",
@@ -49,6 +49,14 @@
     {
       "en": "iTnews reported on 16 December 2026 that a security researcher found data stolen from Woolworths, including records from its pet telehealth and parcel tracking providers, on an openly accessible web server earlier in December. It quoted a Woolworths spokesperson as acknowledging unconfirmed reports of data claimed to relate to its business being published online, saying the claims were unverified and part of its investigation, and saying Woolworths had been granted an interim injunction in the NSW Supreme Court over the potentially impacted data.",
       "zh-hant": "iTnews 在 2026年12月16日 報道，一名保安研究人員發現，從 Woolworths 盜取的資料，包括其寵物遙距診症及包裹追蹤服務供應商的紀錄，12月初曾放在一個公開存取的網上伺服器上。報道引述 Woolworths 發言人承認，有未經確認的報道指聲稱與公司業務有關的資料在網上發布，並表示這些聲稱未經核實，屬持續調查的一部分，而 Woolworths 已就可能受影響的資料獲 NSW 最高法院頒發臨時禁制令。"
+    },
+    {
+      "en": "In an ASX announcement on 31 December 2026, Woolworths Group said Group sales from 8 to 30 December had been negatively impacted by approximately 1 billion dollars, of which approximately 860 million dollars related to Australian Food, 90 million New Zealand dollars to New Zealand Food and 80 million dollars to BIG W. It said SAP, warehouse management systems and the core operational cloud infrastructure were again operational, and that all core retail systems are expected to be operational by the end of January.",
+      "zh-hant": "Woolworths Group 在 2026 年 12 月 31 日的澳洲證券交易所公告中表示，12 月 8 日至 30 日期間集團銷售額受到約 10 億澳元的負面影響，其中約 860 百萬澳元涉及澳洲食品業務、90 百萬新西蘭元涉及新西蘭食品業務、80 百萬澳元涉及 BIG W。公司表示，SAP、倉庫管理系統及核心營運雲端基礎設施已再次運作，並預計所有核心零售系統於 1 月底前恢復運作。"
+    },
+    {
+      "en": "Woolworths said Woolworths online shopping in Australia is expected to be back before the end of January. It said that from 31 December 2026 customers could again browse products, view prices and specials, and plan their in-store shop on the Woolworths website, and that on-demand grocery delivery had begun rolling out again via MILKRUN, in addition to being available on DoorDash.",
+      "zh-hant": "Woolworths 表示，預計澳洲 Woolworths 網上購物於 1 月底前恢復。公司表示，由 2026 年 12 月 31 日起，顧客可再次在 Woolworths 網站瀏覽產品、查看價格及優惠，並計劃到店購物；即日雜貨送遞服務亦已透過 MILKRUN 陸續恢復，並可經 DoorDash 使用。"
     }
   ],
   "claim": {
@@ -198,6 +206,13 @@
         "en": "The chief executive said online services will not return until the new year, and iTnews reported the interim injunction.",
         "zh-hant": "行政總裁表示網上服務要到新年才恢復，iTnews 報道臨時禁制令。"
       }
+    },
+    {
+      "date": "2026-12-31",
+      "text": {
+        "en": "Woolworths said the incidents had reduced sales by about 1 billion dollars from 8 to 30 December, that core systems were being restored, and that online shopping in Australia is expected back before the end of January.",
+        "zh-hant": "Woolworths 表示，事故令 12 月 8 日至 30 日的銷售額減少約 10 億澳元，核心系統正在恢復，並預計澳洲網上購物於 1 月底前恢復。"
+      }
     }
   ],
   "changelog": [
@@ -227,6 +242,13 @@
       "text": {
         "en": "The source link for the chief executive's message was replaced with Woolworths Group's cyber incident page, which lists the compromised data details shared on 4 December 2026, because the earlier link no longer works.",
         "zh-hant": "行政總裁訊息的來源連結已改為 Woolworths Group 的網絡事故頁面，該頁列出 2026年12月4日 公布的受影響資料詳情，因為原本的連結已無法開啟。"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "text": {
+        "en": "Updated with Woolworths Group's ASX announcement of 31 December 2026 on sales impact, system restoration and the expected return of online shopping.",
+        "zh-hant": "根據 Woolworths Group 2026 年 12 月 31 日有關銷售影響、系統恢復及網上購物預計恢復時間的澳洲證券交易所公告更新。"
       }
     }
   ],
@@ -270,6 +292,23 @@
       "title": "Woolworths delays online shopping restart until 2027 after cyber attacks",
       "url": "https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788",
       "accessed": "2026-12-16"
+    },
+    {
+      "tier": 1,
+      "publisher": "Woolworths Group",
+      "publisherZh": "Woolworths Group",
+      "title": "ASX Announcement 31 December 2026: Update on Woolworths Group cyber incidents",
+      "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-31-dec-update-on-Woolworths-Group-cyber-incidents.html",
+      "accessed": "2027-01-01"
+    },
+    {
+      "tier": 2,
+      "publisher": "iTnews",
+      "publisherZh": "iTnews",
+      "title": "Woolworths restores SAP and cloud infrastructure after cyberattacks",
+      "url": "https://www.itnews.com.au/news/woolworths-restores-sap-and-cloud-infrastructure-after-cyberattacks-631298",
+      "accessed": "2027-01-01"
     }
-  ]
+  ],
+  "status": "published"
 }
