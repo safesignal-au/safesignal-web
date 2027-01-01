@@ -1,0 +1,201 @@
+{
+  "slug": "equifax-australia-pepper-money-2026-12",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "status": "published",
+  "tag": "media-reported",
+  "risk": "high",
+  "region": "AU",
+  "country": "AU",
+  "organisation": "Equifax Australia",
+  "organisationZh": "Equifax Australia",
+  "aliases": [
+    "Equifax",
+    "Pepper Money",
+    "Pepper Australia",
+    "Pepper"
+  ],
+  "category": "data-breach",
+  "line": {
+    "en": "unauthorised access to individual credit files using credentials assigned to Pepper Money",
+    "zh-hant": "有人利用分配予 Pepper Money 的登入憑證，未經授權存取個人信貸檔案"
+  },
+  "dataTypes": [
+    "financial-statement"
+  ],
+  "keep": [
+    "Equifax Australia",
+    "Pepper Money"
+  ],
+  "title": {
+    "en": "Equifax Australia — credit files accessed using Pepper Money credentials",
+    "zh-hant": "Equifax Australia — 有人利用 Pepper Money 登入憑證存取信貸檔案"
+  },
+  "summary": {
+    "en": "ABC News and The Sydney Morning Herald reported on 31 December 2026 that Equifax Australia confirmed an unauthorised third party had used credentials assigned to one of its lending customers to access individual credit files over three days. The Sydney Morning Herald reported that the credentials belonged to Pepper Money. Neither company disclosed how many people's credit files were accessed. Equifax said it had disabled the credentials.",
+    "zh-hant": "澳洲廣播公司新聞及《悉尼先驅晨報》於 2026 年 12 月 31 日報道，Equifax Australia 確認有未經授權的第三方，利用該公司分配予一名貸款業務客戶的登入憑證，在三天內存取個人信貸檔案。《悉尼先驅晨報》報道，該組登入憑證屬於 Pepper Money。兩間公司均未披露有多少人的信貸檔案遭存取。Equifax 表示已停用該組登入憑證。"
+  },
+  "known": [
+    {
+      "en": "ABC News reported that it knew of at least 10 people whom Equifax had notified about attempts to take out a $1,000 loan in their names from Pepper Money. This is not a count of all affected people. The Sydney Morning Herald reported that the three-day period fell within the preceding week, at the end of December.",
+      "zh-hant": "澳洲廣播公司新聞報道，該台得知至少有 10 人收到 Equifax 通知，指有人試圖以他們的名義向 Pepper Money 申請 1,000 澳元貸款。這並非全部受影響人士的數目。《悉尼先驅晨報》報道，上述為期三天的未經授權存取，發生於 12 月底、報道刊登前的一星期內。"
+    },
+    {
+      "en": "ABC News said everyone it spoke to about the notifications had never created a Pepper Money account or borrowed from it. The Sydney Morning Herald likewise reported that the individuals who were notified were not Pepper Money customers.",
+      "zh-hant": "澳洲廣播公司新聞表示，所有就其接到的通知接受該台訪問的人，都從未開設 Pepper Money 戶口或向其借款。《悉尼先驅晨報》同樣報道，收到通知的人士並非 Pepper Money 客戶。"
+    },
+    {
+      "en": "Pepper Money chief executive Mario Rehayem said Pepper Money did not request these credit checks, that no related Pepper Money loan applications had been received or submitted, and that Pepper Money's systems had not been compromised.",
+      "zh-hant": "Pepper Money 行政總裁 Mario Rehayem 表示，Pepper Money 沒有提出這些信貸查核要求，沒有收到或提交任何相關的 Pepper Money 貸款申請，而 Pepper Money 的系統未被入侵。"
+    },
+    {
+      "en": "Equifax said its internal investigations had not revealed anything to suggest that the security of its systems had been compromised. Both companies said they were investigating how the access occurred.",
+      "zh-hant": "Equifax 表示，其內部調查沒有發現任何跡象顯示該公司系統的安全受到破壞。兩間公司均表示正在調查這次未經授權的存取是如何發生的。"
+    },
+    {
+      "en": "ABC News reported that Equifax said it would remove the unauthorised enquiries from affected customers' credit reports. Equifax said consumers whose credit information was accessed would be notified by mail, with blocks placed on their credit reports. Pepper Money's chief executive described these blocks as temporary.",
+      "zh-hant": "澳洲廣播公司新聞報道，Equifax 表示會從受影響人士的信貸報告中移除未經授權的查詢紀錄。Equifax 表示會以郵遞方式通知信貸資料遭存取的消費者，並凍結其信貸報告。Pepper Money 行政總裁稱這些凍結為暫時措施。"
+    }
+  ],
+  "unknown": [
+    {
+      "en": "Neither Equifax nor Pepper Money disclosed the number of affected people or the exact start and end dates of the three-day period.",
+      "zh-hant": "Equifax 及 Pepper Money 均未披露受影響人數，亦未披露上述三天的確切開始及結束日期。"
+    },
+    {
+      "en": "The reports did not say who the unauthorised third party was or how it obtained or used the credentials without authorisation.",
+      "zh-hant": "報道沒有說明未經授權的第三方是誰，亦沒有說明對方如何取得或在未經授權的情況下使用該組登入憑證。"
+    },
+    {
+      "en": "The companies did not specify which individual fields were contained in each accessed credit file.",
+      "zh-hant": "兩間公司均未具體說明每份遭存取的信貸檔案包含哪些資料項目。"
+    },
+    {
+      "en": "The reports did not give a date for sending the notification letters or say how long Equifax's blocks on the affected credit reports would last.",
+      "zh-hant": "報道沒有說明何時寄出通知信，亦沒有說明 Equifax 會將受影響信貸報告凍結多久。"
+    }
+  ],
+  "exposure": [
+    {
+      "level": "exposed",
+      "title": {
+        "en": "Individual credit files",
+        "zh-hant": "個人信貸檔案"
+      },
+      "detail": {
+        "en": "Equifax confirmed that individual credit files were accessed without authorisation. ABC News explained that credit reports generally include identity details, previous credit applications and a credit rating. The companies did not list the exact information taken from each file.",
+        "zh-hant": "Equifax 確認有個人信貸檔案遭未經授權存取。澳洲廣播公司新聞解釋，信貸報告一般載有身份資料、以往的信貸申請及信貸評級。兩間公司沒有列出每份檔案中被取得的具體資料。"
+      }
+    }
+  ],
+  "forecastIntro": {
+    "en": "A cybersecurity expert cited by ABC News advised people to watch for scams that take advantage of concern about cyber incidents. The following are examples of possible approaches, not confirmed further incidents.",
+    "zh-hant": "澳洲廣播公司新聞引述一名網絡安全專家，提醒市民提防有人利用大眾對網絡事故的憂慮進行詐騙。以下是可能出現的接觸方式例子，並非已確認發生的其他事故。"
+  },
+  "forecast": [
+    {
+      "title": {
+        "en": "Fake Equifax notification",
+        "zh-hant": "假冒 Equifax 通知"
+      },
+      "sign": {
+        "en": "A message says your credit file was accessed and asks you to follow a link and enter personal details.",
+        "zh-hant": "訊息聲稱你的信貸檔案遭存取，要求你點擊連結並輸入個人資料。"
+      },
+      "detail": {
+        "en": "Open Equifax Australia's official website yourself to check your credit report.",
+        "zh-hant": "請自行開啟 Equifax Australia 官方網站查閱信貸報告。"
+      }
+    },
+    {
+      "title": {
+        "en": "Fake lender or identity-help call",
+        "zh-hant": "假冒貸款機構或身份支援來電"
+      },
+      "sign": {
+        "en": "A caller mentions an unexpected loan enquiry and asks for identity documents, payment or a verification code.",
+        "zh-hant": "來電者提及一項你不認識的貸款查詢，並要求你提供身份證明文件、付款或驗證碼。"
+      },
+      "detail": {
+        "en": "Do not share these details. End the call and contact the organisation using a number you find yourself.",
+        "zh-hant": "不要提供這些資料。請結束通話，並自行查找該機構的電話號碼與之聯絡。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "en": "Review your credit report",
+        "zh-hant": "查閱你的信貸報告"
+      },
+      "body": {
+        "en": "Get your credit report through Equifax Australia's official website and look for enquiries or credit applications you do not recognise, including under the name Pepper Australia or Pepper Money. You may also check your report with Experian.",
+        "zh-hant": "請透過 Equifax Australia 官方網站取得信貸報告，檢查有沒有你不認識的查詢或信貸申請，包括以 Pepper Australia 或 Pepper Money 名義進行的查詢。你亦可向 Experian 查閱自己的信貸報告。"
+      }
+    },
+    {
+      "title": {
+        "en": "Ask Equifax about blocking access",
+        "zh-hant": "向 Equifax 查詢信貸報告凍結安排"
+      },
+      "body": {
+        "en": "Equifax said it would write by mail to affected consumers and place blocks on their credit reports. If you received an unexpected credit enquiry notification, contact Equifax through its official website to ask whether a credit ban is in place and when it ends. A credit ban limits lenders' access to your credit report.",
+        "zh-hant": "Equifax 表示會郵寄信件通知受影響的消費者，並凍結其信貸報告。如收到意料之外的信貸查詢通知，可透過 Equifax 官方網站聯絡該公司，查詢是否已設定信貸凍結及凍結何時結束。信貸凍結會限制貸款機構查閱你的信貸報告。"
+      }
+    },
+    {
+      "title": {
+        "en": "Get help if you find something unfamiliar",
+        "zh-hant": "發現不認識的紀錄時尋求協助"
+      },
+      "body": {
+        "en": "Keep a copy of the notification and report any unfamiliar enquiry to Equifax or the lender named in it, using contact details from their official websites. If you are worried about identity misuse, contact IDCARE for support. Report suspicious approaches to Scamwatch.",
+        "zh-hant": "請保留通知紀錄；如發現不認識的查詢，請使用官方網站上的聯絡資料，向 Equifax 或該查詢所涉及的貸款機構反映。如擔心身份資料被濫用，可聯絡 IDCARE 尋求支援。如遇到可疑接觸，可向 Scamwatch 舉報。"
+      }
+    }
+  ],
+  "technical": [],
+  "timeline": [
+    {
+      "date": "2026-12-27",
+      "text": {
+        "en": "ABC News reported that one person received a notification from Equifax about an attempt to access his credit information in the name of Pepper Australia for a $1,000 loan.",
+        "zh-hant": "澳洲廣播公司新聞報道，一名人士當日收到 Equifax 通知，指有人以 Pepper Australia 的名義，就一筆 1,000 澳元貸款嘗試查閱其信貸資料。"
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "text": {
+        "en": "ABC News and The Sydney Morning Herald reported the incident, citing statements from Equifax Australia and Pepper Money.",
+        "zh-hant": "澳洲廣播公司新聞及《悉尼先驅晨報》引述 Equifax Australia 及 Pepper Money 的聲明，報道這次事故。"
+      }
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-31",
+      "text": {
+        "en": "Page added from ABC News and The Sydney Morning Herald reports of 31 December 2026.",
+        "zh-hant": "本頁根據澳洲廣播公司新聞及《悉尼先驅晨報》2026 年 12 月 31 日的報道加入。"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "tier": 2,
+      "publisher": "ABC News",
+      "publisherZh": "澳洲廣播公司新聞",
+      "title": "Equifax customers report fraudulent loan attempts after credit files breach",
+      "url": "https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766",
+      "accessed": "2026-12-31"
+    },
+    {
+      "tier": 2,
+      "publisher": "The Sydney Morning Herald",
+      "publisherZh": "《悉尼先驅晨報》",
+      "title": "Three-day window: Fraudsters gain access to Australians’ credit histories",
+      "url": "https://www.smh.com.au/business/consumer-affairs/three-day-window-fraudsters-breach-loan-provider-to-access-customers-credit-data-20261231-p61phb.html",
+      "accessed": "2026-12-31"
+    }
+  ]
+}
