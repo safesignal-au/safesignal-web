@@ -385,12 +385,33 @@ for (const [name, lon, lat] of [
   }
 }
 
+const MIN_COUNTRY_VIEW = 32;
+
+/** Tiny territories such as Hong Kong fit to a 1–2px box on the world map.
+ *  Zooming that tightly turns nearby coasts into giant unreadable polygons,
+ *  so keep a minimum frame that still shows the place and its nearby region. */
+function ensureMinView(view, minWidth) {
+  if (!view) return view;
+  const [x, y, w, h] = view.viewBox.split(' ').map(Number);
+  if (w >= minWidth) return view;
+  const cx = x + w / 2;
+  const cy = y + h / 2;
+  const boxWidth = minWidth;
+  const boxHeight = minWidth / frameAspect;
+  return {
+    w: round(boxWidth),
+    h: round(boxHeight),
+    viewBox: `${round(cx - boxWidth / 2)} ${round(cy - boxHeight / 2)} ${round(boxWidth)} ${round(boxHeight)}`,
+  };
+}
+
 const auView = fitGeometry(australia.geometry, 0.14);
-const hkView = fitGeometry(hongKong.geometry, 0.22);
+let hkView = fitGeometry(hongKong.geometry, 0.22);
 const nzShape = landInput.find((item) => item.iso === 'NZ');
 if (!nzShape) throw new Error('Natural Earth 1:10m New Zealand was not found.');
 const nzView = fitGeometry(nzShape.geometry, 0.16);
 if (!auView || !hkView || !nzView) throw new Error('Could not fit Australia, Hong Kong, or New Zealand.');
+hkView = ensureMinView(hkView, MIN_COUNTRY_VIEW);
 
 const ISO_NUM = {
   AU: '036', HK: '344', NZ: '554', GB: '826', US: '840', CA: '124', SG: '702', JP: '392', KR: '410',
@@ -436,7 +457,7 @@ for (const code of Object.keys(places.countries)) {
   const geometry = geometryFor(code);
   if (!geometry) continue;
   const fitted = fitGeometry(geometry, 0.18);
-  if (fitted) extraViews[code.toLowerCase()] = fitted;
+  if (fitted) extraViews[code.toLowerCase()] = ensureMinView(fitted, MIN_COUNTRY_VIEW);
 }
 
 const referenceD = path({ type: 'Feature', geometry: australia.geometry });
@@ -724,6 +745,9 @@ assertInside('Sydney', 151.21, -33.87, auView);
 assertInside('Perth', 115.86, -31.95, auView);
 assertInside('Hobart', 147.33, -42.88, auView);
 assertInside('Hong Kong', 114.17, 22.32, hkView);
+if (hkView.w < 24) {
+  throw new Error(`Hong Kong view is ${hkView.w} wide, too tight to read.`);
+}
 assertInside('Japan', 139.69, 35.69, extraViews.jp);
 assertInside('South Korea', 126.98, 37.57, extraViews.kr);
 assertInside('United States', -77.04, 38.91, extraViews.us);

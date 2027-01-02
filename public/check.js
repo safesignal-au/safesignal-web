@@ -140,7 +140,7 @@
         for (var t = 0; t < item.types.length; t += 1) types[item.types[t]] = true;
         var li = document.createElement('li');
         var path = alertPath(item.slug);
-        var label = item.dateLabel + ' — ' + data.copy.read;
+        var label = item.dateLabel + ' — ' + (item.title || data.copy.read);
         if (path) {
           var link = document.createElement('a');
           link.href = path;

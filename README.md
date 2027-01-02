@@ -62,7 +62,7 @@ In the Cloudflare Pages project:
 
 Production branch is the branch you choose to deploy. This repository's security headers are in `public/_headers` and are copied into `dist`. They include a strict Content-Security-Policy (no inline scripts), HSTS, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, and `X-Frame-Options: DENY` with `frame-ancestors 'none'`.
 
-Do not add a form, an account system, or any analytics host other than Cloudflare Web Analytics. The layout has an HTML comment where that beacon can go later. It is not loaded. When you add a token, allow only `https://static.cloudflareinsights.com` in `script-src` and `connect-src`, and do not add `unsafe-inline`.
+Do not add a form, an account system, or any analytics host other than Cloudflare Web Analytics. Cloudflare injects the cookieless beacon on the live site. `public/_headers` allows `https://static.cloudflareinsights.com` in `script-src` and `https://cloudflareinsights.com` plus `'self'` in `connect-src`. Do not add `unsafe-inline`.
 
 ## Checks
 

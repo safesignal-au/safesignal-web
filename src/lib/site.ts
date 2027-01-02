@@ -200,6 +200,28 @@ export function citySlug(name: string): string {
     .replace(/^-|-$/g, '');
 }
 
+/** City-states use the country filter id (hk, sg), not the city slug (hong-kong, singapore). */
+export function placeFilterSlug(item: { city?: string; country?: string }): string {
+  if (item.city) {
+    const country = item.country;
+    const countryEn = country ? places.countries[country]?.en : undefined;
+    if (country && countryEn && countryEn === item.city) return country.toLowerCase();
+    return citySlug(item.city);
+  }
+  if (item.country) return item.country.toLowerCase();
+  return 'all';
+}
+
+export function bubbleFilterSlug(bubble: { slug?: string; code?: string; country?: string }): string {
+  if (bubble.code) return bubble.code.toLowerCase();
+  if (bubble.slug && bubble.country) {
+    const countryEn = places.countries[bubble.country]?.en;
+    if (countryEn && citySlug(countryEn) === bubble.slug) return bubble.country.toLowerCase();
+    return bubble.slug;
+  }
+  return (bubble.slug || bubble.country || '').toLowerCase();
+}
+
 export function countryName(code: string, lang: Lang): string {
   const country = places.countries[code];
   if (!country) return code;
@@ -291,6 +313,7 @@ export function isCheckableIncident(item: Incident): boolean {
 export interface CheckIncident {
   slug: string;
   date: string;
+  title: string;
   tag: Incident['tag'];
   types: string[];
   risk: CheckRisk;
@@ -324,6 +347,7 @@ export function checkOrganisations(lang: Lang): CheckOrg[] {
     group.incidents.push({
       slug: item.slug,
       date: item.published,
+      title: lang === 'zh-hant' ? item.title['zh-hant'] : item.title.en,
       tag: item.tag,
       types: item.dataTypes,
       risk: checkRisk(item.dataTypes),

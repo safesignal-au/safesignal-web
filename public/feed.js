@@ -12,9 +12,15 @@
     return new URLSearchParams(location.search);
   }
 
+  function canonicalRegion(slug) {
+    if (slug === 'hong-kong') return 'hk';
+    if (slug === 'singapore') return 'sg';
+    return slug;
+  }
+
   function hashRegion() {
     var hash = (location.hash || '').replace('#', '');
-    return hash.indexOf('region-') === 0 ? hash.slice('region-'.length) : '';
+    return hash.indexOf('region-') === 0 ? canonicalRegion(hash.slice('region-'.length)) : '';
   }
 
   function categoryValue() {
@@ -72,7 +78,7 @@
 
   function radiusFor(count, narrow) {
     var t = Math.min(1, Math.log(count + 1) / Math.log(28));
-    return narrow ? 9 + t * 7 : 12 + t * 16;
+    return narrow ? 5.2 + t * 3.4 : 12 + t * 16;
   }
 
   function groupOn(name, view) {
@@ -110,9 +116,9 @@
     if (!vb.width) return;
     var narrow = svg.clientWidth < 900;
     var unit = svg.clientWidth / vb.width;
-    var fontPx = narrow ? 12 : 13;
+    var fontPx = narrow ? 10 : 13;
     var font = fontPx / unit;
-    var gap = (narrow ? 3 : 4) / unit;
+    var gap = (narrow ? 6.5 : 4) / unit;
     var pad = 6 / unit;
     var ns = 'http://www.w3.org/2000/svg';
     var groups = svg.querySelectorAll('g');
@@ -130,6 +136,9 @@
         if (!dot.hasAttribute('data-home-x')) {
           dot.setAttribute('data-home-x', dot.getAttribute('cx'));
           dot.setAttribute('data-home-y', dot.getAttribute('cy'));
+        }
+        if (label && !label.hasAttribute('data-full-label')) {
+          label.setAttribute('data-full-label', label.textContent || '');
         }
         var homeX = Number(dot.getAttribute('data-home-x'));
         var homeY = Number(dot.getAttribute('data-home-y'));
@@ -151,7 +160,7 @@
           hit: hit,
           num: num,
           label: label,
-          text: label ? label.textContent || '' : '',
+          text: label ? label.getAttribute('data-full-label') || label.textContent || '' : '',
           homeX: homeX,
           homeY: homeY,
           x: homeX,
@@ -170,7 +179,7 @@
       for (var a = 0; a < anchored.length; a += 1) if (circlesHit(bubble, anchored[a], gap)) clear = false;
       if (!clear) {
         var found = false;
-        for (var ring = 1; ring <= 7 && !found; ring += 1) {
+        for (var ring = 1; ring <= (narrow ? 10 : 7) && !found; ring += 1) {
           for (var d = 0; d < angles.length; d += 1) {
             var theta = angles[d] * Math.PI / 180;
             var dist = (bubble.r * 2 + gap) * ring;
@@ -225,9 +234,11 @@
       } else if (leader) leader.setAttribute('display', 'none');
     }
     var placed = [];
-    for (var q = 0; q < shown.length; q += 1) {
-      var item = shown[q];
+    var labelOrder = shown.slice().sort(function (a, b) { return a.count - b.count; });
+    for (var q = 0; q < labelOrder.length; q += 1) {
+      var item = labelOrder[q];
       if (item.skip || !item.label) continue;
+      item.label.textContent = item.text;
       item.label.setAttribute('font-size', String(font));
       item.label.setAttribute('text-anchor', 'start');
       item.label.setAttribute('dominant-baseline', 'central');
@@ -247,6 +258,12 @@
         { x: item.x + item.r + nudge, y: item.y + item.r + h * 0.2 },
         { x: item.x - item.r - nudge - w, y: item.y - item.r - h * 0.2 },
         { x: item.x - item.r - nudge - w, y: item.y + item.r + h * 0.2 },
+        { x: item.x + item.r + nudge, y: item.y - item.r - h },
+        { x: item.x + item.r + nudge, y: item.y + item.r + h },
+        { x: item.x - item.r - nudge - w, y: item.y - item.r - h },
+        { x: item.x - item.r - nudge - w, y: item.y + item.r + h },
+        { x: item.x - w / 2, y: item.y - item.r - nudge - h * 1.4 },
+        { x: item.x - w / 2, y: item.y + item.r + nudge + h * 1.4 },
       ];
       var chosen = null;
       for (var o = 0; o < candidates.length; o += 1) {
@@ -262,6 +279,36 @@
         if (!busy) {
           chosen = { x: candidates[o].x, y: candidates[o].y, box: box };
           break;
+        }
+      }
+      if (!chosen) {
+        var short = item.text.replace(/\s+\d+$/, '');
+        if (short && short !== item.text) {
+          item.label.textContent = short;
+          var shortBox = item.label.getBBox();
+          var sw = shortBox.width || textWidth(short, font);
+          var sh = shortBox.height || font * 1.15;
+          var shortCandidates = [
+            { x: item.x + item.r + nudge, y: item.y },
+            { x: item.x - item.r - nudge - sw, y: item.y },
+            { x: item.x - sw / 2, y: item.y - item.r - nudge - sh / 2 },
+            { x: item.x - sw / 2, y: item.y + item.r + nudge + sh / 2 },
+          ];
+          for (var sc = 0; sc < shortCandidates.length; sc += 1) {
+            var sbox = { x: shortCandidates[sc].x, y: shortCandidates[sc].y - sh / 2, w: sw, h: sh };
+            if (sbox.x < vb.x + pad || sbox.y < vb.y + pad || sbox.x + sbox.w > vb.x + vb.width - pad || sbox.y + sbox.h > vb.y + vb.height - pad) continue;
+            var sbusy = false;
+            for (var sp = 0; sp < placed.length; sp += 1) if (boxesHit(sbox, placed[sp])) sbusy = true;
+            for (var ss = 0; ss < shown.length; ss += 1) {
+              if (shown[ss] === item || shown[ss].skip) continue;
+              if (circleHitsBox(shown[ss].x, shown[ss].y, shown[ss].r + gap * 0.35, sbox)) sbusy = true;
+            }
+            if (!sbusy) {
+              chosen = { x: shortCandidates[sc].x, y: shortCandidates[sc].y, box: sbox };
+              break;
+            }
+          }
+          if (!chosen) item.label.textContent = item.text;
         }
       }
       if (!chosen) item.label.setAttribute('hidden', '');
@@ -458,10 +505,25 @@
     else if (svg && !svg.clientWidth) requestAnimationFrame(function () { apply(false); });
   }
 
+  function syncHeaderRegion(slug) {
+    if (!window.SafeSignalRegion) {
+      setTimeout(function () { syncHeaderRegion(slug); }, 0);
+      return;
+    }
+    if (!slug || slug === 'all') {
+      window.SafeSignalRegion.set('all');
+      return;
+    }
+    if (/^[a-z]{2}$/.test(slug)) window.SafeSignalRegion.set(slug.toUpperCase());
+  }
+
   function apply(announce, mode) {
     var searchOnly = mode === 'search';
     syncList();
-    if (!searchOnly) paintMapFor(listCounts.slug, listCounts.chip);
+    if (!searchOnly) {
+      paintMapFor(listCounts.slug, listCounts.chip);
+      syncHeaderRegion(listCounts.slug);
+    }
     updateDates();
     var count = listCounts.visible;
     var chip = listCounts.chip;
@@ -532,6 +594,41 @@
       if (monthSlot && monthSlot.textContent !== String(monthCount)) monthSlot.textContent = String(monthCount);
       chips[m].hidden = monthCount === 0;
     }
+    var one = live ? live.getAttribute('data-count-one') || '1 incident' : '1 incident';
+    var many = live ? live.getAttribute('data-count-many') || '{n} incidents' : '{n} incidents';
+    var heads = root.querySelectorAll('[data-month-heading-count]');
+    for (var h = 0; h < heads.length; h += 1) {
+      var block = heads[h].closest('[data-month]');
+      var monthKey = block ? block.getAttribute('data-month') : '';
+      var headingCount = chosen && monthKey.slice(0, 4) !== chosen ? 0 : (listCounts.months[monthKey] || 0);
+      var headingText = headingCount === 1 ? one : many.replace('{n}', String(headingCount));
+      if (heads[h].textContent !== '· ' + headingText) heads[h].textContent = '· ' + headingText;
+      heads[h].hidden = false;
+    }
+    updateCategoryCounts();
+  }
+
+  function updateCategoryCounts() {
+    var slug = listCounts.slug;
+    var chip = listCounts.chip;
+    var filter = chip ? chip.getAttribute('data-filter') : 'all';
+    var needle = queryValue().toLowerCase();
+    var totals = {};
+    var rows = root.querySelectorAll('.feed-row');
+    for (var r = 0; r < rows.length; r += 1) {
+      var row = rows[r];
+      var hay = row.getAttribute('data-search') || '';
+      if (needle && hay.indexOf(needle) === -1) continue;
+      if (!matchesFilter(row, filter)) continue;
+      var category = row.getAttribute('data-category') || '';
+      totals[category] = (totals[category] || 0) + 1;
+    }
+    var slots = root.querySelectorAll('[data-category-count]');
+    for (var s = 0; s < slots.length; s += 1) {
+      var key = slots[s].getAttribute('data-category-count');
+      var next = String(totals[key] || 0);
+      if (slots[s].textContent !== next) slots[s].textContent = next;
+    }
   }
 
   function go(region, zoom) {
@@ -562,7 +659,7 @@
       apply(true);
       return;
     }
-    var region = token(hashRegion() || params().get('region'), 'all');
+    var region = token(hashRegion() || canonicalRegion(params().get('region')), 'all');
     var zoom = Boolean(hashRegion());
     history.replaceState(null, '', buildUrl(region, categoryValue(), queryValue(), zoom));
     apply(true);
@@ -574,7 +671,7 @@
       if (searchTimer) clearTimeout(searchTimer);
       searchTimer = setTimeout(function () {
         searchTimer = 0;
-        var region = token(hashRegion() || params().get('region'), 'all');
+        var region = token(hashRegion() || canonicalRegion(params().get('region')), 'all');
         history.replaceState(null, '', buildUrl(region, categoryValue(), queryValue(), Boolean(hashRegion())));
         apply(true, 'search');
       }, 200);
@@ -618,7 +715,7 @@
   });
 
   var initial = params();
-  var region = token(initial.get('region'), '');
+  var region = canonicalRegion(token(initial.get('region'), ''));
   if (!region && !hashRegion()) region = readSavedRegion();
   if (region && location.hash !== '#region-' + region) {
     history.replaceState(null, '', buildUrl(region, initial.get('category') || 'all', initial.get('q') || '', true));

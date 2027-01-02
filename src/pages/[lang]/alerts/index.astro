@@ -17,6 +17,11 @@ if (!isLang(lang)) throw new Error('Unsupported language');
       <p class="kicker">{t(lang, 'alerts.kicker')}</p>
       <h1>{t(lang, 'alerts.title')}</h1>
       <p class="lede">{t(lang, 'alerts.lede')}</p>
+      <p class="notice">
+        {t(lang, 'feed.searchHelp')}
+        {' '}
+        <a href={`/${lang}/check/`}>{t(lang, 'feed.searchHelpLink')}</a>
+      </p>
     </div>
     <IncidentBrowser lang={lang} archive />
   </div>

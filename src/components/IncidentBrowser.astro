@@ -153,7 +153,8 @@ const bubbles = map.bubbles as {
               <>
                 <input class="visually-hidden" type="radio" name="category" id={`cat-${category}`} />
                 <label for={`cat-${category}`}>
-                  {t(lang, `category.${category}`)} {categoryCount(incidents, category)}
+                  {t(lang, `category.${category}`)}{' '}
+                  <span data-category-count={category}>{categoryCount(incidents, category)}</span>
                 </label>
               </>
             ))
@@ -258,6 +259,7 @@ const bubbles = map.bubbles as {
                           {monthSpans.map((span) => (
                             <span class:list={['mc', span.className]}>· {span.text}</span>
                           ))}
+                          <span class="month-count-live" data-month-heading-count hidden></span>
                         </span>
                       </h4>
                       {
@@ -314,6 +316,14 @@ const bubbles = map.bubbles as {
     </div>
     <slot name="aside" />
   </div>
-  <p id="filter-live" class="visually-hidden" aria-live="polite" data-one={t(lang, 'feed.showingOne')} data-many={t(lang, 'feed.showingMany')}></p>
+  <p
+    id="filter-live"
+    class="visually-hidden"
+    aria-live="polite"
+    data-one={t(lang, 'feed.showingOne')}
+    data-many={t(lang, 'feed.showingMany')}
+    data-count-one={t(lang, 'feed.countOne')}
+    data-count-many={t(lang, 'feed.countMany')}
+  ></p>
   <script is:inline src="/feed.js"></script>
 </div>

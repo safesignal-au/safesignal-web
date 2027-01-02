@@ -1,5 +1,5 @@
 ---
-import { cityName, citySlug, countryName, places, t, type Lang } from '../lib/site';
+import { bubbleFilterSlug, cityName, citySlug, countryName, places, t, type Lang } from '../lib/site';
 
 interface Bubble {
   slug?: string;
@@ -37,7 +37,7 @@ function label(bubble: Bubble): string {
 <g class={className}>
   {
     bubbles.map((bubble) => {
-      const slug = bubble.slug || (bubble.code ?? '').toLowerCase();
+      const slug = bubbleFilterSlug(bubble);
       const href = `?region=${slug}#region-${slug}`;
       const id = bubble.slug ?? `country-${bubble.code}`;
       const name = label(bubble);
