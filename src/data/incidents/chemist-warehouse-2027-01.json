@@ -1,0 +1,204 @@
+{
+ "slug": "chemist-warehouse-2027-01",
+ "published": "2027-01-02",
+ "updated": "2027-01-02",
+ "status": "published",
+ "tag": "media-reported",
+ "risk": "medium",
+ "region": "AU",
+ "country": "AU",
+ "organisation": "Chemist Warehouse",
+ "organisationZh": "Chemist Warehouse",
+ "aliases": [
+  "Sigma Healthcare",
+  "Chemist Warehouse 大藥房"
+ ],
+ "category": "data-breach",
+ "line": {
+  "en": "personal details and partial card details of about 4,300 customers accessed",
+  "zh-hant": "約 4,300 名顧客的個人資料及部分信用卡資料被存取"
+ },
+ "dataTypes": [
+  "financial-statement"
+ ],
+ "keep": [
+  "Chemist Warehouse"
+ ],
+ "title": {
+  "en": "Chemist Warehouse — personal details and partial card details of about 4,300 customers accessed",
+  "zh-hant": "Chemist Warehouse — 約 4,300 名顧客的個人資料及部分信用卡資料被存取"
+ },
+ "summary": {
+  "en": "On 1 January 2027, Chemist Warehouse confirmed that an unauthorised party had accessed personal information of about 4,300 customers in Australia and New Zealand. The information came from a dataset of declined online payment attempts that were flagged as potentially fraudulent. It included some personal information, along with the last four digits and expiry dates of the credit cards used.",
+  "zh-hant": "Chemist Warehouse 於 2027 年 1 月 1 日確認，有未經授權人士存取了澳洲及新西蘭約 4,300 名顧客的個人資料。這些資料來自一組被標記為可能涉及欺詐、而被拒的網上付款紀錄，包括部分個人資料，以及所用信用卡的最後四位數字和到期日。"
+ },
+ "known": [
+  {
+   "en": "Chemist Warehouse said the breach was fully identified and shut down on 29 December 2026. It said evidence of the breach had been hidden for several weeks before it came to light through ongoing monitoring.",
+   "zh-hant": "Chemist Warehouse 表示，公司於 2026 年 12 月 29 日完全確認並停止這次入侵。公司指，入侵痕跡隱藏了數星期，其後在持續監察期間被發現。"
+  },
+  {
+   "en": "Chemist Warehouse said no personal health information was accessed. It said it would contact each affected customer personally.",
+   "zh-hant": "Chemist Warehouse 表示，沒有個人健康資料被存取，並會逐一聯絡每位受影響顧客。"
+  },
+  {
+   "en": "The company took its website offline while it enhanced its security measures, and said the website would remain unavailable until further notice. It reported the incident to the relevant cyber, privacy and government authorities.",
+   "zh-hant": "公司在加強保安措施期間關閉網站，並表示網站會暫停服務，直至另行通知。公司已向相關的網絡安全、私隱及政府部門報告事件。"
+  }
+ ],
+ "unknown": [
+  {
+   "en": "Chemist Warehouse did not specify which other personal information was accessed, or how the unauthorised party gained access.",
+   "zh-hant": "Chemist Warehouse 沒有具體說明還有哪些個人資料被存取，也沒有說明未經授權人士如何取得存取權限。"
+  },
+  {
+   "en": "The company did not say when its website would return.",
+   "zh-hant": "公司沒有說明網站何時恢復服務。"
+  }
+ ],
+ "exposure": [
+  {
+   "level": "exposed",
+   "title": {
+    "en": "Some personal information",
+    "zh-hant": "部分個人資料"
+   },
+   "detail": {
+    "en": "About 4,300 customers in Australia and New Zealand had some personal information accessed. The company did not list the individual fields.",
+    "zh-hant": "澳洲及新西蘭約 4,300 名顧客的部分個人資料被存取。公司沒有逐項列出資料種類。"
+   }
+  },
+  {
+   "level": "partial",
+   "title": {
+    "en": "Partial credit card details",
+    "zh-hant": "部分信用卡資料"
+   },
+   "detail": {
+    "en": "The last four digits and expiry dates of the credit cards used in the declined payments were in the affected dataset.",
+    "zh-hant": "受影響的資料包括被拒付款所用信用卡的最後四位數字及到期日。"
+   }
+  },
+  {
+   "level": "not-accessed",
+   "title": {
+    "en": "Personal health information",
+    "zh-hant": "個人健康資料"
+   },
+   "detail": {
+    "en": "Chemist Warehouse said no personal health information was accessed.",
+    "zh-hant": "Chemist Warehouse 表示，沒有個人健康資料被存取。"
+   }
+  }
+ ],
+ "forecastIntro": {
+  "en": "Even partial card details can make a scam message about a payment or a card look convincing.",
+  "zh-hant": "即使只有部分信用卡資料，也可能令有關付款或信用卡的詐騙訊息看似可信。"
+ },
+ "forecast": [
+  {
+   "title": {
+    "en": "A message about the breach or a declined payment",
+    "zh-hant": "有關資料外洩或付款被拒的訊息"
+   },
+   "sign": {
+    "en": "Someone mentioning Chemist Warehouse or the last digits of your card asks you to follow a link or provide your full card details.",
+    "zh-hant": "有人提及 Chemist Warehouse 或你的信用卡末四位數字，並要求你點擊連結或提供完整信用卡資料。"
+   },
+   "detail": {
+    "en": "Do not use the link or reply with details. Contact the company or your bank using details you find yourself.",
+    "zh-hant": "不要使用該連結，也不要回覆提供資料。請自行查找聯絡方法，聯絡公司或你的銀行。"
+   }
+  },
+  {
+   "title": {
+    "en": "A call from someone claiming to be your bank",
+    "zh-hant": "自稱銀行職員的來電"
+   },
+   "sign": {
+    "en": "A caller says your card is at risk and asks for a password, verification code or payment.",
+    "zh-hant": "來電者聲稱你的信用卡有風險，並要求提供密碼、驗證碼或付款。"
+   },
+   "detail": {
+    "en": "End the call and contact your bank using the number on your card.",
+    "zh-hant": "請掛斷電話，並使用信用卡上的電話號碼聯絡銀行。"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": {
+    "en": "Check your card transactions",
+    "zh-hant": "檢查信用卡交易"
+   },
+   "body": {
+    "en": "Review your credit card and bank statements. If you see a transaction you do not recognise, contact your bank using the number on your card.",
+    "zh-hant": "請檢查信用卡及銀行月結單。如發現不認識的交易，請使用信用卡上的電話號碼聯絡銀行。"
+   }
+  },
+  {
+   "title": {
+    "en": "Verify messages about the breach",
+    "zh-hant": "核實有關資料外洩的訊息"
+   },
+   "body": {
+    "en": "Chemist Warehouse said it would contact affected customers. Be careful with unexpected emails, texts or calls, and do not share passwords, verification codes or full card details.",
+    "zh-hant": "Chemist Warehouse 表示會聯絡受影響顧客。請小心處理突如其來的電郵、短訊或來電，不要透露密碼、驗證碼或完整信用卡資料。"
+   }
+  },
+  {
+   "title": {
+    "en": "Report suspected scams",
+    "zh-hant": "舉報懷疑詐騙"
+   },
+   "body": {
+    "en": "In Australia, you can report suspected scams to Scamwatch.",
+    "zh-hant": "在澳洲，你可向 Scamwatch 舉報懷疑詐騙。"
+   }
+  }
+ ],
+ "technical": [],
+ "timeline": [
+  {
+   "date": "2026-12-29",
+   "text": {
+    "en": "Chemist Warehouse said the breach was fully identified and shut down.",
+    "zh-hant": "Chemist Warehouse 表示已完全確認並停止這次入侵。"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "text": {
+    "en": "The Guardian and iTnews reported the company's confirmation of the breach and the temporary closure of its website.",
+    "zh-hant": "《衛報》及 iTnews 報道，公司確認發生資料外洩，並暫時關閉網站。"
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2027-01-02",
+   "text": {
+    "en": "Page added from media reports of the company's statements on 1 January 2027.",
+    "zh-hant": "本頁根據媒體於 2027 年 1 月 1 日報道的公司聲明加入。"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "tier": 2,
+   "publisher": "The Guardian",
+   "publisherZh": "衛報",
+   "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+   "accessed": "2027-01-02"
+  },
+  {
+   "tier": 2,
+   "publisher": "iTnews",
+   "publisherZh": "iTnews",
+   "title": "Chemist Warehouse finds breach of declined payments dataset",
+   "url": "https://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300",
+   "accessed": "2027-01-02"
+  }
+ ]
+}

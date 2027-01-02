@@ -1,0 +1,191 @@
+{
+ "slug": "wa-fuelwatch-2027-01",
+ "published": "2027-01-02",
+ "updated": "2027-01-02",
+ "status": "published",
+ "tag": "officially-confirmed",
+ "risk": "medium",
+ "region": "AU",
+ "country": "AU",
+ "organisation": "Department of Local Government, Industry Regulation and Safety",
+ "organisationZh": "西澳洲地方政府、行業規管及安全部",
+ "aliases": [
+  "FuelWatch",
+  "LGIRS",
+  "Western Australian Government"
+ ],
+ "category": "network-intrusion",
+ "line": {
+  "en": "unauthorised access to FuelWatch information; some online services taken offline",
+  "zh-hant": "FuelWatch 資料遭未經授權存取；部分網上服務暫停"
+ },
+ "dataTypes": [
+  "not-stated"
+ ],
+ "keep": [
+  "FuelWatch"
+ ],
+ "title": {
+  "en": "Department of Local Government, Industry Regulation and Safety — unauthorised access to FuelWatch information; some online services taken offline",
+  "zh-hant": "西澳洲地方政府、行業規管及安全部 — FuelWatch 資料遭未經授權存取；部分網上服務暫停"
+ },
+ "summary": {
+  "en": "On 1 January 2027, Western Australia's Department of Local Government, Industry Regulation and Safety said it had detected cyber activity related to the FuelWatch website and had temporarily shut down the website and some other departmental functions. The department told The West Australian that the unauthorised cyber activity had accessed information on the FuelWatch system.",
+  "zh-hant": "西澳洲地方政府、行業規管及安全部於 2027 年 1 月 1 日表示，發現與 FuelWatch 網站有關的網絡活動，因此暫時關閉該網站及部門部分其他功能。該部門向《西澳人報》表示，這些未經授權的網絡活動曾存取 FuelWatch 系統上的資料。"
+ },
+ "known": [
+  {
+   "en": "The department said it was reviewing whether any personal information is at risk and would notify people as appropriate depending on the outcome.",
+   "zh-hant": "該部門表示，正檢視是否有個人資料面臨風險，並會視乎結果作出適當通知。"
+  },
+  {
+   "en": "The precautionary shutdown affects functions on several departmental websites, including submitting forms, renewing licences and making online payments.",
+   "zh-hant": "這項預防性關閉措施影響該部門多個網站的功能，包括提交表格、續領牌照及網上付款。"
+  },
+  {
+   "en": "Fuel retailers are unable to submit prices, and no price information is available on FuelWatch during the shutdown. Under state pricing rules, a retailer's last notified price carries over until a new one is lodged.",
+   "zh-hant": "暫停服務期間，燃料零售商無法提交價格，FuelWatch 亦沒有價格資料可供查閱。根據州內的油價規則，零售商最後一次通知的價格會繼續沿用，直至提交新價格為止。"
+  },
+  {
+   "en": "The department said it would restore normal services as soon as possible, but gave no timeframe.",
+   "zh-hant": "該部門表示會盡快恢復正常服務，但沒有提供時間表。"
+  }
+ ],
+ "unknown": [
+  {
+   "en": "It is not yet known whether personal information was accessed or what other information was involved.",
+   "zh-hant": "目前仍未知道個人資料是否被存取，亦不清楚涉及哪些其他資料。"
+  },
+  {
+   "en": "The department did not say how the unauthorised access happened or when it began.",
+   "zh-hant": "該部門沒有說明未經授權存取如何發生或何時開始。"
+  }
+ ],
+ "exposure": [
+  {
+   "level": "exposed",
+   "title": {
+    "en": "Information on the FuelWatch system",
+    "zh-hant": "FuelWatch 系統上的資料"
+   },
+   "detail": {
+    "en": "The department said unauthorised cyber activity accessed information on the FuelWatch system. It did not specify which information.",
+    "zh-hant": "該部門表示，未經授權的網絡活動存取了 FuelWatch 系統上的資料，但沒有具體說明涉及哪些資料。"
+   }
+  },
+  {
+   "level": "not-reported",
+   "title": {
+    "en": "Personal information",
+    "zh-hant": "個人資料"
+   },
+   "detail": {
+    "en": "The department is reviewing whether any personal information is at risk.",
+    "zh-hant": "該部門正檢視是否有個人資料面臨風險。"
+   }
+  }
+ ],
+ "forecastIntro": {
+  "en": "Service disruptions can give scammers an opportunity to send messages that appear to offer help with licences or payments.",
+  "zh-hant": "騙徒可能藉服務中斷，發送看似協助辦理牌照或付款的訊息。"
+ },
+ "forecast": [
+  {
+   "title": {
+    "en": "A message about a licence renewal or payment",
+    "zh-hant": "有關續領牌照或付款的訊息"
+   },
+   "sign": {
+    "en": "An unexpected text or email says you must renew a licence or make a payment through a link while government websites are unavailable.",
+    "zh-hant": "一封突如其來的短訊或電郵表示，政府網站暫停服務期間，你必須透過連結續領牌照或付款。"
+   },
+   "detail": {
+    "en": "Do not use the link. Open the official Western Australian Government website yourself to check.",
+    "zh-hant": "不要使用該連結。請自行開啟西澳洲政府官方網站查核。"
+   }
+  },
+  {
+   "title": {
+    "en": "A message about the FuelWatch incident",
+    "zh-hant": "有關 FuelWatch 事故的訊息"
+   },
+   "sign": {
+    "en": "Someone claiming to represent the department asks for personal information, passwords or payment details.",
+    "zh-hant": "有人自稱代表該部門，要求提供個人資料、密碼或付款資料。"
+   },
+   "detail": {
+    "en": "Do not provide the details. Check information through the department's official website.",
+    "zh-hant": "不要提供這些資料。請透過該部門的官方網站查核資訊。"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": {
+    "en": "Use official websites for updates",
+    "zh-hant": "透過官方網站了解最新消息"
+   },
+   "body": {
+    "en": "Check the Western Australian Government website yourself for updates on FuelWatch and other departmental services. Avoid links in unexpected messages about the shutdown.",
+    "zh-hant": "請自行瀏覽西澳洲政府網站，了解 FuelWatch 及該部門其他服務的最新消息。避免點擊有關暫停服務的突如其來訊息中的連結。"
+   }
+  },
+  {
+   "title": {
+    "en": "Keep an eye on notifications",
+    "zh-hant": "留意部門通知"
+   },
+   "body": {
+    "en": "If you use these departmental services, watch for a notification about the review. If you are unsure whether a message is genuine, contact the department using details from its official website.",
+    "zh-hant": "如你使用該部門的服務，請留意有關檢視結果的通知。如不確定訊息是否真確，請使用該部門官方網站上的聯絡方法聯絡部門。"
+   }
+  },
+  {
+   "title": {
+    "en": "Report suspected scams",
+    "zh-hant": "舉報懷疑詐騙"
+   },
+   "body": {
+    "en": "In Australia, you can report suspected scams to Scamwatch.",
+    "zh-hant": "在澳洲，你可向 Scamwatch 舉報懷疑詐騙。"
+   }
+  }
+ ],
+ "technical": [],
+ "timeline": [
+  {
+   "date": "2027-01-01",
+   "text": {
+    "en": "The department announced that it had temporarily closed FuelWatch and disabled some other functions. It told The West Australian that unauthorised cyber activity had accessed information on FuelWatch.",
+    "zh-hant": "該部門宣布暫時關閉 FuelWatch，並停用部分其他功能。部門向《西澳人報》表示，未經授權的網絡活動曾存取 FuelWatch 的資料。"
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2027-01-02",
+   "text": {
+    "en": "Page added from the department's announcement and The West Australian's report of 1 January 2027.",
+    "zh-hant": "本頁根據該部門的公告及《西澳人報》2027 年 1 月 1 日的報道加入。"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "tier": 1,
+   "publisher": "Government of Western Australia",
+   "publisherZh": "西澳洲政府",
+   "title": "FuelWatch website temporarily closed, other LGIRS functions disabled",
+   "url": "https://www.wa.gov.au/government/announcements/fuelwatch-website-temporarily-closed-other-lgirs-functions-disabled",
+   "accessed": "2027-01-02"
+  },
+  {
+   "tier": 2,
+   "publisher": "The West Australian",
+   "publisherZh": "西澳人報",
+   "title": "WA Government pulls FuelWatch offline, disables licence renewals and payments over cyber security fears",
+   "url": "https://thewest.com.au/business/wa-government-pulls-fuelwatch-offline-disables-licence-renewals-and-payments-over-cyber-security-fears-c-23358674",
+   "accessed": "2027-01-02"
+  }
+ ]
+}
